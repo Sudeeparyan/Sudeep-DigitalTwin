@@ -23,3 +23,9 @@ verification-shots/
 
 # Local, read-only clones of useful repos (index: docs/EXAMPLE_CODE.md). Never committed.
 example_code/
+
+# Board runtime files (state.json, history.jsonl and BOARD.md are committed by the lead)
+_board/.lock
+_board/backups/
+_board/rejected/
+_board/__pycache__/
