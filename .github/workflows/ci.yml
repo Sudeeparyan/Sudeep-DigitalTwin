@@ -52,6 +52,23 @@ jobs:
       - name: privacy scan (AGENTS.md R16, R21)
         run: npm run privacy:scan
 
+  skills:
+    name: project skills (/watch, /brag-slim) and provenance
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+      - name: ffmpeg (the cloud-gate tests need it; without it they would skip)
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg)
+      - name: provenance and no-hooks check (ADR-015, R25)
+        run: python tools/skills/check.py
+      - name: /watch tests (upstream + SDT, incl. no upload without --cloud-whisper)
+        run: python -m unittest discover -s .claude/skills/watch/scripts/tests -v
+      - name: /brag-slim gate tests
+        run: python -m unittest discover -s tools/skills/tests -v
+
   python:
     name: python workspace
     runs-on: ubuntu-latest
