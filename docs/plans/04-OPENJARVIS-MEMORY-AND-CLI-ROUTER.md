@@ -131,6 +131,8 @@ any file ──► markitdown (F-40) ──► your Knowledge Hub converter: Mar
 
 It reuses your `Sudeep_final_submission` converter and the `Sudeep-wiki` idea instead of starting from zero ([12 §2](12-TOP-FEATURES-HARVEST.md)).
 
+**Videos** take their own path (`SDT-JRV-011`, [14 §4](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)): captions first, local Whisper when there are none, scene frames only on request, and a timestamped watch note in the vault inbox, indexed for the owner only.
+
 ---
 
 ## 9. What the Spikes Found (2026-11-28, `SDT-RES-001`, `SDT-RES-002`)

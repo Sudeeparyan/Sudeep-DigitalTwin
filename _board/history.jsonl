@@ -153,3 +153,18 @@
 {"t": "2026-11-28 17:40", "who": "claude", "what": "set SDT-RES-007", "result": "SDT-RES-007: state=paused"}
 {"t": "2026-11-28 17:40", "who": "sonnet2", "what": "note SDT-RES-004", "result": "noted on SDT-RES-004"}
 {"t": "2026-11-28 17:40", "who": "sonnet5", "what": "note SDT-RES-007", "result": "noted on SDT-RES-007"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-OPS-008", "result": "added SDT-OPS-008 (ready, for claude)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-RES-010", "result": "added SDT-RES-010 (todo, for sonnet)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-DATA-004", "result": "added SDT-DATA-004 (todo, for claude)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-JRV-011", "result": "added SDT-JRV-011 (todo, for claude)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-GEN-004", "result": "added SDT-GEN-004 (todo, for sonnet)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-QA-007", "result": "added SDT-QA-007 (todo, for sonnet)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-GEN-005", "result": "added SDT-GEN-005 (todo, for sonnet)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-WLD-010", "result": "added SDT-WLD-010 (todo, for claude)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-JRV-012", "result": "added SDT-JRV-012 (todo, for claude)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-UI-007", "result": "added SDT-UI-007 (todo, for sonnet)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "add SDT-OWN-004", "result": "added SDT-OWN-004 (todo, for owner)"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q16"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q17"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q18"}
+{"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q19"}

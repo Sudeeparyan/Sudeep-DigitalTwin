@@ -1674,6 +1674,282 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-28 16:57"
+  },
+  {
+   "id": "SDT-OPS-008",
+   "app": "SDT",
+   "title": "Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25)",
+   "brief": "docs/plans/briefs/SDT-OPS-008.md",
+   "for": "claude",
+   "state": "ready",
+   "needs": [
+    "SDT-OPS-003"
+   ],
+   "tags": [
+    "tier:high",
+    "pts:2"
+   ],
+   "touches": [
+    ".claude/skills/watch",
+    ".claude/skills/brag-slim",
+    "tools/skills",
+    ".gitignore"
+   ],
+   "ms": "SDT-M1",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-RES-010",
+   "app": "SDT",
+   "title": "Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14)",
+   "brief": "docs/plans/briefs/SDT-RES-010.md",
+   "for": "sonnet",
+   "state": "todo",
+   "needs": [
+    "SDT-OPS-008"
+   ],
+   "tags": [
+    "tier:mid",
+    "pts:2"
+   ],
+   "touches": [
+    "docs/research/RES-010-video-in-out.md"
+   ],
+   "ms": "SDT-M1",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-DATA-004",
+   "app": "SDT",
+   "title": "WatchNote, HookPattern, TrailerManifest contracts (14, R20)",
+   "brief": null,
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-DATA-001"
+   ],
+   "tags": [
+    "tier:high",
+    "pts:2"
+   ],
+   "touches": [
+    "packages/world-data/schema/video"
+   ],
+   "ms": "SDT-M1",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-JRV-011",
+   "app": "SDT",
+   "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
+   "brief": null,
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-JRV-002",
+    "SDT-DATA-004",
+    "SDT-RES-010"
+   ],
+   "tags": [
+    "tier:high",
+    "pts:5"
+   ],
+   "touches": [
+    "services/jarvis-core/app/video"
+   ],
+   "ms": "SDT-M2",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-GEN-004",
+   "app": "SDT",
+   "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
+   "brief": null,
+   "for": "sonnet",
+   "state": "todo",
+   "needs": [
+    "SDT-OPS-008",
+    "SDT-RES-010",
+    "SDT-REPO-001",
+    "SDT-DATA-004"
+   ],
+   "tags": [
+    "tier:mid",
+    "pts:3"
+   ],
+   "touches": [
+    "tools/brag-studio"
+   ],
+   "ms": "SDT-M4",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-QA-007",
+   "app": "SDT",
+   "title": "Video privacy guard tests (R25)",
+   "brief": null,
+   "for": "sonnet",
+   "state": "todo",
+   "needs": [
+    "SDT-JRV-011",
+    "SDT-GEN-004"
+   ],
+   "tags": [
+    "tier:mid",
+    "pts:2"
+   ],
+   "touches": [
+    "services/jarvis-core/tests/test_video_privacy.py",
+    "tools/brag-studio/tests"
+   ],
+   "ms": "SDT-M4",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-GEN-005",
+   "app": "SDT",
+   "title": "First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3)",
+   "brief": null,
+   "for": "sonnet",
+   "state": "todo",
+   "needs": [
+    "SDT-GEN-004"
+   ],
+   "tags": [
+    "tier:mid",
+    "pts:3"
+   ],
+   "touches": [
+    "apps/world/public/trailers"
+   ],
+   "ms": "SDT-M4",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-WLD-010",
+   "app": "SDT",
+   "title": "Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6)",
+   "brief": null,
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-WLD-004",
+    "SDT-DATA-004"
+   ],
+   "tags": [
+    "tier:high",
+    "pts:3"
+   ],
+   "touches": [
+    "apps/world/src/world/trailers"
+   ],
+   "ms": "SDT-M4",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-JRV-012",
+   "app": "SDT",
+   "title": "Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7)",
+   "brief": null,
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-JRV-007",
+    "SDT-JRV-011",
+    "SDT-GEN-004"
+   ],
+   "tags": [
+    "tier:high",
+    "pts:3"
+   ],
+   "touches": [
+    "services/jarvis-core/app/agents/reel_scout",
+    "services/jarvis-core/app/agents/studio"
+   ],
+   "ms": "SDT-M6",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-UI-007",
+   "app": "SDT",
+   "title": "Memory Cinema (owner) + Learning Log (public) panels (14 §4.5)",
+   "brief": null,
+   "for": "sonnet",
+   "state": "todo",
+   "needs": [
+    "SDT-JRV-011",
+    "SDT-UI-001"
+   ],
+   "tags": [
+    "tier:mid",
+    "pts:3"
+   ],
+   "touches": [
+    "apps/world/src/hud/memory-cinema"
+   ],
+   "ms": "SDT-M6",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-OWN-004",
+   "app": "SDT",
+   "title": "Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8)",
+   "brief": null,
+   "for": "owner",
+   "state": "todo",
+   "needs": [],
+   "tags": [
+    "pts:0"
+   ],
+   "touches": [
+    "private_inputs"
+   ],
+   "ms": "SDT-M0",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-28 17:47"
   }
  ],
  "done": [
@@ -1832,6 +2108,34 @@
    "text": "Install the Rust + MSVC build toolchain (several GB) so OpenJarvis's fast Rust memory backends work? (default if unanswered: no; stay on the pure-Python KnowledgeStore + HybridSearch, RES-001)",
    "unblocks": "SDT-JRV-002",
    "asked": "2026-11-28 17:14"
+  },
+  {
+   "id": "Q16",
+   "app": "SDT",
+   "text": "May Studio-Cam put your face (avatar or photos) or your cloned voice in auto-made launch videos? (default if unanswered: No; robots, UI and text only)",
+   "unblocks": "SDT-GEN-004,SDT-JRV-012",
+   "asked": "2026-11-28 17:47"
+  },
+  {
+   "id": "Q17",
+   "app": "SDT",
+   "text": "For YouTube videos in the watch queue: captions only, or also download a temporary copy to read frames (YouTube's terms restrict downloading)? (default if unanswered: captions only; frames only when you ask for that one video)",
+   "unblocks": "SDT-OPS-008,SDT-JRV-011",
+   "asked": "2026-11-28 17:47"
+  },
+  {
+   "id": "Q18",
+   "app": "SDT",
+   "text": "Where should approved launch videos live? (default if unanswered: GitHub Release assets on this repo; posting to YouTube/LinkedIn stays manual)",
+   "unblocks": "SDT-GEN-004,SDT-GEN-005",
+   "asked": "2026-11-28 17:47"
+  },
+  {
+   "id": "Q19",
+   "app": "SDT",
+   "text": "Also install /watch and /brag as Claude Code plugins for ALL your projects, outside this repo? (default if unanswered: No, project-scoped copies here only; you can run: /plugin marketplace add taoufik123-collab/claude-watch, /plugin install watch@claude-watch, /plugin marketplace add latent-spaces/brag, /plugin install brag@brag)",
+   "unblocks": "SDT-OPS-008",
+   "asked": "2026-11-28 17:47"
   }
  ],
  "milestones": [
@@ -1904,6 +2208,6 @@
   }
  ],
  "holds": {},
- "next_q": 16,
- "render_hash": "9905d0f2ea49576c326e0ae9983801578515d90787e6eeb7769ef81e51eba226"
+ "next_q": 20,
+ "render_hash": "25fed6e2682a486e48d42ba9d414a34648c60a45c73a700eb1ecb5b12d240fe8"
 }

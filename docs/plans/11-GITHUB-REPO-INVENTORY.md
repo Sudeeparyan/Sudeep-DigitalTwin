@@ -286,7 +286,7 @@ Upstream, stars and licence come from the upstream repository on 2026-11-28. **V
 | [`pretext`](https://github.com/Sudeeparyan/pretext) | [chenglou/pretext](https://github.com/chenglou/pretext) | 51,112 | MIT (LICENSE file) | Text measurement and layout without the DOM (Canvas / SVG) | **Use library** (MIT) | Crisp 3D labels / holo-text layout |
 | [`responsive-portfolio-website-chris`](https://github.com/Sudeeparyan/responsive-portfolio-website-chris) | [bedimcode/responsive-portfolio-website-chris](https://github.com/bedimcode/responsive-portfolio-website-chris) | 215 | none | HTML / CSS portfolio template | Skip | — |
 
-### 6. Voice, sound & video (10)
+### 6. Voice, sound & video (10 + 2 forked after the snapshot)
 
 | Your fork | Upstream | ★ upstream | Licence | What it gives you | Verdict | Where in the Digital Twin |
 |---|---|---:|---|---|---|---|
@@ -299,6 +299,8 @@ Upstream, stars and licence come from the upstream repository on 2026-11-28. **V
 | [`awesome-claude-video-skills`](https://github.com/Sudeeparyan/awesome-claude-video-skills) | [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | 2,929 | unclear | Graded list of video-making skills (HyperFrames, Remotion, avatars) | Reference | Pick video tools |
 | [`video-editing-skill`](https://github.com/Sudeeparyan/video-editing-skill) | [social-media-skills/video-editing-skill](https://github.com/social-media-skills/video-editing-skill) | 15 | MIT | Edits talking-head video: transcript, cut silences and retakes | Tool (MIT) | Devlog editing |
 | [`youtube-agent-skill`](https://github.com/Sudeeparyan/youtube-agent-skill) | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | 7,845 | MIT | 11 YouTube skills: hook-scored scripts, title + thumbnail pairing lint, retention reader, EDL, Shorts finder | **Copy skills** (MIT) | `SDT-GEN-002` |
+| [`claude-watch`](https://github.com/Sudeeparyan/claude-watch) *(forked 2026-11-28, after the snapshot)* | [taoufik123-collab/claude-watch](https://github.com/taoufik123-collab/claude-watch) | 1,241 | MIT | Claude watches a video: scene-change frames, captions-first transcript, 0–10 s hook microscope, pacing metrics, vault-ready report | **Copy skills** (MIT) | `/watch` + Video Memory ([14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md), `SDT-OPS-008`, `SDT-JRV-011`) |
+| [`brag`](https://github.com/Sudeeparyan/brag) *(forked 2026-11-28, after the snapshot)* | [latent-spaces/brag](https://github.com/latent-spaces/brag) | 22,798 | MIT (bundled music CC BY 4.0) | One-command 15–25 s launch video from a project's real code; `/brag-slim` needs no extra tools | **Copy skills** (MIT; music not copied) | Brag Studio ([14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md), `SDT-OPS-008`, `SDT-GEN-004`) |
 | [`watermarks-remover`](https://github.com/Sudeeparyan/watermarks-remover) | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | 29,020 | MIT | Strips AI watermarks from your own content | Skip | — |
 
 ### 7. Knowledge ingestion, research & code intelligence (11)

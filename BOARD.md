@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-28 17:40 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-28 17:47 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -16,7 +16,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 - [x] Owner asked to download the useful code: 61 repos shallow-cloned into git-ignored `example_code/` (no installs, nothing run) → index `docs/EXAMPLE_CODE.md` (2026-11-28)
 - [ ] **Security first:** your public `ChatBot` repo has a committed `.env` file. If it ever held a real key, rotate that key (Q11, `SDT-OWN-003`)
 - [x] Owner: "start the development implementation and build the application"; Opus leads, models picked by task tier (`TASKS.md` §1 Model Tiers) → `IMPLEMENTATION: ON` (2026-11-28)
-- [ ] Answer Q1–Q14 below when you can; until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
+- [ ] Answer Q1–Q19 below when you can (Q16–Q19: video plan, docs/plans/14); until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
 - [x] SDT-OPS-001: board live (standalone, `_board/board.py` + `config.json`), 70 tasks seeded from TASKS.md, Q1–Q14 asked with defaults (2026-11-28)
 - [ ] 
 <!-- /inbox -->
@@ -56,6 +56,10 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 | Q13 | SDT | About 10 repos are peer MSc projects or carry other people's names: show as anonymous "MSc support" moons, show with names, or hide? (default if unanswered: Anonymous moons, no names) | SDT-DATA-003 |
 | Q14 | SDT | May the Twin speak with a clone of your voice? Owner mode only, or also for public visitors? (default if unanswered: Owner mode only; public visitors hear a preset voice) | SDT-RES-008,SDT-JRV-005 |
 | Q15 | SDT | Install the Rust + MSVC build toolchain (several GB) so OpenJarvis's fast Rust memory backends work? (default if unanswered: no; stay on the pure-Python KnowledgeStore + HybridSearch, RES-001) | SDT-JRV-002 |
+| Q16 | SDT | May Studio-Cam put your face (avatar or photos) or your cloned voice in auto-made launch videos? (default if unanswered: No; robots, UI and text only) | SDT-GEN-004,SDT-JRV-012 |
+| Q17 | SDT | For YouTube videos in the watch queue: captions only, or also download a temporary copy to read frames (YouTube's terms restrict downloading)? (default if unanswered: captions only; frames only when you ask for that one video) | SDT-OPS-008,SDT-JRV-011 |
+| Q18 | SDT | Where should approved launch videos live? (default if unanswered: GitHub Release assets on this repo; posting to YouTube/LinkedIn stays manual) | SDT-GEN-004,SDT-GEN-005 |
+| Q19 | SDT | Also install /watch and /brag as Claude Code plugins for ALL your projects, outside this repo? (default if unanswered: No, project-scoped copies here only; you can run: /plugin marketplace add taoufik123-collab/claude-watch, /plugin install watch@claude-watch, /plugin marketplace add latent-spaces/brag, /plugin install brag@brag) | SDT-OPS-008 |
 
 ## 5. Tasks (the most urgent first)
 
@@ -126,18 +130,29 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
 | SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
 | SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
+| [SDT-OPS-008](./docs/plans/briefs/SDT-OPS-008.md) | SDT | Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25) | claude | ready | SDT-OPS-003 | — |
+| [SDT-RES-010](./docs/plans/briefs/SDT-RES-010.md) | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet | todo | SDT-OPS-008 | — |
+| SDT-DATA-004 | SDT | WatchNote, HookPattern, TrailerManifest contracts (14, R20) | claude | todo | SDT-DATA-001 | — |
+| SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
+| SDT-GEN-004 | SDT | Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5) | sonnet | todo | SDT-OPS-008, SDT-RES-010, SDT-REPO-001, SDT-DATA-004 | — |
+| SDT-QA-007 | SDT | Video privacy guard tests (R25) | sonnet | todo | SDT-JRV-011, SDT-GEN-004 | — |
+| SDT-GEN-005 | SDT | First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3) | sonnet | todo | SDT-GEN-004 | — |
+| SDT-WLD-010 | SDT | Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6) | claude | todo | SDT-WLD-004, SDT-DATA-004 | — |
+| SDT-JRV-012 | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | todo | SDT-JRV-007, SDT-JRV-011, SDT-GEN-004 | — |
+| SDT-UI-007 | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | todo | SDT-JRV-011, SDT-UI-001 | — |
+| SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
 
 ## 6. Goals and milestones
 
 | Milestone | App | Goal | Open tasks | Merged | State |
 |---|---|---|---|---|---|
-| SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 6 | 7 | open |
-| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 11 | 0 | open |
-| SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 10 | 0 | open |
+| SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 7 | 7 | open |
+| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 14 | 0 | open |
+| SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 11 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
-| SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 10 | 0 | open |
+| SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 14 | 0 | open |
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 6 | 0 | open |
-| SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 8 | 0 | open |
+| SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 10 | 0 | open |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 5 | 0 | open |
 
 (Claude keeps `_board\goals.md`.)

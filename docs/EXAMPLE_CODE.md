@@ -3,7 +3,7 @@
 > **What this is:** read-only, shallow clones (latest commit only) of the repos the plans reuse, downloaded on 2026-11-28 at the owner's request.
 > **Not on GitHub:** `example_code/` is listed in `.gitignore`. Only this index is committed, so any machine can re-create the folder (§3).
 > **Nothing installed or run:** no `npm install`, no `pip install`, no scripts. Treat the code as untrusted until a task brief says otherwise.
-> **Not vendoring:** the 4 must-have repos are still vendored properly into `vendor/` by `SDT-OPS-002` (`git subtree --squash`) once `IMPLEMENTATION: ON`.
+> **Not vendoring:** the 4 must-have repos are vendored separately into `vendor/` as filtered snapshots (`vendor/sync.py`, `SDT-OPS-002`, merged 2026-11-28).
 
 ---
 
@@ -19,7 +19,7 @@ Rules: `AGENTS.md` **R24** (licence verdicts in [11 §4](plans/11-GITHUB-REPO-IN
 
 ---
 
-## 2. What Is Downloaded (61 repos)
+## 2. What Is Downloaded (63 repos)
 
 ### 1. The 4 must-have repos (4)
 
@@ -97,7 +97,7 @@ Rules: `AGENTS.md` **R24** (licence verdicts in [11 §4](plans/11-GITHUB-REPO-IN
 | `example_code/design/emil-skills` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `64eb3deb9a5f` (2026-11-15) | MIT | ✅ Use in the app | Animation and motion skills (F-36) |
 | `example_code/design/pretext` | [chenglou/pretext](https://github.com/chenglou/pretext) | `6ed1edd29469` (2026-11-18) | MIT (LICENSE file) | ✅ Use in the app | Text layout library for 3D labels (F-37) |
 
-### 7. Voice, sound and video (6)
+### 7. Voice, sound and video (8)
 
 | Folder | Source | Commit | Licence | Tier | Used for |
 |---|---|---|---|---|---|
@@ -107,6 +107,8 @@ Rules: `AGENTS.md` **R24** (licence verdicts in [11 §4](plans/11-GITHUB-REPO-IN
 | `example_code/voice-video/claude-code-video-toolkit` | [digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | `463f7be001e5` (2026-11-27) | MIT | ✅ Use in the app | Devlog / launch video tool (F-90) |
 | `example_code/voice-video/video-editing-skill` | [social-media-skills/video-editing-skill](https://github.com/social-media-skills/video-editing-skill) | `f94d0517d717` (2026-11-11) | MIT | ✅ Use in the app | Talking-head edit tool (F-91) |
 | `example_code/voice-video/youtube-agent-skill` | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | `a2feb2104981` (2026-09-16) | MIT | ✅ Use in the app | Copy YouTube skills (F-92) |
+| `example_code/voice-video/claude-watch` | [taoufik123-collab/claude-watch](https://github.com/taoufik123-collab/claude-watch) | `7711231e4c47` (2026-07-24) | MIT | ✅ Use in the app | `/watch` + Video Memory (F-93–F-95, [14](plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)); added 2026-11-28 |
+| `example_code/voice-video/brag` | [latent-spaces/brag](https://github.com/latent-spaces/brag) | `06379432a924` (2026-11-15) | MIT (music CC BY 4.0) | ✅ Use in the app | `/brag-slim` Brag Studio (F-96–F-98, [14](plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)); added 2026-11-28; 113 MB, mostly sample videos and sounds |
 
 ### 8. Ingestion, code graphs and tools (4)
 
@@ -195,6 +197,8 @@ voice-video earshot Leonxlnx/earshot
 voice-video claude-code-video-toolkit digitalsamba/claude-code-video-toolkit
 voice-video video-editing-skill social-media-skills/video-editing-skill
 voice-video youtube-agent-skill Jakeschincariol/youtube-agent-skill
+voice-video claude-watch taoufik123-collab/claude-watch
+voice-video brag latent-spaces/brag
 ingestion markitdown microsoft/markitdown
 ingestion code-review-graph tirth8205/code-review-graph
 ingestion mcp-servers modelcontextprotocol/servers

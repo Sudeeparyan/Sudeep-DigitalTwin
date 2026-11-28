@@ -134,6 +134,12 @@ Full design and guardrails: [13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md](13-
 | **F-90** | Script → voice → visuals → render with Remotion; sprint-review and Shorts templates | `claude-code-video-toolkit` (MIT) | Tool | Weekly devlog video from the deterministic capture | `SDT-GEN-002` |
 | **F-91** | Cut silences and retakes from talking-head video | `video-editing-skill` (MIT) | Tool | Edit your own commentary | `SDT-GEN-002` |
 | **F-92** | YouTube script, hook, title/thumbnail, Shorts | `youtube-agent-skill` (MIT) | Copy skills | Launch package | `SDT-GEN-002` |
+| **F-93** | Watch a video: scene-change frames + captions-first transcript + structured report | `claude-watch` (MIT) | Copy skills, adapted | `/watch` here + the 24/7 Video Memory service ([14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)) | `SDT-OPS-008`, `SDT-JRV-011` |
+| **F-94** | Video memory notes with timestamps, linked into the vault graph | `claude-watch` report + own `SecondBrain` rules | Pattern + port | `WatchNote` contract; Twin recall with `?t=` links | `SDT-DATA-004`, `SDT-JRV-011` |
+| **F-95** | 0–10 s hook microscope + pacing numbers | `claude-watch` (MIT) | Port | Hook Library learned from what you watch | `SDT-JRV-012` |
+| **F-96** | One-command 20-second launch video from a project's real code and UI | `brag` → `/brag-slim` (MIT) | Copy skills, adapted | Brag Studio, Studio-Cam's main tool | `SDT-OPS-008`, `SDT-GEN-004` |
+| **F-97** | Trailers on repo islands (poster atlas + one live video screen) | `brag` outputs | Own code | Island holo-screens, 2D posters | `SDT-WLD-010`, `SDT-GEN-005` |
+| **F-98** | Self-review: watch our own videos before the owner does | `claude-watch` on `brag.mp4` | Own loop | Gate before the approval tray; Friday trend | `SDT-GEN-004`, `SDT-JRV-012` |
 
 ---
 
@@ -191,3 +197,13 @@ All are in [TASKS.md](../../TASKS.md) with dependencies, disjoint `touches` and 
 | `SDT-UI-005` | sonnet | 6 | Workforce HUD (F-16, F-80) |
 | `SDT-JRV-008` | claude | 6 | Self-improvement loop v1 (F-70, F-71) |
 | `SDT-QA-006` | sonnet | 7 | Improvement-loop guardrail tests |
+| `SDT-OPS-008` | claude | 1 | Project-scoped `/watch` + `/brag-slim` (F-93, F-96) |
+| `SDT-RES-010` | sonnet | 1 | Video in / out measurements (F-93–F-96) |
+| `SDT-DATA-004` | claude | 1 | `WatchNote`, `HookPattern`, `TrailerManifest` contracts (F-94) |
+| `SDT-JRV-011` | claude | 2 | Video Memory service (F-93, F-94) |
+| `SDT-GEN-004` | sonnet | 4 | Brag Studio runner (F-96, F-98) |
+| `SDT-QA-007` | sonnet | 4 | Video privacy guard tests |
+| `SDT-GEN-005` | sonnet | 4 | First 13 trailers (F-96, F-97) |
+| `SDT-WLD-010` | claude | 4 | Island holo-screens (F-97) |
+| `SDT-JRV-012` | claude | 6 | Reel-Scout + Studio-Cam jobs, Hook Library (F-95, F-98) |
+| `SDT-UI-007` | sonnet | 6 | Memory Cinema + Learning Log (F-94) |

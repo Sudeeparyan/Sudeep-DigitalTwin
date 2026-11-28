@@ -44,6 +44,7 @@ Both workforces write their state to the same telemetry feed (`agent-telemetry` 
 | **Founder Board** *(new)* | Founder skills (F-53) | Operators | Three short pillar-bots that sit as a board | White and gold | Future Horizon boardroom |
 | **Repo-Gardener** *(new)* | GitHub pulse + code graphs | Operators | Six-legged maintenance crawler | Leaf green | Climbing over repo islands |
 | **Sentinel** *(new)* | Privacy and security checks | Operators | Shielded door-guard | Crimson and black | Beside every vault door |
+| **Reel-Scout** *(new, [14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md))* | Video Memory (F-93–F-95) | Operators | Drone with a lens head and an antenna mast (Robot Factory recipe) | Coral | Memory Cinema, inside the Privacy World |
 | **Chrono** *(new)* | Simulation council chair (F-60) | Operators | Hourglass-core hover unit | Violet | Chrono-Mirror Chamber |
 
 Sub-agents (for example three `sonnet` workers at once) appear as **mini-drones tethered to their parent**, GPU-instanced, so they add no draw calls.
@@ -92,7 +93,9 @@ That kit gives 6 × 6 × 4 × 4 × 10 = **5,760 distinct robots**.
 | 07:00 | Career-Scout | Scan target roles, live-check, score fit (F-50) | Shortlist. **Drafts only, never sends.** |
 | 07:30 | Jarvis Prime | Morning briefing: priorities, blockers, digest, shortlist, one simulation insight | Nexus hologram + optional phone push |
 | On request | Chrono | Simulation council (F-60) | Branches + prediction receipt |
-| Sunday 18:00 | Studio-Cam | Draft the week's devlog / LinkedIn post (F-52) | Drafts in your review tray |
+| 01:00 | Reel-Scout | Skim every video queued since yesterday (captions only) and suggest which deserve a full watch ([14 §4](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)) | Watch notes in the vault inbox; list for the briefing |
+| On release / milestone tag | Studio-Cam | 20-second brag video of that repo or milestone (F-96) | Item in your approval tray |
+| Sunday 18:00 | Studio-Cam | Draft the week's devlog / LinkedIn post (F-52), plus a brag if something visible shipped | Drafts in your review tray |
 | Friday 17:00 | Jarvis Prime | Calibration + **Improvement Report** | Report hologram + Brier trend |
 
 "Every time" needs an always-on machine: [ADR-003](10-ARCHITECTURE-DECISIONS.md) option A (home PC or mini-server + Tailscale), owner question `Q8`. On a laptop (option C) the schedule runs only while the laptop is awake.
@@ -204,3 +207,4 @@ flowchart LR
 | `SDT-UI-005` | Workforce HUD | 6 |
 | `SDT-JRV-008` | Improvement loop v1 (registry, gate, rollback, report) | 6 |
 | `SDT-QA-006` | Guardrail tests for the improvement loop | 7 |
+| `SDT-JRV-012` | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop ([14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)) | 6 |

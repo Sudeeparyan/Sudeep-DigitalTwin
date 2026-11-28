@@ -53,6 +53,7 @@ All **219 public repositories** verified on `github.com/Sudeeparyan` (as of 2026
 #### Performance Architecture (`<= 4` Draw Calls for All 230 Islands)
 - **`THREE.InstancedMesh` Base Islands (1 draw call):** 230 floating crystalline-tech platforms; instance matrix encodes `(x, y, z, scale)` where scale reflects stars/commits/size.
 - **`THREE.InstancedMesh` Tech-Stack Beacons (1 draw call):** Per-instance color encodes primary language/domain (Cyan = Applied AI/RAG/MCP, Gold = Fine-Tuning/PyTorch, Emerald = TypeScript/React, Violet = Research/Jupyter, Amber = Systems/DevOps, Slate = Open-Source Fork Radar).
+- **Trailer holo-screens (0–1 draw call, `SDT-WLD-010`):** posters of approved launch videos share one atlas on the existing billboards; only the nearest island plays its video on one shared screen ([14 §5.6](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)).
 - **SDF / Atlas Floating Title Billboards (1–2 draw calls):** Distance-culled crisp labels visible within 45 meters.
 
 #### Six Orbital Repo Clusters
@@ -89,6 +90,7 @@ Stepping onto any flagship island’s warp pad transitions into an interior **3D
   - Shipping commits, closing `BOARD.md` tasks, adding linked `SecondBrain` notes, and completing daily learning quests grant deterministic **Forge XP**.
   - Leveling a skill node brightens its star, unlocks new shader effects on Sudeep’s jacket/holo-gauntlet, and opens milestone-gated doors.
 - **Code Realm portal (F-09, `SDT-WLD-008`):** walk through any of the NeetCode 150 solutions line by line in 3D, reusing your `DSA` repo's computed walkthroughs.
+- **Learning Log:** the videos you chose to make public, with your own takeaway and a link (never other creators' transcripts or frames; [14 §4.5](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)).
 - **Library shelves:** the 34 learning-library forks ([11 §4 group 10](11-GITHUB-REPO-INVENTORY.md)) as books; a skill gap found by the Career robot becomes a quest that points to the right book.
 
 ---

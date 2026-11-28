@@ -86,3 +86,8 @@
 
 ## ADR-014 — Licence Verdicts Are Binding (Proposed)
 - **Decision:** the *Verdict* column in [11 §4](11-GITHUB-REPO-INVENTORY.md) decides what may enter this repo. *Vendor* and *Copy skills* need MIT, Apache-2.0, BSD, CC0 or the owner's own work. AGPL, GPL, PolyForm and unlicensed repos are *Pattern*, *Tool* or *External* only. A verdict changes only by editing doc 11 in a reviewed commit (`AGENTS.md` R24).
+
+## ADR-015 — Video In, Video Out (Proposed, 2026-11-28)
+- **Decision:** (1) the `claude-watch` pipeline (MIT) is copied as a project-scoped skill and ported into `jarvis-core` as the Video Memory service, with captions first, **local Whisper by default** and cloud Whisper only per video with the owner's flag; (2) **`/brag-slim`** is the default launch-video maker, full `/brag` + Hyperframes (pinned) only when narration is needed; (3) videos never enter git: approved MP4s are GitHub Release assets, posters and `trailers.json` are committed; (4) only public repos the owner authored get videos; (5) every video passes the privacy scan, file checks and a self-watch review, then waits in the owner's approval tray.
+- **Why:** the owner watches many videos and wants them remembered; every project deserves a shareable video; both touch personal data and other people's content, so the defaults keep data local and publishing manual.
+- **Details:** [14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md), `AGENTS.md` R25.
