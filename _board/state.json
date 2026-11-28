@@ -58,10 +58,10 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-004",
    "ports": "8139",
-   "state": "off",
-   "task": "SDT-RES-004",
-   "since": "2026-11-28 17:20",
-   "seen": "2026-11-28 17:40",
+   "state": "idle",
+   "task": null,
+   "since": null,
+   "seen": "2026-11-28 23:50",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -103,10 +103,10 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-007",
    "ports": "8142",
-   "state": "off",
-   "task": "SDT-RES-007",
-   "since": "2026-11-28 16:57",
-   "seen": "2026-11-28 23:40",
+   "state": "idle",
+   "task": null,
+   "since": null,
+   "seen": "2026-11-28 23:56",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -163,31 +163,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-RES-004",
-   "app": "SDT",
-   "title": "Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F-",
-   "brief": "docs/plans/briefs/SDT-RES-004.md",
-   "for": "sonnet2",
-   "state": "doing",
-   "needs": [
-    "SDT-OPS-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    ".agents",
-    "CREDITS.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": "lane/sonnet2/SDT-RES-004",
-   "note": "[lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-004; resume, then lead reviews before merge.",
-   "claim": 1,
-   "holder": "sonnet2",
-   "added": "2026-11-28 16:56"
-  },
-  {
    "id": "SDT-OWN-003",
    "app": "SDT",
    "title": "Repo hygiene (11 §5)",
@@ -229,28 +204,6 @@
    "note": "Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve",
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-RES-007",
-   "app": "SDT",
-   "title": "Code-graph spike (F-42, F-43)",
-   "brief": "docs/plans/briefs/SDT-RES-007.md",
-   "for": "sonnet5",
-   "state": "doing",
-   "needs": [],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-007-code-graph.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": "lane/sonnet5/SDT-RES-007",
-   "note": "resume here: all 3 engines benchmarked on 5 repos in scratch (RES-007 dir): crg 1-3s/18s build, GitNexus 48-76s wall, ts exporter written (sdt.repo-graph/1). next: write docs/research/RES-007-code-graph.md, commit in desk, RESULT.md in desk (uncommitted, outside touches)",
-   "claim": 1,
-   "holder": "sonnet5",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1954,6 +1907,22 @@
  ],
  "done": [
   {
+   "id": "SDT-RES-007",
+   "app": "SDT",
+   "title": "Code-graph spike (F-42, F-43)",
+   "by": "sonnet5",
+   "finished": "2026-11-28 23:59",
+   "result": "merged: code-review-graph 2.4.0 confirmed (ADR-010); export sdt.repo-graph/1 with caps; GitNexus rejected (licence, speed, size)"
+  },
+  {
+   "id": "SDT-RES-004",
+   "app": "SDT",
+   "title": "Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F-",
+   "by": "sonnet2",
+   "finished": "2026-11-28 23:59",
+   "result": "merged: 8 packs / 91 skills under .agents/, router, credits incl. claude-watch + brag; audit clean (no hooks, no network scripts, no secrets)"
+  },
+  {
    "id": "SDT-OPS-003",
    "app": "SDT",
    "title": "npm workspaces (apps/, packages/), uv workspace (services/), CI jobs",
@@ -2144,7 +2113,7 @@
    "app": "SDT",
    "title": "Sprint 0: Board, CI, vendored repos, and de-risking spikes answered",
    "state": "open",
-   "done": 7
+   "done": 9
   },
   {
    "id": "SDT-M1",
@@ -2209,5 +2178,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "65404eb271491e9f1093a548108569d56a24866b30d1a08e3fd2de005e9300c2"
+ "render_hash": "c4bb43d3b522dc7cc609480e6f52946a5caf5ce414d094b482ddd9138b7c134a"
 }
