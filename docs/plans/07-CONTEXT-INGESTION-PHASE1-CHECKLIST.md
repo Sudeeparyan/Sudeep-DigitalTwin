@@ -8,7 +8,7 @@
 ## Batch 1: Avatar & Persona Data
 
 ### 1A. Sudeep Reference Photos (for 3D Stylized Protagonist Rig)
-Drop **3 to 5 clear photos** into `private_inputs/photos/` (or share in chat):
+Drop **3 to 5 clear photos** into `private_inputs/photos/` (or share in chat). That folder is listed in `.gitignore`, so the photos never reach the public GitHub repo:
 - [ ] **Photo 1 — Front Neutral Face:** Good even lighting, looking straight at camera (captures exact facial proportions, eyes, eyebrows, jawline, beard/stubble, glasses if worn).
 - [ ] **Photo 2 — 45° Three-Quarter Angle:** Captures nose bridge, cheekbone depth, and hairline/hairstyle volume.
 - [ ] **Photo 3 — Side Profile (90°):** Captures silhouette and ear/jaw profile.
@@ -22,30 +22,33 @@ Drop raw text, Markdown, or audio transcripts into `private_inputs/persona/`:
 - [ ] **How You Communicate:** 5–10 real examples of messages, emails, architecture memos, or explanations written in your natural voice.
 - [ ] **How You Decide (Engineering & Life Principles):** E.g., *"Foundation first; small parts, many trials; upgrade, never rebuild; read-only wrapper before HITL automation before fine-tuning; visual & 10-year-old clarity over walls of text."*
 - [ ] **Daily Rhythm & Preferences:** Wake/focus hours, preferred morning briefing format, accountability nudges you want from **Jarvis Co-Pilot Mode**.
+- [ ] **Voice sample (optional, `SDT-RES-008`, `Q14`):** 1–3 minutes of you speaking naturally, saved as `private_inputs/voice/sample.wav`. It is used only on your machine to test voice cloning.
 
 ---
 
 ## Batch 2: Core Knowledge & ~230 GitHub Repositories
 
-Already auto-discovered from `github.com/Sudeeparyan` (**219 public repos**: 97 original + 122 forks) and `sudeeparyan.github.io`:
+Already auto-discovered from `github.com/Sudeeparyan` (**219 public repos**: 97 original + 122 forks, plus 11 private) and `sudeeparyan.github.io`. Every repo has been read and classified in [11-GITHUB-REPO-INVENTORY.md](11-GITHUB-REPO-INVENTORY.md):
 - **Education Verified:** Sri Chaitanya High School (93%) → Sri Chaitanya Institutions (94%) → Amrita Vishwa Vidyapeetham B.Tech (First Class, 2019–2023) → National College of Ireland MSc AI (2025–2026).
 - **Experience Verified:** VTPS → Edureka → Soliton Technologies (Intern → Project Engineer → Senior Project Engineer) → Multi-Domain Forward-Deployed AI Engineer.
 
 Optional overrides you can share anytime:
-- [ ] **Top 8–12 Flagship Walk-Inside Repo Arenas (`Q3`):** Confirm or edit the default priority list:
-  1. `OpenJarvis`
-  2. `SecondBrain`
-  3. `billion-context`
-  4. `Sudeep-DigitalTwin`
-  5. `AI_World` / `AI_KnowledgeBuilder` (linked showcase)
-  6. `DSW-Local-RAG`
+- [ ] **12 Flagship Machine Rooms (`Q3`):** confirm or edit the new default, chosen because each repo contains a working system a visitor can run ([11 §6](11-GITHUB-REPO-INVENTORY.md)):
+  1. `SecondBrain`
+  2. `DSW-Local-RAG`
+  3. `Sudeep_final_submission`
+  4. `TRACE`
+  5. `ICARE`
+  6. `thesis-project`
   7. `GRASP`
-  8. `NCI-Thesis`
-  9. `AI_2027`
-  10. `UniFund-Cityupstart`
-  11. `Sustainify`
-  12. `DSA` (150-problem Code Realm portal)
-- [ ] **Private Repo Metadata Shells (Optional):** List any private repos you want shown as **locked/classified floating islands** (title + tech-stack badge only, zero private code exposed).
+  8. `UniFund-Cityupstart`
+  9. `accessibility-auditor`
+  10. `template-resume-automation`
+  11. `DSA` (also the Code Realm portal)
+  12. `AI_Academy`
+- [ ] **Private Repo Metadata Shells (`Q12`, optional):** List any of your 11 private repos you want shown as **locked/classified floating islands** (title + tech-stack badge only, zero private code exposed).
+- [ ] **Peer project repos (`Q13`):** About 10 repos are MSc projects of friends or carry their names. Show them as anonymous moons (default), with names, or hide them?
+- [ ] **Repo hygiene (`Q11`):** Your public `ChatBot` repo contains a committed `.env` file. If it ever held a real key, rotate that key first.
 
 ---
 

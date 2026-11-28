@@ -124,3 +124,44 @@
 3. **Subscription terms** for using CLIs inside a personal app can change; the router keeps the API tier as a fallback.
 4. **iOS WebGL + VRM performance** is only known after `SDT-OWN-002` on a real phone.
 5. **Self-simulation quality** depends on how many honest decision/mistake entries you log (Batch 4 in [07](07-CONTEXT-INGESTION-PHASE1-CHECKLIST.md)).
+
+---
+
+## 8. Audit Round 2 (2026-11-28): What the Repo Inventory Showed Was Missing
+
+> **Owner feedback:** *"I think you missed a lot. I need to understand all the GitHub repos that I kept, the ones I have taken as top repositories, and pick all the top features."*
+> **Verdict:** correct. Round 1 named about 20 of your repos and treated the 122 forks as one "research radar" ring. Nobody had read them. Round 2 read all 230 (method in [11 §1](11-GITHUB-REPO-INVENTORY.md)).
+
+### 8.1 Gaps found and fixed
+
+| ID | Gap | Why it mattered | Fix |
+|---|---|---|---|
+| **G1** | Only ~20 of 219 public repos were described; 32 originals have no README and were never opened | The world's biggest zone was built on names, not content | [11](11-GITHUB-REPO-INVENTORY.md): every public repo classified with what it is, its top feature and its place |
+| **G2** | Your own repos already solve many Twin features (memory, ingestion, visible agents, self-healing, intention-sharing simulation, 3D replays, photo-to-3D, career agent) | The plan would have rebuilt things you have | [12 §2](12-TOP-FEATURES-HARVEST.md) F-01–F-16, VISION principle 5 "Reuse before you build" |
+| **G3** | 110 of 122 forks unused, including the strongest matches (3D agent office, code graphs, voice clone, lip-sync, sound, council, self-improvement, ingestion, daily agents) | Missed features you had already picked out | [12 §3](12-TOP-FEATURES-HARVEST.md) F-20–F-92 |
+| **G4** | "Agents work for me every time and improve themselves" had no design of its own | Background routines existed, but no always-on runner, no improvement loop, no guardrails | [13](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md), ADR-011, `AGENTS.md` R23 |
+| **G5** | "Multiple agents in different styles" had 5 fixed robots | New agents would have no body | Robot Factory (ADR-013), 12-robot roster |
+| **G6** | Flagship list mixed tools you forked and folders with no runnable system | Labs with nothing to show | New 12 machine rooms ([11 §6](11-GITHUB-REPO-INVENTORY.md)), `Q3` default updated |
+| **G7** | `blender-skills` pointed at `arjun988`, but your fork is `kevinbadi` | Wrong source for the avatar pipeline | [11 §5 H8](11-GITHUB-REPO-INVENTORY.md); likeness options D and E added |
+| **G8** | No licence check on forks | Copying AGPL / PolyForm / unlicensed code would be a legal problem | Licence verdict per fork, ADR-014, `AGENTS.md` R24 |
+| **G9** | Security: a committed `.env` in your public `ChatBot` repo; no secret scan of your public repos | A leaked key costs money or data | `Q11`, `SDT-OWN-003`, `SDT-QA-005` |
+| **G10** | Privacy: other people's names in ~10 peer-project repos; private repo names | Showing them publicly needs your decision | `Q12`, `Q13`; private names kept out of this public repo |
+| **G11** | This repo is **public** and had no `.gitignore` | Photos placed in `private_inputs/` could have been pushed | Minimal `.gitignore` committed now (`SDT-OPS-001` extends it) |
+| **G12** | The `AI_World` *machine* contract (simulate → events → replay) was not reused | Labs and simulations would each invent their own format | ADR-012 |
+
+### 8.2 Updated coverage scorecard rows
+
+| # | Requirement | Where it is planned now | Status |
+|---:|---|---|---|
+| 5 | Portfolio + all GitHub repos floating as a world | [11](11-GITHUB-REPO-INVENTORY.md), [01](01-3D-WORLD-ZONES-AND-230-REPOS.md), `SDT-REPO-001/002`, `SDT-DATA-003`, `SDT-WLD-004/008` | ✅ Every repo read, placed and walkable |
+| 8 | Human you + AI agents as robots in different styles | [13 §3](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md), ADR-013 | ✅ 12 robots + Robot Factory |
+| 14 | Reusable list from the reference repos | [06 §5](06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md), [11 §4](11-GITHUB-REPO-INVENTORY.md) | ✅ 11 reuse kits from all 230 repos |
+| 19 | Understand all my repos and pick the top features | [11](11-GITHUB-REPO-INVENTORY.md), [12](12-TOP-FEATURES-HARVEST.md) | ✅ New |
+| 20 | All agents always working and improving themselves | [13](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md), `SDT-OPS-007`, `SDT-JRV-007/008`, `SDT-QA-006` | ✅ New; 24/7 still depends on `Q8` |
+| 21 | Commit everything and push to GitHub | `main` of `Sudeeparyan/Sudeep-DigitalTwin` | ✅ Pushed 2026-11-28 |
+
+### 8.3 Remaining risks added by round 2
+
+1. **More scope.** Round 2 adds 21 tasks (61 points, 32 of them `claude`'s, which deepens the bottleneck in risk 2 above). The value-first order still holds: nothing new lands before Sprint 1's walking skeleton, and most of it is in Sprints 3–6.
+2. **Voice cloning and photo services** carry consent and privacy duties; both default to owner-only (`Q14`, option D needs consent).
+3. **Self-improvement can overfit its own evals**; hold-out sets and the real-outcome Brier score are the check ([13 §5.2](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)).

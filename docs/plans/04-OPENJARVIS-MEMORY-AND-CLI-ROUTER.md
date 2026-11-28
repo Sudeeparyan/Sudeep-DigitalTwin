@@ -89,6 +89,10 @@ Even while Sudeep is offline or sleeping, `autonomous_loop.py` runs four schedul
 2. **`SecondBrain` Inbox Gardener (Nightly 02:00):** Runs `SecondBrain/scripts/brain.py` + `librarian` skill to classify `00-inbox/` captures into `01-projects`..`03-resources`, cross-linking entities in the Knowledge Graph.
 3. **Morning Nexus Briefing (07:30):** Synthesizes a 60-second audio + holographic briefing waiting in **Zone 1 (Command Nexus)** + optional mobile push notification.
 4. **World Evolution & Quest Generator:** Turns knowledge gaps or upcoming interview/project targets into playable **3D Skill Forge Quests** waiting inside the world.
+5. **Operator agents (round 2, `SDT-JRV-007`):** Career-Scout (07:00), Radar-Owl research digest (06:30), Studio-Cam drafts (Sunday), Founder Board on request, Repo-Gardener with every GitHub pulse. All of them draft only; anything that sends or publishes waits in the approval tray.
+6. **Improvement loop (round 2, `SDT-JRV-008`):** nightly evals and harness proposals at 03:00, adoption only through the gate in ADR-011.
+
+> The full daily schedule and the improvement loop are in [13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md).
 
 ---
 
@@ -109,3 +113,19 @@ See [10-ARCHITECTURE-DECISIONS.md](10-ARCHITECTURE-DECISIONS.md) (`ADR-003`, `AD
 - **Present on machine:** Python `3.12.10`, Node `24.21.0`, `uv` `0.13.8`.
 - **Not installed:** **Ollama** (required for Tier 1 local inference; install/setup documented in `SDT-RES-001` / `SDT-JRV-001`).
 - **Not on `PATH`:** `claude` and `agy` binaries (Antigravity desktop app is installed; owner installs and logs in to both CLIs as part of `SDT-OWN-001`).
+
+---
+
+## 8. Ingestion Pipeline (Round 2, `SDT-JRV-006`)
+
+```text
+any file ──► markitdown (F-40) ──► your Knowledge Hub converter: Markdown + manifest + confidence score (F-03)
+                │ no text layer                                │ score < threshold
+                ▼                                              ▼
+          OCR fallback (F-41)                         owner review tray
+                                                               │ accepted
+                                                               ▼
+             chunk + embed + graph links (SDT-JRV-002) ──► wiki compile (F-02): interlinked pages with source links
+```
+
+It reuses your `Sudeep_final_submission` converter and the `Sudeep-wiki` idea instead of starting from zero ([12 §2](12-TOP-FEATURES-HARVEST.md)).

@@ -3,7 +3,7 @@
 > **Core Agenda (Owner Mandate, 2026-11-28):**
 > *"The agenda of this application is to store my knowledge. I want to create a digital twin of myself so that I can do simulation of myself and avoid mistakes. AI should suggest and have all my context about myself so that it can guide perfectly to achieve my goals."*
 >
-> **Related Tasks:** `SDT-DATA-001`, `SDT-SIM-001`, `SDT-SIM-002`, `SDT-UI-001`, `SDT-WLD-006`, `SDT-JRV-004`, `SDT-GEN-001`.
+> **Related Tasks:** `SDT-DATA-001`, `SDT-SIM-001`, `SDT-SIM-002`, `SDT-SIM-003`, `SDT-UI-001`, `SDT-WLD-006`, `SDT-JRV-004`, `SDT-GEN-001`.
 > **Status:** `PLANNING COMPLETE · IMPLEMENTATION: OFF`
 
 ---
@@ -95,6 +95,11 @@ Stored in Markdown + YAML frontmatter inside `private_vault/SecondBrain/` (human
 ### Mode 5: Technical Architecture Digital Twin (FDE Sandbox)
 - **Input:** A client or project system bottleneck.
 - **Simulation Mechanics:** Applies your codified FDE playbook (Read-Only Replica/CDC Wrapper → Governed OAuth 2.1 MCP + HITL → Eval Harness → Fine-Tuning only when telemetry proves it) and stress-tests latency, cost, and OWASP LLM Top 10 failure modes.
+
+### How Every Mode Runs (Round 2, `SDT-SIM-003`)
+- **Council (F-60, from `llm-council`):** the three agents (Realistic Twin, Pre-Mortem Critic, Jarvis Strategist) each answer on a *different* router tier, read and rank each other's answers, then a chairman writes the synthesis. Different models disagree in useful ways; one model playing three roles mostly agrees with itself.
+- **Intention first (F-61, from your `thesis-project`):** each agent states its intention and assumptions before it reasons, the way your intersection cars announced their moves before acting.
+- **Seeded and replayable (F-62, ADR-012):** every run has a seed and writes `machine.events.json`. The same seed gives the same events, so the Chrono-Mirror timeline is a replay, and a Friday review can re-open exactly what the Twin saw.
 
 ---
 

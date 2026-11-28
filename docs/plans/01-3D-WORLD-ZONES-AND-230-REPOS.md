@@ -1,6 +1,7 @@
 # 01 — Spatial 3D World Zones & ~230 Floating GitHub Repos Spec
 
-> **Related Tasks:** `SDT-REPO-001`, `SDT-DATA-002`, `SDT-BLD-002`, `SDT-WLD-002`..`SDT-WLD-006`, `SDT-UI-003`.
+> **Related Tasks:** `SDT-REPO-001`, `SDT-REPO-002`, `SDT-DATA-002`, `SDT-DATA-003`, `SDT-BLD-002`, `SDT-WLD-002`..`SDT-WLD-008`, `SDT-UI-003`.
+> **Round 2 (2026-11-28):** the full per-repo placement is in [11-GITHUB-REPO-INVENTORY.md](11-GITHUB-REPO-INVENTORY.md) and the features each zone gains are in [12 §4](12-TOP-FEATURES-HARVEST.md).
 
 ---
 
@@ -28,6 +29,9 @@ flowchart TD
   - **Daily Mission & Priority Holo-Table:** Displays live tasks from `BOARD.md` and `OpenJarvis` daily briefing.
   - **Agent Workforce Console (`Paperclip`-inspired):** Shows live status, current branch, and token/CLI quota health of `Jarvis Prime`, `Opus-01`, `Gemini-Scout`, `Sonnet-Unit`, and `Librarian-L5`.
   - **Portal Ring:** Fast-travel gates to Career Odyssey, Floating Repo Sky-Dock, Skill Forge, Future Horizon, and the sealed Biometric Vault Elevator.
+  - **Agent Office (`SDT-WLD-007`):** a Builder deck and an Operator floor where every robot works at its own desk; work packets fly between desks and wait at the approval desk ([13 §7](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)).
+  - **Library (F-02):** compiled wiki pages of everything you know, each linked to its sources.
+  - **Twin Level meter (F-04):** how much of your life the Twin knows, with connector sockets that light up as sources are added (the idea from your `UniFund-Cityupstart`).
 
 ---
 
@@ -59,6 +63,8 @@ All **219 public repositories** verified on `github.com/Sudeeparyan` (as of 2026
 5. **Ring 5 — Algorithms, 3D & Core CS:** `DSA` (150 problems portal), `3d-car`, C/C++ & TeX engineering reports.
 6. **Ring 6 — Outer Research Radar (122 Curated Forks):** Orbiting outer ring showing Sudeep’s technical radar, toggleable via HUD filter (`Original Only` vs `All 219+ Repos`).
 
+> **Round 2 placement:** islands are grouped by the 7 original groups and 10 fork groups of [11](11-GITHUB-REPO-INVENTORY.md) and ordered by real creation date. The 34 learning-library forks become **book shelves in the Skill Forge**, not islands. Peer MSc projects are small anonymous moons around the NCI spire (`Q13`).
+
 #### Walk-Inside 3D Codebase Architecture Labs (Flagship Arenas)
 Stepping onto any flagship island’s warp pad transitions into an interior **3D Codebase Lab**:
 - **3D Module Skyline & Dependency Graph:** Directories = districts, files = glowing nodes, imports/calls = animated pulse arcs (`orbit`, `explode`, and `signal-packet` modes upgraded from `AI_World`'s `ConceptDiorama`).
@@ -71,7 +77,8 @@ Stepping onto any flagship island’s warp pad transitions into an interior **3D
   - Top-level folders become spatial districts and files become instanced glowing nodes.
   - Displays the repo’s README hologram, primary language, and tech-stack badges.
   - Includes **"Ask Jarvis about this repo"** scoped strictly to `public_index`.
-- **12 Curated Flagship Labs (`Q3`):** The 12 owner-confirmed flagship repositories additionally unlock bespoke **curated labs** with hand-tuned 3D architecture diagrams and animated data-flow pipelines.
+- **12 Curated Flagship Machine Rooms (`Q3`):** the 12 repos in [11 §6](11-GITHUB-REPO-INVENTORY.md) (SecondBrain, DSW-Local-RAG, Sudeep_final_submission, TRACE, ICARE, thesis-project, GRASP, UniFund-Cityupstart, accessibility-auditor, template-resume-automation, DSA, AI_Academy) also get a **machine room**: the visitor runs the real system, flips switches and watches it fail and recover, replayed from a deterministic event file ([ADR-012](10-ARCHITECTURE-DECISIONS.md), `SDT-RES-006`, `SDT-WLD-008`).
+- **Code graphs for every repo:** Lite Lab districts and nodes come from a Tree-sitter code graph per repo ([ADR-010](10-ARCHITECTURE-DECISIONS.md), `SDT-REPO-002`), plus a *How this repo works* wall map (F-14).
 - **Private Repos:** Appear only as owner-approved locked/classified shells (title + tech-stack badge only, zero private code or file trees shipped publicly).
 
 ---
@@ -81,6 +88,8 @@ Stepping onto any flagship island’s warp pad transitions into an interior **3D
 - **Real Gamification Rules (Pure Domain Module `src/domain/progression.ts`):**
   - Shipping commits, closing `BOARD.md` tasks, adding linked `SecondBrain` notes, and completing daily learning quests grant deterministic **Forge XP**.
   - Leveling a skill node brightens its star, unlocks new shader effects on Sudeep’s jacket/holo-gauntlet, and opens milestone-gated doors.
+- **Code Realm portal (F-09, `SDT-WLD-008`):** walk through any of the NeetCode 150 solutions line by line in 3D, reusing your `DSA` repo's computed walkthroughs.
+- **Library shelves:** the 34 learning-library forks ([11 §4 group 10](11-GITHUB-REPO-INVENTORY.md)) as books; a skill gap found by the Career robot becomes a quest that points to the right book.
 
 ---
 

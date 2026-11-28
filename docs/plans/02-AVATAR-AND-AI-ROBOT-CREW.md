@@ -1,6 +1,7 @@
 # 02 — Protagonist Avatar ("Sudeep") & Multi-Style AI Robot Crew Spec
 
-> **Related Tasks:** `SDT-OWN-001`, `SDT-RES-005`, `SDT-IMG-001`, `SDT-AVT-001`, `SDT-BLD-001`, `SDT-AVT-002`.
+> **Related Tasks:** `SDT-OWN-001`, `SDT-RES-005`, `SDT-RES-008`, `SDT-IMG-001`, `SDT-AVT-001`, `SDT-BLD-001`, `SDT-BLD-003`, `SDT-AVT-002`, `SDT-AVT-003`.
+> **Round 2 (2026-11-28):** the roster grows to 12 robots and every future agent gets a robot from the **Robot Factory** ([13 §3](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md), ADR-013).
 > **Hard Rule (`AGENTS.md` R15):** Sudeep is the **only human character** in the world. Every AI agent working for Sudeep is rendered as a **distinct, non-human stylized robot/drone/mech**.
 
 ---
@@ -52,6 +53,9 @@ To visually embody your multi-agent architecture (`ai_world` + `OpenJarvis` + `S
 ### Dynamic Scalability for Subagents
 When multiple parallel subagents spin up (e.g., 3 `sonnet` or `gemini` sub-tasks), `RobotCrew.tsx` spawns lightweight **GPU-instanced Mini-Drone Helpers** (`0` extra draw calls) tethered to their parent robot!
 
+### Robot Factory (round 2)
+Seven specialist Operator robots join the five above (Career-Scout, Radar-Owl, Studio-Cam, Founder Board, Repo-Gardener, Sentinel, Chrono), and any agent added later is assembled automatically from a modular kit of 6 chassis, 6 heads, 4 locomotion types, 4 back modules and 10 palettes (5,760 combinations, ≤ 1 extra draw call each). Full roster and rules: [13 §3](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md).
+
 ### Emissive Telemetry Color Code (Universal Across All Robots)
 - **Cyan Pulse:** Active / Working (`in_progress`)
 - **Gold Spin:** Reviewing / Synthesizing (`review`)
@@ -70,6 +74,8 @@ Because photo-to-3D likeness quality varies significantly across tools, `SDT-RES
 | **Option A** | Image-to-3D via Blender MCP `generate_3d`, followed by retopology, VRM 1.0 rig, and PBR texture cleanup | Medium–High (depends on input angles; may show mesh artifacts before retopo) | Medium (automated base + manual cleanup) | Low (owner reference photos; check `generate_3d` provider terms) | High after retopology to LOD0/LOD1 budgets |
 | **Option B** | CC0 base humanoid (e.g., VRoid / MakeHuman CC0 export) + photo-projected face texture + manual sculpt of facial bone shape | Medium–High (clean topology guaranteed; facial fidelity depends on sculpt pass) | Medium–High | **Lowest** (100% CC0 base mesh + owner textures) | **Highest** (clean game-ready topology & blendshapes out of the box) |
 | **Option C** | Owner-commissioned or owner-authored character sculpt | Highest (exact likeness & bespoke GTA stylization) | High (external artist or dedicated sculpting time) | Low (work-for-hire / owner-authored IP) | High when delivered to spec |
+| **Option D** *(round 2)* | Multi-photo → 3D service (1–4 photos, e.g. Meshy, as in your `kevinbadi/blender-skills` fork's `multi-image-to-3d`), then retopology + VRM rig | Medium–High | Low–Medium | **Photos leave your machine** (service terms + owner consent); skill code has no licence, so pattern only | High after retopology |
+| **Option E** *(round 2)* | Own pipeline modelled on your `3d-car` repo (photo-matched geometry in Python, painted previews), extended to a head and body | Medium (strong on proportions, weaker on skin detail) | Medium–High | **Lowest** (your own code, photos stay local) | High; also gives a 3D-printable figurine |
 
 ---
 
@@ -80,3 +86,15 @@ To reconcile GTA-inspired visual fidelity on desktop with smooth 60 fps mobile r
 - **Standard:** `<= 15,000 triangles`.
 - **Mobile (`LOD1`):** `<= 6,500 triangles`, single merged texture atlas.
 - **Likeness Consent (`Q9`):** Making the 3D likeness public requires explicit owner sign-off (`Q9`). Raw reference photos remain strictly in `private_inputs/` and never ship in `apps/world/dist/`.
+
+---
+
+## 5. Voice and Face (Round 2, `SDT-RES-008`)
+
+| Need | Candidate (from your forks) | Licence | Default |
+|---|---|---|---|
+| The Twin speaks in your voice | `voicebox`: local zero-shot voice cloning, 23 languages, emotion tags | MIT | Owner mode only (`Q14`); public visitors hear a preset voice |
+| Talk without holding a button | `personaplex`: full-duplex speech-to-speech with a persona prompt | code MIT; model licence on Hugging Face | Research; push-to-talk stays the v1 |
+| Lip-sync and facial emotion on `sudeep.vrm` | `Audio2Face-3D` | per component | Research; v1 drives VRM visemes `aa, ih, ou, ee, oh` from audio amplitude |
+
+A voice clone is personal data, just like the photos: the voice sample lives in `private_inputs/voice/` (git-ignored) and the clone model never ships in `apps/world/dist/`.

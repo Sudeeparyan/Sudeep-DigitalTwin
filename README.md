@@ -11,21 +11,24 @@ A mobile-first, playable **3D Cognitive Digital Twin & Second Brain**, **Self-Si
 | File | Purpose |
 |---|---|
 | **[VISION.md](VISION.md)** | Core agenda (**Knowledge Storage + Self-Simulation + Mistake Prevention + Goal GPS**), protagonist persona, 6 world zones, and Multi-Domain AI/FDE profile |
-| **[AGENTS.md](AGENTS.md)** | Numbered rules (`R0`–`R22`) for every parallel AI worker (`claude`, `gemini` / Antigravity, `sonnet`) |
+| **[AGENTS.md](AGENTS.md)** | Numbered rules (`R0`–`R24`) for every parallel AI worker (`claude`, `gemini` / Antigravity, `sonnet`) |
 | **[CLAUDE.md](CLAUDE.md)** | Lead Architect cycle rules, review/merge gates, and parallel worker queue orchestration |
-| **[BOARD.md](BOARD.md)** | Shared Agile status board: Inbox, Owner Questions (`Q1`–`Q10`), Agent Desks, Milestones (`SDT-M0`–`SDT-M7`), Ready Queue |
-| **[TASKS.md](TASKS.md)** | `IMPLEMENTATION: OFF` switch + full Agile Sprint 0–7 backlog (`docs/plans/00..10-*.md`) with Task IDs (`SDT-<AREA>-<NNN>`), disjoint `touches`, and "Done when" checks |
+| **[BOARD.md](BOARD.md)** | Shared Agile status board: Inbox, Owner Questions (`Q1`–`Q14`), Agent Desks, Milestones (`SDT-M0`–`SDT-M7`), Ready Queue |
+| **[TASKS.md](TASKS.md)** | `IMPLEMENTATION: OFF` switch + full Agile Sprint 0–7 backlog (`docs/plans/00..13-*.md`) with Task IDs (`SDT-<AREA>-<NNN>`), disjoint `touches`, and "Done when" checks |
 | **[docs/plans/00-MASTER-ARCHITECTURE.md](docs/plans/00-MASTER-ARCHITECTURE.md)** | End-to-end system blueprint, monorepo folder tree, data contracts, and verification matrix |
 | **[docs/plans/01-3D-WORLD-ZONES-AND-230-REPOS.md](docs/plans/01-3D-WORLD-ZONES-AND-230-REPOS.md)** | Spatial design of all 6 3D realms + GPU-instanced ~230 floating GitHub repos (`< 100` draw calls) + walk-inside 3D AST labs |
 | **[docs/plans/02-AVATAR-AND-AI-ROBOT-CREW.md](docs/plans/02-AVATAR-AND-AI-ROBOT-CREW.md)** | GTA-inspired stylized-realistic Sudeep avatar pipeline (Photos → Blender MCP → VRM 1.0) + 5 stylized AI Robot Agent rigs |
 | **[docs/plans/03-MOBILE-CONTROLS-AND-HUD.md](docs/plans/03-MOBILE-CONTROLS-AND-HUD.md)** | Dual mobile controls (**PUBG / Free Fire Free-Roam** + **Temple Run Pathway Runner**), `390×844` / `844×390` HUD, & 2D `/portfolio` fallback |
 | **[docs/plans/04-OPENJARVIS-MEMORY-AND-CLI-ROUTER.md](docs/plans/04-OPENJARVIS-MEMORY-AND-CLI-ROUTER.md)** | Backend integration of `OpenJarvis` + `SecondBrain` + `billion-context`, Dual Persona Engine, 24/7 loop, & **Antigravity CLI + Claude CLI Token Router** |
 | **[docs/plans/05-PRIVACY-WORLD-AND-VAULT-SECURITY.md](docs/plans/05-PRIVACY-WORLD-AND-VAULT-SECURITY.md)** | Owner-only Biometric Privacy World (WebAuthn Passkeys, AES-256-GCM encryption, milestone-gated doors, zero-leak `dist/` CI check) |
-| **[docs/plans/06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md](docs/plans/06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md)** | Deep research & reuse catalog for all 16 GitHub repositories (4 core must-vendor repos + 11 external agent/3D/gamedev/engineering repos) |
+| **[docs/plans/06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md](docs/plans/06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md)** | Reuse catalog: the 4 must-vendor repos, the 11 reference repos you named (facts re-checked), and **10 reuse kits for future apps** drawn from all 230 repos |
 | **[docs/plans/07-CONTEXT-INGESTION-PHASE1-CHECKLIST.md](docs/plans/07-CONTEXT-INGESTION-PHASE1-CHECKLIST.md)** | Step-by-step intake guide for Sudeep’s photos, persona dumps, past mistakes/decisions, featured repos, goals, and private vault secrets |
 | **[docs/plans/08-SELF-SIMULATION-AND-DECISION-TWIN-ENGINE.md](docs/plans/08-SELF-SIMULATION-AND-DECISION-TWIN-ENGINE.md)** | **North-Star Core:** Personal Knowledge & Mistake Ledger, 3-Timeline Counterfactual Self-Simulation Engine, 3D Chrono-Mirror Chamber, & Proactive Goal GPS |
-| **[docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md](docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md)** | Final audit, coverage scorecard, fixes (6 critical / 10 major / 8 minor), and old → new task ID map |
-| **[docs/plans/10-ARCHITECTURE-DECISIONS.md](docs/plans/10-ARCHITECTURE-DECISIONS.md)** | ADRs for stack, vendoring, hosting, contracts, storage, LLM routing, board, simulation framing, and privacy |
+| **[docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md](docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md)** | Audit round 1 (6 critical / 10 major / 8 minor) + **round 2** (what the repo inventory showed was missing), coverage scorecard, old → new task ID map |
+| **[docs/plans/10-ARCHITECTURE-DECISIONS.md](docs/plans/10-ARCHITECTURE-DECISIONS.md)** | ADRs for stack, vendoring, hosting, contracts, storage, LLM routing, board, simulation framing, privacy, code graphs, self-improvement, machine events, Robot Factory, and licences (`ADR-001`–`ADR-014`) |
+| **[docs/plans/11-GITHUB-REPO-INVENTORY.md](docs/plans/11-GITHUB-REPO-INVENTORY.md)** | **All 230 repos read and classified**: 97 originals (what each is, its top feature, its place in the world), 122 forks (upstream, stars, licence, verdict), 11 private (counted only), hygiene findings, the 12 flagship machine rooms |
+| **[docs/plans/12-TOP-FEATURES-HARVEST.md](docs/plans/12-TOP-FEATURES-HARVEST.md)** | **The top features picked** from your own repos and your forks (`F-01`–`F-92`), how each is taken (vendor / reuse / adopt / pattern), where it appears in the world, and the task that builds it |
+| **[docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)** | Agents that work for you all the time and improve themselves safely: Builders + Operators, the 12-robot roster, the **Robot Factory** (every agent gets its own robot style), daily schedule, improvement loop with gates and rollback |
 
 ---
 
@@ -47,4 +50,5 @@ When `IMPLEMENTATION: ON` is enabled in [TASKS.md](TASKS.md), Task `SDT-OPS-002`
 Modeled directly on your proven `C:\Users\sudee\Desktop\ai_world` architecture:
 - **One Shared Board (`BOARD.md` + `_board/board.py`):** Atomic task claiming so two AIs never collide.
 - **Isolated Agent Desks (`_desks/gemini/`, `_desks/sonnet/`):** Git worktrees with disjoint `touches` verified automatically.
+- **Always On, Always Improving:** a `/loop` resume runner keeps builders working across quota resets, and the Jarvis daemon runs the operator agents on a daily schedule, both behind owner-set budgets and approval gates ([13](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)).
 - **Dual CLI Subscription Consumption:** Dev tasks and runtime Jarvis background workflows route across **local OpenJarvis (Ollama/vLLM)**, **Claude CLI (`claude -p`)**, and **Antigravity CLI (`agy`)** before touching paid cloud API keys.

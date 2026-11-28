@@ -1,0 +1,22 @@
+# Minimal privacy guard (2026-11-28). SDT-OPS-001 extends this file and adds a pre-commit hook.
+# This repository is PUBLIC: anything committed here is world-readable.
+
+# Owner's private material (photos, voice, notes, vault) — never commit
+private_inputs/
+private_vault/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Agent desks, archives and local tooling
+_desks/
+_backup/
+node_modules/
+dist/
+__pycache__/
+.venv/
+verification-shots/

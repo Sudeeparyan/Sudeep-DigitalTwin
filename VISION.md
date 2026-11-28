@@ -49,6 +49,7 @@ This application transforms Sudeep’s entire life journey, knowledge base, deci
      - **Gemini-Scout (Research Drone):** Levitating dual-ring cyan reconnaissance & media drone (indexes repos, searches papers, generates textures).
      - **Sonnet-Unit (QA Striker):** Agile silver bipedal scout bot (patrols shrines running Playwright E2E, schema, and privacy checks).
      - **Librarian-L5 (Vault Curator):** Warm brass hover-bot tending the `SecondBrain` PARA shelves and Knowledge Graph links.
+     - **Specialist Operator robots:** Career-Scout, Radar-Owl, Studio-Cam, Founder Board, Repo-Gardener, Sentinel and Chrono, plus any agent added later. Each is assembled by the **Robot Factory**, so every agent has its own style ([13](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)).
 
 ---
 
@@ -96,3 +97,5 @@ This application transforms Sudeep’s entire life journey, knowledge base, deci
 2. **Zero Private Data in Public Builds:** Public static bundle (`dist/`) passes automated secret/vault scans on every commit; private rooms stream exclusively over authenticated owner sessions.
 3. **Consume Existing CLI Subscriptions First:** Route dev & personal Jarvis workloads through **local OpenJarvis (Ollama/vLLM)**, **Claude CLI**, and **Antigravity CLI** with **`billion-context`** compression before spending cloud API credits.
 4. **Agile Parallelism & Revertability:** Every change is a small, self-contained task (`SDT-<AREA>-<NNN>`) with disjoint `touches`, its own branch, objective verification checks, and `--no-ff` merge commits. Never delete—archive to `_backup/`.
+5. **Reuse Before You Build:** you have already built many of the Twin's parts once, in separate repos (memory, ingestion, visible agents, self-healing, intention-sharing simulation, 3D replays, photo-to-3D, career agent). Reuse them first, then your licence-compatible forks ([11](docs/plans/11-GITHUB-REPO-INVENTORY.md), [12](docs/plans/12-TOP-FEATURES-HARVEST.md)).
+6. **Always On, Self-Improving, Owner-Governed:** agents keep working across quota resets and on a daily schedule, and get measurably better every week, inside budgets, eval gates and approval rules the owner sets ([13](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)).

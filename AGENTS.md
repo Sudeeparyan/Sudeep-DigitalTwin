@@ -35,7 +35,7 @@
 
 - **R1. Claim Exclusively via Board.** Run `python _board\board.py next --as <name>`. Never self-assign by hand-editing `BOARD.md` or `TASKS.md`. Skip any `OWNER` task.
 - **R2. Respect Board Folder & Branch.** `claude` works on `task/<ID>` from `origin/main`; workers work in `_desks\<name>\Sudeep-DigitalTwin` on `lane/<name>/<ID>`.
-- **R3. Read Before Writing.** Read the task brief (`docs/plans/briefs/<ID>.md`), [VISION.md](VISION.md), and the relevant architecture plan in `docs/plans/00..10-*.md`. Touch **only** the paths listed in the task’s `touches`.
+- **R3. Read Before Writing.** Read the task brief (`docs/plans/briefs/<ID>.md`), [VISION.md](VISION.md), and the relevant architecture plan in `docs/plans/00..13-*.md`. Touch **only** the paths listed in the task’s `touches`.
 - **R4. Checkpoint Every 30 Minutes.** Commit small working steps (`<ID>: <concise summary>`), push your branch, and record `python _board\board.py note <ID> "resume here: <done>, next: <todo>" --as <name>` so another session or CLI agent can resume seamlessly if a 5-hour CLI quota resets.
 - **R5. Context Compaction (`billion-context`).** When context reaches ~60%, checkpoint (R4), compact via `billion-context` / `/compact`, and resume from `board.py next`.
 - **R6. Definition of Done.** Run every check in the task’s "Done when", inspect screenshots at `1440×900` (desktop), `390×844` (mobile portrait), and `844×390` (mobile landscape), write `RESULT.md` with real command outputs, push, and run `board.py done <ID> --as <name> --pr <url>`.
@@ -51,7 +51,7 @@
 - **R12a. Crypto-Erase Exception.** Private vault entries may be crypto-erased on the owner's instruction: key destroyed, ciphertext removed, backups rotated. This covers secrets and GDPR requests about people in `people/` ([ADR-009](docs/plans/10-ARCHITECTURE-DECISIONS.md)). It never applies to code or public assets.
 - **R13. Pure Domain Logic.** XP, skill unlocks, streak rules, spline runner scoring, and vault access gates live in pure TypeScript/Python domain modules—never inside Three.js meshes, shaders, or camera hooks.
 - **R14. `< 100` Draw Calls Budget.** Every 3D zone must render in **under 100 draw calls** on Standard & Mobile tiers (using `InstancedMesh`, merged static geometry, and baked atlases). Any PR raising draw calls above budget fails `shots.mjs`.
-- **R15. Protagonist vs. Robot Visual Rule.** **Sudeep is the only human avatar** in the world. All AI agents (`Jarvis`, `Opus`, `Gemini`, `Sonnet`, `Librarian`, future subagents) must be visibly **stylized robotic/cybernetic entities**—never human clones.
+- **R15. Protagonist vs. Robot Visual Rule.** **Sudeep is the only human avatar** in the world. All AI agents (`Jarvis`, `Opus`, `Gemini`, `Sonnet`, `Librarian`, future subagents) must be visibly **stylized robotic/cybernetic entities**—never human clones. Every new agent gets its robot from the **Robot Factory** ([ADR-013](docs/plans/10-ARCHITECTURE-DECISIONS.md)), never a human model.
 - **R16. Zero Private Vault Leakage (`CRITICAL`).** `private_vault/`, `private_inputs/`, `.env`, reference photos (until explicitly approved for public avatar textures), and personal `SecondBrain` notes (`00-inbox`, `daily`, `people`) are strictly git-ignored and **must never appear in `apps/world/dist/`**—not even in comments or source maps. `scripts/privacy-scan.mjs` enforces this on every build.
 - **R17. Capital Drive Letter on Windows Vite Builds.** Always run PowerShell Vite/Playwright commands from `C:\...` (uppercase `C:`) to avoid Windows path casing bugs in Vite HTML proxies.
 - **R18. CLI-First Token Economy.** Never wire paid cloud LLM calls without routing through `HybridRouter` (`local OpenJarvis` → `Claude CLI` / `Antigravity CLI` → owner-approved API fallback with hard daily spend cap).
@@ -59,6 +59,8 @@
 - **R20. Contracts First.** Shared data shapes change only through `packages/world-data/schema/*.schema.json` ([ADR-004](docs/plans/10-ARCHITECTURE-DECISIONS.md)). Never hand-edit generated Zod or Pydantic files.
 - **R21. Privacy Scan From Day One.** `scripts/privacy-scan.mjs` runs in CI from Sprint 1 (`SDT-QA-001`). A failing scan blocks merge and deploy.
 - **R22. Subscription CLIs Are Owner-Only.** Claude CLI and Antigravity CLI/SDK tiers run only in authenticated owner mode, on the owner's machine, for personal use. Never expose them to public visitors ([ADR-006](docs/plans/10-ARCHITECTURE-DECISIONS.md)).
+- **R23. Self-Improvement Stays Inside Its Fence.** The improvement loop may change prompts, skills, retrieval settings, routing and tool allowlists only after passing its eval gate, and must keep a rollback. It never edits the privacy gate, vault code, these rules, budgets or cloud-tier switches, never publishes or sends anything, and never trains weights without owner approval ([ADR-011](docs/plans/10-ARCHITECTURE-DECISIONS.md), [13 §5](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)).
+- **R24. Licence Verdicts Are Binding.** Before copying any file from another repo, check its verdict in [11 §4](docs/plans/11-GITHUB-REPO-INVENTORY.md). Only *Vendor* and *Copy skills* rows may enter this repo; *Pattern*, *Tool*, *External*, *Learn* and *Skip* rows contribute ideas only ([ADR-014](docs/plans/10-ARCHITECTURE-DECISIONS.md)).
 
 ---
 
