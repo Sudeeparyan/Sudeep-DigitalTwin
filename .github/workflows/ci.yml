@@ -1,0 +1,70 @@
+# CI for Sudeep-DigitalTwin (SDT-OPS-003). Every push and pull request runs these jobs; a red job blocks merge (TASKS.md DoD).
+name: ci
+
+on:
+  push:
+    branches: [main, "task/**", "lane/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  board:
+    name: board tests
+    # board.py was written and tested on Windows (paths, file locking); test it where it runs.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+      - name: board.py tests (original 49 + SDT config)
+        working-directory: _board
+        run: python -m unittest test_board test_config
+
+  vendor:
+    name: vendor snapshots match manifest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+      - run: python vendor/sync.py --verify
+
+  node:
+    name: node workspaces (verify, test, privacy scan)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run verify
+      - run: npm test
+      - name: privacy scan (AGENTS.md R16, R21)
+        run: npm run privacy:scan
+
+  python:
+    name: python workspace
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0  # no floating v10 tag exists; pin the release
+      - name: lockfile is up to date
+        run: uv lock --check
+      - name: tests (once services/* exist)
+        shell: bash
+        run: |
+          if ls services/*/pyproject.toml >/dev/null 2>&1; then
+            uv sync --all-packages && uv run pytest -q
+          else
+            echo "no Python services yet (SDT-JRV-001 adds services/jarvis-core)"
+          fi
