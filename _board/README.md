@@ -36,7 +36,7 @@ The only code change: an optional `config.json` replaces the project settings (t
 `.githooks/pre-commit` (enable once per clone: `git config core.hooksPath .githooks`):
 1. In the main folder only the lead commits (`git -c sdt.lead=1 commit`); desks are free.
 2. `private_vault/`, `private_inputs/`, `example_code/`, `_desks/`, `_backup/`, `.env*` (except `.env.example`), `*.pem`, `*.key` are refused even after `git add -f`.
-3. Added lines shaped like credentials are refused; the value is never printed.
+3. Added lines shaped like credentials are refused; the value is never printed. `vendor/` is exempt from this rule only (byte-exact public upstream snapshots whose security tests contain fake keys).
 
 ## Tests
 

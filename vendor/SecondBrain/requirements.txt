@@ -1,0 +1,13 @@
+# Second Brain — OPTIONAL dependencies.
+# The engine (scripts/brain.py) runs fully on the Python standard library.
+# Installing these upgrades Level 3 search from TF-IDF keywords to true semantic embeddings.
+
+# Level 3 — semantic search via local sentence embeddings (no API key, runs offline once
+# the model is cached). ~90MB model on first run.
+sentence-transformers>=2.2.0
+
+# That's it. Levels 2, 4, and 5 need nothing extra.
+#
+# Future upgrades you might add yourself:
+#   chromadb / sqlite-vec   # a dedicated vector store if your vault gets large (1000s of notes)
+#   networkx                # richer graph analytics for Level 4

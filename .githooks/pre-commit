@@ -22,10 +22,11 @@ if [ -n "$bad_paths" ]; then
   exit 1
 fi
 
-# 3. Credential-shaped added lines (the value itself is never printed).
+# 3. Credential-shaped added lines (the value itself is never printed). vendor/ is skipped: it holds byte-exact
+#    snapshots of public upstream repos (verified by vendor/sync.py --verify), whose security tests contain fake keys.
 key_re='(sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|gh[pousr]_[A-Za-z0-9]{36}|-----BEGIN [A-Z ]*PRIVATE'' KEY-----)'
 hits=$(git diff --cached -U0 --diff-filter=ACMR | awk '/^\+\+\+ /{f=substr($0,7)} /^\+[^+]/{print f}' |
-  sort -u | while read -r f; do
+  grep -v '^vendor/' | sort -u | while read -r f; do
     git diff --cached -U0 -- "$f" | grep -E '^\+' | grep -qE "$key_re" && echo "$f"
   done)
 if [ -n "$hits" ]; then

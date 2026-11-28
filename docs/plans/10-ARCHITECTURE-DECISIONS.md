@@ -29,6 +29,7 @@
 - **Decision:** `git subtree add --prefix vendor/<name> <url> <branch> --squash` for `SecondBrain`, `OpenJarvis`, `billion-context`, `sudeeparyan.github.io` → `vendor/portfolio-legacy`. `vendor/MANIFEST.json` records URL, branch, commit SHA, licence, tree hash, and the **upstream parent** for forks (`open-jarvis/OpenJarvis`, `ranxianglei/billion-context`).
 - **Why:** The code really lives inside your app (your requirement), clones never break on missing submodules, and `--squash` avoids importing ~185 MB of history.
 - **Updates:** `git subtree pull --squash` on a dedicated `task/SDT-OPS-*` branch; upstream changes reach your forks first.
+- **Amended 2026-11-28 by the lead (`SDT-OPS-002`), owner may overrule via `Q2`:** vendored as **filtered snapshots** instead of `git subtree`. OpenJarvis tracks a 73.5 MB prebuilt Ollama binary for macOS (`desktop/src-tauri/binaries/`), which a subtree would push into this public repo's history forever. `vendor/sync.py` exports the files tracked at the commit pinned in `vendor/MANIFEST.json`, skips listed paths (that binary; billion-context's `benchmarks/`, `paper/`, `website/`), and records a content hash. `--verify` proves `vendor/` still matches; `--bump NAME` moves to the newest commit. Result: ~95 MB instead of ~180 MB. `vendor/** -text` in `.gitattributes` keeps the bytes identical to upstream.
 
 ## ADR-003 — Deployment Topology (Proposed, Q8)
 | Option | Public 3D world | Jarvis 24/7 + owner mode | Public Twin chat | Trade-off |

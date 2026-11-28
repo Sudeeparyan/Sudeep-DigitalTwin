@@ -1,0 +1,24 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Python (for future Level 3 vector-DB tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Local secrets / config — never commit
+.env
+*.local
+
+# Future Level 3 vector index artifacts
+*.sqlite
+*.db
+.embeddings/
+.index/
