@@ -1,0 +1,17 @@
+{
+  "name": "sudeep-digitaltwin",
+  "private": true,
+  "description": "Sudeep's Digital World: 3D world client (apps/*) and shared packages (packages/*).",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "verify": "npm run verify --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
+    "privacy:scan": "node -e \"require('fs').existsSync('scripts/privacy-scan.mjs') ? require('child_process').execFileSync('node', ['scripts/privacy-scan.mjs', ...process.argv.slice(1)], {stdio: 'inherit'}) : console.log('privacy-scan: not added yet (SDT-QA-001)')\""
+  }
+}

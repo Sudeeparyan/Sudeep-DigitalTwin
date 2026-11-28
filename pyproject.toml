@@ -1,0 +1,4 @@
+# uv workspace root (virtual: no package here). Python services live in services/* (e.g. services/jarvis-core).
+# Each member pins requires-python ">=3.12,<3.13" (OpenJarvis needs < 3.14; this PC also has 3.14 installed).
+[tool.uv.workspace]
+members = ["services/*"]
