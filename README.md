@@ -1,0 +1,50 @@
+# Sudeep’s Digital World (`Sudeep-DigitalTwin`)
+
+> **Status:** `PLANNING COMPLETE · IMPLEMENTATION: OFF` (Only `.md` architecture, governance, catalog, and Agile task plans are saved; code implementation awaits owner switch in [TASKS.md](TASKS.md)).
+
+A mobile-first, playable **3D Cognitive Digital Twin & Second Brain**, **Self-Simulation & Mistake-Prevention Engine**, **Life & Career Odyssey (School → University → Industry → Future)**, and **~230 Floating GitHub Repositories Universe** where **Sudeep is the playable human protagonist** working alongside visibly distinct **3D AI Robot Agents** to store all personal knowledge, simulate future decisions before making mistakes, and execute relentlessly toward his goals.
+
+---
+
+## Start Here (Map of Plan Documents)
+
+| File | Purpose |
+|---|---|
+| **[VISION.md](VISION.md)** | Core agenda (**Knowledge Storage + Self-Simulation + Mistake Prevention + Goal GPS**), protagonist persona, 6 world zones, and Multi-Domain AI/FDE profile |
+| **[AGENTS.md](AGENTS.md)** | Numbered rules (`R0`–`R22`) for every parallel AI worker (`claude`, `gemini` / Antigravity, `sonnet`) |
+| **[CLAUDE.md](CLAUDE.md)** | Lead Architect cycle rules, review/merge gates, and parallel worker queue orchestration |
+| **[BOARD.md](BOARD.md)** | Shared Agile status board: Inbox, Owner Questions (`Q1`–`Q10`), Agent Desks, Milestones (`SDT-M0`–`SDT-M7`), Ready Queue |
+| **[TASKS.md](TASKS.md)** | `IMPLEMENTATION: OFF` switch + full Agile Sprint 0–7 backlog (`docs/plans/00..10-*.md`) with Task IDs (`SDT-<AREA>-<NNN>`), disjoint `touches`, and "Done when" checks |
+| **[docs/plans/00-MASTER-ARCHITECTURE.md](docs/plans/00-MASTER-ARCHITECTURE.md)** | End-to-end system blueprint, monorepo folder tree, data contracts, and verification matrix |
+| **[docs/plans/01-3D-WORLD-ZONES-AND-230-REPOS.md](docs/plans/01-3D-WORLD-ZONES-AND-230-REPOS.md)** | Spatial design of all 6 3D realms + GPU-instanced ~230 floating GitHub repos (`< 100` draw calls) + walk-inside 3D AST labs |
+| **[docs/plans/02-AVATAR-AND-AI-ROBOT-CREW.md](docs/plans/02-AVATAR-AND-AI-ROBOT-CREW.md)** | GTA-inspired stylized-realistic Sudeep avatar pipeline (Photos → Blender MCP → VRM 1.0) + 5 stylized AI Robot Agent rigs |
+| **[docs/plans/03-MOBILE-CONTROLS-AND-HUD.md](docs/plans/03-MOBILE-CONTROLS-AND-HUD.md)** | Dual mobile controls (**PUBG / Free Fire Free-Roam** + **Temple Run Pathway Runner**), `390×844` / `844×390` HUD, & 2D `/portfolio` fallback |
+| **[docs/plans/04-OPENJARVIS-MEMORY-AND-CLI-ROUTER.md](docs/plans/04-OPENJARVIS-MEMORY-AND-CLI-ROUTER.md)** | Backend integration of `OpenJarvis` + `SecondBrain` + `billion-context`, Dual Persona Engine, 24/7 loop, & **Antigravity CLI + Claude CLI Token Router** |
+| **[docs/plans/05-PRIVACY-WORLD-AND-VAULT-SECURITY.md](docs/plans/05-PRIVACY-WORLD-AND-VAULT-SECURITY.md)** | Owner-only Biometric Privacy World (WebAuthn Passkeys, AES-256-GCM encryption, milestone-gated doors, zero-leak `dist/` CI check) |
+| **[docs/plans/06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md](docs/plans/06-REUSABLE-REPOS-AND-SKILLS-CATALOG.md)** | Deep research & reuse catalog for all 16 GitHub repositories (4 core must-vendor repos + 11 external agent/3D/gamedev/engineering repos) |
+| **[docs/plans/07-CONTEXT-INGESTION-PHASE1-CHECKLIST.md](docs/plans/07-CONTEXT-INGESTION-PHASE1-CHECKLIST.md)** | Step-by-step intake guide for Sudeep’s photos, persona dumps, past mistakes/decisions, featured repos, goals, and private vault secrets |
+| **[docs/plans/08-SELF-SIMULATION-AND-DECISION-TWIN-ENGINE.md](docs/plans/08-SELF-SIMULATION-AND-DECISION-TWIN-ENGINE.md)** | **North-Star Core:** Personal Knowledge & Mistake Ledger, 3-Timeline Counterfactual Self-Simulation Engine, 3D Chrono-Mirror Chamber, & Proactive Goal GPS |
+| **[docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md](docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md)** | Final audit, coverage scorecard, fixes (6 critical / 10 major / 8 minor), and old → new task ID map |
+| **[docs/plans/10-ARCHITECTURE-DECISIONS.md](docs/plans/10-ARCHITECTURE-DECISIONS.md)** | ADRs for stack, vendoring, hosting, contracts, storage, LLM routing, board, simulation framing, and privacy |
+
+---
+
+## Mandatory Core Repositories (Scheduled for Download in Task `SDT-OPS-002`)
+
+When `IMPLEMENTATION: ON` is enabled in [TASKS.md](TASKS.md), Task `SDT-OPS-002` downloads and vendors these 4 required repositories into `vendor/` using `git subtree --squash` (with `private_vault/` git-ignored for personal notes):
+
+1. **`Sudeeparyan/SecondBrain` (`main`)** → `vendor/SecondBrain/` — 5-Level PARA Markdown vault, `scripts/brain.py`, `.claude/skills/*`, and autonomous `librarian` agent.
+2. **`Sudeeparyan/OpenJarvis` (`main`)** → `vendor/OpenJarvis/` — Stanford local-first personal AI backend (`src/openjarvis/`: daemon, memory, traces, evals, MCP, speech, scheduler).
+3. **`Sudeeparyan/billion-context` (`master`)** → `vendor/billion-context/` — 5× token-compression engine for month-long single sessions across CLI agents and Jarvis threads.
+4. **`Sudeeparyan/sudeeparyan.github.io` (`main`)** → `vendor/portfolio-legacy/` — Existing React/Vite portfolio seed (Education, Experience, Projects, Skills, Certifications, Resume) + live sync of all **219+ public GitHub repositories**.
+
+> Note: `Sudeeparyan/OpenJarvis` and `Sudeeparyan/billion-context` are forks of `open-jarvis/OpenJarvis` and `ranxianglei/billion-context` (recorded in `vendor/MANIFEST.json`).
+
+---
+
+## Multi-Agent Parallel Execution Strategy
+
+Modeled directly on your proven `C:\Users\sudee\Desktop\ai_world` architecture:
+- **One Shared Board (`BOARD.md` + `_board/board.py`):** Atomic task claiming so two AIs never collide.
+- **Isolated Agent Desks (`_desks/gemini/`, `_desks/sonnet/`):** Git worktrees with disjoint `touches` verified automatically.
+- **Dual CLI Subscription Consumption:** Dev tasks and runtime Jarvis background workflows route across **local OpenJarvis (Ollama/vLLM)**, **Claude CLI (`claude -p`)**, and **Antigravity CLI (`agy`)** before touching paid cloud API keys.
