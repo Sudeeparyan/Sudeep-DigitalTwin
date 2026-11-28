@@ -168,3 +168,9 @@
 {"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q17"}
 {"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q18"}
 {"t": "2026-11-28 17:47", "who": "claude", "what": "ask", "result": "added Q19"}
+{"t": "2026-11-28 23:39", "who": "claude", "what": "set SDT-RES-004", "result": "SDT-RES-004: state=doing"}
+{"t": "2026-11-28 23:39", "who": "claude", "what": "set SDT-RES-007", "result": "SDT-RES-007: state=doing"}
+{"t": "2026-11-28 23:39", "who": "claude", "what": "claim", "id": "SDT-OPS-008", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 23:39", "who": "claude", "what": "set SDT-OPS-008", "result": "SDT-OPS-008: state=doing"}
+{"t": "2026-11-28 23:39", "who": "claude", "what": "note SDT-OPS-008", "result": "noted on SDT-OPS-008"}
+{"t": "2026-11-28 23:40", "who": "sonnet5", "what": "note SDT-RES-007", "result": "noted on SDT-RES-007"}

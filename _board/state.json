@@ -13,10 +13,10 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "idle",
-   "task": null,
-   "since": null,
-   "seen": null,
+   "state": "working",
+   "task": "SDT-OPS-008",
+   "since": "2026-11-28 23:39",
+   "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -106,7 +106,7 @@
    "state": "off",
    "task": "SDT-RES-007",
    "since": "2026-11-28 16:57",
-   "seen": "2026-11-28 17:40",
+   "seen": "2026-11-28 23:40",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -168,7 +168,7 @@
    "title": "Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F-",
    "brief": "docs/plans/briefs/SDT-RES-004.md",
    "for": "sonnet2",
-   "state": "paused",
+   "state": "doing",
    "needs": [
     "SDT-OPS-001"
    ],
@@ -237,7 +237,7 @@
    "title": "Code-graph spike (F-42, F-43)",
    "brief": "docs/plans/briefs/SDT-RES-007.md",
    "for": "sonnet5",
-   "state": "paused",
+   "state": "doing",
    "needs": [],
    "tags": [
     "tier:mid",
@@ -248,7 +248,7 @@
    ],
    "ms": "SDT-M0",
    "branch": "lane/sonnet5/SDT-RES-007",
-   "note": "[lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-007; resume after reset.",
+   "note": "resume here: all 3 engines benchmarked on 5 repos in scratch (RES-007 dir): crg 1-3s/18s build, GitNexus 48-76s wall, ts exporter written (sdt.repo-graph/1). next: write docs/research/RES-007-code-graph.md, commit in desk, RESULT.md in desk (uncommitted, outside touches)",
    "claim": 1,
    "holder": "sonnet5",
    "added": "2026-11-28 16:56"
@@ -1681,7 +1681,7 @@
    "title": "Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25)",
    "brief": "docs/plans/briefs/SDT-OPS-008.md",
    "for": "claude",
-   "state": "ready",
+   "state": "doing",
    "needs": [
     "SDT-OPS-003"
    ],
@@ -1696,10 +1696,10 @@
     ".gitignore"
    ],
    "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
+   "branch": "task/SDT-OPS-008",
+   "note": "started: project-scoped /watch + /brag-slim",
+   "claim": 1,
+   "holder": "claude",
    "added": "2026-11-28 17:47"
   },
   {
@@ -2209,5 +2209,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "25fed6e2682a486e48d42ba9d414a34648c60a45c73a700eb1ecb5b12d240fe8"
+ "render_hash": "65404eb271491e9f1093a548108569d56a24866b30d1a08e3fd2de005e9300c2"
 }

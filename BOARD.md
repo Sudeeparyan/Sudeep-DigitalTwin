@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-28 17:47 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-28 23:40 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -30,13 +30,13 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | — | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | working | SDT-OPS-008: Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25 | 23:39 | 23:39 board | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-004: Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 | 17:20 | 17:40 | — |
 | **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
 | **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
-| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-007: Code-graph spike (F-42, F-43) | 16:57 | 17:40 | — |
+| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-007: Code-graph spike (F-42, F-43) | 16:57 | 23:40 | — |
 
 ## 4. Waiting on you
 
@@ -69,10 +69,10 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 |---|---|---|---|---|---|---|
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
 | [SDT-RES-003](./docs/plans/briefs/SDT-RES-003.md) | SDT | Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra | gemini | ready | SDT-OWN-001 | — |
-| [SDT-RES-004](./docs/plans/briefs/SDT-RES-004.md) | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | sonnet2 | paused | SDT-OPS-001 | lane/sonnet2/SDT-RES-004 · [lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-004; re |
+| [SDT-RES-004](./docs/plans/briefs/SDT-RES-004.md) | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | sonnet2 | doing | SDT-OPS-001 | lane/sonnet2/SDT-RES-004 · [lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-004; re |
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | blocked | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
-| [SDT-RES-007](./docs/plans/briefs/SDT-RES-007.md) | SDT | Code-graph spike (F-42, F-43) | sonnet5 | paused | — | lane/sonnet5/SDT-RES-007 · [lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-007; re |
+| [SDT-RES-007](./docs/plans/briefs/SDT-RES-007.md) | SDT | Code-graph spike (F-42, F-43) | sonnet5 | doing | — | lane/sonnet5/SDT-RES-007 · resume here: all 3 engines benchmarked on 5 repos in scratch (RES-007 dir): crg 1-3s/18s build, GitNexus 48-76s wall, ts exporter wri |
 | [SDT-DATA-001](./docs/plans/briefs/SDT-DATA-001.md) | SDT | JSON Schema single source + generated Zod & Pydantic for biography, repos, skills, goals, decision-ledger, pre | claude | ready | SDT-OPS-003 | — |
 | [SDT-REPO-001](./docs/plans/briefs/SDT-REPO-001.md) | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | todo | SDT-DATA-001 | — |
 | [SDT-DATA-002](./docs/plans/briefs/SDT-DATA-002.md) | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet | ready | SDT-DATA-001, SDT-OPS-002 | — |
@@ -130,7 +130,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
 | SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
 | SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
-| [SDT-OPS-008](./docs/plans/briefs/SDT-OPS-008.md) | SDT | Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25) | claude | ready | SDT-OPS-003 | — |
+| [SDT-OPS-008](./docs/plans/briefs/SDT-OPS-008.md) | SDT | Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25) | claude | doing | SDT-OPS-003 | task/SDT-OPS-008 · started: project-scoped /watch + /brag-slim |
 | [SDT-RES-010](./docs/plans/briefs/SDT-RES-010.md) | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet | todo | SDT-OPS-008 | — |
 | SDT-DATA-004 | SDT | WatchNote, HookPattern, TrailerManifest contracts (14, R20) | claude | todo | SDT-DATA-001 | — |
 | SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
