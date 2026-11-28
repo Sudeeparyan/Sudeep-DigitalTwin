@@ -27,4 +27,5 @@ Read [README.md](README.md), [VISION.md](VISION.md), [BOARD.md](BOARD.md), and [
    - Maintain **>= 3 ready tasks for `gemini`** (including >= 2 non-image tasks such as repo AST indexing or Blender Python scripting in case image quota resets).
    - Maintain **>= 4 ready tasks for `sonnet`** with completely disjoint `touches`.
 4. **Execute Lead Task:** Work on the top ready complex task (`WLD`, `MOB`, `JRV`, `PRV`, `AVT`) on branch `task/<ID>` with incremental commits and `board.py note` checkpoints.
-5. **Enforce Token Efficiency:** Ensure `billion-context` session compression is active and runtime Jarvis tests default to local `OpenJarvis` (Ollama) or headless CLI bridges before cloud APIs.
+5. **Pick the Model by Tier:** follow `TASKS.md` §1 *Model Tiers*. Run mid-tier tasks as Sonnet subagents and low-tier tasks as Haiku subagents, each in its own worktree; keep high-tier work, reviews and merges on Opus.
+6. **Enforce Token Efficiency:** Ensure `billion-context` session compression is active and runtime Jarvis tests default to local `OpenJarvis` (Ollama) or headless CLI bridges before cloud APIs.

@@ -1,6 +1,6 @@
 # BOARD.md — Sudeep’s Digital World (`Sudeep-DigitalTwin`)
 
-> **Mode:** `PLANNING COMPLETE (audited twice, 2026-11-28) · IMPLEMENTATION: OFF · RUNNER: OFF`
+> **Mode:** `IMPLEMENTATION: ON (Sprint 0 started 2026-11-28) · RUNNER: OFF`
 > Once `IMPLEMENTATION: ON` is set by the owner in [TASKS.md](TASKS.md), Task `SDT-OPS-001` initializes the board so this file is rewritten by `board.py` (only **Section 1: Inbox** is edited by hand).
 
 ---
@@ -14,7 +14,8 @@
 - [x] Top features picked from your repos and forks (F-01–F-92) → `docs/plans/12`; always-on, self-improving robot workforce → `docs/plans/13`; 21 new tasks in `TASKS.md` (2026-11-28)
 - [x] Owner asked to download the useful code: 61 repos shallow-cloned into git-ignored `example_code/` (no installs, nothing run) → index `docs/EXAMPLE_CODE.md` (2026-11-28)
 - [ ] **Security first:** your public `ChatBot` repo has a committed `.env` file. If it ever held a real key, rotate that key (Q11, `SDT-OWN-003`)
-- [ ] Answer Q1–Q14 below, then flip `IMPLEMENTATION: ON` in `TASKS.md` to start Sprint 0
+- [x] Owner: "start the development implementation and build the application"; Opus leads, models picked by task tier (`TASKS.md` §1 Model Tiers) → `IMPLEMENTATION: ON` (2026-11-28)
+- [ ] Answer Q1–Q14 below when you can; until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
 
 ---
 

@@ -4,7 +4,7 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 
 ## Implementation Switch (Owner Only)
 
-`IMPLEMENTATION: OFF (planning-only, 2026-11-28, owner)`
+`IMPLEMENTATION: ON (SDT-M0, 2026-11-28, owner in chat: "start the development implementation and build the application")`
 
 > While `OFF`, AI assistants may **only plan, research, and update Markdown documentation**: zero application code, package installs, repo clones, or modifying scripts. Change to `IMPLEMENTATION: ON (SDT-M0, YYYY-MM-DD, owner)` when ready to execute.
 
@@ -20,6 +20,19 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 - **WIP limit:** 1 task in progress per agent. Story points: 1 (hours) · 2 (half day) · 3 (a day) · 4–5 (2–3 days); anything larger is split.
 - **Definition of Ready:** brief exists in `docs/plans/briefs/<ID>.md`, `touches` disjoint from all ready/in-progress tasks (`board.py check`), dependencies merged, owner inputs available.
 - **Definition of Done:** every "Done when" check run in-session with real output in `RESULT.md`; `privacy-scan` clean; screenshots at `1440×900`, `390×844`, `844×390` for anything visible; pushed; reviewed and merged `--no-ff` by `claude`.
+
+### Model Tiers (owner, 2026-11-28: "high model for higher tasks, low model for low-end tasks")
+
+`claude` (Opus) plans, briefs, reviews and merges everything. Each task runs on the cheapest model that can do it well:
+
+| Tier | Runs on | Task kinds | Examples |
+|---|---|---|---|
+| **High** | `claude` itself, or an Opus subagent | Architecture, contracts, risky infra, 3D engine, controls, backend, security, every review and merge | `OPS-001/002/003/007`, `DATA-001`, `WLD-*`, `AVT-*`, `MOB-*`, `JRV-*`, `SIM-*`, `PRV-*` |
+| **Mid** | Sonnet subagent (board agent `sonnet`) | Research spikes, extractors, UI panels, test suites, repo sync | `RES-*` (while Gemini is not running), `DATA-002`, `UI-*`, `QA-001..004/006`, `REPO-*` |
+| **Low** | Haiku subagent (board agent `sonnet`, tag `tier:low`) | Mechanical work with an exact recipe: scans, manifests, data entry from a doc, formatting | `QA-005`, `DATA-003`, `CREDITS.md` listings |
+| **Gemini** | Antigravity, started by the owner | Blender MCP, image generation, audio/media; research when it is running | `BLD-*`, `IMG-*`, `GEN-*` |
+
+**Escalation:** if a task fails review twice at its tier, the next attempt runs one tier up (`<ID>-FIX2` → higher model). **Never down-tier** security, privacy or contract work.
 
 ### Area → Agent Routing (single source; IDs must match)
 
