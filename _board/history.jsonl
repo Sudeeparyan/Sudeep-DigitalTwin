@@ -1,0 +1,128 @@
+{"t": "2026-11-28 16:56", "who": "board.py", "what": "init"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M0", "result": "milestone SDT-M0: Sprint 0: Board, CI, vendored repos, and de-risking spikes answered (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M1", "result": "milestone SDT-M1: Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M2", "result": "milestone SDT-M2: Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M3", "result": "milestone SDT-M3: Sprint 3: Your photo-based avatar + 5 robot agents (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M4", "result": "milestone SDT-M4: Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M5", "result": "milestone SDT-M5: Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M6", "result": "milestone SDT-M6: Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "milestone SDT-M7", "result": "milestone SDT-M7: Sprint 7: iOS/Android app, full regression, launch (open)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OWN-001", "result": "added SDT-OWN-001 (ready, for owner)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OPS-001", "result": "added SDT-OPS-001 (ready, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OPS-002", "result": "added SDT-OPS-002 (ready, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OPS-003", "result": "added SDT-OPS-003 (ready, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-001", "result": "added SDT-RES-001 (ready, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-002", "result": "added SDT-RES-002 (ready, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-003", "result": "added SDT-RES-003 (ready, for gemini)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-004", "result": "added SDT-RES-004 (ready, for gemini)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-005", "result": "added SDT-RES-005 (ready, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OWN-003", "result": "added SDT-OWN-003 (ready, for owner)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-QA-005", "result": "added SDT-QA-005 (ready, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-006", "result": "added SDT-RES-006 (ready, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-007", "result": "added SDT-RES-007 (ready, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-DATA-001", "result": "added SDT-DATA-001 (todo, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-REPO-001", "result": "added SDT-REPO-001 (todo, for gemini)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-DATA-002", "result": "added SDT-DATA-002 (todo, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-QA-001", "result": "added SDT-QA-001 (todo, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-JRV-001", "result": "added SDT-JRV-001 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-JRV-002", "result": "added SDT-JRV-002 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OPS-004", "result": "added SDT-OPS-004 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-OPS-007", "result": "added SDT-OPS-007 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-DATA-003", "result": "added SDT-DATA-003 (todo, for sonnet)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-RES-008", "result": "added SDT-RES-008 (todo, for gemini)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-WLD-001", "result": "added SDT-WLD-001 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-SIM-001", "result": "added SDT-SIM-001 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-SIM-002", "result": "added SDT-SIM-002 (todo, for claude)"}
+{"t": "2026-11-28 16:56", "who": "claude", "what": "add SDT-JRV-003", "result": "added SDT-JRV-003 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-GEN-001", "result": "added SDT-GEN-001 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-UI-001", "result": "added SDT-UI-001 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-UI-002", "result": "added SDT-UI-002 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-IMG-001", "result": "added SDT-IMG-001 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-JRV-006", "result": "added SDT-JRV-006 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-SIM-003", "result": "added SDT-SIM-003 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-RES-009", "result": "added SDT-RES-009 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-AVT-001", "result": "added SDT-AVT-001 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-BLD-001", "result": "added SDT-BLD-001 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-BLD-002", "result": "added SDT-BLD-002 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-AVT-002", "result": "added SDT-AVT-002 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-BLD-003", "result": "added SDT-BLD-003 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-AVT-003", "result": "added SDT-AVT-003 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-REPO-002", "result": "added SDT-REPO-002 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-002", "result": "added SDT-WLD-002 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-003", "result": "added SDT-WLD-003 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-004", "result": "added SDT-WLD-004 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-005", "result": "added SDT-WLD-005 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-006", "result": "added SDT-WLD-006 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-UI-003", "result": "added SDT-UI-003 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-007", "result": "added SDT-WLD-007 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-WLD-008", "result": "added SDT-WLD-008 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-GEN-003", "result": "added SDT-GEN-003 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-OPS-005", "result": "added SDT-OPS-005 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-MOB-001", "result": "added SDT-MOB-001 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-MOB-002", "result": "added SDT-MOB-002 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-UI-004", "result": "added SDT-UI-004 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-QA-002", "result": "added SDT-QA-002 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-UI-006", "result": "added SDT-UI-006 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-OWN-002", "result": "added SDT-OWN-002 (todo, for owner)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-JRV-004", "result": "added SDT-JRV-004 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-JRV-005", "result": "added SDT-JRV-005 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-PRV-001", "result": "added SDT-PRV-001 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-PRV-002", "result": "added SDT-PRV-002 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-JRV-007", "result": "added SDT-JRV-007 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-UI-005", "result": "added SDT-UI-005 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-JRV-008", "result": "added SDT-JRV-008 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-QA-003", "result": "added SDT-QA-003 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-MOB-003", "result": "added SDT-MOB-003 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-QA-004", "result": "added SDT-QA-004 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-GEN-002", "result": "added SDT-GEN-002 (todo, for gemini)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-OPS-006", "result": "added SDT-OPS-006 (todo, for claude)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "add SDT-QA-006", "result": "added SDT-QA-006 (todo, for sonnet)"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q1"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q2"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q3"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q4"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q5"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q6"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q7"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q8"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q9"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q10"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q11"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q12"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q13"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "ask", "result": "added Q14"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "answer", "id": "Q7", "question": "Board: (a) standalone _board in this repo, or (b) add SDT as App 4 on the shared ai_world board (ADR-007) (default if unanswered: (b) shared board)", "answer": "Standalone board in this repo (lead, 2026-11-28): the ai_world board resolves app desks under its own root, so a project outside it would need board.py changes on a live shared board. Can move later."}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "answer Q7", "result": "Q7 answered"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "claim", "id": "SDT-OPS-001", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-OPS-001", "result": "SDT-OPS-001: state=doing, note=lead building: board ported + config, tests green; next: hooks, desks, check"}
+{"t": "2026-11-28 16:57", "who": "sonnet", "what": "claim", "id": "SDT-RES-001", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-RES-001", "result": "SDT-RES-001: state=doing, note=Sonnet subagent (mid tier) working in _desks/sonnet/SDT-RES-001 on lane/sonnet/SDT-RES-001"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-QA-005", "result": "SDT-QA-005: state=blocked, note=Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "agent sonnet2", "result": "sonnet2: kind=sonnet, tool=Claude Code subagent (Sonnet 5.5, mid tier), desk=_desks/sonnet/SDT-RES-002, ports=8139"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "give", "id": "SDT-RES-002", "to": "sonnet2"}
+{"t": "2026-11-28 16:57", "who": "sonnet2", "what": "claim", "id": "SDT-RES-002", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-RES-002", "result": "SDT-RES-002: given to sonnet2, state=doing, note=Sonnet subagent working in _desks/sonnet/SDT-RES-002 on lane/sonnet/SDT-RES-002"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "agent sonnet3", "result": "sonnet3: kind=sonnet, tool=Claude Code subagent (Sonnet 5.5, mid tier), desk=_desks/sonnet/SDT-RES-005, ports=8140"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "give", "id": "SDT-RES-005", "to": "sonnet3"}
+{"t": "2026-11-28 16:57", "who": "sonnet3", "what": "claim", "id": "SDT-RES-005", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-RES-005", "result": "SDT-RES-005: given to sonnet3, state=doing, note=Sonnet subagent working in _desks/sonnet/SDT-RES-005 on lane/sonnet/SDT-RES-005"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "agent sonnet4", "result": "sonnet4: kind=sonnet, tool=Claude Code subagent (Sonnet 5.5, mid tier), desk=_desks/sonnet/SDT-RES-006, ports=8141"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "give", "id": "SDT-RES-006", "to": "sonnet4"}
+{"t": "2026-11-28 16:57", "who": "sonnet4", "what": "claim", "id": "SDT-RES-006", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-RES-006", "result": "SDT-RES-006: given to sonnet4, state=doing, note=Sonnet subagent working in _desks/sonnet/SDT-RES-006 on lane/sonnet/SDT-RES-006"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "agent sonnet5", "result": "sonnet5: kind=sonnet, tool=Claude Code subagent (Sonnet 5.5, mid tier), desk=_desks/sonnet/SDT-RES-007, ports=8142"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "give", "id": "SDT-RES-007", "to": "sonnet5"}
+{"t": "2026-11-28 16:57", "who": "sonnet5", "what": "claim", "id": "SDT-RES-007", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "set SDT-RES-007", "result": "SDT-RES-007: given to sonnet5, state=doing, note=Sonnet subagent working in _desks/sonnet/SDT-RES-007 on lane/sonnet/SDT-RES-007"}
+{"t": "2026-11-28 16:57", "who": "claude", "what": "agent sonnet", "result": "sonnet: desk=_desks/sonnet/SDT-RES-001"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "agent sonnet2", "result": "sonnet2: state=off"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "agent sonnet3", "result": "sonnet3: state=off"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "agent sonnet4", "result": "sonnet4: state=off"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "agent sonnet5", "result": "sonnet5: state=off"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "give", "id": "SDT-DATA-001", "to": "claude"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "set SDT-DATA-001", "result": "SDT-DATA-001: given to claude, brief=docs/plans/briefs/SDT-DATA-001.md, tags=tier:high,pts:3, state=ready"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "set SDT-QA-001", "result": "SDT-QA-001: brief=docs/plans/briefs/SDT-QA-001.md, state=ready"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "set SDT-DATA-002", "result": "SDT-DATA-002: brief=docs/plans/briefs/SDT-DATA-002.md, state=ready"}
+{"t": "2026-11-28 16:58", "who": "claude", "what": "set SDT-DATA-003", "result": "SDT-DATA-003: brief=docs/plans/briefs/SDT-DATA-003.md, state=ready"}
+{"t": "2026-11-28 16:59", "who": "board.py", "what": "refresh", "result": "refreshed"}
+{"t": "2026-11-28 16:59", "who": "board.py", "what": "refresh", "result": "refreshed"}

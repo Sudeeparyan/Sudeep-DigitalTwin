@@ -1,0 +1,37 @@
+#!/bin/sh
+# Sudeep-DigitalTwin pre-commit guard (SDT-OPS-001). Install once per clone:  git config core.hooksPath .githooks
+# Rules: AGENTS.md R10 (workers commit only in their desk), R16 (no private data), R12a / ADR-009.
+# 1. Main folder: only the lead commits here (git -c sdt.lead=1 commit ...). Worker desks (git worktrees) are free.
+# 2. Private or secret paths are refused even after `git add -f`.
+# 3. Added lines that look like real credentials are refused.
+
+# 1. Main folder = the main worktree (its git dir is the common git dir); desks are linked worktrees.
+if [ "$(git rev-parse --git-dir)" = "$(git rev-parse --git-common-dir)" ] && [ "$(git config --get sdt.lead)" != "1" ]; then
+  echo "pre-commit: this is the main folder; only the lead commits here (git -c sdt.lead=1 commit)." >&2
+  echo "Workers: commit in your desk, _desks/<you>/... (AGENTS.md R10)." >&2
+  exit 1
+fi
+
+# 2. Private and secret paths.
+bad_paths=$(git diff --cached --name-only --diff-filter=ACMR |
+  grep -E '^(private_vault|private_inputs|example_code|_desks|_backup)/|(^|/)\.env(\..*)?$|\.(pem|key|p12|pfx)$' |
+  grep -vE '(^|/)\.env\.(example|sample|template)$')
+if [ -n "$bad_paths" ]; then
+  echo "pre-commit: refused, these paths must never be committed (AGENTS.md R16):" >&2
+  echo "$bad_paths" | sed 's/^/  /' >&2
+  exit 1
+fi
+
+# 3. Credential-shaped added lines (the value itself is never printed).
+key_re='(sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|gh[pousr]_[A-Za-z0-9]{36}|-----BEGIN [A-Z ]*PRIVATE'' KEY-----)'
+hits=$(git diff --cached -U0 --diff-filter=ACMR | awk '/^\+\+\+ /{f=substr($0,7)} /^\+[^+]/{print f}' |
+  sort -u | while read -r f; do
+    git diff --cached -U0 -- "$f" | grep -E '^\+' | grep -qE "$key_re" && echo "$f"
+  done)
+if [ -n "$hits" ]; then
+  echo "pre-commit: refused, staged lines look like credentials in:" >&2
+  echo "$hits" | sed 's/^/  /' >&2
+  echo "Remove the value (use .env, which is ignored). If it is a false alarm, ask the lead." >&2
+  exit 1
+fi
+exit 0

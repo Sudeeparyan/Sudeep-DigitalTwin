@@ -1,0 +1,39 @@
+{
+  "title": "who is doing what in Sudeep's Digital World (SDT)",
+  "self": "C:\\Users\\sudee\\Desktop\\Sudeep_digital_twin\\Sudeep-DigitalTwin\\_board\\board.py",
+  "apps": {
+    "SDT": {"folder": ".", "name": "Sudeep's Digital World", "prefix": "SDT"}
+  },
+  "id_prefixes": ["SDT"],
+  "areas": {
+    "OPS": "board, git guards, CI, vendoring, deploy",
+    "WLD": "3D world zones and engine",
+    "AVT": "avatar and robot runtime",
+    "MOB": "mobile controls and native app",
+    "JRV": "Jarvis backend, memory, router, agents",
+    "SIM": "self-simulation, mistake shield, goal GPS",
+    "PRV": "privacy world and vault",
+    "DOC": "plans and documents",
+    "RES": "research spikes",
+    "REPO": "GitHub repo sync and code graphs",
+    "BLD": "Blender modelling and baking",
+    "IMG": "images and textures",
+    "GEN": "generated datasets, audio, video",
+    "QA": "tests, scans and audits",
+    "UI": "HUD panels and 2D route",
+    "DATA": "schemas, extractors and curation data",
+    "OWN": "owner tasks"
+  },
+  "area_for": {
+    "OPS": "claude", "WLD": "claude", "AVT": "claude", "MOB": "claude", "JRV": "claude", "SIM": "claude",
+    "PRV": "claude", "DOC": "claude",
+    "RES": "any-gemini", "REPO": "any-gemini", "BLD": "any-gemini", "IMG": "any-gemini", "GEN": "any-gemini",
+    "QA": "sonnet", "UI": "sonnet", "DATA": "sonnet",
+    "OWN": "owner"
+  },
+  "agents": {
+    "claude": {"kind": "lead", "tool": "Claude Code (Opus 5.5): lead, high tier", "desk": "main folder", "ports": "8140-8155"},
+    "gemini": {"kind": "gemini", "tool": "Antigravity (Gemini): Blender MCP, images, research", "desk": "_desks/gemini/Sudeep-DigitalTwin", "ports": "8132"},
+    "sonnet": {"kind": "sonnet", "tool": "Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier)", "desk": "_desks/sonnet/Sudeep-DigitalTwin", "ports": "8137"}
+  }
+}

@@ -1,0 +1,4 @@
+# Line endings: scripts run by sh must stay LF on every checkout (Windows autocrlf would break them)
+* text=auto
+.githooks/* text eol=lf
+*.sh text eol=lf
