@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-28 17:14 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-28 17:40 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -31,12 +31,12 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
 | **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | — | — |
-| **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | SDT-RES-004 |
+| **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
-| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
+| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-004: Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 | 17:20 | 17:40 | — |
 | **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
 | **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
-| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-007: Code-graph spike (F-42, F-43) | 16:57 | — | — |
+| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-007: Code-graph spike (F-42, F-43) | 16:57 | 17:40 | — |
 
 ## 4. Waiting on you
 
@@ -64,12 +64,11 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | ID | App | Task | For | State | Needs | Branch · resume here |
 |---|---|---|---|---|---|---|
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
-| [SDT-OPS-003](./docs/plans/briefs/SDT-OPS-003.md) | SDT | npm workspaces (apps/, packages/), uv workspace (services/), CI jobs | claude | ready | SDT-OPS-001 | — |
 | [SDT-RES-003](./docs/plans/briefs/SDT-RES-003.md) | SDT | Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra | gemini | ready | SDT-OWN-001 | — |
-| [SDT-RES-004](./docs/plans/briefs/SDT-RES-004.md) | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | gemini | ready | SDT-OPS-001 | — |
+| [SDT-RES-004](./docs/plans/briefs/SDT-RES-004.md) | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | sonnet2 | paused | SDT-OPS-001 | lane/sonnet2/SDT-RES-004 · [lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-004; re |
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | blocked | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
-| [SDT-RES-007](./docs/plans/briefs/SDT-RES-007.md) | SDT | Code-graph spike (F-42, F-43) | sonnet5 | doing | — | lane/sonnet5/SDT-RES-007 · Sonnet subagent working in _desks/sonnet/SDT-RES-007 on lane/sonnet/SDT-RES-007 |
+| [SDT-RES-007](./docs/plans/briefs/SDT-RES-007.md) | SDT | Code-graph spike (F-42, F-43) | sonnet5 | paused | — | lane/sonnet5/SDT-RES-007 · [lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-007; re |
 | [SDT-DATA-001](./docs/plans/briefs/SDT-DATA-001.md) | SDT | JSON Schema single source + generated Zod & Pydantic for biography, repos, skills, goals, decision-ledger, pre | claude | ready | SDT-OPS-003 | — |
 | [SDT-REPO-001](./docs/plans/briefs/SDT-REPO-001.md) | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | todo | SDT-DATA-001 | — |
 | [SDT-DATA-002](./docs/plans/briefs/SDT-DATA-002.md) | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet | ready | SDT-DATA-001, SDT-OPS-002 | — |
@@ -132,7 +131,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | Milestone | App | Goal | Open tasks | Merged | State |
 |---|---|---|---|---|---|
-| SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 7 | 6 | open |
+| SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 6 | 7 | open |
 | SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 11 | 0 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 10 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
@@ -147,6 +146,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-OPS-003 | SDT | npm workspaces (apps/, packages/), uv workspace (services/), CI jobs | claude | 17:40 | merged: CI green on all 4 jobs (run after f1f5722); merged d1b2b6a |
 | SDT-RES-006 | SDT | Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce | sonnet4 | 17:13 | merged |
 | SDT-RES-005 | SDT | Compare 5 photo-likeness pipelines (02 §3) | sonnet3 | 17:13 | merged |
 | SDT-RES-002 | SDT | Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca | sonnet2 | 17:13 | merged |

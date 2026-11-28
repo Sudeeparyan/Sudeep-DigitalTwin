@@ -56,12 +56,12 @@
   "sonnet2": {
    "kind": "sonnet",
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
-   "desk": "_desks/sonnet/SDT-RES-002",
+   "desk": "_desks/sonnet/SDT-RES-004",
    "ports": "8139",
    "state": "off",
-   "task": null,
-   "since": null,
-   "seen": null,
+   "task": "SDT-RES-004",
+   "since": "2026-11-28 17:20",
+   "seen": "2026-11-28 17:40",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -106,7 +106,7 @@
    "state": "off",
    "task": "SDT-RES-007",
    "since": "2026-11-28 16:57",
-   "seen": null,
+   "seen": "2026-11-28 17:40",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -130,34 +130,6 @@
    "touches": [
     "private_inputs",
     "private_vault"
-   ],
-   "ms": "SDT-M0",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-OPS-003",
-   "app": "SDT",
-   "title": "npm workspaces (apps/, packages/), uv workspace (services/), CI jobs",
-   "brief": "docs/plans/briefs/SDT-OPS-003.md",
-   "for": "claude",
-   "state": "ready",
-   "needs": [
-    "SDT-OPS-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:2"
-   ],
-   "touches": [
-    "package.json",
-    "pyproject.toml",
-    ".github/workflows",
-    ".nvmrc",
-    ".python-version"
    ],
    "ms": "SDT-M0",
    "branch": null,
@@ -195,8 +167,8 @@
    "app": "SDT",
    "title": "Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F-",
    "brief": "docs/plans/briefs/SDT-RES-004.md",
-   "for": "gemini",
-   "state": "ready",
+   "for": "sonnet2",
+   "state": "paused",
    "needs": [
     "SDT-OPS-001"
    ],
@@ -209,10 +181,10 @@
     "CREDITS.md"
    ],
    "ms": "SDT-M0",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
+   "branch": "lane/sonnet2/SDT-RES-004",
+   "note": "[lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-004; resume, then lead reviews before merge.",
+   "claim": 1,
+   "holder": "sonnet2",
    "added": "2026-11-28 16:56"
   },
   {
@@ -265,7 +237,7 @@
    "title": "Code-graph spike (F-42, F-43)",
    "brief": "docs/plans/briefs/SDT-RES-007.md",
    "for": "sonnet5",
-   "state": "doing",
+   "state": "paused",
    "needs": [],
    "tags": [
     "tier:mid",
@@ -276,7 +248,7 @@
    ],
    "ms": "SDT-M0",
    "branch": "lane/sonnet5/SDT-RES-007",
-   "note": "Sonnet subagent working in _desks/sonnet/SDT-RES-007 on lane/sonnet/SDT-RES-007",
+   "note": "[lead] Paused: subagent hit the account 5-hour limit (resets 20:50 Europe/Dublin). Partial work kept in _desks/sonnet/SDT-RES-007; resume after reset.",
    "claim": 1,
    "holder": "sonnet5",
    "added": "2026-11-28 16:56"
@@ -1706,6 +1678,14 @@
  ],
  "done": [
   {
+   "id": "SDT-OPS-003",
+   "app": "SDT",
+   "title": "npm workspaces (apps/, packages/), uv workspace (services/), CI jobs",
+   "by": "claude",
+   "finished": "2026-11-28 17:40",
+   "result": "merged: CI green on all 4 jobs (run after f1f5722); merged d1b2b6a"
+  },
+  {
    "id": "SDT-RES-006",
    "app": "SDT",
    "title": "Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce",
@@ -1860,7 +1840,7 @@
    "app": "SDT",
    "title": "Sprint 0: Board, CI, vendored repos, and de-risking spikes answered",
    "state": "open",
-   "done": 6
+   "done": 7
   },
   {
    "id": "SDT-M1",
@@ -1925,5 +1905,5 @@
  ],
  "holds": {},
  "next_q": 16,
- "render_hash": "36c10769fb2d9380e4d686565be80994fa34d1cff7efcc433ab25b73ba8365ab"
+ "render_hash": "9905d0f2ea49576c326e0ae9983801578515d90787e6eeb7769ef81e51eba226"
 }

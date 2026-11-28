@@ -143,3 +143,13 @@
 {"t": "2026-11-28 17:13", "who": "claude", "what": "agent sonnet4", "result": "sonnet4: state=off"}
 {"t": "2026-11-28 17:14", "who": "claude", "what": "ask", "result": "added Q15"}
 {"t": "2026-11-28 17:14", "who": "claude", "what": "say", "result": "said"}
+{"t": "2026-11-28 17:20", "who": "claude", "what": "agent sonnet2", "result": "sonnet2: state=on, desk=_desks/sonnet/SDT-RES-004"}
+{"t": "2026-11-28 17:20", "who": "claude", "what": "give", "id": "SDT-RES-004", "to": "sonnet2"}
+{"t": "2026-11-28 17:20", "who": "sonnet2", "what": "claim", "id": "SDT-RES-004", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-28 17:20", "who": "claude", "what": "set SDT-RES-004", "result": "SDT-RES-004: given to sonnet2, state=doing, note=Sonnet subagent working in _desks/sonnet/SDT-RES-004"}
+{"t": "2026-11-28 17:20", "who": "claude", "what": "agent sonnet2", "result": "sonnet2: state=off"}
+{"t": "2026-11-28 17:40", "who": "claude", "what": "review SDT-OPS-003 merged", "result": "SDT-OPS-003 merged"}
+{"t": "2026-11-28 17:40", "who": "claude", "what": "set SDT-RES-004", "result": "SDT-RES-004: state=paused"}
+{"t": "2026-11-28 17:40", "who": "claude", "what": "set SDT-RES-007", "result": "SDT-RES-007: state=paused"}
+{"t": "2026-11-28 17:40", "who": "sonnet2", "what": "note SDT-RES-004", "result": "noted on SDT-RES-004"}
+{"t": "2026-11-28 17:40", "who": "sonnet5", "what": "note SDT-RES-007", "result": "noted on SDT-RES-007"}
