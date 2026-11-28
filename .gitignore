@@ -20,3 +20,6 @@ dist/
 __pycache__/
 .venv/
 verification-shots/
+
+# Local, read-only clones of useful repos (index: docs/EXAMPLE_CODE.md). Never committed.
+example_code/
