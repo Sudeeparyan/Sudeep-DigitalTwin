@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "working",
-   "task": "SDT-OPS-001",
-   "since": "2026-11-28 16:57",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -136,30 +136,6 @@
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-OPS-001",
-   "app": "SDT",
-   "title": "Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de",
-   "brief": "docs/plans/briefs/SDT-OPS-001.md",
-   "for": "claude",
-   "state": "doing",
-   "needs": [],
-   "tags": [
-    "tier:high",
-    "pts:2"
-   ],
-   "touches": [
-    "_board",
-    ".gitignore",
-    ".githooks"
-   ],
-   "ms": "SDT-M0",
-   "branch": "task/SDT-OPS-001",
-   "note": "lead building: board ported + config, tests green; next: hooks, desks, check",
-   "claim": 1,
-   "holder": "claude",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1844,7 +1820,16 @@
    "added": "2026-11-28 16:57"
   }
  ],
- "done": [],
+ "done": [
+  {
+   "id": "SDT-OPS-001",
+   "app": "SDT",
+   "title": "Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de",
+   "by": "claude",
+   "finished": "2026-11-28 17:00",
+   "result": "merged"
+  }
+ ],
  "waiting": [
   {
    "id": "Q1",
@@ -1944,7 +1929,7 @@
    "app": "SDT",
    "title": "Sprint 0: Board, CI, vendored repos, and de-risking spikes answered",
    "state": "open",
-   "done": 0
+   "done": 1
   },
   {
    "id": "SDT-M1",
@@ -2005,5 +1990,5 @@
  ],
  "holds": {},
  "next_q": 15,
- "render_hash": "cbae1c9cf780637c82d2db6b0f9d11564b07620a30939793e470d5b01f951588"
+ "render_hash": "a9ceb1cf190167323444387476f5899767172caa4d9d967a8cd1b38b45da024b"
 }

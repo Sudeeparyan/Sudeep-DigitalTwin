@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-28 16:59 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-28 17:00 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -29,8 +29,8 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | working | SDT-OPS-001: Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secre | 16:57 | — | — |
-| **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | — | — |
+| **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | SDT-RES-004 |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | working | SDT-RES-001: Map OpenJarvis's 32 modules to our needs | 16:57 | 16:47 commit | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-002: Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI | 16:57 | — | — |
 | **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | off | SDT-RES-005: Compare 5 photo-likeness pipelines (02 §3) | 16:57 | — | — |
@@ -62,7 +62,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | ID | App | Task | For | State | Needs | Branch · resume here |
 |---|---|---|---|---|---|---|
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
-| [SDT-OPS-001](./docs/plans/briefs/SDT-OPS-001.md) | SDT | Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de | claude | doing | — | task/SDT-OPS-001 · lead building: board ported + config, tests green; next: hooks, desks, check |
 | [SDT-OPS-002](./docs/plans/briefs/SDT-OPS-002.md) | SDT | Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl | claude | ready | SDT-OPS-001 | — |
 | [SDT-OPS-003](./docs/plans/briefs/SDT-OPS-003.md) | SDT | npm workspaces (apps/, packages/), uv workspace (services/), CI jobs | claude | ready | SDT-OPS-001 | — |
 | [SDT-RES-001](./docs/plans/briefs/SDT-RES-001.md) | SDT | Map OpenJarvis's 32 modules to our needs | sonnet | doing | SDT-OPS-002 | lane/sonnet/SDT-RES-001 · Sonnet subagent (mid tier) working in _desks/sonnet/SDT-RES-001 on lane/sonnet/SDT-RES-001 |
@@ -136,7 +135,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | Milestone | App | Goal | Open tasks | Merged | State |
 |---|---|---|---|---|---|
-| SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 13 | 0 | open |
+| SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 12 | 1 | open |
 | SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 11 | 0 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 10 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
@@ -151,3 +150,4 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-OPS-001 | SDT | Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de | claude | 17:00 | merged |

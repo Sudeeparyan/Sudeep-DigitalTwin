@@ -126,3 +126,5 @@
 {"t": "2026-11-28 16:58", "who": "claude", "what": "set SDT-DATA-003", "result": "SDT-DATA-003: brief=docs/plans/briefs/SDT-DATA-003.md, state=ready"}
 {"t": "2026-11-28 16:59", "who": "board.py", "what": "refresh", "result": "refreshed"}
 {"t": "2026-11-28 16:59", "who": "board.py", "what": "refresh", "result": "refreshed"}
+{"t": "2026-11-28 17:00", "who": "claude", "what": "set SDT-OPS-001", "result": "SDT-OPS-001: state=review"}
+{"t": "2026-11-28 17:00", "who": "claude", "what": "review SDT-OPS-001 merged", "result": "SDT-OPS-001 merged"}
