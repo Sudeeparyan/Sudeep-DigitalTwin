@@ -11,7 +11,7 @@
 ### Visual Direction
 - **Genre Target:** GTA-VI / Cyberpunk-Clean Stylized Realism — accurate facial bone structure, jawline, eyebrows, hairstyle, skin tone, glasses/accessories (if worn in reference photos), and smart-casual Forward-Deployed Engineer attire (fitted tech bomber jacket with subtle cyan telemetry trim, dark tailored joggers/denim, clean sneakers).
 - **Mobile GPU Budget:**
-  - **LOD0 (Close-up / Dialogue / Desktop):** `<= 14,500` triangles, 2 PBR materials (Body/Outfit `2048×2048` KTX2/WebP atlas + Head/Hair/Eyes `2048×2048` with crisp rim-light shader), `<= 2` draw calls.
+  - **LOD0 (Close-up / Dialogue / Desktop):** up to 30,000 triangles (see §4 tiers; RES-005 fixed the earlier 14,500 figure), 2 PBR materials (Body/Outfit `2048×2048` KTX2/WebP atlas + Head/Hair/Eyes `2048×2048` with crisp rim-light shader), `<= 2` draw calls.
   - **LOD1 (Mobile wide camera):** `<= 6,500` triangles, 1 merged atlas.
 
 ### Photo-to-Playable VRM 1.0 Production Pipeline
@@ -20,7 +20,7 @@
 flowchart LR
     P1["1. Reference Intake\n3–5 Photos of Sudeep\n(private_inputs/photos/)"] --> P2["2. Turnaround Generation\nFront / 45° / Side / Back\n(Gemini Art Direction Gate Q1)"]
     P2 --> P3["3. 3D Sculpt & Topology\nAntigravity Blender MCP +\narjun988/blender-skills"]
-    P3 --> P4["4. Rigging & Blendshapes\nVRM 1.0 Humanoid (52 Bones) +\n18 Facial Expressions & Visemes"]
+    P3 --> P4["4. Rigging & Blendshapes\nVRM 1.0 Humanoid (55 bone names, 15 required) +\n18 Facial Expressions & Visemes"]
     P4 --> P5["5. Motion Retargeting\nGameFactory-3A + CC0 Motion\n(motion.json Retarget)"]
     P5 --> P6["6. Runtime Integration\napps/world/public/avatars/sudeep.vrm\n(60Hz Deterministic Crossfades)"]
 ```
@@ -71,9 +71,11 @@ Because photo-to-3D likeness quality varies significantly across tools, `SDT-RES
 
 | Pipeline | Approach | Likeness Quality | Effort | Licence Risk | Mobile Fit |
 |---|---|---|---|---|---|
-| **Option A** | Image-to-3D via Blender MCP `generate_3d`, followed by retopology, VRM 1.0 rig, and PBR texture cleanup | Medium–High (depends on input angles; may show mesh artifacts before retopo) | Medium (automated base + manual cleanup) | Low (owner reference photos; check `generate_3d` provider terms) | High after retopology to LOD0/LOD1 budgets |
-| **Option B** | CC0 base humanoid (e.g., VRoid / MakeHuman CC0 export) + photo-projected face texture + manual sculpt of facial bone shape | Medium–High (clean topology guaranteed; facial fidelity depends on sculpt pass) | Medium–High | **Lowest** (100% CC0 base mesh + owner textures) | **Highest** (clean game-ready topology & blendshapes out of the box) |
+| **Option A** | Image-to-3D via Blender MCP `generate_3d`, followed by retopology, VRM 1.0 rig, and PBR texture cleanup | Medium–High (depends on input angles; may show mesh artifacts before retopo) | Medium (automated base + manual cleanup) | Medium (`generate_3d` is cloud-only: Tripo / Hunyuan3D / Rodin / Meshy terms apply; photos leave the machine) | High after retopology to LOD0/LOD1 budgets |
+| **Option B** | CC0 base humanoid (MakeHuman / MPFB2, whose core assets are CC0; VRoid's terms need an owner ruling under R19) + photo-projected face texture + manual sculpt of facial bone shape | Medium–High (clean topology guaranteed; facial fidelity depends on sculpt pass) | Medium–High | **Lowest** (100% CC0 base mesh + owner textures) | **Highest** (clean game-ready topology & blendshapes out of the box) |
 | **Option C** | Owner-commissioned or owner-authored character sculpt | Highest (exact likeness & bespoke GTA stylization) | High (external artist or dedicated sculpting time) | Low (work-for-hire / owner-authored IP) | High when delivered to spec |
+> **Recommendation (`SDT-RES-005`):** primary **B** (CC0 MPFB2 base fitted to your photos, de-lit photo texture, local render-and-score loop borrowed from E; no photo leaves the machine; MPFB2 already ships the visemes and ARKit face shapes VRM needs). Fallback **C, head only** on the same topology if likeness is not accepted after 3 review rounds. A and D only as an owner-approved reference-shape generator. Details and scorecard: [RES-005](../research/RES-005-avatar-likeness.md).
+
 | **Option D** *(round 2)* | Multi-photo → 3D service (1–4 photos, e.g. Meshy, as in your `kevinbadi/blender-skills` fork's `multi-image-to-3d`), then retopology + VRM rig | Medium–High | Low–Medium | **Photos leave your machine** (service terms + owner consent); skill code has no licence, so pattern only | High after retopology |
 | **Option E** *(round 2)* | Own pipeline modelled on your `3d-car` repo (photo-matched geometry in Python, painted previews), extended to a head and body | Medium (strong on proportions, weaker on skin detail) | Medium–High | **Lowest** (your own code, photos stay local) | High; also gives a 3D-printable figurine |
 

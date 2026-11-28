@@ -128,3 +128,18 @@
 {"t": "2026-11-28 16:59", "who": "board.py", "what": "refresh", "result": "refreshed"}
 {"t": "2026-11-28 17:00", "who": "claude", "what": "set SDT-OPS-001", "result": "SDT-OPS-001: state=review"}
 {"t": "2026-11-28 17:00", "who": "claude", "what": "review SDT-OPS-001 merged", "result": "SDT-OPS-001 merged"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "set SDT-OPS-002", "result": "SDT-OPS-002: state=review"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "review SDT-OPS-002 merged", "result": "SDT-OPS-002 merged"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "set SDT-RES-001", "result": "SDT-RES-001: state=review"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "review SDT-RES-001 merged", "result": "SDT-RES-001 merged"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "set SDT-RES-002", "result": "SDT-RES-002: state=review"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "review SDT-RES-002 merged", "result": "SDT-RES-002 merged"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "set SDT-RES-005", "result": "SDT-RES-005: state=review"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "review SDT-RES-005 merged", "result": "SDT-RES-005 merged"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "set SDT-RES-006", "result": "SDT-RES-006: state=review"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "review SDT-RES-006 merged", "result": "SDT-RES-006 merged"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "agent sonnet2", "result": "sonnet2: state=off"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "agent sonnet3", "result": "sonnet3: state=off"}
+{"t": "2026-11-28 17:13", "who": "claude", "what": "agent sonnet4", "result": "sonnet4: state=off"}
+{"t": "2026-11-28 17:14", "who": "claude", "what": "ask", "result": "added Q15"}
+{"t": "2026-11-28 17:14", "who": "claude", "what": "say", "result": "said"}

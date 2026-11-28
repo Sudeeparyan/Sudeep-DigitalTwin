@@ -391,6 +391,7 @@ Upstream, stars and licence come from the upstream repository on 2026-11-28. **V
 | H6 | Around 10 originals are peer MSc projects or carry another person's name in the repo name or README. | Showing other people's work or names publicly needs care (GDPR, courtesy). | Default: show them as anonymous "MSc support" moons around the NCI spire, no names in captions, until the owner says otherwise (`Q13`). | `SDT-DATA-003` |
 | H7 | Several forks are **AGPL-3.0** (`timon`, `dossier`, `firecrawl`), **GPL-3.0** (`FluidVoice`, `system-prompts-and-models-of-ai-tools`, several tutorial repos), **PolyForm Noncommercial** (`GitNexus`), or have **no licence** (`llm-council`, `kevinbadi/blender-skills`). | Copying their code would put this app under their terms. | Verdicts in §4 are binding: *Pattern*, *Tool* or *External* only, no code copied ([AGENTS.md](../../AGENTS.md) R19, R24). | all |
 | H8 | Your `blender-skills` fork comes from **kevinbadi/blender-skills** (photo-to-3D + camera moves, no licence). The repo you named, **arjun988/blender-skills** (94 skills, MIT, 5,268 ★), is a different project that you have not forked. | The plans pointed at one while you hold the other. | Use **arjun988** for skill files (MIT) and kevinbadi's **multi-image-to-3d** only as a pattern. | `SDT-RES-004`, `SDT-RES-005` |
+| H9 | `UniFund-Cityupstart` (public) tracks `.claude/settings.local.json` and holds the owner's profile with an email address in `knowledgeBase.js`; two other repos contain Azure hostnames (found by RES-006) | Personal data and local tool settings in a public repo | Owner reviews and removes them if unwanted; the world never ships these files (privacy scan) | `SDT-OWN-003` |
 
 ---
 
@@ -410,10 +411,10 @@ The earlier default list mixed tools you forked (`billion-context`), the world i
 | 6 | `thesis-project` | Two LLM-driven cars **state their intentions**, then cross an intersection | Intention sharing on/off (baseline vs LLM); seed |
 | 7 | `GRASP` | Autonomous-driving simulation with ADK agents | Agent on/off; traffic density |
 | 8 | `UniFund-Cityupstart` | A personal agent levels up as more context and connectors are added | Connectors on/off; context amount |
-| 9 | `accessibility-auditor` | Page → axe-core rules → GPT semantic layer → merged findings | LLM layer on/off (false-positive count changes) |
+| 9 | `accessibility-auditor` | Page → axe-core rules → GPT semantic layer → merged findings | LLM layer on/off (findings by source; the README's "~40% fewer false positives" is not implemented, RES-006) |
 | 10 | `template-resume-automation` | Job posting → live-check → fit score → honest tailored CV → owner approves | Posting expired; weak fit; approval withheld |
 | 11 | `DSA` | Any NeetCode problem replayed line by line in 3D (the **Code Realm** portal) | Problem picker; step speed |
-| 12 | `AI_Academy` | Soliton AI Academy architecture walk-through (client ↔ server ↔ CI) | Request path; failure injection |
+| 12 | `AI_Academy` | Soliton AI Academy architecture walk-through (client ↔ server ↔ CI) | Request path; failure injection. **RES-006: too thin** (sample-data front end, 40-line server); recommended replacement `VisionIreland_DUB14` (Comic Audio Narrator) — owner decides in `Q3` |
 
 **Honourable mentions** (Lite Lab plus a special exhibit, no machine): `3d-car` (printed-model turntable), `VisionIreland_DUB14` (comic narrated aloud), `AgentMarketPlace` (agent leaderboard), `Sustainify` (its AI-readable guide shown as a wall map), `sudeeparyan.github.io` (the old portfolio in a glass case).
 

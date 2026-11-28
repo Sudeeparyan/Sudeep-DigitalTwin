@@ -43,9 +43,9 @@
    "tool": "Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier)",
    "desk": "_desks/sonnet/SDT-RES-001",
    "ports": "8137",
-   "state": "working",
-   "task": "SDT-RES-001",
-   "since": "2026-11-28 16:57",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -59,8 +59,8 @@
    "desk": "_desks/sonnet/SDT-RES-002",
    "ports": "8139",
    "state": "off",
-   "task": "SDT-RES-002",
-   "since": "2026-11-28 16:57",
+   "task": null,
+   "since": null,
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -74,8 +74,8 @@
    "desk": "_desks/sonnet/SDT-RES-005",
    "ports": "8140",
    "state": "off",
-   "task": "SDT-RES-005",
-   "since": "2026-11-28 16:57",
+   "task": null,
+   "since": null,
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -89,8 +89,8 @@
    "desk": "_desks/sonnet/SDT-RES-006",
    "ports": "8141",
    "state": "off",
-   "task": "SDT-RES-006",
-   "since": "2026-11-28 16:57",
+   "task": null,
+   "since": null,
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -139,30 +139,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-OPS-002",
-   "app": "SDT",
-   "title": "Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl",
-   "brief": "docs/plans/briefs/SDT-OPS-002.md",
-   "for": "claude",
-   "state": "ready",
-   "needs": [
-    "SDT-OPS-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:3"
-   ],
-   "touches": [
-    "vendor"
-   ],
-   "ms": "SDT-M0",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
    "id": "SDT-OPS-003",
    "app": "SDT",
    "title": "npm workspaces (apps/, packages/), uv workspace (services/), CI jobs",
@@ -188,54 +164,6 @@
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-RES-001",
-   "app": "SDT",
-   "title": "Map OpenJarvis's 32 modules to our needs",
-   "brief": "docs/plans/briefs/SDT-RES-001.md",
-   "for": "sonnet",
-   "state": "doing",
-   "needs": [
-    "SDT-OPS-002"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-001-openjarvis-map.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": "lane/sonnet/SDT-RES-001",
-   "note": "Sonnet subagent (mid tier) working in _desks/sonnet/SDT-RES-001 on lane/sonnet/SDT-RES-001",
-   "claim": 1,
-   "holder": "sonnet",
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-RES-002",
-   "app": "SDT",
-   "title": "Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca",
-   "brief": "docs/plans/briefs/SDT-RES-002.md",
-   "for": "sonnet2",
-   "state": "doing",
-   "needs": [
-    "SDT-OPS-002"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-002-billion-context.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": "lane/sonnet2/SDT-RES-002",
-   "note": "Sonnet subagent working in _desks/sonnet/SDT-RES-002 on lane/sonnet/SDT-RES-002",
-   "claim": 1,
-   "holder": "sonnet2",
    "added": "2026-11-28 16:56"
   },
   {
@@ -288,28 +216,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-RES-005",
-   "app": "SDT",
-   "title": "Compare 5 photo-likeness pipelines (02 §3)",
-   "brief": "docs/plans/briefs/SDT-RES-005.md",
-   "for": "sonnet3",
-   "state": "doing",
-   "needs": [],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-005-avatar-likeness.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": "lane/sonnet3/SDT-RES-005",
-   "note": "Sonnet subagent working in _desks/sonnet/SDT-RES-005 on lane/sonnet/SDT-RES-005",
-   "claim": 1,
-   "holder": "sonnet3",
-   "added": "2026-11-28 16:56"
-  },
-  {
    "id": "SDT-OWN-003",
    "app": "SDT",
    "title": "Repo hygiene (11 §5)",
@@ -351,28 +257,6 @@
    "note": "Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve",
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-RES-006",
-   "app": "SDT",
-   "title": "Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce",
-   "brief": "docs/plans/briefs/SDT-RES-006.md",
-   "for": "sonnet4",
-   "state": "doing",
-   "needs": [],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "docs/research/RES-006-flagship-machines.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": "lane/sonnet4/SDT-RES-006",
-   "note": "Sonnet subagent working in _desks/sonnet/SDT-RES-006 on lane/sonnet/SDT-RES-006",
-   "claim": 1,
-   "holder": "sonnet4",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1822,6 +1706,46 @@
  ],
  "done": [
   {
+   "id": "SDT-RES-006",
+   "app": "SDT",
+   "title": "Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce",
+   "by": "sonnet4",
+   "finished": "2026-11-28 17:13",
+   "result": "merged"
+  },
+  {
+   "id": "SDT-RES-005",
+   "app": "SDT",
+   "title": "Compare 5 photo-likeness pipelines (02 §3)",
+   "by": "sonnet3",
+   "finished": "2026-11-28 17:13",
+   "result": "merged"
+  },
+  {
+   "id": "SDT-RES-002",
+   "app": "SDT",
+   "title": "Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca",
+   "by": "sonnet2",
+   "finished": "2026-11-28 17:13",
+   "result": "merged"
+  },
+  {
+   "id": "SDT-RES-001",
+   "app": "SDT",
+   "title": "Map OpenJarvis's 32 modules to our needs",
+   "by": "sonnet",
+   "finished": "2026-11-28 17:13",
+   "result": "merged"
+  },
+  {
+   "id": "SDT-OPS-002",
+   "app": "SDT",
+   "title": "Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl",
+   "by": "claude",
+   "finished": "2026-11-28 17:13",
+   "result": "merged"
+  },
+  {
    "id": "SDT-OPS-001",
    "app": "SDT",
    "title": "Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de",
@@ -1921,6 +1845,13 @@
    "text": "May the Twin speak with a clone of your voice? Owner mode only, or also for public visitors? (default if unanswered: Owner mode only; public visitors hear a preset voice)",
    "unblocks": "SDT-RES-008,SDT-JRV-005",
    "asked": "2026-11-28 16:57"
+  },
+  {
+   "id": "Q15",
+   "app": "SDT",
+   "text": "Install the Rust + MSVC build toolchain (several GB) so OpenJarvis's fast Rust memory backends work? (default if unanswered: no; stay on the pure-Python KnowledgeStore + HybridSearch, RES-001)",
+   "unblocks": "SDT-JRV-002",
+   "asked": "2026-11-28 17:14"
   }
  ],
  "milestones": [
@@ -1929,7 +1860,7 @@
    "app": "SDT",
    "title": "Sprint 0: Board, CI, vendored repos, and de-risking spikes answered",
    "state": "open",
-   "done": 1
+   "done": 6
   },
   {
    "id": "SDT-M1",
@@ -1984,11 +1915,15 @@
  "counters": {},
  "notices": [
   {
+   "t": "2026-11-28 17:14",
+   "text": "Research merged: RES-001 OpenJarvis map, RES-002 billion-context, RES-005 avatar (recommend pipeline B), RES-006 machines (AI_Academy too thin; VisionIreland_DUB14 suggested for Q3)"
+  },
+  {
    "t": "2026-11-28 16:57",
    "text": "Q7 answered: Standalone board in this repo (lead, 2026-11-28): the ai_world board resolves app desks under its own root, so a project outside it would need board.py changes on a live shared board. Can move later."
   }
  ],
  "holds": {},
- "next_q": 15,
- "render_hash": "a9ceb1cf190167323444387476f5899767172caa4d9d967a8cd1b38b45da024b"
+ "next_q": 16,
+ "render_hash": "36c10769fb2d9380e4d686565be80994fa34d1cff7efcc433ab25b73ba8365ab"
 }

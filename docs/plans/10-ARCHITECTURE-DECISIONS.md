@@ -23,6 +23,7 @@
 
 ## ADR-001 — Client Stack (Accepted)
 - **Decision:** Vite 7 + React 19 + R3F 9.8 + Three.js 0.187 + `@pixiv/three-vrm` 3.5, ported from the proven `AI_World` engine (`< 100` draw calls, deterministic 60 Hz `SimClock`, `shots.mjs`, `capture.mjs`). Capacitor 7 wraps the same build for iOS/Android. All 3D assets are standard `.glb`/`.vrm` authored in Blender (MCP), so a future Unity/UE5 edition stays possible.
+- **Versions:** re-checked when `SDT-WLD-001` starts; `@pixiv/three-vrm` 3.6.0 was released 2026-11-24 (RES-005).
 - **Rejected:** Unity/Unreal as primary (heavy install, breaks the instant browser portfolio link, binary scenes conflict in parallel multi-AI work). React Native + Expo (weaker WebGL/VRM path than a web view with Three.js).
 
 ## ADR-002 — Vendoring the 4 Must-Have Repos (Proposed, Q2)

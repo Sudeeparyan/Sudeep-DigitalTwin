@@ -67,7 +67,8 @@ To honor your requirement (*"I will keep API but I need to use both my antigravi
 
 `vendor/billion-context` is wired at two levels:
 1. **Developer Agent Desks (`_desks/gemini`, `_desks/sonnet`, `claude`):** Keeps multi-day coding sessions compact (`5×` fewer tokens) across 100K context windows without losing architectural invariants.
-2. **Jarvis Lifetime Thread (`bili-proxy` Sidecar):** `billion-context` is a **Node ≥ 20 npm package** (not a Python library), shipping `bili` / `bili-proxy` binaries and `./client`, `./server`, `./dsh` exports. `jarvis-core` runs it as a `bili-proxy` sidecar process over local HTTP/stdio (exact pattern confirmed in `SDT-RES-002`) to compress rolling episodic conversation blocks while preserving `MESSAGE-IDENTITY` pointers back to raw `SecondBrain` Markdown files.
+2. **Jarvis Lifetime Thread (`bili-proxy` Sidecar):** `billion-context` is a **Node ≥ 20 npm package** (not a Python library), shipping `bili` / `bili-proxy` binaries and `./client`, `./server`, `./dsh` exports. `jarvis-core` supervises one pinned `bili` child process on loopback and talks to it over **HTTP only** (`http://127.0.0.1:<port>/bili/<upstream-url>` + an `x-acp-session` header; stdio exists only for `bili mcp`). It folds rolling conversation history (`compress.externalSummary`, `autoFold: true`, local summariser). **Correction (RES-002):** bili's `MESSAGE-IDENTITY` is a content hash of wire messages, not a pointer to SecondBrain files; Jarvis keeps its own source pointers. Full pattern: [RES-002](../research/RES-002-billion-context.md).
+3. **Dev desks (RES-002):** start sessions with the per-session launcher `bili claude -- <args>`. **Never run `bili plugin install claude`**: it rewrites the user-global `~/.claude/settings.json`. Pin `billion-context@0.1.216` and set `ACP_AUTO_UPDATE=0`, `BILI_ADVISORY_CHECK=0`, `BILI_RELEASE_NOTES_CHECK=0`. Session stores hold conversation text in plaintext, so they live outside the repo.
 
 ---
 
@@ -129,3 +130,19 @@ any file ──► markitdown (F-40) ──► your Knowledge Hub converter: Mar
 ```
 
 It reuses your `Sudeep_final_submission` converter and the `Sudeep-wiki` idea instead of starting from zero ([12 §2](12-TOP-FEATURES-HARVEST.md)).
+
+---
+
+## 9. What the Spikes Found (2026-11-28, `SDT-RES-001`, `SDT-RES-002`)
+
+| Finding | Consequence |
+|---|---|
+| OpenJarvis's default memory backends (`SQLiteMemory`, `BM25Memory`) need a compiled Rust extension; this PC has no Rust/MSVC toolchain | Sprints 1–2 use the pure-Python `KnowledgeStore` + `HybridSearch` (backend key `knowledge`). Installing the Rust toolchain is owner question `Q15` |
+| No Claude CLI / Antigravity providers in the tree | `jarvis-core` registers its own `InferenceEngine` subclasses and pins a `HybridRouterEngine` (`SDT-JRV-001`) |
+| OpenJarvis budgets are lifetime per agent; `/v1/budget` is inert | Daily budget is built in `jarvis-core` (ADR-006, `SDT-JRV-001`) |
+| One static Bearer key, applied only to some paths | WebAuthn owner gate is built in `jarvis-core` (`SDT-PRV-001`); our routes mount under `/v1/jarvis` to inherit auth meanwhile |
+| MCP client exists, no MCP server | Hosting our tools over MCP is built in `SDT-JRV-007` |
+| `AgentScheduler` is what `jarvis serve` starts; `TaskScheduler` is not, and cron is UTC by default | All 24/7 routines are managed agents with `timezone: Europe/Dublin` (`SDT-JRV-004`) |
+| `learning/spec_search` covers most of the improvement loop, but auto-adds tools and defaults to a paid cloud teacher | `SDT-JRV-008` overrides: new tools need the owner; teacher runs on the router (ADR-011) |
+| Python 3.14 is also installed; OpenJarvis needs `< 3.14` | Pin 3.12 (`.python-version`, `SDT-OPS-003`) |
+| Ollama not installed; GPU is a GTX 1650 (4 GB) | Start with a small local model (e.g. `qwen3.5:2b`) + `nomic-embed-text` for embeddings ([RES-001 §4.4](../research/RES-001-openjarvis-map.md)) |
