@@ -1,0 +1,62 @@
+{
+  "about": "Filtered snapshots of the 4 must-have repos (SDT-OPS-002, ADR-002 amended 2026-11-28). Re-create with: python vendor/sync.py. Never edit vendor/<name>/ by hand; change the commit here and re-sync.",
+  "repos": [
+    {
+      "name": "SecondBrain",
+      "url": "https://github.com/Sudeeparyan/SecondBrain.git",
+      "branch": "main",
+      "commit": "378fe7987887860d382cec957ee742eb7280dcdf",
+      "upstream_parent": null,
+      "license": "owner's own code (no LICENSE file)",
+      "exclude": [],
+      "file_count": 40,
+      "bytes": 112100,
+      "content_sha256": "45e5fc5912d35e2ba3800fc38e4afd8ef7e9ffdae8c4fedbea4fa2f15a846bc9"
+    },
+    {
+      "name": "OpenJarvis",
+      "url": "https://github.com/Sudeeparyan/OpenJarvis.git",
+      "branch": "main",
+      "commit": "9c03f6c9a37f0131f2c11272e48a68aed8840bc3",
+      "upstream_parent": "https://github.com/open-jarvis/OpenJarvis",
+      "license": "Apache-2.0",
+      "exclude": [
+        "desktop/src-tauri/binaries"
+      ],
+      "exclude_reason": "prebuilt third-party Ollama binary for macOS arm64 (73.5 MB); Ollama is installed separately on Windows (RES-001)",
+      "file_count": 2236,
+      "bytes": 29259107,
+      "content_sha256": "dd460fc08fdc9158d7163527d4542329ad21592ec48805a4d9c3d16ac37b8e2d"
+    },
+    {
+      "name": "billion-context",
+      "url": "https://github.com/Sudeeparyan/billion-context.git",
+      "branch": "master",
+      "commit": "65b1a32cab53494cd76781f5d9ba236164f20780",
+      "upstream_parent": "https://github.com/ranxianglei/billion-context",
+      "license": "MIT with an attribution clause (LICENSE and kernel/LICENSE); credit in CREDITS.md",
+      "exclude": [
+        "benchmarks",
+        "paper",
+        "website"
+      ],
+      "exclude_reason": "research artefacts and site, not runtime code",
+      "file_count": 2645,
+      "bytes": 48556312,
+      "content_sha256": "882b21f89d21969f24705c36ab9ea8889389b2ca140bfcb8ac89adfae0052dff"
+    },
+    {
+      "name": "portfolio-legacy",
+      "local": "portfolio-legacy",
+      "url": "https://github.com/Sudeeparyan/sudeeparyan.github.io.git",
+      "branch": "main",
+      "commit": "87bc39ee5c0de475a8754f50de5eff62a3aae0cc",
+      "upstream_parent": null,
+      "license": "owner's own code (no LICENSE file)",
+      "exclude": [],
+      "file_count": 111,
+      "bytes": 23396641,
+      "content_sha256": "5bde45f5b1dc8f7cc738b1077dbd8797234b89b7b55355f91abda6a2957b7f42"
+    }
+  ]
+}

@@ -2,3 +2,5 @@
 * text=auto
 .githooks/* text eol=lf
 *.sh text eol=lf
+# Vendored snapshots stay byte-identical to upstream (vendor/sync.py --verify hashes them)
+vendor/** -text
