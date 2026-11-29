@@ -95,6 +95,12 @@ class Settings:
     cloud_model: str = ""                     # empty: Tier 4 is off
     cloud_price: tuple[float, float] | None = None  # USD per million (input, output) tokens, for models OpenJarvis cannot price
     timezone: str = "Europe/Dublin"
+    # Knowledge Vault (SDT-JRV-002)
+    vault: Path = field(default_factory=lambda: REPO_ROOT / "private_vault" / "SecondBrain")  # git-ignored (R16)
+    embed_model: str = "nomic-embed-text"     # Ollama embedding model; used only once it answers; empty: never
+    memory_sync_s: float = 20.0               # serve re-scans the vault this often; 0: never
+    whisper_model: str = "base"               # local voice-note transcription: tiny, base or small
+    whisper_timeout_s: float = 600.0
 
     @classmethod
     def from_env(cls, env: Mapping[str, str] | None = None) -> "Settings":
@@ -122,6 +128,11 @@ class Settings:
             cloud_model=env.get("JARVIS_CLOUD_MODEL") or "",
             cloud_price=_price(env.get("JARVIS_CLOUD_PRICE_PER_MTOK")),
             timezone=env.get("JARVIS_TIMEZONE") or "Europe/Dublin",
+            vault=Path(env["JARVIS_VAULT"]) if env.get("JARVIS_VAULT") else REPO_ROOT / "private_vault" / "SecondBrain",
+            embed_model=env["JARVIS_EMBED_MODEL"] if "JARVIS_EMBED_MODEL" in env else "nomic-embed-text",
+            memory_sync_s=_float(env, "JARVIS_MEMORY_SYNC_S", 20.0),
+            whisper_model=env.get("JARVIS_WHISPER_MODEL") or "base",
+            whisper_timeout_s=_float(env, "JARVIS_WHISPER_TIMEOUT_S", 600.0),
         )
         s.validate()
         return s
@@ -137,9 +148,19 @@ class Settings:
             raise SettingsError("JARVIS_CLAUDE_RESERVE is a share of the window, between 0 and 1")
         if self.cli_timeout_s <= 0:
             raise SettingsError("JARVIS_CLI_TIMEOUT_S must be positive")
-        for name in [*self.claude_models.values(), self.local_model, *filter(None, [self.agy_model, self.cloud_model])]:
+        for name in [*self.claude_models.values(), self.local_model,
+                     *filter(None, [self.agy_model, self.cloud_model, self.embed_model])]:
             if not MODEL_NAME.match(name):
                 raise SettingsError(f"model name {name!r} has characters a model name never needs")
+        if self.memory_sync_s < 0:
+            raise SettingsError("JARVIS_MEMORY_SYNC_S cannot be negative (0 turns the watcher off)")
+        if self.whisper_model not in ("tiny", "base", "small"):
+            raise SettingsError("JARVIS_WHISPER_MODEL is one of tiny, base, small")
+        if self.whisper_timeout_s <= 0:
+            raise SettingsError("JARVIS_WHISPER_TIMEOUT_S must be positive")
+        vault = self.vault.resolve()
+        if vault == home or home in vault.parents or vault in home.parents:
+            raise SettingsError("JARVIS_VAULT and JARVIS_HOME must be separate folders (the home holds the indexes)")
 
     def ensure_home(self) -> Path:
         home = self.home.resolve()

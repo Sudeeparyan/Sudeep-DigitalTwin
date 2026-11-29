@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import sys
 from pathlib import Path
 from typing import Any, Callable
@@ -13,6 +14,7 @@ from app.core.settings import Settings
 
 FIXTURES = Path(__file__).parent / "fixtures"
 FAKE_CLI = FIXTURES / "fake_cli.py"
+VAULT_FIXTURE = FIXTURES / "vault"  # fictional; copied per test, because a vault inside the repo must be git-ignored
 
 
 @pytest.fixture(autouse=True)
@@ -22,9 +24,18 @@ def isolated_openjarvis(tmp_path, monkeypatch):
 
 
 @pytest.fixture
-def settings(tmp_path) -> Settings:
+def vault(tmp_path) -> Path:
+    """A fresh copy of the fictional fixture vault, outside the repository."""
+    path = tmp_path / "vault"
+    shutil.copytree(VAULT_FIXTURE, path)
+    return path
+
+
+@pytest.fixture
+def settings(tmp_path, vault) -> Settings:
     s = Settings(home=tmp_path / "jarvis-home", claude_cmd=(sys.executable, str(FAKE_CLI)),
-                 agy_cmd=(sys.executable, str(FAKE_CLI)), cli_timeout_s=30)
+                 agy_cmd=(sys.executable, str(FAKE_CLI)), cli_timeout_s=30, vault=vault,
+                 embed_model="", memory_sync_s=0)  # no Ollama probe in tests; the watcher is started explicitly
     s.validate()
     s.ensure_home()
     return s
@@ -75,7 +86,7 @@ class FakeEngine(InferenceEngine):
         self.healthy = healthy
 
     def generate(self, messages, *, model, temperature=0.7, max_tokens=1024, **kwargs):
-        self.calls.append({"model": model, "max_tokens": max_tokens, "kwargs": kwargs})
+        self.calls.append({"model": model, "max_tokens": max_tokens, "kwargs": kwargs, "messages": list(messages)})
         outcome = self.outcomes.pop(0) if len(self.outcomes) > 1 else self.outcomes[0]
         if isinstance(outcome, BaseException):
             raise outcome

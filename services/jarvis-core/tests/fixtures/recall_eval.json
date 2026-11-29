@@ -1,0 +1,186 @@
+{
+  "schema": "sdt.recall-eval/1",
+  "about": "30 recall questions for the fictional fixture vault (SDT-JRV-002), written by a separate agent that never saw the search code.",
+  "questions": [
+    {
+      "id": "q01",
+      "question": "At what hour does a new day start for my habit tracker's streak counter?",
+      "expect": "01-projects/lighthouse-app.md",
+      "answer_contains": ["04:00"]
+    },
+    {
+      "id": "q02",
+      "question": "How long does the battery in my soil moisture gadget last between charges?",
+      "expect": "01-projects/garden-sensor.md",
+      "answer_contains": ["three weeks"]
+    },
+    {
+      "id": "q03",
+      "question": "At what hour does my home server back itself up overnight?",
+      "expect": "01-projects/home-lab.md",
+      "answer_contains": ["03:00"]
+    },
+    {
+      "id": "q04",
+      "question": "When do I have to hand in my master's dissertation?",
+      "expect": "01-projects/thesis-retrieval.md",
+      "answer_contains": ["15 August 2027"]
+    },
+    {
+      "id": "q05",
+      "question": "Which Rust library handles the command-line arguments in my expense tracker?",
+      "expect": "01-projects/budget-tracker-cli.md",
+      "answer_contains": ["clap"]
+    },
+    {
+      "id": "q06",
+      "question": "What did I change to get rid of my sore knee last autumn?",
+      "expect": "02-areas/health.md",
+      "answer_contains": ["cushioned shoes"]
+    },
+    {
+      "id": "q07",
+      "question": "On which day of the month does money automatically go into my investments?",
+      "expect": "02-areas/finances.md",
+      "answer_contains": ["5th"]
+    },
+    {
+      "id": "q08",
+      "question": "What job title am I aiming for?",
+      "expect": "02-areas/career.md",
+      "answer_contains": ["forward-deployed engineer"]
+    },
+    {
+      "id": "q09",
+      "question": "What should I add to every text chunk so small pieces don't lose their context?",
+      "expect": "03-resources/rag-chunking.md",
+      "answer_contains": ["section heading"]
+    },
+    {
+      "id": "q10",
+      "question": "How do I switch on word stemming in my SQLite full-text search?",
+      "expect": "03-resources/sqlite-fts5.md",
+      "answer_contains": ["porter"]
+    },
+    {
+      "id": "q11",
+      "question": "How do I stop my app from starting before its database is up?",
+      "expect": "03-resources/docker-compose-tips.md",
+      "answer_contains": ["healthcheck", "service_healthy"]
+    },
+    {
+      "id": "q12",
+      "question": "With replicated data, what rule guarantees that a read returns the most recent write?",
+      "expect": "03-resources/book-ddia.md",
+      "answer_contains": ["w + r > n"]
+    },
+    {
+      "id": "q13",
+      "question": "How should my assistant treat text it fetches from websites?",
+      "expect": "03-resources/prompt-injection.md",
+      "answer_contains": ["never as instructions"]
+    },
+    {
+      "id": "q14",
+      "question": "How much water goes into my loaf?",
+      "expect": "03-resources/sourdough.md",
+      "answer_contains": ["375 g"]
+    },
+    {
+      "id": "q15",
+      "question": "How can I work on two branches side by side in different directories?",
+      "expect": "03-resources/git-tricks.md",
+      "answer_contains": ["git worktree"]
+    },
+    {
+      "id": "q16",
+      "question": "How many draw calls can I afford in a 3D scene on a phone?",
+      "expect": "03-resources/react-three-fiber.md",
+      "answer_contains": ["100"]
+    },
+    {
+      "id": "q17",
+      "question": "How many grams of coffee go in and come out for each of my shots?",
+      "expect": "03-resources/espresso.md",
+      "answer_contains": ["18 g", "36 g"]
+    },
+    {
+      "id": "q18",
+      "question": "How many new kanji do I learn each week?",
+      "expect": "03-resources/japanese-study.md",
+      "answer_contains": ["10 new"]
+    },
+    {
+      "id": "q19",
+      "question": "What is my rule about pushing to production near the end of the week?",
+      "expect": "03-resources/lesson-friday-deploy.md",
+      "answer_contains": ["Thursday noon"]
+    },
+    {
+      "id": "q20",
+      "question": "Which keyboard shortcut lists everywhere a symbol is used?",
+      "expect": "03-resources/editor-shortcuts.md",
+      "answer_contains": ["Shift+F12"]
+    },
+    {
+      "id": "q21",
+      "question": "Which neighbourhood am I staying in during my May holiday?",
+      "expect": "03-resources/travel-lisbon.md",
+      "answer_contains": ["Alfama"]
+    },
+    {
+      "id": "q22",
+      "question": "What did my team demo at the coding competition where we came second?",
+      "expect": "04-archive/hackathon-2025.md",
+      "answer_contains": ["sign-language"]
+    },
+    {
+      "id": "q23",
+      "question": "Why did I buy a secondhand ThinkPad instead of a MacBook?",
+      "expect": "04-archive/decision-laptop.md",
+      "answer_contains": ["Linux", "half as much"]
+    },
+    {
+      "id": "q24",
+      "question": "How did I deal with the damp problem in my bedroom?",
+      "expect": "daily/2026-10-03.md",
+      "answer_contains": ["dehumidifier"]
+    },
+    {
+      "id": "q25",
+      "question": "In my interview with the payments company, what did they ask me to design?",
+      "expect": "daily/2026-10-17.md",
+      "answer_contains": ["rate limiter"]
+    },
+    {
+      "id": "q26",
+      "question": "How long did it take to print the box for my sensor?",
+      "expect": "daily/2026-11-02.md",
+      "answer_contains": ["two hours forty"]
+    },
+    {
+      "id": "q27",
+      "question": "What did I want my assistant to do with my spoken evening recordings each weekend?",
+      "expect": "00-inbox/2026-11-20-0915-voice-journal-idea.md",
+      "answer_contains": ["summarises the week", "open loops"]
+    },
+    {
+      "id": "q28",
+      "question": "Which essay did I save about apps that keep data on the device and sync without depending on a server?",
+      "expect": "00-inbox/2026-11-25-2210-local-first-link.md",
+      "answer_contains": ["CRDTs"]
+    },
+    {
+      "id": "q29",
+      "question": "When do I catch up with my mentor each month?",
+      "expect": "people/ada-example.md",
+      "answer_contains": ["first Wednesday"]
+    },
+    {
+      "id": "q30",
+      "question": "Which month is my running buddy doing his first marathon?",
+      "expect": "people/ben-sample.md",
+      "answer_contains": ["April"]
+    }
+  ]
+}
