@@ -248,3 +248,4 @@
 {"t": "2026-11-29 08:45", "who": "claude", "what": "add OPS", "result": "added SDT-OPS-010 (ready, for claude)"}
 {"t": "2026-11-29 08:45", "who": "claude", "what": "claim", "id": "SDT-OPS-010", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 08:45", "who": "claude", "what": "set SDT-OPS-010", "result": "SDT-OPS-010: state=doing"}
+{"t": "2026-11-29 08:53", "who": "claude", "what": "review SDT-OPS-010 merged", "result": "SDT-OPS-010 merged"}

@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 08:45 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 08:53 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -14,9 +14,10 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 - [x] All 230 GitHub repos read and classified (97 originals, 122 forks, 11 private counted only) → `docs/plans/11` (2026-11-28)
 - [x] Top features picked from your repos and forks (F-01–F-92) → `docs/plans/12`; always-on, self-improving robot workforce → `docs/plans/13`; 21 new tasks in `TASKS.md` (2026-11-28)
 - [x] Owner asked to download the useful code: 61 repos shallow-cloned into git-ignored `example_code/` (no installs, nothing run) → index `docs/EXAMPLE_CODE.md` (2026-11-28)
+- [ ] **Privacy first (Q22):** personal data in the old-portfolio snapshot (removed from the files on 2026-11-29) is still in this public repo's git history, on 4 old `task/*` branches, and in your public portfolio repo; the details are in the lead's report to you, not here. Purging history needs your yes; fixing the portfolio repo is yours
 - [ ] **Security first:** your public `ChatBot` repo has a committed `.env` file. If it ever held a real key, rotate that key (Q11, `SDT-OWN-003`)
 - [x] Owner: "start the development implementation and build the application"; Opus leads, models picked by task tier (`TASKS.md` §1 Model Tiers) → `IMPLEMENTATION: ON` (2026-11-28)
-- [ ] Answer Q1–Q21 below when you can (Q16–Q19: video plan, docs/plans/14; Q20–Q21: Agent Hub, docs/plans/15); until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
+- [ ] Answer Q1–Q23 below when you can (Q16–Q19: video plan, docs/plans/14; Q20–Q21: Agent Hub, docs/plans/15; Q22: privacy purge; Q23: biography); until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
 - [x] SDT-OPS-001: board live (standalone, `_board/board.py` + `config.json`), 70 tasks seeded from TASKS.md, Q1–Q14 asked with defaults (2026-11-28)
 - [ ] 
 <!-- /inbox -->
@@ -30,7 +31,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | SILENT since 28 Nov 23:39: restart it | SDT-OPS-010: Board reads survive a concurrent write on Windows (CI race in test_eight_ais) | 08:45 | 28 Nov 23:39 board | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 28 Nov 23:39 | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
@@ -136,7 +137,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-UI-007 | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | todo | SDT-JRV-011, SDT-UI-001 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
 | SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
-| SDT-OPS-010 | SDT | Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges | claude | doing | — | task/SDT-OPS-010 |
 
 ## 6. Goals and milestones
 
@@ -157,6 +157,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-OPS-010 | SDT | Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges | claude | 08:53 | merged: 158b4d8: load_state retries on Windows PermissionError; real-process test fails on old code, passes now; CI 5/5 green; stale Q/R ranges fixed |
 | SDT-HUB-002 | SDT | Agent Hub intake gate for new skills + weekly update check (15 §5) | claude | 02:56 | merged: intake gate (rejects find-skills' -g -y line; console-only owner approval), search-only find-skills, weekly update check; last30days upstream moved |
 | SDT-HUB-004 | SDT | 2D /hub page + Agent Office skill wall data layer (15 §8) | claude | 02:50 | merged: /hub page: 93 skills + 13 robots, search/filters, no 3D engine on the hub; capture determinism fixed (10/10) |
 | SDT-WLD-001 | SDT | Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking | claude | 02:26 | merged: walkable Nexus with 223 repo islands, 36 draw calls, two-thumb touch, deterministic capture; privacy gate on dist green |
