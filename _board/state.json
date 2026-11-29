@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "working",
-   "task": "SDT-DATA-004",
-   "since": "2026-11-29 00:16",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -1604,30 +1604,6 @@
    "added": "2026-11-28 17:47"
   },
   {
-   "id": "SDT-DATA-004",
-   "app": "SDT",
-   "title": "WatchNote, HookPattern, TrailerManifest contracts (14, R20)",
-   "brief": null,
-   "for": "claude",
-   "state": "doing",
-   "needs": [
-    "SDT-DATA-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:2"
-   ],
-   "touches": [
-    "packages/world-data/schema/video"
-   ],
-   "ms": "SDT-M1",
-   "branch": "task/SDT-DATA-004",
-   "note": null,
-   "claim": 1,
-   "holder": "claude",
-   "added": "2026-11-28 17:47"
-  },
-  {
    "id": "SDT-JRV-011",
    "app": "SDT",
    "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
@@ -1830,6 +1806,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-DATA-004",
+   "app": "SDT",
+   "title": "WatchNote, HookPattern, TrailerManifest contracts (14, R20)",
+   "by": "claude",
+   "finished": "2026-11-29 00:21",
+   "result": "merged: watch-note/hook-pattern/trailer-manifest + live watch-note contract test (found and fixed YAML base-60 duration bug)"
+  },
   {
    "id": "SDT-DATA-003",
    "app": "SDT",
@@ -2068,7 +2052,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 3
+   "done": 4
   },
   {
    "id": "SDT-M2",
@@ -2126,5 +2110,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "f2c73ed8e3ac67d118bba5439b899b2738ee913027636e365e7afdc40032b339"
+ "render_hash": "dfc93d0ed45b8d0eb436a388431c558b4d760d6393eca85af01a7823b85d6a14"
 }
