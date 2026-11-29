@@ -446,3 +446,11 @@ The HUD filter keeps the three views from the plan: `Original only` · `Original
 - **`SDT-REPO-001`** automates §3–§4 (same API calls) and runs every 6 hours in the Jarvis daemon (GitHub Pulse Sync).
 - **`SDT-DATA-003`** turns the hand-written columns (group, top feature, place, flagship, verdict) into `packages/world-data/curation/repos.curation.yaml`, validated by the schema, so the world and this document never disagree.
 - A **new fork** lands in the Research Radar automatically with verdict `unreviewed`; Gemini classifies it at the next weekly review and proposes a row for this document.
+
+## 9. Added on Request (Not Forks)
+
+Repos the owner asked to use that are not forks of theirs. Licence verdicts follow [ADR-014](10-ARCHITECTURE-DECISIONS.md) as in §4.
+
+| Repo | Licence | Stars (2026-11-29) | Verdict | Where it is used |
+|---|---|---:|---|---|
+| vercel-labs/skills (https://github.com/vercel-labs/skills) | MIT | 41,291 | **Tool** (pinned `skills@1.9.1`); its `find-skills` skill only as an adapted copy (`SDT-HUB-002`) | Agent Hub ([15](15-AGENT-HUB.md)) |

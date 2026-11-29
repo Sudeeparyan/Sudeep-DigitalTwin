@@ -29,6 +29,9 @@ Paths are relative to `.agents/skills/`.
 | **OPS** (board, infra, CI) | `engineering-core/triage/SKILL.md` | Turning Owner Inbox lines or new requests into atomic, ready tasks with clear scope |
 | | `engineering-core/to-spec/SKILL.md` | Writing a task brief or spec from what was discussed |
 | | `security-and-qa/sdt-ship/SKILL.md` | Closing out any task: verify, `RESULT.md`, commit, `board.py done` |
+| **HUB** (Agent Hub, [15](../docs/plans/15-AGENT-HUB.md)) | `security-and-qa/sdt-security-audit/SKILL.md` | Any intake, scan, or install-path change (skills are code, R26) |
+| | `engineering-core/tdd/SKILL.md` | Writing the audit and intake checks test-first |
+| | `engineering-core/writing-for-agents/SKILL.md` | Catalog text, loadouts and agent definitions |
 | **WLD** (3D zones, engine, < 100 draw calls) | `gamedev-threejs/threejs-scene-setup/SKILL.md` | Building or changing a scene, renderer, loop, or resize handling |
 | | `gamedev-threejs/performance-optimization/SKILL.md` | Any draw-call, instancing, merge, atlas, or frame-time work (R14) |
 | | `gamedev-threejs/threejs-materials-lighting/SKILL.md` | Materials, baked light, shadows, or HDRI choices in a zone |

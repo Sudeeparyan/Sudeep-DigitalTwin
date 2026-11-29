@@ -19,7 +19,7 @@ Rules: `AGENTS.md` **R24** (licence verdicts in [11 §4](plans/11-GITHUB-REPO-IN
 
 ---
 
-## 2. What Is Downloaded (63 repos)
+## 2. What Is Downloaded (64 repos)
 
 ### 1. The 4 must-have repos (4)
 
@@ -79,7 +79,7 @@ Rules: `AGENTS.md` **R24** (licence verdicts in [11 §4](plans/11-GITHUB-REPO-IN
 | `example_code/agents/agency-agents` | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | `8ae6164602c9` (2026-11-08) | MIT | 💡 Ideas only | Specialist robot personas (F-26) |
 | `example_code/agents/spec-kit` | [github/spec-kit](https://github.com/github/spec-kit) | `f2010547121b` (2026-11-25) | MIT | 💡 Ideas only | Brief templates (F-85) |
 
-### 5. Skill packs (4)
+### 5. Skill packs (5)
 
 | Folder | Source | Commit | Licence | Tier | Used for |
 |---|---|---|---|---|---|
@@ -87,6 +87,7 @@ Rules: `AGENTS.md` **R24** (licence verdicts in [11 §4](plans/11-GITHUB-REPO-IN
 | `example_code/skills/agent-rules-books` | [mattpocock/agent-rules-books](https://github.com/mattpocock/agent-rules-books) | `a7d764904450` (2026-05-13) | MIT | ✅ Use in the app | Copy `nano` rule sets for desks (F-84) |
 | `example_code/skills/anthropic-skills` | [anthropics/skills](https://github.com/anthropics/skills) | `e4bb5d960d87` (2026-11-16) | none | ✅ Use in the app | Copy docs / PDF / XLSX skills; check each skill's licence |
 | `example_code/skills/modern-web-guidance` | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | `2b4aa13a72dd` (2026-11-23) | Apache-2.0 | ✅ Use in the app | Copy web-quality skill (F-35) |
+| `example_code/skills/vercel-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `e7fd0e9e52f0` (2026-11-27, v1.9.1) | MIT | ✅ Use in the app | Agent Hub tool ([15](plans/15-AGENT-HUB.md)); added 2026-11-29 |
 
 ### 6. Design and UI (4)
 
@@ -187,6 +188,7 @@ skills mattpocock-skills mattpocock/skills
 skills agent-rules-books mattpocock/agent-rules-books
 skills anthropic-skills anthropics/skills
 skills modern-web-guidance GoogleChrome/modern-web-guidance
+skills vercel-skills vercel-labs/skills
 design impeccable pbakaus/impeccable
 design taste-skill Leonxlnx/taste-skill
 design emil-skills emilkowalski/skills

@@ -204,3 +204,17 @@
 {"t": "2026-11-29 00:19", "who": "sonnet4", "what": "note SDT-DATA-003", "result": "noted on SDT-DATA-003"}
 {"t": "2026-11-29 00:20", "who": "claude", "what": "review SDT-DATA-003 merged", "result": "SDT-DATA-003 merged"}
 {"t": "2026-11-29 00:21", "who": "claude", "what": "review SDT-DATA-004 merged", "result": "SDT-DATA-004 merged"}
+{"t": "2026-11-29 00:22", "who": "claude", "what": "set SDT-WLD-001", "result": "SDT-WLD-001: needs=SDT-OPS-003, state=ready"}
+{"t": "2026-11-29 00:22", "who": "claude", "what": "claim", "id": "SDT-WLD-001", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 00:22", "who": "claude", "what": "set SDT-WLD-001", "result": "SDT-WLD-001: state=doing"}
+{"t": "2026-11-29 00:23", "who": "sonnet5", "what": "note SDT-DATA-002", "result": "noted on SDT-DATA-002"}
+{"t": "2026-11-29 01:42", "who": "sonnet3", "what": "note SDT-RES-010", "result": "noted on SDT-RES-010"}
+{"t": "2026-11-29 01:44", "who": "sonnet2", "what": "note SDT-QA-001", "result": "noted on SDT-QA-001"}
+{"t": "2026-11-29 01:45", "who": "sonnet5", "what": "note SDT-DATA-002", "result": "noted on SDT-DATA-002"}
+{"t": "2026-11-29 01:47", "who": "claude", "what": "add SDT-HUB-001", "result": "added SDT-HUB-001 (ready, for claude)"}
+{"t": "2026-11-29 01:47", "who": "claude", "what": "add SDT-HUB-002", "result": "added SDT-HUB-002 (todo, for claude)"}
+{"t": "2026-11-29 01:47", "who": "claude", "what": "add SDT-HUB-003", "result": "added SDT-HUB-003 (todo, for claude)"}
+{"t": "2026-11-29 01:47", "who": "claude", "what": "add SDT-HUB-004", "result": "added SDT-HUB-004 (todo, for sonnet)"}
+{"t": "2026-11-29 01:47", "who": "claude", "what": "ask", "result": "added Q20"}
+{"t": "2026-11-29 01:47", "who": "claude", "what": "ask", "result": "added Q21"}
+{"t": "2026-11-29 01:47", "who": "board.py", "what": "refresh", "result": "refreshed"}

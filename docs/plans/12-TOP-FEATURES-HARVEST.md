@@ -140,6 +140,10 @@ Full design and guardrails: [13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md](13-
 | **F-96** | One-command 20-second launch video from a project's real code and UI | `brag` → `/brag-slim` (MIT) | Copy skills, adapted | Brag Studio, Studio-Cam's main tool | `SDT-OPS-008`, `SDT-GEN-004` |
 | **F-97** | Trailers on repo islands (poster atlas + one live video screen) | `brag` outputs | Own code | Island holo-screens, 2D posters | `SDT-WLD-010`, `SDT-GEN-005` |
 | **F-98** | Self-review: watch our own videos before the owner does | `claude-watch` on `brag.mp4` | Own loop | Gate before the approval tray; Friday trend | `SDT-GEN-004`, `SDT-JRV-012` |
+| **F-99** | Agent Hub catalog: every stored skill and agent, audited | Our stored packs, roster, router | Own code | `docs/AGENT_HUB.md`, catalog the world reads | `SDT-HUB-001` |
+| **F-100** | Skill hand-out and install tool | [`vercel-labs/skills`](https://github.com/vercel-labs/skills) (MIT) | Tool, pinned 1.9.1 | `skills use` for robot loadouts; lock file | `SDT-HUB-001`, `SDT-HUB-003` |
+| **F-101** | Intake gate: quarantine, licence, scan, owner approval, weekly update check | Our own design over `skills check` | Own code | Approval tray item | `SDT-HUB-002` |
+| **F-102** | Skill wall in the Agent Office + 2D `/hub` page | Catalog | Own code | Walk up to a robot to see its skills | `SDT-HUB-004` |
 
 ---
 
@@ -207,3 +211,7 @@ All are in [TASKS.md](../../TASKS.md) with dependencies, disjoint `touches` and 
 | `SDT-WLD-010` | claude | 4 | Island holo-screens (F-97) |
 | `SDT-JRV-012` | claude | 6 | Reel-Scout + Studio-Cam jobs, Hook Library (F-95, F-98) |
 | `SDT-UI-007` | sonnet | 6 | Memory Cinema + Learning Log (F-94) |
+| `SDT-HUB-001` | claude | 1 | Agent Hub catalog, audit, loadouts, skill fixes (F-99, F-100) |
+| `SDT-HUB-002` | claude | 2 | Intake gate and update check (F-101) |
+| `SDT-HUB-003` | claude | 2 | Agent definitions + loadout dispatch (F-100) |
+| `SDT-HUB-004` | sonnet | 4 | 2D `/hub` + skill wall (F-102) |

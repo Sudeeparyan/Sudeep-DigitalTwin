@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "idle",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-WLD-001",
+   "since": "2026-11-29 00:22",
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -61,7 +61,7 @@
    "state": "working",
    "task": "SDT-QA-001",
    "since": "2026-11-29 00:14",
-   "seen": "2026-11-28 23:50",
+   "seen": "2026-11-29 01:44",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -76,7 +76,7 @@
    "state": "working",
    "task": "SDT-RES-010",
    "since": "2026-11-29 00:02",
-   "seen": "2026-11-29 00:16",
+   "seen": "2026-11-29 01:42",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -106,7 +106,7 @@
    "state": "working",
    "task": "SDT-DATA-002",
    "since": "2026-11-29 00:14",
-   "seen": "2026-11-28 23:56",
+   "seen": "2026-11-29 01:45",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -252,7 +252,7 @@
    ],
    "ms": "SDT-M1",
    "branch": "lane/sonnet5/SDT-DATA-002",
-   "note": null,
+   "note": "resume here: extractor + biography.test.ts done, 15/15 pass, deterministic, 5 images; next: docs/results/SDT-DATA-002.md and commit",
    "claim": 1,
    "holder": "sonnet5",
    "added": "2026-11-28 16:56"
@@ -277,7 +277,7 @@
    ],
    "ms": "SDT-M1",
    "branch": "lane/sonnet2/SDT-QA-001",
-   "note": null,
+   "note": "resumed after limit reset: scanner + canaries + allowlist done, 55/55 tests pass, privacy:scan exit 0 (nothing to scan); next: RESULT.md and commit on lane/sonnet2/SDT-QA-001",
    "claim": 1,
    "holder": "sonnet2",
    "added": "2026-11-28 16:56"
@@ -416,10 +416,9 @@
    "title": "Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking",
    "brief": null,
    "for": "claude",
-   "state": "todo",
+   "state": "doing",
    "needs": [
-    "SDT-OPS-003",
-    "SDT-REPO-001"
+    "SDT-OPS-003"
    ],
    "tags": [
     "tier:high",
@@ -431,10 +430,10 @@
     "src/world"
    ],
    "ms": "SDT-M1",
-   "branch": null,
+   "branch": "task/SDT-WLD-001",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "claude",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1598,7 +1597,7 @@
    ],
    "ms": "SDT-M1",
    "branch": "lane/sonnet3/SDT-RES-010",
-   "note": "resume here: Skim/Watch/Deep done for A (CC BY talk), B (CC BY tutorial), C (PD NASA clip); Whisper CPU table in progress; next: CUDA attempt via nvidia wheels, brag run, doc",
+   "note": "resume here: Watch table + Whisper CPU/CUDA (3 runs each) done; now: brag render of DSA; then doc",
    "claim": 1,
    "holder": "sonnet3",
    "added": "2026-11-28 17:47"
@@ -1803,6 +1802,101 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-HUB-001",
+   "app": "SDT",
+   "title": "Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15)",
+   "brief": null,
+   "for": "claude",
+   "state": "ready",
+   "needs": [
+    "SDT-RES-004",
+    "SDT-OPS-008",
+    "SDT-DATA-001"
+   ],
+   "tags": [],
+   "touches": [
+    "tools/agent-hub",
+    "packages/world-data/agent-hub",
+    "packages/world-data/schema",
+    ".agents",
+    ".claude/skills",
+    "docs/AGENT_HUB.md"
+   ],
+   "ms": "",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-29 01:47"
+  },
+  {
+   "id": "SDT-HUB-002",
+   "app": "SDT",
+   "title": "Agent Hub intake gate for new skills + weekly update check (15 §5)",
+   "brief": null,
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-HUB-001"
+   ],
+   "tags": [],
+   "touches": [
+    "tools/agent-hub/intake",
+    ".agents/skills/agent-hub"
+   ],
+   "ms": "",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-29 01:47"
+  },
+  {
+   "id": "SDT-HUB-003",
+   "app": "SDT",
+   "title": "Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7)",
+   "brief": null,
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-HUB-001",
+    "SDT-JRV-001"
+   ],
+   "tags": [],
+   "touches": [
+    ".claude/agents",
+    "services/jarvis-core/app/agents/loadouts"
+   ],
+   "ms": "",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-29 01:47"
+  },
+  {
+   "id": "SDT-HUB-004",
+   "app": "SDT",
+   "title": "2D /hub page + Agent Office skill wall data layer (15 §8)",
+   "brief": null,
+   "for": "sonnet",
+   "state": "todo",
+   "needs": [
+    "SDT-HUB-001",
+    "SDT-WLD-001"
+   ],
+   "tags": [],
+   "touches": [
+    "apps/world/src/hub"
+   ],
+   "ms": "",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-29 01:47"
   }
  ],
  "done": [
@@ -2037,6 +2131,20 @@
    "text": "Also install /watch and /brag as Claude Code plugins for ALL your projects, outside this repo? (default if unanswered: No, project-scoped copies here only; you can run: /plugin marketplace add taoufik123-collab/claude-watch, /plugin install watch@claude-watch, /plugin marketplace add latent-spaces/brag, /plugin install brag@brag)",
    "unblocks": "SDT-OPS-008",
    "asked": "2026-11-28 17:47"
+  },
+  {
+   "id": "Q20",
+   "app": "SDT",
+   "text": "Agent Hub: promote this repo as a public skill collection (README badge, skills.sh listing)? Default: no; licences stay inside each skill and repo-only skills stay hidden (docs/plans/15 §9).",
+   "unblocks": "—",
+   "asked": "2026-11-29 01:47"
+  },
+  {
+   "id": "Q21",
+   "app": "SDT",
+   "text": "Agent Hub: may agents run npx skills find (sends search words to skills.sh)? Default: only when you ask; generic words only, telemetry off (docs/plans/15 §9).",
+   "unblocks": "—",
+   "asked": "2026-11-29 01:47"
   }
  ],
  "milestones": [
@@ -2109,6 +2217,6 @@
   }
  ],
  "holds": {},
- "next_q": 20,
- "render_hash": "dfc93d0ed45b8d0eb436a388431c558b4d760d6393eca85af01a7823b85d6a14"
+ "next_q": 22,
+ "render_hash": "58e9419fb9c5f5661cfc4c085b75fb3e0efdb0bcbcf75d33f2c1a8beee2fcf48"
 }

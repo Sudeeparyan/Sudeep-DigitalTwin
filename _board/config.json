@@ -22,14 +22,16 @@
     "QA": "tests, scans and audits",
     "UI": "HUD panels and 2D route",
     "DATA": "schemas, extractors and curation data",
-    "OWN": "owner tasks"
+    "OWN": "owner tasks",
+    "HUB": "agent hub: skill catalog, intake gate, loadouts"
   },
   "area_for": {
     "OPS": "claude", "WLD": "claude", "AVT": "claude", "MOB": "claude", "JRV": "claude", "SIM": "claude",
     "PRV": "claude", "DOC": "claude",
     "RES": "any-gemini", "REPO": "any-gemini", "BLD": "any-gemini", "IMG": "any-gemini", "GEN": "any-gemini",
     "QA": "sonnet", "UI": "sonnet", "DATA": "sonnet",
-    "OWN": "owner"
+    "OWN": "owner",
+    "HUB": "claude"
   },
   "agents": {
     "claude": {"kind": "lead", "tool": "Claude Code (Opus 5.5): lead, high tier", "desk": "main folder", "ports": "8140-8155"},

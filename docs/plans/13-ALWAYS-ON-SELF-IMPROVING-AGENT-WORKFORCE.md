@@ -163,6 +163,7 @@ flowchart LR
 ## 7. How You See All of This in the World
 
 - **Agent Office** (`SDT-WLD-007`, F-32): a floor in the Command Nexus with a **Builder deck** and an **Operator floor**. Work items fly between desks as glowing packets. A packet waiting for you pulses at the **approval desk**.
+- **Skill wall** (Agent Hub, [15 §8](15-AGENT-HUB.md)): every stored skill as a tile; walking up to a robot lights its loadout.
 - **Intention cards** (F-07): before a robot starts a task, a small card above it says what it is about to do.
 - **Workforce HUD** (`SDT-UI-005`): org chart, budgets, leaderboard, approval tray, the week's Improvement Report.
 - **Public visitors** see the robots and their generic states only (`working`, `reviewing`). Task titles and private data never leave owner mode (R16, `SDT-AVT-002`).

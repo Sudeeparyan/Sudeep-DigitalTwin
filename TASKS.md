@@ -1,6 +1,6 @@
 # TASKS.md — Master Agile Backlog (`Sudeep-DigitalTwin`)
 
-Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `docs/plans/00..14-*.md`; the audits (rounds 1 and 2) and the old → new ID map are in [09-PLAN-AUDIT-AND-IMPROVEMENTS.md](docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md). Tasks marked 🆕 come from the repo inventory and feature harvest ([11](docs/plans/11-GITHUB-REPO-INVENTORY.md), [12](docs/plans/12-TOP-FEATURES-HARVEST.md), [13](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md), [14](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)).
+Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `docs/plans/00..15-*.md`; the audits (rounds 1 and 2) and the old → new ID map are in [09-PLAN-AUDIT-AND-IMPROVEMENTS.md](docs/plans/09-PLAN-AUDIT-AND-IMPROVEMENTS.md). Tasks marked 🆕 come from the repo inventory and feature harvest ([11](docs/plans/11-GITHUB-REPO-INVENTORY.md), [12](docs/plans/12-TOP-FEATURES-HARVEST.md), [13](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md), [14](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)).
 
 ## Implementation Switch (Owner Only)
 
@@ -41,6 +41,7 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 | `claude` | `OPS` `WLD` `AVT` `MOB` `JRV` `SIM` `PRV` `DOC` |
 | `gemini` | `RES` `REPO` `BLD` `IMG` `GEN` |
 | `sonnet` | `QA` `UI` `DATA` |
+| `claude` (Agent Hub) | `HUB` (catalog and intake are high tier; the 2D page `SDT-HUB-004` goes to `sonnet`) |
 | `owner` | `OWN` |
 
 ---
@@ -99,6 +100,7 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 | 🆕 **`SDT-OPS-008`** | `claude` | `SDT-OPS-003` | 2 | `.claude/skills/watch/`, `.claude/skills/brag-slim/`, `tools/skills/`, `.gitignore` | Project-scoped install of adapted `/watch` (`claude-watch`) and `/brag-slim` (`brag`) ([14 §3](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md), ADR-015, R25): vault target `private_vault/SecondBrain/00-inbox/watched/`, Windows-safe, local-first transcription, public non-fork repos only, pinned commits, no global plugin or hook. **Done when:** `/watch` on a public video writes a valid note into the vault inbox; `/brag-slim` refuses a fork and a private repo; no cloud upload without the flag; pre-commit and privacy scan pass. |
 | 🆕 **`SDT-RES-010`** | `sonnet` | `SDT-OPS-008` | 2 | `docs/research/RES-010-video-in-out.md` | Measure Skim / Watch / Deep on 3 public videos, local Whisper on the GTX 1650, and one `/brag-slim` video of a small public original repo ([14](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)). **Done when:** time, tokens / quota and file sizes per depth; Whisper speed per model size; brag cost and wall time; go / no-go per piece. |
 | 🆕 **`SDT-DATA-004`** | `claude` | `SDT-DATA-001` | 2 | `packages/world-data/schema/` (`watch-note`, `hook-pattern`, `trailer-manifest`; flat, as codegen reads it) | `WatchNote`, `HookPattern`, `TrailerManifest` contracts + generated Zod / Pydantic + fixtures (R20). **Done when:** fixtures validate in TypeScript and Python. |
+| 🆕 **`SDT-HUB-001`** | `claude` | `SDT-RES-004`, `SDT-OPS-008`, `SDT-DATA-001` | 5 | `tools/agent-hub/`, `packages/world-data/agent-hub/`, `packages/world-data/schema/agent-hub*`, `.agents/`, `.claude/skills/`, `docs/AGENT_HUB.md` | **Agent Hub v1** ([15](docs/plans/15-AGENT-HUB.md), ADR-016, R26): fix the 2 unloadable skills, licences inside third-party skill folders, repo-only skills marked internal, `sdt.agent-hub/1` contract, `hub.py` build / audit / search / show / robot / cli-check, robot loadouts, generated catalog + `docs/AGENT_HUB.md`, CI. **Done when:** audit + `build --check` green in CI and the pinned `skills@1.9.1` lists exactly the catalog's installable skills. |
 
 ### Sprint 2 — `SDT-M2`: Self-Simulation MVP + Digital Twin (Core Agenda)
 
@@ -115,6 +117,8 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 | 🆕 **`SDT-SIM-003`** | `claude` | `SDT-SIM-002` | 3 | `services/jarvis-core/app/simulation/council/` | Council mode across router tiers (F-60) + seeded runs (F-61) + `machine.events.json` export (F-62, ADR-012). **Done when:** a council run on fixtures returns ranked answers + chairman synthesis; the same seed gives an identical events file. |
 | 🆕 **`SDT-RES-009`** | `gemini` | `SDT-GEN-001` | 2 | `docs/research/RES-009-self-improvement.md` | Self-improvement stack spike ([13 §5](docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)): Harness², OpenJarvis skill optimisation, AgentPilot, agent-lightning, Soup; what runs on owner hardware. **Done when:** each scored on fit, cost, licence, hardware; v1 pick with a dry run on one eval suite. |
 | 🆕 **`SDT-JRV-011`** | `claude` | `SDT-JRV-002`, `SDT-DATA-004`, `SDT-RES-010` | 5 | `services/jarvis-core/app/video/` | **Video Memory service** ([14 §4](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)): ported `claude-watch` pipeline (credited), `Transcriber` (captions → local Whisper → cloud only per-video flag + budget), Skim / Watch / Deep, queue + capture type `video_url`, vault writer, owner-index chunks with timestamps, dedupe by video ID, optional Takeout import. **Done when:** offline pytest (VTT fixtures + `ffmpeg testsrc` clips) writes valid notes; 10-question recall eval cites correct timestamps; a network-mock test proves no audio upload without the flag; the public index cannot return a watch note. |
+| 🆕 **`SDT-HUB-002`** | `claude` | `SDT-HUB-001` | 5 | `tools/agent-hub/intake*`, `.agents/skills/agent-hub/` | **Intake gate** ([15 §5](docs/plans/15-AGENT-HUB.md)): quarantine at a fixed commit, licence + static scan, report, approval step, weekly update check, adapted search-only `find-skills`. **Done when:** fixtures with a hook, a binary, a global-install line or an injection line are rejected with the reason; nothing is adopted without approval. |
+| 🆕 **`SDT-HUB-003`** | `claude` | `SDT-HUB-001`, `SDT-JRV-001` | 3 | `.claude/agents/`, `services/jarvis-core/app/agents/loadouts/` | Builder agent definitions (incl. the missing `sonnet-worker.md`) and Jarvis loadout dispatch with `skills use`. **Done when:** offline test shows a dispatched robot gets exactly its loadout. |
 
 ### Sprint 3 — `SDT-M3`: Protagonist & Robot Crew
 
@@ -146,6 +150,7 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 | 🆕 **`SDT-QA-007`** | `sonnet` | `SDT-JRV-011`, `SDT-GEN-004` | 2 | `services/jarvis-core/tests/test_video_privacy.py`, `tools/brag-studio/tests/` | Video privacy guard tests (R25). **Done when:** no-upload-without-flag, fork / private refusal, planted secret caught by gate 1 or 2, and poster size cap are all green in CI. |
 | 🆕 **`SDT-GEN-005`** | `sonnet` | `SDT-GEN-004`, `Q3` | 3 | `apps/world/public/trailers/` | First trailers: the 12 flagship labs + the `SDT-M1` world brag. **Done when:** 13 items in the approval tray; approved ones have posters + `trailers.json` committed and MP4s on the release. |
 | 🆕 **`SDT-WLD-010`** | `claude` | `SDT-WLD-004`, `SDT-DATA-004` | 3 | `apps/world/src/world/trailers/` | Island holo-screens ([14 §5.6](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md)): poster atlas on existing billboards, one shared `VideoTexture` for the nearest island, mobile autoplay rules, low-power posters only. **Done when:** shots show posters with draw calls ≤ baseline + 1; nearest island plays at 390×844. |
+| 🆕 **`SDT-HUB-004`** | `sonnet` | `SDT-HUB-001`, `SDT-WLD-001` | 3 | `apps/world/src/hub/` | 2D `/hub` page + skill-wall data layer from the catalog ([15 §8](docs/plans/15-AGENT-HUB.md)). **Done when:** E2E at 3 viewports; search finds a skill and shows its robots. |
 
 ### Sprint 5 — `SDT-M5`: Mobile Controls
 

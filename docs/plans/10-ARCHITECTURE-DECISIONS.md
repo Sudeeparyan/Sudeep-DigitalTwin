@@ -91,3 +91,9 @@
 - **Decision:** (1) the `claude-watch` pipeline (MIT) is copied as a project-scoped skill and ported into `jarvis-core` as the Video Memory service, with captions first, **local Whisper by default** and cloud Whisper only per video with the owner's flag; (2) **`/brag-slim`** is the default launch-video maker, full `/brag` + Hyperframes (pinned) only when narration is needed; (3) videos never enter git: approved MP4s are GitHub Release assets, posters and `trailers.json` are committed; (4) only public repos the owner authored get videos; (5) every video passes the privacy scan, file checks and a self-watch review, then waits in the owner's approval tray.
 - **Why:** the owner watches many videos and wants them remembered; every project deserves a shareable video; both touch personal data and other people's content, so the defaults keep data local and publishing manual.
 - **Details:** [14](14-VIDEO-MEMORY-AND-BRAG-STUDIO.md), `AGENTS.md` R25.
+
+## ADR-016 — Agent Hub and the Skills CLI (Accepted 2026-11-29, owner request)
+- **Decision:** one catalog of every stored agent and skill (`packages/world-data/agent-hub/catalog.json`, contract `sdt.agent-hub/1`), built from git-tracked files only and audited in CI. [`vercel-labs/skills`](https://github.com/vercel-labs/skills) (MIT), pinned at **1.9.1**, is the tool for listing, using and (through an intake gate) installing skills: telemetry off, project scope only, never `-g`, `--all` or `-y` on unreviewed sources.
+- **Intake:** a skill from outside enters only after quarantine, a licence check (ADR-014), a static scan and the owner's approval. Upstream updates are new intakes.
+- **Why:** skills are instructions agents follow, sometimes with scripts, so adding one is a supply-chain decision; the first real CLI run also showed that stored skills can silently fail to load.
+- **Details:** [15](15-AGENT-HUB.md), `AGENTS.md` R26.

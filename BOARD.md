@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 00:21 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 01:47 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -16,7 +16,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 - [x] Owner asked to download the useful code: 61 repos shallow-cloned into git-ignored `example_code/` (no installs, nothing run) → index `docs/EXAMPLE_CODE.md` (2026-11-28)
 - [ ] **Security first:** your public `ChatBot` repo has a committed `.env` file. If it ever held a real key, rotate that key (Q11, `SDT-OWN-003`)
 - [x] Owner: "start the development implementation and build the application"; Opus leads, models picked by task tier (`TASKS.md` §1 Model Tiers) → `IMPLEMENTATION: ON` (2026-11-28)
-- [ ] Answer Q1–Q19 below when you can (Q16–Q19: video plan, docs/plans/14); until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
+- [ ] Answer Q1–Q21 below when you can (Q16–Q19: video plan, docs/plans/14; Q20–Q21: Agent Hub, docs/plans/15); until then each question's default applies (Q7 answered by the lead: standalone board, see `_board/README.md`)
 - [x] SDT-OPS-001: board live (standalone, `_board/board.py` + `config.json`), 70 tasks seeded from TASKS.md, Q1–Q14 asked with defaults (2026-11-28)
 - [ ] 
 <!-- /inbox -->
@@ -30,13 +30,13 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 28 Nov 23:39 | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | SILENT since 28 Nov 23:39: restart it | SDT-WLD-001: Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf | 00:22 | 28 Nov 23:39 board | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
-| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-QA-001: Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired int | 00:14 | 00:14 commit | — |
-| **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-RES-010: Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-sli | 00:02 | 00:16 board | — |
+| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-QA-001: Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired int | 00:14 | 01:45 commit | — |
+| **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-RES-010: Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-sli | 00:02 | 01:42 board | — |
 | **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 00:19 | — |
-| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-DATA-002: Extract Education, Experience, Projects, Skills, Certifications + profile su | 00:14 | 00:14 commit | — |
+| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-DATA-002: Extract Education, Experience, Projects, Skills, Certifications + profile su | 00:14 | 01:45 board | — |
 
 ## 4. Waiting on you
 
@@ -60,6 +60,8 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 | Q17 | SDT | For YouTube videos in the watch queue: captions only, or also download a temporary copy to read frames (YouTube's terms restrict downloading)? (default if unanswered: captions only; frames only when you ask for that one video) | SDT-OPS-008,SDT-JRV-011 |
 | Q18 | SDT | Where should approved launch videos live? (default if unanswered: GitHub Release assets on this repo; posting to YouTube/LinkedIn stays manual) | SDT-GEN-004,SDT-GEN-005 |
 | Q19 | SDT | Also install /watch and /brag as Claude Code plugins for ALL your projects, outside this repo? (default if unanswered: No, project-scoped copies here only; you can run: /plugin marketplace add taoufik123-collab/claude-watch, /plugin install watch@claude-watch, /plugin marketplace add latent-spaces/brag, /plugin install brag@brag) | SDT-OPS-008 |
+| Q20 | SDT | Agent Hub: promote this repo as a public skill collection (README badge, skills.sh listing)? Default: no; licences stay inside each skill and repo-only skills stay hidden (docs/plans/15 §9). | — |
+| Q21 | SDT | Agent Hub: may agents run npx skills find (sends search words to skills.sh)? Default: only when you ask; generic words only, telemetry off (docs/plans/15 §9). | — |
 
 ## 5. Tasks (the most urgent first)
 
@@ -72,14 +74,14 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | blocked | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
 | [SDT-REPO-001](./docs/plans/briefs/SDT-REPO-001.md) | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | todo | SDT-DATA-001 | — |
-| [SDT-DATA-002](./docs/plans/briefs/SDT-DATA-002.md) | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet5 | doing | SDT-DATA-001, SDT-OPS-002 | lane/sonnet5/SDT-DATA-002 |
-| [SDT-QA-001](./docs/plans/briefs/SDT-QA-001.md) | SDT | Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes | sonnet2 | doing | SDT-DATA-001 | lane/sonnet2/SDT-QA-001 |
+| [SDT-DATA-002](./docs/plans/briefs/SDT-DATA-002.md) | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet5 | doing | SDT-DATA-001, SDT-OPS-002 | lane/sonnet5/SDT-DATA-002 · resume here: extractor + biography.test.ts done, 15/15 pass, deterministic, 5 images; next: docs/results/SDT-DATA-002.md and commit |
+| [SDT-QA-001](./docs/plans/briefs/SDT-QA-001.md) | SDT | Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes | sonnet2 | doing | SDT-DATA-001 | lane/sonnet2/SDT-QA-001 · resumed after limit reset: scanner + canaries + allowlist done, 55/55 tests pass, privacy:scan exit 0 (nothing to scan); next: RESULT. |
 | SDT-JRV-001 | SDT | jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap | claude | todo | SDT-RES-001, SDT-RES-003 | — |
 | SDT-JRV-002 | SDT | Knowledge Vault | claude | todo | SDT-JRV-001, SDT-DATA-001 | — |
 | SDT-OPS-004 | SDT | Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a) | claude | todo | SDT-JRV-002 | — |
 | [SDT-OPS-007](./docs/plans/briefs/SDT-OPS-007.md) | SDT | Always-on builder runner (13 §4.1) | claude | todo | SDT-OPS-001, SDT-RES-003 | — |
 | SDT-RES-008 | SDT | Voice and face spike (F-23–F-25) | gemini | todo | SDT-OWN-001 | — |
-| SDT-WLD-001 | SDT | Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking | claude | todo | SDT-OPS-003, SDT-REPO-001 | — |
+| SDT-WLD-001 | SDT | Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking | claude | doing | SDT-OPS-003 | task/SDT-WLD-001 |
 | SDT-SIM-001 | SDT | Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo | claude | todo | SDT-JRV-002 | — |
 | SDT-SIM-002 | SDT | 3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008) | claude | todo | SDT-SIM-001 | — |
 | SDT-JRV-003 | SDT | Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4) | claude | todo | SDT-JRV-002 | — |
@@ -126,7 +128,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
 | SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
 | SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
-| [SDT-RES-010](./docs/plans/briefs/SDT-RES-010.md) | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet3 | doing | SDT-OPS-008 | lane/sonnet3/SDT-RES-010 · resume here: Skim/Watch/Deep done for A (CC BY talk), B (CC BY tutorial), C (PD NASA clip); Whisper CPU table in progress; next: CUDA |
+| [SDT-RES-010](./docs/plans/briefs/SDT-RES-010.md) | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet3 | doing | SDT-OPS-008 | lane/sonnet3/SDT-RES-010 · resume here: Watch table + Whisper CPU/CUDA (3 runs each) done; now: brag render of DSA; then doc |
 | SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
 | SDT-GEN-004 | SDT | Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5) | sonnet | todo | SDT-OPS-008, SDT-RES-010, SDT-REPO-001, SDT-DATA-004 | — |
 | SDT-QA-007 | SDT | Video privacy guard tests (R25) | sonnet | todo | SDT-JRV-011, SDT-GEN-004 | — |
@@ -135,6 +137,10 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-JRV-012 | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | todo | SDT-JRV-007, SDT-JRV-011, SDT-GEN-004 | — |
 | SDT-UI-007 | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | todo | SDT-JRV-011, SDT-UI-001 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
+| SDT-HUB-001 | SDT | Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15) | claude | ready | SDT-RES-004, SDT-OPS-008, SDT-DATA-001 | — |
+| SDT-HUB-002 | SDT | Agent Hub intake gate for new skills + weekly update check (15 §5) | claude | todo | SDT-HUB-001 | — |
+| SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
+| SDT-HUB-004 | SDT | 2D /hub page + Agent Office skill wall data layer (15 §8) | sonnet | todo | SDT-HUB-001, SDT-WLD-001 | — |
 
 ## 6. Goals and milestones
 
