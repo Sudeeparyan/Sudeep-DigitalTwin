@@ -268,6 +268,9 @@ class TestYamlQuoting(unittest.TestCase):
         self.assertEqual(_yaml_scalar("yes"), '"yes"')
         self.assertEqual(_yaml_scalar("#1 tip"), '"#1 tip"')
         self.assertEqual(_yaml_scalar(""), '""')
+        self.assertEqual(_yaml_scalar("12:34"), '"12:34"')   # YAML 1.1 would read 754
+        self.assertEqual(_yaml_scalar("1:02:03"), '"1:02:03"')
+        self.assertEqual(_yaml_scalar("42"), '"42"')
 
 
 if __name__ == "__main__":

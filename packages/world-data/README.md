@@ -39,10 +39,13 @@ Needs Node 24 and `uv` (the Python generator and tests run through `uv run --no-
 | `machine-events` | `sdt.machine-events/1` | Machine rooms, Chrono-Mirror, devlogs (ADR-012) |
 | `agent-recipe` | `sdt.agent-recipe/1` | Robot Factory (ADR-013) |
 | `harness-registry` | `sdt.harness-registry/1` | Improvement loop (ADR-011) |
+| `watch-note` | (frontmatter, no format id) | `/watch` notes in the private vault; `contract-tests/test_watch_note_contract.py` runs the real skill against it |
+| `hook-pattern` | (item, no format id) | Hook Library entries: patterns and numbers only (owner-private) |
+| `trailer-manifest` | `sdt.trailer-manifest/1` | `trailers.json`; every listed trailer has all 5 gates `true` and a release-asset URL of this repo |
 
 ## Rules for schema authors
 
-- Every object has `additionalProperties: false`; every top-level document has `schema: "sdt.<name>/1"`.
+- Every object has `additionalProperties: false`; every top-level document has `schema: "sdt.<name>/1"` (item and frontmatter schemas such as `repo`, `watch-note`, `hook-pattern` do not).
 - Prefer **required + nullable** (`"type": ["string", "null"]`) over optional fields: Zod rejects `null` for an optional field while Pydantic accepts it, so optional fields are the one place the two languages can disagree.
 - Dates, timestamps and URLs use `pattern`, not `format`, so all three validators enforce them the same way.
 - No `$ref` cycles. A schema referenced from another file must not have its own `$defs` (codegen fails loudly).

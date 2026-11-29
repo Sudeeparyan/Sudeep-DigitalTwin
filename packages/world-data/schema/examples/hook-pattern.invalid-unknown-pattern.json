@@ -1,0 +1,15 @@
+{
+  "id": "example-question-hook",
+  "pattern": "clickbait",
+  "video_id": "AAAAAAAAAAA",
+  "channel": "Example Channel",
+  "intent": "how timestamps help recall",
+  "first_cut_s": 1.5,
+  "words_first_3s": 9,
+  "cuts_per_minute": 14.2,
+  "mean_shot_length": 4.2,
+  "text_on_screen": true,
+  "note": "Opens on a direct question to the viewer, answer promised by 0:10.",
+  "source_note": "00-inbox/watched/example-talk-2026-11-28/example-talk-2026-11-28.md",
+  "created": "2026-11-28"
+}
