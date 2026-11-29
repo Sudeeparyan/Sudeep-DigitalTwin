@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 00:14 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 00:15 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -32,11 +32,11 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 |---|---|---|---|---|---|---|
 | **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 28 Nov 23:39 | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
-| **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | SDT-DATA-002 |
-| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 28 Nov 23:50 | — |
+| **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
+| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-QA-001: Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired int | 00:14 | 00:14 commit | — |
 | **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-RES-010: Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-sli | 00:02 | 00:02 commit | — |
-| **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
-| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 28 Nov 23:56 | — |
+| **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-DATA-003: Repo curation file from 11 (group, era, top feature, place, flagship, fork v | 00:15 | — | — |
+| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-DATA-002: Extract Education, Experience, Projects, Skills, Certifications + profile su | 00:14 | 00:14 commit | — |
 
 ## 4. Waiting on you
 
@@ -72,13 +72,13 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | blocked | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
 | [SDT-REPO-001](./docs/plans/briefs/SDT-REPO-001.md) | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | todo | SDT-DATA-001 | — |
-| [SDT-DATA-002](./docs/plans/briefs/SDT-DATA-002.md) | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet | ready | SDT-DATA-001, SDT-OPS-002 | — |
-| [SDT-QA-001](./docs/plans/briefs/SDT-QA-001.md) | SDT | Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes | sonnet | ready | SDT-DATA-001 | — |
+| [SDT-DATA-002](./docs/plans/briefs/SDT-DATA-002.md) | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet5 | doing | SDT-DATA-001, SDT-OPS-002 | lane/sonnet5/SDT-DATA-002 |
+| [SDT-QA-001](./docs/plans/briefs/SDT-QA-001.md) | SDT | Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes | sonnet2 | doing | SDT-DATA-001 | lane/sonnet2/SDT-QA-001 |
 | SDT-JRV-001 | SDT | jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap | claude | todo | SDT-RES-001, SDT-RES-003 | — |
 | SDT-JRV-002 | SDT | Knowledge Vault | claude | todo | SDT-JRV-001, SDT-DATA-001 | — |
 | SDT-OPS-004 | SDT | Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a) | claude | todo | SDT-JRV-002 | — |
 | [SDT-OPS-007](./docs/plans/briefs/SDT-OPS-007.md) | SDT | Always-on builder runner (13 §4.1) | claude | todo | SDT-OPS-001, SDT-RES-003 | — |
-| [SDT-DATA-003](./docs/plans/briefs/SDT-DATA-003.md) | SDT | Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test | sonnet | ready | SDT-DATA-001 | — |
+| [SDT-DATA-003](./docs/plans/briefs/SDT-DATA-003.md) | SDT | Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test | sonnet4 | doing | SDT-DATA-001 | lane/sonnet4/SDT-DATA-003 |
 | SDT-RES-008 | SDT | Voice and face spike (F-23–F-25) | gemini | todo | SDT-OWN-001 | — |
 | SDT-WLD-001 | SDT | Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking | claude | todo | SDT-OPS-003, SDT-REPO-001 | — |
 | SDT-SIM-001 | SDT | Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo | claude | todo | SDT-JRV-002 | — |

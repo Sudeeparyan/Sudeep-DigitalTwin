@@ -186,3 +186,15 @@
 {"t": "2026-11-29 00:02", "who": "claude", "what": "claim", "id": "SDT-DATA-001", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 00:02", "who": "claude", "what": "set SDT-DATA-001", "result": "SDT-DATA-001: state=doing"}
 {"t": "2026-11-29 00:14", "who": "claude", "what": "review SDT-DATA-001 merged", "result": "SDT-DATA-001 merged"}
+{"t": "2026-11-29 00:14", "who": "claude", "what": "give", "id": "SDT-QA-001", "to": "sonnet2"}
+{"t": "2026-11-29 00:14", "who": "claude", "what": "set SDT-QA-001", "result": "SDT-QA-001: given to sonnet2"}
+{"t": "2026-11-29 00:14", "who": "sonnet2", "what": "claim", "id": "SDT-QA-001", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 00:14", "who": "claude", "what": "set SDT-QA-001", "result": "SDT-QA-001: state=doing"}
+{"t": "2026-11-29 00:14", "who": "claude", "what": "give", "id": "SDT-DATA-002", "to": "sonnet5"}
+{"t": "2026-11-29 00:14", "who": "claude", "what": "set SDT-DATA-002", "result": "SDT-DATA-002: given to sonnet5"}
+{"t": "2026-11-29 00:14", "who": "sonnet5", "what": "claim", "id": "SDT-DATA-002", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 00:14", "who": "claude", "what": "set SDT-DATA-002", "result": "SDT-DATA-002: state=doing"}
+{"t": "2026-11-29 00:15", "who": "claude", "what": "give", "id": "SDT-DATA-003", "to": "sonnet4"}
+{"t": "2026-11-29 00:15", "who": "claude", "what": "set SDT-DATA-003", "result": "SDT-DATA-003: given to sonnet4"}
+{"t": "2026-11-29 00:15", "who": "sonnet4", "what": "claim", "id": "SDT-DATA-003", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 00:15", "who": "claude", "what": "set SDT-DATA-003", "result": "SDT-DATA-003: state=doing"}

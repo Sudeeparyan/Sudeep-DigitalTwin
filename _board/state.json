@@ -58,9 +58,9 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-004",
    "ports": "8139",
-   "state": "idle",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-QA-001",
+   "since": "2026-11-29 00:14",
    "seen": "2026-11-28 23:50",
    "seen_how": null,
    "stop_at": null,
@@ -88,9 +88,9 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-006",
    "ports": "8141",
-   "state": "off",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-DATA-003",
+   "since": "2026-11-29 00:15",
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -103,9 +103,9 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-007",
    "ports": "8142",
-   "state": "idle",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-DATA-002",
+   "since": "2026-11-29 00:14",
    "seen": "2026-11-28 23:56",
    "seen_how": null,
    "stop_at": null,
@@ -236,8 +236,8 @@
    "app": "SDT",
    "title": "Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy",
    "brief": "docs/plans/briefs/SDT-DATA-002.md",
-   "for": "sonnet",
-   "state": "ready",
+   "for": "sonnet5",
+   "state": "doing",
    "needs": [
     "SDT-DATA-001",
     "SDT-OPS-002"
@@ -251,10 +251,10 @@
     "packages/world-data/biography"
    ],
    "ms": "SDT-M1",
-   "branch": null,
+   "branch": "lane/sonnet5/SDT-DATA-002",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "sonnet5",
    "added": "2026-11-28 16:56"
   },
   {
@@ -262,8 +262,8 @@
    "app": "SDT",
    "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
    "brief": "docs/plans/briefs/SDT-QA-001.md",
-   "for": "sonnet",
-   "state": "ready",
+   "for": "sonnet2",
+   "state": "doing",
    "needs": [
     "SDT-DATA-001"
    ],
@@ -276,10 +276,10 @@
     "packages/world-data/tests"
    ],
    "ms": "SDT-M1",
-   "branch": null,
+   "branch": "lane/sonnet2/SDT-QA-001",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "sonnet2",
    "added": "2026-11-28 16:56"
   },
   {
@@ -391,8 +391,8 @@
    "app": "SDT",
    "title": "Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test",
    "brief": "docs/plans/briefs/SDT-DATA-003.md",
-   "for": "sonnet",
-   "state": "ready",
+   "for": "sonnet4",
+   "state": "doing",
    "needs": [
     "SDT-DATA-001"
    ],
@@ -404,10 +404,10 @@
     "packages/world-data/curation"
    ],
    "ms": "SDT-M1",
-   "branch": null,
+   "branch": "lane/sonnet4/SDT-DATA-003",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "sonnet4",
    "added": "2026-11-28 16:56"
   },
   {
@@ -2142,5 +2142,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "496110831df2bfc22dc4f528e804741e34b5576c606785eb579e2660b890dbbc"
+ "render_hash": "bc2ce918975aab21e669e6a261a6f60399e2b4ed5eab90e75166ea8c4a74465e"
 }
