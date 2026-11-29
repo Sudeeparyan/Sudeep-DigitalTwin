@@ -9,8 +9,8 @@
 |---|---|
 | `scripts/privacy-scan.mjs` | The scanner (Node 24, standard library only) |
 | `scripts/privacy-canaries.json` | 6 random `SDT-CANARY-<24 hex>` tokens, one per kind of private fixture. The scanner refuses any other token format, so real data cannot be listed there |
-| `scripts/privacy-allowlist.json` | 2 entries, **for `claude` to review** |
-| `packages/world-data/tests/privacy-scan.test.mjs` | 57 tests; every planted leak is built in a temp folder at run time |
+| `scripts/privacy-allowlist.json` | 5 entries, **for `claude` to review** |
+| `packages/world-data/tests/privacy-scan.test.mjs` | 58 tests; every planted leak is built in a temp folder at run time |
 
 No CI or `package.json` edits (lead's instruction). `ci.yml` already runs `npm run privacy:scan`, which picks the script up.
 
@@ -27,12 +27,15 @@ No CI or `package.json` edits (lead's instruction). `ci.yml` already runs `npm r
 
 ## Allowlist (please review)
 
-Both entries are scoped to one fictional negative fixture from `SDT-DATA-001`:
+Each of the 5 entries is limited to one fictional example file:
 
 | Rule | File in `schema/examples/` | Why it trips |
 |---|---|---|
 | `email` (`someone@example.com`) | `biography.invalid-email-field.json` | Proves the contract rejects an email field |
 | `local-path` (`C:\Users\`, JSON-escaped) | `repo-graph.invalid-absolute-path.json` | Proves the contract rejects drive-letter paths |
+| `private-path` (`00-inbox`), 3 entries | `hook-pattern.valid.json` and both `hook-pattern.invalid-*.json` | `source_note` is a vault path by design. These files are **on `main` only** (`SDT-DATA-004`), so the entries do nothing on this branch |
+
+A test confirms that the same strings still fail in a build.
 
 The brief's example, the owner's public GitHub URL, needs no entry because no rule matches a plain URL.
 
@@ -40,12 +43,12 @@ The brief's example, the owner's public GitHub URL, needs no entry because no ru
 
 ```text
 $ node --test "packages/world-data/tests/*.test.mjs"
-ℹ tests 57
-ℹ pass 57
+ℹ tests 58
+ℹ pass 58
 ℹ fail 0
 
 $ npm run privacy:scan          # from the desk root
-privacy-scan: nothing to scan, apps/world/dist/ does not exist yet (no build). Config loaded: 24 canary needles, 2 allowlist entries.
+privacy-scan: nothing to scan, apps/world/dist/ does not exist yet (no build). Config loaded: 24 canary needles, 5 allowlist entries.
 exit=0
 
 $ npm run privacy:scan -- packages/world-data/schema/examples
@@ -74,6 +77,23 @@ The same demo folder run through `npm run privacy:scan --` also exited 1.
 - **False alarms on real packages:** `json-schema-to-zod` (92 files) had no findings. `zod` (596 files) had 137 email and phone findings, all in its `*.test.ts` files, `README.md` and `package.json`, none in its shipped JavaScript. `three.js` was not available to check. Author emails in licence banners of a future bundle would be flagged.
 - **Not run:** Linux (all runs were on Windows with Node 24.21.0). The 200 MB limit and big-endian UTF-16 have no test. There is no UI, so no screenshots.
 
+## Checked against the newer `main` (`0e3c818`, no rebase)
+
+`main` changed none of this task's files. I copied its `packages/world-data/` to a scratch folder and added this task's files:
+
+```text
+$ node --test packages/world-data/tests/privacy-scan.test.mjs
+ℹ tests 58
+ℹ pass 58
+ℹ fail 0
+
+$ node scripts/privacy-scan.mjs packages/world-data/schema/examples packages/world-data/curation
+privacy-scan: PASS, 48 file(s) scanned in packages/world-data/schema/examples, packages/world-data/curation, 0 findings, 5 allowlisted.
+exit=0
+```
+
+Before the 3 `hook-pattern` entries were added, that scan failed with 3 `00-inbox` findings. This was a simulation of the merge, so rerun both commands on the real merge.
+
 ## Found while reviewing, fixed, each with a test
 
 1. The escaped-text pass could hide a second value on a minified line when the first was allowlisted.
@@ -86,9 +106,9 @@ A repeated finding in `.glb` files was also removed.
 
 ## For the lead at merge
 
-1. **Wire in the tests.** Until then CI runs the scan but not its tests. In `packages/world-data/package.json`, add `"test:scan": "node --test tests/privacy-scan.test.mjs"` and append `&& npm run test:scan` to `test`.
+1. **Wire in the tests.** Until then CI runs the scan but not its tests. In `packages/world-data/package.json`, add `"test:scan": "node --test tests/privacy-scan.test.mjs"`. On current `main`, `test` then becomes `npm run test:ts && npm run test:py && npm run test:curation && npm run test:scan`.
 2. `node --test packages/world-data/tests/` (the form in the task notes) **fails on Node 24.21.0** with `MODULE_NOT_FOUND`: it does not search a folder argument. Use the file path or a quoted glob.
-3. Review the 2 allowlist entries.
+3. Review the 5 allowlist entries.
 
 ## Limits of v0 (candidates for `SDT-QA-003`)
 

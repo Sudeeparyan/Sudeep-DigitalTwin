@@ -408,7 +408,19 @@ test('the shipped canary file has distinct, obviously fake tokens', () => {
 test('the shipped config passes the contract examples (fictional data) via the shipped allowlist', () => {
   const r = scan([path.join('packages', 'world-data', 'schema', 'examples')], { allowlist: null });
   assert.equal(r.code, 0, r.out + r.err);
-  assert.match(r.out, /PASS, 34 file\(s\)[^\n]*2 allowlisted/);
+  assert.match(r.out, /PASS, \d+ file\(s\)[^\n]*0 findings, \d+ allowlisted/); // counts grow with new contracts
+});
+
+test('the shipped allowlist does not let those fixture strings through in a build', () => {
+  const dir = tree({
+    'hooks.json': '{"source_note":"00-inbox/watched/example/example.md"}',
+    'about.json': '{"mail":"someone@example.com"}',
+  });
+  const r = scan([dir], { allowlist: null });
+  assert.equal(r.code, 1, r.out + r.err);
+  assert.match(r.out, /hooks\.json:1: private-path\/00-inbox/);
+  assert.match(r.out, /about\.json:1: email/);
+  assert.match(r.out, /\(0 allowlisted\)/);
 });
 
 // ---- helpers ----------------------------------------------------------------------------------------------------

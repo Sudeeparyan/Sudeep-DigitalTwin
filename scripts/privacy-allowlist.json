@@ -13,6 +13,24 @@
       "value": "C:\\\\Users\\\\",
       "path": "packages/world-data/schema/examples/repo-graph.invalid-absolute-path.json",
       "reason": "Fictional negative fixture: proves repo-graph rejects drive letters and backslashes in paths (SDT-DATA-001). Never part of a build."
+    },
+    {
+      "rule": "private-path",
+      "value": "00-inbox",
+      "path": "packages/world-data/schema/examples/hook-pattern.valid.json",
+      "reason": "Fictional fixture of the owner-private hook-pattern contract, whose source_note is a vault-relative path by design (SDT-DATA-004). Never part of a build."
+    },
+    {
+      "rule": "private-path",
+      "value": "00-inbox",
+      "path": "packages/world-data/schema/examples/hook-pattern.invalid-note-too-long.json",
+      "reason": "Fictional fixture of the owner-private hook-pattern contract, whose source_note is a vault-relative path by design (SDT-DATA-004). Never part of a build."
+    },
+    {
+      "rule": "private-path",
+      "value": "00-inbox",
+      "path": "packages/world-data/schema/examples/hook-pattern.invalid-unknown-pattern.json",
+      "reason": "Fictional fixture of the owner-private hook-pattern contract, whose source_note is a vault-relative path by design (SDT-DATA-004). Never part of a build."
     }
   ]
 }
