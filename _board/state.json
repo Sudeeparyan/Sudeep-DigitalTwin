@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "working",
-   "task": "SDT-HUB-001",
-   "since": "2026-11-29 01:48",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -1729,34 +1729,6 @@
    "added": "2026-11-28 17:47"
   },
   {
-   "id": "SDT-HUB-001",
-   "app": "SDT",
-   "title": "Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15)",
-   "brief": null,
-   "for": "claude",
-   "state": "doing",
-   "needs": [
-    "SDT-RES-004",
-    "SDT-OPS-008",
-    "SDT-DATA-001"
-   ],
-   "tags": [],
-   "touches": [
-    "tools/agent-hub",
-    "packages/world-data/agent-hub",
-    "packages/world-data/schema",
-    ".agents",
-    ".claude/skills",
-    "docs/AGENT_HUB.md"
-   ],
-   "ms": "",
-   "branch": "task/SDT-HUB-001",
-   "note": null,
-   "claim": 1,
-   "holder": "claude",
-   "added": "2026-11-29 01:47"
-  },
-  {
    "id": "SDT-HUB-002",
    "app": "SDT",
    "title": "Agent Hub intake gate for new skills + weekly update check (15 §5)",
@@ -1847,6 +1819,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-HUB-001",
+   "app": "SDT",
+   "title": "Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15)",
+   "by": "claude",
+   "finished": "2026-11-29 02:04",
+   "result": "merged: Agent Hub: 93 skills + 13 robot loadouts, audit, catalog contract, hub.py; fixed 2 unloadable skills; CI incl. live skills@1.9.1 conformance"
+  },
   {
    "id": "SDT-RES-010",
    "app": "SDT",
@@ -2203,5 +2183,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "9798c0c9fa99e38f1594b0f0c7423c873902268815eb0c6e2014719e0d3c5814"
+ "render_hash": "550bfe6f05b9e82d6936679003c84f547dc18551d584000915fe7211eea78565"
 }

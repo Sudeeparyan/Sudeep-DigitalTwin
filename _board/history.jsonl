@@ -230,3 +230,4 @@
 {"t": "2026-11-29 02:01", "who": "sonnet3", "what": "note SDT-RES-010", "result": "noted on SDT-RES-010"}
 {"t": "2026-11-29 02:03", "who": "claude", "what": "review SDT-RES-010 merged", "result": "SDT-RES-010 merged"}
 {"t": "2026-11-29 02:03", "who": "claude", "what": "add SDT-OPS-009", "result": "added SDT-OPS-009 (ready, for claude)"}
+{"t": "2026-11-29 02:04", "who": "claude", "what": "review SDT-HUB-001 merged", "result": "SDT-HUB-001 merged"}
