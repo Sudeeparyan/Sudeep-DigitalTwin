@@ -3,7 +3,8 @@
 
 Copied from ai_world\\_board\\board.py on 2026-11-28 (sha256 2f9f880a…) for Sudeep-DigitalTwin (SDT-OPS-001). The only
 change is the optional _board\\config.json (see CONFIG below), which replaces the project settings; without it the
-ai_world defaults apply, so the original test_board.py still passes unchanged.
+ai_world defaults apply, so the original test_board.py still passes unchanged. Second change (2026-11-29, SDT-OPS-010):
+load_state reads through read_text_retry, so a read during another AI's write no longer crashes on Windows.
 
 Run it from any folder, always with this full path:
     C:\\Users\\sudee\\AppData\\Local\\Programs\\Python\\Python312\\python.exe C:\\Users\\sudee\\Desktop\\Sudeep_digital_twin\\Sudeep-DigitalTwin\\_board\\board.py <command> ...
@@ -180,7 +181,7 @@ def load_state() -> dict:
     if not STATE.exists():
         raise Refused(f"there is no {STATE}; Claude creates it with 'board.py init'")
     try:
-        return json.loads(STATE.read_text(encoding="utf-8-sig"))
+        return json.loads(read_text_retry(STATE))
     except json.JSONDecodeError as e:
         newest = sorted(BACKUPS.glob("state-*.json"))
         raise Refused(f"{STATE} cannot be read ({e}); the newest good copy is "
@@ -195,6 +196,20 @@ def save_state(st: dict) -> None:
         for old in sorted(BACKUPS.glob("state-*.json"))[:-48]:  # two days of hourly copies
             old.unlink()
     replace_text(STATE, json.dumps(st, indent=1, ensure_ascii=False) + "\n")
+
+
+def read_text_retry(path: Path, tries: int = 200, wait: float = 0.05) -> str:
+    """Read a file that another AI may be swapping in at this moment (replace_text). On Windows a reader that opens it
+    during the swap gets PermissionError for a few milliseconds; this happened in CI (SDT-OPS-010). Try again for up to
+    ten seconds, then refuse with a message instead of a traceback."""
+    for attempt in range(tries):
+        try:
+            return path.read_text(encoding="utf-8-sig")
+        except PermissionError:
+            if attempt == tries - 1:
+                raise Refused(f"{path.name} stayed locked by another program; nothing was changed, try again")
+            time.sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def replace_text(path: Path, text: str) -> None:

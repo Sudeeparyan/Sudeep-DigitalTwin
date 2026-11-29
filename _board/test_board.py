@@ -461,6 +461,33 @@ class Races(BoardCase):
         holder.wait()
         self.ok("refresh")
 
+    @unittest.skipUnless(os.name == "nt", "Windows file-sharing rules")
+    def test_a_read_waits_while_another_program_holds_the_state(self):
+        # SDT-OPS-010: in CI one of eight racing AIs crashed with PermissionError reading state.json while another
+        # swapped it in. Here a real second process opens state.json with no sharing for a second (as a swap, an
+        # editor or an antivirus scan does for a moment); board.py must wait for it, not crash.
+        hold = (
+            "import ctypes, sys, time\nfrom ctypes import wintypes\n"
+            "k = ctypes.WinDLL('kernel32', use_last_error=True)\n"
+            "k.CreateFileW.restype = wintypes.HANDLE\n"
+            "k.CreateFileW.argtypes = [wintypes.LPCWSTR, wintypes.DWORD, wintypes.DWORD, wintypes.LPVOID,"
+            " wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE]\n"
+            "h = k.CreateFileW(sys.argv[1], 0x80000000, 0, None, 3, 0x80, None)\n"  # read access, share nothing
+            "if h is None or h == wintypes.HANDLE(-1).value: raise SystemExit(ctypes.get_last_error())\n"
+            "print('held', flush=True); time.sleep(1.0); k.CloseHandle(h)\n")
+        state = self.root / "_board" / "state.json"
+        holder = subprocess.Popen([sys.executable, "-c", hold, str(state)], stdout=subprocess.PIPE, text=True)
+        try:
+            self.assertEqual(holder.stdout.readline().strip(), "held")
+            with self.assertRaises(PermissionError):  # control: the file really is unreadable right now
+                state.read_text(encoding="utf-8")
+            code, out = self.run_board("show")
+        finally:
+            holder.wait(timeout=30)
+            holder.stdout.close()
+        self.assertEqual(code, 0, out)
+        self.assertNotIn("Traceback", out)
+
 
 class GitChecks(BoardCase):
     """done checks the branch is pushed and has a RESULT.md, in a real (local) git repository."""

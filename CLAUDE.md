@@ -12,7 +12,7 @@ Read [README.md](README.md), [VISION.md](VISION.md), [BOARD.md](BOARD.md), and [
 |---|---|---|
 | **`claude` (Lead)** | Claude Code CLI (Opus) | System architecture, contracts, R3F 3D zones (`< 100` draw calls), PUBG/Temple-Run mobile touch physics, OpenJarvis + WebAuthn Privacy Vault, task briefs, PR reviews, `--no-ff` merges, milestone tags (`SDT-M0`..`SDT-M7`) |
 | **`gemini` (Research & 3D Art)** | Antigravity CLI / IDE (Gemini Pro + Blender MCP + Imagen) | Syncing & clustering Sudeep’s ~230 GitHub repos, Blender MCP protagonist/robot modeling & PBR texture generation, deep research, RAG eval golden sets |
-| **`sonnet` (Fast Parallel Worker)** | Claude Code Subagent (`.claude/agents/sonnet-worker.md`) | Portfolio data extractors, Zod schemas, 2D `/portfolio` accessible route, HUD modals, Vitest + Playwright desktop/mobile E2E & privacy-leak verification |
+| **`sonnet` (Fast Parallel Worker)** | Claude Code subagent on Sonnet (its definition file `.claude/agents/sonnet-worker.md` comes with `SDT-HUB-003`; until then the task brief is the prompt) | Portfolio data extractors, Zod schemas, 2D `/portfolio` accessible route, HUD modals, Vitest + Playwright desktop/mobile E2E & privacy-leak verification |
 
 ---
 

@@ -58,7 +58,7 @@ flowchart TB
 Sudeep-DigitalTwin/
 ├── README.md
 ├── VISION.md
-├── AGENTS.md                         # Numbered multi-agent rules (R0–R22)
+├── AGENTS.md                         # Numbered multi-agent rules (R0–R26)
 ├── CLAUDE.md                         # Lead architect orchestration cycle
 ├── BOARD.md                          # Live multi-agent status board (written by _board/board.py)
 ├── TASKS.md                          # Implementation switch + Agile backlog (SDT-*)

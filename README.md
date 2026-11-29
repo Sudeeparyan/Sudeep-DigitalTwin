@@ -27,7 +27,7 @@ npm run -w @sdt/world dev     # the world: http://127.0.0.1:5173  ·  Agent Hub:
 | **[VISION.md](VISION.md)** | Core agenda (**Knowledge Storage + Self-Simulation + Mistake Prevention + Goal GPS**), protagonist persona, 6 world zones, and Multi-Domain AI/FDE profile |
 | **[AGENTS.md](AGENTS.md)** | Numbered rules (`R0`–`R26`) for every parallel AI worker (`claude`, `gemini` / Antigravity, `sonnet`) |
 | **[CLAUDE.md](CLAUDE.md)** | Lead Architect cycle rules, review/merge gates, and parallel worker queue orchestration |
-| **[BOARD.md](BOARD.md)** | Shared Agile status board: Inbox, Owner Questions (`Q1`–`Q14`), Agent Desks, Milestones (`SDT-M0`–`SDT-M7`), Ready Queue |
+| **[BOARD.md](BOARD.md)** | Shared Agile status board: Inbox, Owner Questions (`Q1`–`Q23` so far), Agent Desks, Milestones (`SDT-M0`–`SDT-M7`), Ready Queue |
 | **[TASKS.md](TASKS.md)** | `IMPLEMENTATION` switch + full Agile Sprint 0–7 backlog (`docs/plans/00..15-*.md`) with Task IDs (`SDT-<AREA>-<NNN>`), disjoint `touches`, and "Done when" checks |
 | **[docs/plans/00-MASTER-ARCHITECTURE.md](docs/plans/00-MASTER-ARCHITECTURE.md)** | End-to-end system blueprint, monorepo folder tree, data contracts, and verification matrix |
 | **[docs/plans/01-3D-WORLD-ZONES-AND-230-REPOS.md](docs/plans/01-3D-WORLD-ZONES-AND-230-REPOS.md)** | Spatial design of all 6 3D realms + GPU-instanced ~230 floating GitHub repos (`< 100` draw calls) + walk-inside 3D AST labs |
