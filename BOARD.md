@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 02:04 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 02:13 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -139,7 +139,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-HUB-002 | SDT | Agent Hub intake gate for new skills + weekly update check (15 §5) | claude | todo | SDT-HUB-001 | — |
 | SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
 | SDT-HUB-004 | SDT | 2D /hub page + Agent Office skill wall data layer (15 §8) | sonnet | todo | SDT-HUB-001, SDT-WLD-001 | — |
-| SDT-OPS-009 | SDT | /watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget | claude | ready | SDT-RES-010 | — |
 
 ## 6. Goals and milestones
 
@@ -160,6 +159,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-OPS-009 | SDT | /watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget | claude | 02:13 | merged: frame labels exact, full-video coverage (tutorial max gap 41s), captions 1.00x, short-video self-review; 39 watch tests; CI green |
 | SDT-HUB-001 | SDT | Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15) | claude | 02:04 | merged: Agent Hub: 93 skills + 13 robot loadouts, audit, catalog contract, hub.py; fixed 2 unloadable skills; CI incl. live skills@1.9.1 conformance |
 | SDT-RES-010 | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet3 | 02:03 | merged: defaults and go/no-go measured; 3 /watch defects -> SDT-OPS-009; CUDA recipe for local Whisper |
 | SDT-DATA-002 | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet5 | 01:59 | merged: biography bundle (4 education, 3 experience, 11 projects, 10 certs, 39 skills, 5 reviewed images); extractor reads a local pinned clone; found personal data in the vendored portfolio, now removed (74e4c6f) |

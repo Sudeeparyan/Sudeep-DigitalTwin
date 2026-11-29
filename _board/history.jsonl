@@ -231,3 +231,6 @@
 {"t": "2026-11-29 02:03", "who": "claude", "what": "review SDT-RES-010 merged", "result": "SDT-RES-010 merged"}
 {"t": "2026-11-29 02:03", "who": "claude", "what": "add SDT-OPS-009", "result": "added SDT-OPS-009 (ready, for claude)"}
 {"t": "2026-11-29 02:04", "who": "claude", "what": "review SDT-HUB-001 merged", "result": "SDT-HUB-001 merged"}
+{"t": "2026-11-29 02:05", "who": "claude", "what": "claim", "id": "SDT-OPS-009", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 02:05", "who": "claude", "what": "set SDT-OPS-009", "result": "SDT-OPS-009: state=doing"}
+{"t": "2026-11-29 02:13", "who": "claude", "what": "review SDT-OPS-009 merged", "result": "SDT-OPS-009 merged"}

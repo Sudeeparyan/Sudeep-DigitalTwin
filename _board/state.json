@@ -1794,31 +1794,17 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-29 01:47"
-  },
+  }
+ ],
+ "done": [
   {
    "id": "SDT-OPS-009",
    "app": "SDT",
    "title": "/watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget",
-   "brief": null,
-   "for": "claude",
-   "state": "ready",
-   "needs": [
-    "SDT-RES-010"
-   ],
-   "tags": [],
-   "touches": [
-    ".claude/skills/watch",
-    "tools/skills/MANIFEST.json"
-   ],
-   "ms": null,
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-29 02:03"
-  }
- ],
- "done": [
+   "by": "claude",
+   "finished": "2026-11-29 02:13",
+   "result": "merged: frame labels exact, full-video coverage (tutorial max gap 41s), captions 1.00x, short-video self-review; 39 watch tests; CI green"
+  },
   {
    "id": "SDT-HUB-001",
    "app": "SDT",
@@ -2183,5 +2169,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "550bfe6f05b9e82d6936679003c84f547dc18551d584000915fe7211eea78565"
+ "render_hash": "e848bc62d9699caab811f21bc935d1573c695cb3ed965a8886e4d3dd9aeb46d3"
 }
