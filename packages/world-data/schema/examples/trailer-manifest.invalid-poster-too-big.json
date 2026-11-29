@@ -1,0 +1,36 @@
+{
+  "schema": "sdt.trailer-manifest/1",
+  "trailers": [
+    {
+      "repo": "DSA",
+      "title": "NeetCode 150, step by step",
+      "poster": "trailers/DSA.webp",
+      "poster_bytes": 200000,
+      "video_url": "https://github.com/Sudeeparyan/Sudeep-DigitalTwin/releases/download/trailers-2026.12/DSA.mp4",
+      "duration_s": 20,
+      "format": "landscape",
+      "credits": [
+        {
+          "what": "Music",
+          "author": "Generated in the run",
+          "licence": "own-work",
+          "url": null
+        },
+        {
+          "what": "IBM Plex Mono",
+          "author": "IBM",
+          "licence": "OFL-1.1",
+          "url": "https://github.com/IBM/plex"
+        }
+      ],
+      "approved_on": "2026-12-01",
+      "gates": {
+        "privacy_scan": true,
+        "self_watch": true,
+        "file_checks": true,
+        "licences": true,
+        "owner_approved": true
+      }
+    }
+  ]
+}

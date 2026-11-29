@@ -55,7 +55,8 @@ def _yaml_scalar(value) -> str:
     s = "" if value is None else str(value)
     if (not s or s[0] in _YAML_UNSAFE_START or s[0].isspace() or s[-1].isspace()
             or ": " in s or " #" in s or s.endswith(":") or "\n" in s or "\r" in s
-            or s.lower() in _YAML_WORDS or re.fullmatch(r"[-+]?[0-9.]+", s)):
+            or s.lower() in _YAML_WORDS or re.fullmatch(r"[-+]?[0-9][0-9_.:]*", s)):
+        # SDT: number-shaped values too, incl. YAML 1.1 base-60 ("12:34" would load as the int 754)
         return json.dumps(s, ensure_ascii=False)
     return s
 
@@ -97,7 +98,7 @@ def write_report(
     lines.append(f"source_url: {_yaml_scalar(source_url or '')}")
     lines.append(f"video_id: {_yaml_scalar(video_id or '')}")
     lines.append(f"channel: {_yaml_scalar(channel or '')}")
-    lines.append(f"duration: {_fmt_time(duration_seconds)}")
+    lines.append(f"duration: {_yaml_scalar(_fmt_time(duration_seconds))}")  # SDT: quoted, see _yaml_scalar
     lines.append(f"duration_s: {int(round(duration_seconds))}")
     lines.append(f"watched_at: {watched_at.isoformat()}")
     lines.append(f"intent: {_yaml_scalar(intent or '(none)')}")

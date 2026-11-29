@@ -1,0 +1,25 @@
+{
+  "title": "Example talk: retrieval with timestamps",
+  "type": "resource",
+  "status": "active",
+  "tags": [
+    "watched",
+    "video"
+  ],
+  "created": "2026-11-28",
+  "updated": "2026-11-29",
+  "source": "https://www.youtube.com/watch?v=AAAAAAAAAAA",
+  "source_url": "https://www.youtube.com/watch?v=AAAAAAAAAAA",
+  "video_id": "AAAAAAAAAAA",
+  "channel": "Example Channel",
+  "duration": "12:34",
+  "duration_s": 754,
+  "watched_at": "2026-11-28T21:00:00+00:00",
+  "intent": "how timestamps help recall",
+  "depth": "binge",
+  "hero_frames": [
+    "hero-01.webp",
+    "hero-02.webp"
+  ],
+  "transcript_source": "captions"
+}

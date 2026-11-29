@@ -6,6 +6,7 @@ from . import biography
 from . import decision_ledger
 from . import goals
 from . import harness_registry
+from . import hook_pattern
 from . import machine_events
 from . import prediction_receipt
 from . import repo_curation
@@ -13,5 +14,7 @@ from . import repo_graph
 from . import repo_list
 from . import repo
 from . import skills
+from . import trailer_manifest
 from . import vault_door
+from . import watch_note
 from . import world_state

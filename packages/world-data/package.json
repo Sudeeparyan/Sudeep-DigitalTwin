@@ -10,7 +10,7 @@
     "verify": "node scripts/codegen.mjs --check",
     "test": "npm run test:ts && npm run test:py",
     "test:ts": "node --test contract-tests/roundtrip.test.ts",
-    "test:py": "uv run --quiet --no-project --with pydantic==2.14.4 --with jsonschema==4.26.0 python -m unittest discover -s contract-tests"
+    "test:py": "uv run --quiet --no-project --with pydantic==2.14.4 --with jsonschema==4.26.0 --with pyyaml==6.0.3 python -m unittest discover -s contract-tests"
   },
   "dependencies": {
     "zod": "3.25.76"
