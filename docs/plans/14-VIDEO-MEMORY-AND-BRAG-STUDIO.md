@@ -93,7 +93,7 @@ Your `SecondBrain` rules apply ([vendor/SecondBrain/CLAUDE.md](../../vendor/Seco
 
 ```text
 private_vault/SecondBrain/                     (git-ignored, never in the public build)
-├── 00-inbox/watched/<slug>-YYYY-MM-DD.md      new watch notes land here
+├── 00-inbox/watched/<slug>-YYYY-MM-DD/       new watch notes land here: the note + its hero frames
 └── 03-resources/watched/<slug>-YYYY-MM-DD/    after filing:
     ├── <slug>-YYYY-MM-DD.md                   the note (frontmatter + report)
     ├── transcript.md                          timestamped transcript (searchable)

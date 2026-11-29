@@ -21,6 +21,10 @@ __pycache__/
 .venv/
 verification-shots/
 
+# Video work (doc 14): brag renders, trailers awaiting owner approval, watch downloads. Never committed.
+media/
+brag-output*/
+
 # Local, read-only clones of useful repos (index: docs/EXAMPLE_CODE.md). Never committed.
 example_code/
 

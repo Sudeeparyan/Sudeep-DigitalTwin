@@ -1,0 +1,146 @@
+{
+  "about": "Provenance of the project-scoped Claude Code skills in .claude/skills/ (SDT-OPS-008, ADR-015). Checked by tools/skills/check.py. SHA-256 over text with CRLF normalised to LF.",
+  "skills": [
+    {
+      "name": "watch",
+      "dir": ".claude/skills/watch",
+      "source": {
+        "repo": "https://github.com/taoufik123-collab/claude-watch",
+        "commit": "7711231e4c47e5d4e06bcf5326c4abf5b70ab4a9",
+        "license": "MIT",
+        "authors": [
+          "Taoufik (taoufik123-collab)",
+          "Bradley Bonanno (bradautomates/claude-video, original /watch)"
+        ]
+      },
+      "unchanged": {
+        "LICENSE": {
+          "from": "LICENSE",
+          "sha256": "add78957ea8124a8ae6eccd7a55c948543a9f32ea26917bf562b8cafacb01d3e"
+        },
+        "AUTHORS.md": {
+          "from": "AUTHORS.md",
+          "sha256": "9b3c9c65211220dfc19dc24f9428de6aba1833df1ceb749f5c7c43a69bd9c4e7"
+        },
+        "scripts/pacing.py": {
+          "from": "scripts/pacing.py",
+          "sha256": "26e4becba9a405d89df7ceee551fd829bc5b92625fa19563d0228f8306bf99a5"
+        },
+        "scripts/transcribe.py": {
+          "from": "scripts/transcribe.py",
+          "sha256": "f9736e126d3f3c41d72cceed75e50b7bdeb0f8a9bdafe5bdbdd8592ea8af7ab6"
+        },
+        "scripts/tests/__init__.py": {
+          "from": "scripts/tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "scripts/tests/test_frames_scene.py": {
+          "from": "scripts/tests/test_frames_scene.py",
+          "sha256": "6f8da7a0094526bf8a33e523b9a054a2129f29abb96dc3a70cf0d1350ccb3669"
+        },
+        "scripts/tests/test_pacing.py": {
+          "from": "scripts/tests/test_pacing.py",
+          "sha256": "8206b2407cabb13a1d681ee89f38a6b34d739bfc39d78307e4d90a2fabe1b1c6"
+        },
+        "scripts/tests/test_report.py": {
+          "from": "scripts/tests/test_report.py",
+          "sha256": "6d96eab658580534b896d5006b558e928ab2948f78ce1e4f5880e2070f7d4d5b"
+        }
+      },
+      "adapted": {
+        "SKILL.md": {
+          "from": "SKILL.md",
+          "upstream_sha256": "20480b578ffab605c7ed8188ff7ed3ea6e2253fc076973904e1884d3100e5075",
+          "why": "Project rules first; depth levels; local-first transcription with per-video --cloud-whisper (R25); notes captured into private_vault/SecondBrain via vault.py instead of Obsidian auto-detection, obsidian:// open and the Ingest op; python not python3; setup never installs."
+        },
+        "scripts/watch.py": {
+          "from": "scripts/watch.py",
+          "upstream_sha256": "be69d5e79a425c10d48f5e35c0b71fc5817f15550b0c4b5158799c33dc9bef6f",
+          "why": "--depth skim|watch|deep, --local-whisper, --cloud-whisper; captions -> local -> cloud order; report gets video_id/depth/channel; UTF-8 output on Windows; argv for tests."
+        },
+        "scripts/download.py": {
+          "from": "scripts/download.py",
+          "upstream_sha256": "bca81fe83808ab2104fed20a8f409662ad933ee44d2062f5c47b630cde521c1e",
+          "why": "yt-dlp from PATH or pinned uvx (2026.11.23, with Node as JS runtime); captions-only download for skim; video_id_for() dedupe key; shared info reader."
+        },
+        "scripts/whisper.py": {
+          "from": "scripts/whisper.py",
+          "upstream_sha256": "305e072051d4d26f27f7c64fa1b635e9a496bd3967ed5fae05e32f4e26ccb883",
+          "why": "R25 gate: _post_whisper refuses unless allow_cloud(True); key lookup no longer reads .env in the current folder (the project's secrets file)."
+        },
+        "scripts/hook.py": {
+          "from": "scripts/hook.py",
+          "upstream_sha256": "cf9ac820da5174a15fe246b8698a246c140ccbb3cd2a4a6b269d77c589cfce94",
+          "why": "Upstream looked up a cloud key on its own, so audio could be uploaded even with --no-whisper; now local Whisper by default, cloud only through the gate."
+        },
+        "scripts/report.py": {
+          "from": "scripts/report.py",
+          "upstream_sha256": "ea03260e1c351db88494237cfa01d4e4039d07163f83f7d4211a01849923aa83",
+          "why": "SecondBrain frontmatter (title/type/status/tags/created/updated) plus doc 14 watch fields; YAML quoting only when needed."
+        },
+        "scripts/frames.py": {
+          "from": "scripts/frames.py",
+          "upstream_sha256": "926c37b79320a84fab22039b7f44ff81ebf75f05339af881905c3185007fdfbd",
+          "why": "-vsync was removed in ffmpeg 7+ (this PC runs ffmpeg 9); use -fps_mode vfr. Upstream scene-change tests failed without this."
+        },
+        "scripts/setup.py": {
+          "from": "scripts/setup.py",
+          "upstream_sha256": "ad5190134e398095b34cdd6331c3e625ba26a63107199c0662b31711665f13b9",
+          "why": "Check and print commands only: no brew/apt/winget runs, no ~/.config/watch/.env scaffolding; a cloud key is optional; uvx counts as yt-dlp."
+        }
+      },
+      "added": {
+        "scripts/local_whisper.py": "Local transcription: faster-whisper 1.2.1 (+ av 15.1.0) through `uv run --no-project --with`, CUDA then CPU int8.",
+        "scripts/local_whisper_worker.py": "Runs inside the uv environment; prints segments and word timings as JSON.",
+        "scripts/vault.py": "Vault path (WATCH_VAULT_DIR or private_vault/SecondBrain), git-ignore guard, dedupe by video ID, staging with <= 6 hero frames, Angle sections.",
+        "scripts/tests/test_sdt.py": "Tests for the adaptations: vault path, skim arguments, no Whisper request without --cloud-whisper (with a positive control), staging, dedupe, YAML quoting."
+      },
+      "not_copied": [
+        ".claude-plugin/",
+        ".codex-plugin/",
+        "hooks/ (SessionStart hook)",
+        ".github/",
+        "commands/watch.md (the skill is user-invocable as /watch)",
+        "scripts/build-skill.sh",
+        "README.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "name": "brag-slim",
+      "dir": ".claude/skills/brag-slim",
+      "source": {
+        "repo": "https://github.com/latent-spaces/brag",
+        "commit": "06379432a9243c951dfcc051153be18d2d261044",
+        "license": "MIT",
+        "authors": [
+          "latent-spaces"
+        ]
+      },
+      "unchanged": {
+        "LICENSE": {
+          "from": "LICENSE",
+          "sha256": "92d538e0da9abeaafff8ecfc62e142f5053fa92b2c3ef29978742c325c554089"
+        }
+      },
+      "adapted": {
+        "SKILL.md": {
+          "from": "skills/brag-slim/SKILL.md",
+          "upstream_sha256": "963dbdc5dc1ecba2d096e0bfe08edeaba85bab9520a84b6c57b633078382f832",
+          "why": "SDT rules first: public non-fork owner repos only (tools/skills/brag_gate.py), fresh clone in _desks/studio/, output in media/trailers/, never publish (R23, R25), credit third-party audio, fetch tools without installing."
+        }
+      },
+      "added": {},
+      "not_copied": [
+        "skills/brag/ (full /brag with Hyperframes and bundled media, about 113 MB)",
+        "sample videos and sounds",
+        "plugin manifests",
+        "website/"
+      ]
+    }
+  ],
+  "helpers": {
+    "tools/skills/brag_gate.py": "SDT-authored input gate for /brag-slim: gh repo view -> refuse private, fork, or other owner; fresh shallow clone; output folder.",
+    "tools/skills/check.py": "This manifest's checker."
+  }
+}
