@@ -1,0 +1,1801 @@
+# Doc 11 (docs/plans/11-GITHUB-REPO-INVENTORY.md) sections 3-4 as data (SDT-DATA-003).
+# One entry per repo row in the doc 11 tables. Validated by test_curation.py.
+# Empty top_feature = doc 11 em dash. Forks: top_feature = 'What it gives you', place = 'Where in the
+# Digital Twin' (em dash -> doc 11 §7 radar wording). Trailing comments show the doc verdict text.
+schema: "sdt.repo-curation/1"
+entries:
+  - kind: "original"
+    name: "Sudeep-DigitalTwin"
+    top_feature: "The world itself"
+    place: "Nexus"
+    flagship: false
+    anonymous: false
+    group: "A"
+  - kind: "original"
+    name: "SecondBrain"
+    top_feature: "Whole memory engine (vendor)"
+    place: "Nexus · Librarian robot"
+    flagship: true
+    anonymous: false
+    group: "A"
+  - kind: "original"
+    name: "Sudeep-wiki"
+    top_feature: "Ingest-time wiki compilation layer on top of RAG"
+    place: "Nexus · Library"
+    flagship: false
+    anonymous: false
+    group: "A"
+  - kind: "original"
+    name: "sudeeparyan.github.io"
+    top_feature: "Biography seed + 2D /portfolio content (vendor)"
+    place: "Career Odyssey · 2D route"
+    flagship: false
+    anonymous: false
+    group: "A"
+  - kind: "original"
+    name: "TRACE"
+    top_feature: "Detect → fix → verify self-healing loop for the Jarvis daemon"
+    place: "FDE tower · machine room"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "AWS_Integration"
+    top_feature: "MCP server deployment + verify_deployment.py pattern"
+    place: "FDE tower"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "Vinay"
+    top_feature: ""
+    place: "FDE tower (annex)"
+    flagship: false
+    anonymous: true
+    group: "B"
+  - kind: "original"
+    name: "ICARE"
+    top_feature: "\"See every agent at work\": the robot-visibility requirement already solved once"
+    place: "NCI spire · agent office"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "Sudeep_final_submission"
+    top_feature: "Governed ingestion with confidence scores (Jarvis ingest)"
+    place: "Library · ingestion machine"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "DSW-Local-RAG"
+    top_feature: "Tier-1 local RAG reference; pilot \"RAG machine\""
+    place: "FDE tower · machine room"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "UniFund-Cityupstart"
+    top_feature: "Twin level = how much context it has; social connectors"
+    place: "Nexus · Twin level meter"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "UniFund"
+    top_feature: "Personal-finance widgets for the owner-only vault"
+    place: "Career Odyssey (NCI)"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "AgentMarketPlace"
+    top_feature: "Agent leaderboard + phase-by-phase verifiable plan"
+    place: "Nexus · workforce HUD"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "accessibility-auditor"
+    top_feature: "Hybrid rule + LLM checker (pattern for privacy and a11y QA)"
+    place: "FDE tower"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "API-design"
+    top_feature: ""
+    place: "archive (duplicate)"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "VisionIreland_DUB14"
+    top_feature: "Audio-description mode for the world"
+    place: "Career Odyssey (NCI)"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "Diwaker_ML"
+    top_feature: ""
+    place: "FDE tower (annex)"
+    flagship: false
+    anonymous: true
+    group: "B"
+  - kind: "original"
+    name: "AI_Academy"
+    top_feature: "Career exhibit"
+    place: "Industry tower · Soliton floor"
+    flagship: true
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "AI_Knowledge_Base"
+    top_feature: "Career exhibit"
+    place: "Industry tower · Soliton floor"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "AI_Implementation"
+    top_feature: ""
+    place: "Industry tower"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "AWS"
+    top_feature: ""
+    place: "Industry tower"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "langgraph"
+    top_feature: "Skill Forge proof for LangGraph"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "ChatBot"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "Simple_AI_Chatbot"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "MCP_Chatbot_exmaples"
+    top_feature: ""
+    place: "archive (empty)"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "Google_Prototype"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "Personal-App"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "aimoney"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "B"
+  - kind: "original"
+    name: "template-resume-automation"
+    top_feature: "Career agent for the Twin + \"agent never sends\" HITL rule"
+    place: "Career wing · career robot"
+    flagship: true
+    anonymous: false
+    group: "C"
+  - kind: "original"
+    name: "Template-ResumeBuilder"
+    top_feature: "context/ → output/ data contract"
+    place: "Career wing"
+    flagship: false
+    anonymous: false
+    group: "C"
+  - kind: "original"
+    name: "resume-builder"
+    top_feature: "LaTeX CV templates"
+    place: "Career wing"
+    flagship: false
+    anonymous: false
+    group: "C"
+  - kind: "original"
+    name: "public-resume-builder"
+    top_feature: "Public vs private template split (same idea as the Twin's public/owner split)"
+    place: "Career wing"
+    flagship: false
+    anonymous: false
+    group: "C"
+  - kind: "original"
+    name: "a-resume-builder"
+    top_feature: "Per-profile isolation"
+    place: "Career wing"
+    flagship: false
+    anonymous: false
+    group: "C"
+  - kind: "original"
+    name: "GRASP"
+    top_feature: "Driving simulation room"
+    place: "NCI spire · lab"
+    flagship: true
+    anonymous: false
+    group: "D"
+  - kind: "original"
+    name: "thesis-project"
+    top_feature: "\"Say your intention, then act\" + seeded A/B runs → self-simulation engine"
+    place: "NCI spire · Chrono-Mirror demo"
+    flagship: true
+    anonymous: false
+    group: "D"
+  - kind: "original"
+    name: "NCI-Thesis"
+    top_feature: ""
+    place: "NCI spire"
+    flagship: false
+    anonymous: false
+    group: "D"
+  - kind: "original"
+    name: "Sudeep_Report"
+    top_feature: "Thesis hologram"
+    place: "NCI spire"
+    flagship: false
+    anonymous: false
+    group: "D"
+  - kind: "original"
+    name: "Transformer-Neural-Network"
+    top_feature: "Attention machine room"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "D"
+  - kind: "original"
+    name: "AI_2027"
+    top_feature: "Build-checked deliverables"
+    place: "NCI spire · lecture hall"
+    flagship: false
+    anonymous: false
+    group: "D"
+  - kind: "original"
+    name: "ai-email-classification-Sudeep-Masthan-CA-1"
+    top_feature: ""
+    place: "NCI spire"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "ai-email-classification-Sudeep-Masthan-CA-1-test"
+    top_feature: ""
+    place: "archive (duplicate)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "ai-email-classification-Sudeep-Masthan-CA-1-test-2"
+    top_feature: ""
+    place: "archive (duplicate)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Masthan"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Mukesh"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Prabha"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Prabha_Final"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Pradeep"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Sudeep_Chatbot"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Sudeep_Markdown"
+    top_feature: ""
+    place: "NCI spire (annex)"
+    flagship: false
+    anonymous: true
+    group: "D"
+  - kind: "original"
+    name: "Quadcopter"
+    top_feature: "3D quadcopter exhibit"
+    place: "Amrita campus"
+    flagship: false
+    anonymous: false
+    group: "E"
+  - kind: "original"
+    name: "Rover-"
+    top_feature: "3D rover exhibit"
+    place: "Amrita campus"
+    flagship: false
+    anonymous: false
+    group: "E"
+  - kind: "original"
+    name: "hardware"
+    top_feature: ""
+    place: "Amrita campus"
+    flagship: false
+    anonymous: false
+    group: "E"
+  - kind: "original"
+    name: "sim"
+    top_feature: ""
+    place: "archive (empty)"
+    flagship: false
+    anonymous: false
+    group: "E"
+  - kind: "original"
+    name: "3d-car"
+    top_feature: "Photos → 3D likeness pipeline you already built (avatar precedent; print your avatar figurine)"
+    place: "Amrita campus · maker bench"
+    flagship: false
+    anonymous: false
+    group: "E"
+  - kind: "original"
+    name: "S-cart"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "ECOMMERCE"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "SudeepCart"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "S-Movies"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Zomato"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "zomatoreactapp"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Zomatoapi"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "reactapp"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "loginapi"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "loginkey"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "nodeapi"
+    top_feature: ""
+    place: "archive (empty)"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "smato"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "smatonodeapi"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "HackStartPrototype"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "HotelBooking"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Hooks"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "React"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "js2"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Bootstrap"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "planner"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Planner_drag-and-drop"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Planner_final"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "WeatherApp"
+    top_feature: ""
+    place: "archive (empty)"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "WeatherApp.github.io"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "weather_report"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Data_Visualization"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "MLOps_Data_Visualization"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "DV"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Sustainify"
+    top_feature: "AI-readable project guide: every repo lab gets one"
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Resturant-idea"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "durga"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "dileep"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "Bank_service"
+    top_feature: ""
+    place: "Career Odyssey · web era"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "automation"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "F"
+  - kind: "original"
+    name: "DSA"
+    top_feature: "Code Realm portal + \"compute once, replay anywhere\" pattern"
+    place: "Skill Forge · Code Realm"
+    flagship: true
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "Neetcode150"
+    top_feature: "Problem bank for the Code Realm"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "PythonLearning"
+    top_feature: ""
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "pytohnAssignments"
+    top_feature: ""
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "Stencil_learnings"
+    top_feature: ""
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "DevOps_learning"
+    top_feature: ""
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "AI_Assignments"
+    top_feature: ""
+    place: "archive (empty)"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "AI_Learnings_HandsOn"
+    top_feature: ""
+    place: "archive (empty)"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "original"
+    name: "Personal_PPT"
+    top_feature: ""
+    place: "archive"
+    flagship: false
+    anonymous: false
+    group: "G"
+  - kind: "fork"
+    name: "OpenJarvis"
+    top_feature: "Local-first personal-AI stack: agents, memory, scheduler, speech, MCP, evals, traces, skill optimisation from trace history"
+    place: "Jarvis backend spine (SDT-JRV-*)"
+    flagship: false
+    anonymous: false
+    group: "1"
+    verdict: "vendor"  # doc 11: Vendor
+    upstream: "open-jarvis/OpenJarvis"
+  - kind: "fork"
+    name: "billion-context"
+    top_feature: "Context-compression plugin: compress, decompress, search_context, acp_status; month-long sessions in a 100K window"
+    place: "Dev desks + Jarvis lifetime thread (SDT-RES-002)"
+    flagship: false
+    anonymous: false
+    group: "1"
+    verdict: "vendor"  # doc 11: Vendor
+    upstream: "ranxianglei/billion-context"
+  - kind: "fork"
+    name: "Claude-Code-Game-Studios"
+    top_feature: "Idea → questions → one-page game-brief.md → playable browser build → grow / /cut / polish; 49 studio agents, 75 skills"
+    place: "Zone briefs, playtest reviews, /cut before each milestone"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "pattern"  # doc 11: Pattern
+    upstream: "Donchitos/Claude-Code-Game-Studios"
+  - kind: "fork"
+    name: "awesome-gamedev-agent-skills"
+    top_feature: "79 engine-checked game-dev skills + router (three.js, Godot, Unity…); asset workflow that locks a visual target and normalises outputs"
+    place: ".agents/skills/gamedev-threejs/ (SDT-RES-004)"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "copy-skills"  # doc 11: Copy skills (Apache-2.0)
+    upstream: "gamedev-skills/awesome-gamedev-agent-skills"
+  - kind: "fork"
+    name: "GameFactory-3A"
+    top_feature: "Requirement → assets + engine code; image, 3D, motion (Puppeteer rigging + MoMask), audio and CG video; three.js / Blender / UE5 / Unity / Godot adapters"
+    place: "Robot rigging & motion (SDT-BLD-001, SDT-BLD-003)"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "pattern"  # doc 11: Pattern + selective copy (Apache-2.0)
+    upstream: "OpenDCAI/GameFactory-3A"
+  - kind: "fork"
+    name: "blender-skills"
+    top_feature: "Your fork is kevinbadi/blender-skills (no licence): image-to-3d, multi-image-to-3d (1–4 photos → model via Meshy), turntable / crane / dolly camera moves, Mixamo retargeting"
+    place: "Avatar likeness option D (SDT-RES-005), showcase camera moves"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "pattern"  # doc 11: Pattern only (no licence)
+    upstream: "kevinbadi/blender-skills"
+  - kind: "fork"
+    name: "godot-mcp"
+    top_feature: "MCP server that launches / runs Godot and captures debug output"
+    place: "Only if a Godot edition is ever made"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "learn"  # doc 11: Keep in reserve
+    upstream: "Coding-Solo/godot-mcp"
+  - kind: "fork"
+    name: "the-delegation"
+    top_feature: "No-code 3D office where agent teams work: React Flow team editor, 6 team templates, per-agent model, cost & token tracking, PR-style HITL approvals"
+    place: "Agent Office floor + robot delegation (SDT-WLD-007)"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "pattern"  # doc 11: Pattern (code MIT, assets separate)
+    upstream: "arturitu/the-delegation"
+  - kind: "fork"
+    name: "Audio2Face-3D"
+    top_feature: "Audio → 3D facial animation (lip-sync, emotion) SDK, models, UE5 / Maya plugins"
+    place: "Avatar lip-sync option (SDT-RES-008)"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "learn"  # doc 11: Research (licence per component)
+    upstream: "NVIDIA/Audio2Face-3D"
+  - kind: "fork"
+    name: "alpamayo"
+    top_feature: "Open 10B reasoning VLA model for autonomous driving"
+    place: "NCI spire research shelf"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "NVlabs/alpamayo"
+  - kind: "fork"
+    name: "waymo-open-dataset"
+    top_feature: "Waymo Open Dataset tools"
+    place: "NCI spire research shelf"
+    flagship: false
+    anonymous: false
+    group: "2"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "waymo-research/waymo-open-dataset"
+  - kind: "fork"
+    name: "timon"
+    top_feature: "Agent team on your CLI subscriptions: orchestrator / coder / reviewer / merger, per-agent memory, resumable missions, quota fallback between backends, phone / Telegram access"
+    place: "Router failover & workforce ideas (SDT-OPS-007)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "external"  # doc 11: External tool only (AGPL-3.0)
+    upstream: "ai-timon/timon"
+  - kind: "fork"
+    name: "paperclip"
+    top_feature: "Agents as a company: org charts, goals, budgets, approvals, heartbeats, skills manager, run from your phone"
+    place: "Workforce HUD + budgets (SDT-UI-005, SDT-JRV-007)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern (MIT)
+    upstream: "paperclipai/paperclip"
+  - kind: "fork"
+    name: "ruflo"
+    top_feature: "Swarm harness for Claude Code: agents, hooks, memory, MCP server, Mission Control, federation that strips PII before sending work"
+    place: "Swarm hand-offs, PII-strip rule for any outbound task"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern
+    upstream: "ruvnet/ruflo"
+  - kind: "fork"
+    name: "harness2"
+    top_feature: "Recursive harness optimisation with fixed weights: Propose → Probe → Compose per task + a persistent improvement harness of lessons"
+    place: "Self-improvement loop (SDT-JRV-008)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "adopt"  # doc 11: Adopt (Apache-2.0)
+    upstream: "google-research/harness2"
+  - kind: "fork"
+    name: "agent-lightning-reinforcement-"
+    top_feature: "~3,500-line agentic RL trainer that works with real agent harnesses unchanged (GRPO examples)"
+    place: "Later: train Jarvis policies on traces (SDT-RES-009)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Research
+    upstream: "microsoft/agent-lightning"
+  - kind: "fork"
+    name: "OpenSpace"
+    top_feature: "Upstream renamed HKUDS/AgentPilot: a small 9B strategy model tells a big model what to try next, learns from each trial, knows when to stop"
+    place: "Next-move strategist for the improvement loop (SDT-RES-009)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Research
+    upstream: "HKUDS/AgentPilot"
+  - kind: "fork"
+    name: "AgentHarness"
+    top_feature: "Evaluation harness for deep-research benchmarks (isolated runs, kill and rerun per sample)"
+    place: "Eval runner hygiene (SDT-GEN-001)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern
+    upstream: "ApodexAI/AgentHarness"
+  - kind: "fork"
+    name: "MetaGPT"
+    top_feature: "Multi-agent \"software company\" with roles and SOPs"
+    place: "Background for robot roles"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "FoundationAgents/MetaGPT"
+  - kind: "fork"
+    name: "agency-agents"
+    top_feature: "Large roster of specialist agents, each with personality, process and deliverables"
+    place: "Specialist robot personas (SDT-JRV-007)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern (MIT)
+    upstream: "msitarzewski/agency-agents"
+  - kind: "fork"
+    name: "everything-claude-code"
+    top_feature: "Upstream affaan-m/ECC: harness tuning: skills, instincts, memory, security (AgentShield), research-first development"
+    place: "Dev-desk hygiene, security scan ideas"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern
+    upstream: "affaan-m/ECC"
+  - kind: "fork"
+    name: "gstack"
+    top_feature: "Virtual team via slash commands: CEO / eng-manager / designer / reviewer / QA (real browser) / security (OWASP + STRIDE) / release"
+    place: "Milestone reviews, /qa, security review of Privacy World"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT)
+    upstream: "garrytan/gstack"
+  - kind: "fork"
+    name: "claude-code-templates"
+    top_feature: "Catalogue + CLI for Claude Code agents, commands, skills, hooks, MCPs"
+    place: "Fast desk setup"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "tool"  # doc 11: Tool
+    upstream: "davila7/claude-code-templates"
+  - kind: "fork"
+    name: "claw-code-parity"
+    top_feature: "Rust port work of claw-code"
+    place: "Outer Research Radar ring (group 3 sector)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "skip"  # doc 11: Skip
+    upstream: "ultraworkers/claw-code-parity"
+  - kind: "fork"
+    name: "opencode"
+    top_feature: "Terminal AI coding agent (Go)"
+    place: "Possible 4th worker CLI"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Keep in reserve
+    upstream: "opencode-ai/opencode"
+  - kind: "fork"
+    name: "CLI-Anything"
+    top_feature: "Generates agent-usable CLIs for any software; CLI-Hub registry"
+    place: "Give Jarvis CLIs for desktop apps it must drive"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "tool"  # doc 11: Tool (Apache-2.0)
+    upstream: "HKUDS/CLI-Anything"
+  - kind: "fork"
+    name: "pluginart"
+    top_feature: "Language-agnostic plugin system (Go)"
+    place: "Outer Research Radar ring (group 3 sector)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "skip"  # doc 11: Skip
+    upstream: "dlahoza/pluginart"
+  - kind: "fork"
+    name: "spec-kit"
+    top_feature: "Spec-driven development, bug-fix and idea-assessment processes for coding agents"
+    place: "Brief template for docs/plans/briefs/"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern
+    upstream: "github/spec-kit"
+  - kind: "fork"
+    name: "rea"
+    top_feature: "Reverse-engineer apps and binaries with agents"
+    place: "Outer Research Radar ring (group 3 sector)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "skip"  # doc 11: Skip
+    upstream: "morluto/rea"
+  - kind: "fork"
+    name: "claude-code-settings"
+    top_feature: "Curated skills, sub-agents, config templates"
+    place: "Desk setup"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "feiskyer/claude-code-settings"
+  - kind: "fork"
+    name: "commands"
+    top_feature: "Archived original Claude Code slash commands"
+    place: "Outer Research Radar ring (group 3 sector)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "skip"  # doc 11: Skip
+    upstream: "wshobson/commands"
+  - kind: "fork"
+    name: "llm-council"
+    top_feature: "Several LLMs answer, review and rank each other, a chairman writes the final answer (no licence)"
+    place: "Council mode for simulations (SDT-SIM-003)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "pattern"  # doc 11: Pattern
+    upstream: "karpathy/llm-council"
+  - kind: "fork"
+    name: "agent2agent"
+    top_feature: "A2A protocol examples"
+    place: "Skill Forge (A2A star)"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "bhancockio/agent2agent"
+  - kind: "fork"
+    name: "adk-samples"
+    top_feature: "Upstream google/adk-recipes: ADK agent recipes and patterns"
+    place: "Your TRACE / ICARE stack"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "google/adk-recipes"
+  - kind: "fork"
+    name: "agent-development-kit-crash-course"
+    top_feature: "ADK crash course"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "bhancockio/agent-development-kit-crash-course"
+  - kind: "fork"
+    name: "adk-mcp-tutorial"
+    top_feature: "ADK + MCP tutorial"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "3"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "bhancockio/adk-mcp-tutorial"
+  - kind: "fork"
+    name: "skills"
+    top_feature: "mattpocock: small composable engineering skills (/grill-me, /to-spec, /tdd, /triage, /retro)"
+    place: ".agents/skills/engineering-core/; /retro in the Friday loop"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT)
+    upstream: "mattpocock/skills"
+  - kind: "fork"
+    name: "agent-rules-books"
+    top_feature: "AGENTS.md rule sets distilled from Clean Code, DDD, DDIA, Refactoring… in mini / nano / full sizes"
+    place: "Rules for worker desks (nano size saves context)"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "copy-skills"  # doc 11: Copy (MIT)
+    upstream: "mattpocock/agent-rules-books"
+  - kind: "fork"
+    name: "Ai-Claude-skills"
+    top_feature: "Upstream anthropics/skills: official Agent Skills (licence per skill)"
+    place: "Docs / PDF / XLSX skills for Jarvis"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "copy-skills"  # doc 11: Copy per-skill licence
+    upstream: "anthropics/skills"
+  - kind: "fork"
+    name: "antigravity-awesome-skills"
+    top_feature: "Upstream sickn33/agentic-awesome-skills: 3,000+ skills + local catalogue search"
+    place: "Skill discovery"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "sickn33/agentic-awesome-skills"
+  - kind: "fork"
+    name: "awesome-agent-skills"
+    top_feature: "1,000+ curated skills"
+    place: "Skill discovery"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "VoltAgent/awesome-agent-skills"
+  - kind: "fork"
+    name: "awesome-claude-skills"
+    top_feature: "Curated Claude skills list"
+    place: "Skill discovery"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "travisvn/awesome-claude-skills"
+  - kind: "fork"
+    name: "awesome-claude-code"
+    top_feature: "Curated Claude Code resources"
+    place: "Outer Research Radar ring (group 4 sector)"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "hesreallyhim/awesome-claude-code"
+  - kind: "fork"
+    name: "awesome-claude"
+    top_feature: "Curated Claude resources (CC0)"
+    place: "Outer Research Radar ring (group 4 sector)"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "webfuse-com/awesome-claude"
+  - kind: "fork"
+    name: "claude-code-best-practice"
+    top_feature: "Agentic-engineering practice guide"
+    place: "Outer Research Radar ring (group 4 sector)"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "shanraisshan/claude-code-best-practice"
+  - kind: "fork"
+    name: "claude-code-system-prompts"
+    top_feature: "Claude Code system and sub-agent prompts"
+    place: "Prompt design for Jarvis agents"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "Piebald-AI/claude-code-system-prompts"
+  - kind: "fork"
+    name: "system-prompts-and-models-of-ai-tools"
+    top_feature: "System prompts of many AI tools (GPL-3.0)"
+    place: "Outer Research Radar ring (group 4 sector)"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "learn"  # doc 11: Reference only
+    upstream: "x1xhlol/system-prompts-and-models-of-ai-tools"
+  - kind: "fork"
+    name: "modern-web-guidance"
+    top_feature: "Chrome team skills: modern web APIs, performance, accessibility, legacy-pattern scan"
+    place: "HUD + 2D route quality (SDT-UI-006)"
+    flagship: false
+    anonymous: false
+    group: "4"
+    verdict: "copy-skills"  # doc 11: Copy skill (Apache-2.0)
+    upstream: "GoogleChrome/modern-web-guidance"
+  - kind: "fork"
+    name: "open-design"
+    top_feature: "Local-first AI design workspace: prototypes, decks, motion; refactors a repo to a DESIGN.md"
+    place: "HUD design system draft"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "tool"  # doc 11: Tool (Apache-2.0)
+    upstream: "nexu-io/open-design"
+  - kind: "fork"
+    name: "taste-skill"
+    top_feature: "Art direction + reference images + browser check instead of generic AI pages"
+    place: "HUD / 2D route look"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "copy-skills"  # doc 11: Copy skill (MIT)
+    upstream: "Leonxlnx/taste-skill"
+  - kind: "fork"
+    name: "impeccable"
+    top_feature: "Design vocabulary (polish, bolder, critique, audit) + 62-rule deterministic slop detector, runs in CI"
+    place: "SDT-UI-006"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "tool"  # doc 11: Use detector in CI (Apache-2.0)
+    upstream: "pbakaus/impeccable"
+  - kind: "fork"
+    name: "hallmark"
+    top_feature: "Anti-slop page builder with 50 material themes, linted in a real browser"
+    place: "2D /portfolio theme"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "pattern"  # doc 11: Pattern (MIT)
+    upstream: "Nutlope/hallmark"
+  - kind: "fork"
+    name: "awesome-design-md"
+    top_feature: "DESIGN.md files of known brands for agents to follow"
+    place: "Write our own DESIGN.md"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "VoltAgent/awesome-design-md"
+  - kind: "fork"
+    name: "skill"
+    top_feature: "Upstream emilkowalski/skills: animation and design-engineering skills (curves, durations, review)"
+    place: "HUD motion rules"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "copy-skills"  # doc 11: Copy skill (MIT)
+    upstream: "emilkowalski/skills"
+  - kind: "fork"
+    name: "pretext"
+    top_feature: "Text measurement and layout without the DOM (Canvas / SVG)"
+    place: "Crisp 3D labels / holo-text layout"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "tool"  # doc 11: Use library (MIT)
+    upstream: "chenglou/pretext"
+  - kind: "fork"
+    name: "responsive-portfolio-website-chris"
+    top_feature: "HTML / CSS portfolio template"
+    place: "Outer Research Radar ring (group 5 sector)"
+    flagship: false
+    anonymous: false
+    group: "5"
+    verdict: "skip"  # doc 11: Skip
+    upstream: "bedimcode/responsive-portfolio-website-chris"
+  - kind: "fork"
+    name: "voicebox"
+    top_feature: "Local voice studio: 8 TTS engines, zero-shot voice cloning, 23 languages, emotion tags, dictation, API"
+    place: "Twin / Jarvis voices (SDT-RES-008, SDT-JRV-005)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "adopt"  # doc 11: Adopt as local service (MIT)
+    upstream: "jamiepine/voicebox"
+  - kind: "fork"
+    name: "personaplex-voice-agent"
+    top_feature: "Upstream NVIDIA/personaplex: real-time full-duplex speech-to-speech with persona prompts (code MIT; model licence separate)"
+    place: "Live talk with Jarvis (SDT-RES-008)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "learn"  # doc 11: Research
+    upstream: "NVIDIA/personaplex"
+  - kind: "fork"
+    name: "FluidVoice"
+    top_feature: "On-device dictation app (GPL-3.0, macOS first)"
+    place: "Outer Research Radar ring (group 6 sector)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "learn"  # doc 11: Reference only
+    upstream: "altic-dev/FluidVoice"
+  - kind: "fork"
+    name: "earshot"
+    top_feature: "Sound effects made in code: 922 designs, recipes from recorded parts, listening model, MCP server"
+    place: "Game sound pack (SDT-GEN-003)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "adopt"  # doc 11: Adopt as tool (MIT)
+    upstream: "Leonxlnx/earshot"
+  - kind: "fork"
+    name: "claude-code-video-toolkit"
+    top_feature: "Script → voice → visuals → render with Remotion; templates for demos, sprint reviews, Shorts; Blender 3D presenters"
+    place: "Devlogs + launch video (SDT-GEN-002)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "tool"  # doc 11: Tool (MIT)
+    upstream: "digitalsamba/claude-code-video-toolkit"
+  - kind: "fork"
+    name: "lemo-opuscar"
+    top_feature: "99 film styles in code for Claude (own licence; check REUSE file)"
+    place: "Cinematic trailer styles"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "tool"  # doc 11: Tool, check licence
+    upstream: "lemomo-ai/lemo-opuscar"
+  - kind: "fork"
+    name: "awesome-claude-video-skills"
+    top_feature: "Graded list of video-making skills (HyperFrames, Remotion, avatars)"
+    place: "Pick video tools"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "zhuyansen/awesome-claude-video-skills"
+  - kind: "fork"
+    name: "video-editing-skill"
+    top_feature: "Edits talking-head video: transcript, cut silences and retakes"
+    place: "Devlog editing"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "tool"  # doc 11: Tool (MIT)
+    upstream: "social-media-skills/video-editing-skill"
+  - kind: "fork"
+    name: "youtube-agent-skill"
+    top_feature: "11 YouTube skills: hook-scored scripts, title + thumbnail pairing lint, retention reader, EDL, Shorts finder"
+    place: "SDT-GEN-002"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT)
+    upstream: "Jakeschincariol/youtube-agent-skill"
+  - kind: "fork"
+    name: "claude-watch"
+    top_feature: "Claude watches a video: scene-change frames, captions-first transcript, 0–10 s hook microscope, pacing metrics, vault-ready report"
+    place: "/watch + Video Memory (14, SDT-OPS-008, SDT-JRV-011)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT)
+    upstream: "taoufik123-collab/claude-watch"
+  - kind: "fork"
+    name: "brag"
+    top_feature: "One-command 15–25 s launch video from a project's real code; /brag-slim needs no extra tools"
+    place: "Brag Studio (14, SDT-OPS-008, SDT-GEN-004)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT; music not copied)
+    upstream: "latent-spaces/brag"
+  - kind: "fork"
+    name: "watermarks-remover"
+    top_feature: "Strips AI watermarks from your own content"
+    place: "Outer Research Radar ring (group 6 sector)"
+    flagship: false
+    anonymous: false
+    group: "6"
+    verdict: "skip"  # doc 11: Skip
+    upstream: "guillaumemeyer/watermarks-remover"
+  - kind: "fork"
+    name: "markitdown"
+    top_feature: "Files and office documents → Markdown (PDF, DOCX, PPTX, XLSX, images with captions, audio transcripts, ZIP)"
+    place: "Jarvis ingest converters (SDT-JRV-006)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "adopt"  # doc 11: Adopt (MIT)
+    upstream: "microsoft/markitdown"
+  - kind: "fork"
+    name: "Unlimited-OCR"
+    top_feature: "Long-document OCR model (v2), Transformers / SGLang"
+    place: "Scanned-document fallback (SDT-JRV-006)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "learn"  # doc 11: Research
+    upstream: "baidu/Unlimited-OCR"
+  - kind: "fork"
+    name: "code-review-graph"
+    top_feature: "Tree-sitter code graph in one SQLite file, incremental updates, blast-radius analysis, MCP server"
+    place: "Lite Lab graphs for every repo (SDT-RES-007, SDT-REPO-002)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "adopt"  # doc 11: Adopt (MIT)
+    upstream: "tirth8205/code-review-graph"
+  - kind: "fork"
+    name: "GitNexus"
+    top_feature: "Code knowledge graph (symbols, calls, flows) + web graph explorer, multi-repo"
+    place: "Compare in SDT-RES-007; never vendor"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "tool"  # doc 11: Tool only (PolyForm Noncommercial)
+    upstream: "abhigyanpatwari/GitNexus"
+  - kind: "fork"
+    name: "firecrawl"
+    top_feature: "Web search / scrape API for agents (AGPL-3.0)"
+    place: "Research robot, optional"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "external"  # doc 11: External service only
+    upstream: "firecrawl/firecrawl"
+  - kind: "fork"
+    name: "last30days-skill"
+    top_feature: "Researches a topic across Reddit, X, YouTube, HN, Polymarket, web; scored, quoted summary"
+    place: "Research Radar robot (SDT-JRV-007)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "copy-skills"  # doc 11: Copy skill (MIT)
+    upstream: "mvanhorn/last30days-skill"
+  - kind: "fork"
+    name: "tinyfish-cookbook"
+    top_feature: "Web-agent sample apps"
+    place: "Outer Research Radar ring (group 7 sector)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "tinyfish-io/tinyfish-cookbook"
+  - kind: "fork"
+    name: "MCP-servers"
+    top_feature: "Reference MCP servers (filesystem, git, fetch, memory…); MIT → Apache-2.0 transition"
+    place: "Jarvis tool belt (SDT-JRV-007)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "tool"  # doc 11: Use servers
+    upstream: "modelcontextprotocol/servers"
+  - kind: "fork"
+    name: "public-apis"
+    top_feature: "List of free public APIs"
+    place: "Outer Research Radar ring (group 7 sector)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "public-apis/public-apis"
+  - kind: "fork"
+    name: "free-llm-api-resources"
+    top_feature: "List of free LLM API tiers"
+    place: "Tier-4 fallback options"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "jtig37/free-llm-api-resources"
+  - kind: "fork"
+    name: "awesome-n8n-templates"
+    top_feature: "280+ n8n automation templates"
+    place: "Possible connectors (Gmail, Calendar)"
+    flagship: false
+    anonymous: false
+    group: "7"
+    verdict: "learn"  # doc 11: Reference
+    upstream: "enescingoz/awesome-n8n-templates"
+  - kind: "fork"
+    name: "ai-job-search"
+    top_feature: "Claude Code job framework: evaluate postings, tailor CV, cover letters, interview prep"
+    place: "Career robot (SDT-JRV-007)"
+    flagship: false
+    anonymous: false
+    group: "8"
+    verdict: "pattern"  # doc 11: Pattern (MIT)
+    upstream: "ai-job-search-dev/ai-job-search"
+  - kind: "fork"
+    name: "career-ops"
+    top_feature: "Job agent that checks a posting is live, scores it 1–5 against your CV, drafts but never sends, names your skill gap after rejections"
+    place: "Career robot + skill-gap quests"
+    flagship: false
+    anonymous: false
+    group: "8"
+    verdict: "pattern"  # doc 11: Pattern (MIT)
+    upstream: "career-ops-hq/career-ops"
+  - kind: "fork"
+    name: "dossier"
+    top_feature: "Self-hosted resume / cover-letter / application tracker that never invents experience (AGPL-3.0)"
+    place: "Outer Research Radar ring (group 8 sector)"
+    flagship: false
+    anonymous: false
+    group: "8"
+    verdict: "external"  # doc 11: External tool only
+    upstream: "AienTech/dossier"
+  - kind: "fork"
+    name: "linkedin-agent-skill"
+    top_feature: "11 LinkedIn skills incl. profile score and humanizer"
+    place: "Content Studio robot"
+    flagship: false
+    anonymous: false
+    group: "8"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT)
+    upstream: "Jakeschincariol/linkedin-agent-skill"
+  - kind: "fork"
+    name: "founder-skill"
+    top_feature: "11 skills that test a business before launch: board, CFO, pricing, competitors, launch"
+    place: "Founder Board in Future Horizon"
+    flagship: false
+    anonymous: false
+    group: "8"
+    verdict: "copy-skills"  # doc 11: Copy skills (MIT)
+    upstream: "Jakeschincariol/founder-skill"
+  - kind: "fork"
+    name: "day-trader-skill"
+    top_feature: "11 day-trading skills"
+    place: "Outer Research Radar ring (group 8 sector)"
+    flagship: false
+    anonymous: false
+    group: "8"
+    verdict: "skip"  # doc 11: Skip (high-risk domain)
+    upstream: "Jakeschincariol/day-trader-skill"
+  - kind: "fork"
+    name: "Soup"
+    top_feature: "Fine-tune / post-train from one YAML; 8B on a 4 GB GPU; soup serve collects feedback for a continual-learning loop"
+    place: "Persona LoRA for the Twin (SDT-RES-009)"
+    flagship: false
+    anonymous: false
+    group: "9"
+    verdict: "adopt"  # doc 11: Research → adopt
+    upstream: "MakazhanAlpamys/Soup"
+  - kind: "fork"
+    name: "nanochat"
+    top_feature: "Minimal full-stack LLM training harness (tokeniser → pretrain → finetune → eval → chat)"
+    place: "Skill Forge (training star)"
+    flagship: false
+    anonymous: false
+    group: "9"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "karpathy/nanochat"
+  - kind: "fork"
+    name: "nanoGPT"
+    top_feature: "Small GPT training / finetuning"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "9"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "karpathy/nanoGPT"
+  - kind: "fork"
+    name: "train-llm-from-scratch"
+    top_feature: "LLM training walkthrough"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "9"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "FareedKhan-dev/train-llm-from-scratch"
+  - kind: "fork"
+    name: "Hands-On-Large-Language-Models"
+    top_feature: "O'Reilly book code"
+    place: "Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "9"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "HandsOnLLM/Hands-On-Large-Language-Models"
+  - kind: "fork"
+    name: "build-your-own-x"
+    top_feature: "Master programming by recreating your favorite technologies from scratch."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "codecrafters-io/build-your-own-x"
+  - kind: "fork"
+    name: "developer-roadmap"
+    top_feature: "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "nilbuild/developer-roadmap"
+  - kind: "fork"
+    name: "Python"
+    top_feature: "All Algorithms implemented in Python"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "TheAlgorithms/Python"
+  - kind: "fork"
+    name: "computer-science-end-to-end"
+    top_feature: "🎓 Path to a free self-taught education in Computer Science!"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "ossu/computer-science"
+  - kind: "fork"
+    name: "awesome-llm-apps"
+    top_feature: "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "Shubhamsaboo/awesome-llm-apps"
+  - kind: "fork"
+    name: "app-ideas"
+    top_feature: "A Collection of application ideas which can be used to improve your coding skills."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "florinpop17/app-ideas"
+  - kind: "fork"
+    name: "ML-For-Beginners"
+    top_feature: "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "microsoft/ML-For-Beginners"
+  - kind: "fork"
+    name: "ai-engineering-from-scratch"
+    top_feature: "Learn AI Engineering! Learn it"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "rohitg00/ai-engineering-from-scratch"
+  - kind: "fork"
+    name: "openai-cookbook"
+    top_feature: "Examples and guides for using the OpenAI API"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "openai/openai-cookbook"
+  - kind: "fork"
+    name: "awesome-machine-learning"
+    top_feature: "A curated list of awesome Machine Learning frameworks, libraries and software."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "josephmisiti/awesome-machine-learning"
+  - kind: "fork"
+    name: "Made-With-ML"
+    top_feature: "Learn how to develop, deploy and iterate on production-grade ML applications."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "GokuMohandas/Made-With-ML"
+  - kind: "fork"
+    name: "ai-engineering-hub"
+    top_feature: "In-depth tutorials on LLMs, RAGs and real-world AI agent applications."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "patchy631/ai-engineering-hub"
+  - kind: "fork"
+    name: "prompt-eng-interactive-tutorial"
+    top_feature: "Anthropic's Interactive Prompt Engineering Tutorial"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "anthropics/prompt-eng-interactive-tutorial"
+  - kind: "fork"
+    name: "google-styleguide-production"
+    top_feature: "Style guides for Google-originated open-source projects"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "google/styleguide"
+  - kind: "fork"
+    name: "ML-From-Scratch"
+    top_feature: "Machine Learning From Scratch"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "eriklindernoren/ML-From-Scratch"
+  - kind: "fork"
+    name: "awesome-generative-ai-guide"
+    top_feature: "A one stop repository for generative AI research updates, interview resources, notebooks and much more!"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "aishwaryanr/awesome-generative-ai-guide"
+  - kind: "fork"
+    name: "awesome-datascience"
+    top_feature: ":memo: An awesome Data Science repository to learn and apply for real world problems."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "academic/awesome-datascience"
+  - kind: "fork"
+    name: "ML-cs249r_book"
+    top_feature: "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | htt"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "harvard-edge/cs249r_book"
+  - kind: "fork"
+    name: "stanford-cs-229-machine-learning"
+    top_feature: "VIP cheatsheets for Stanford's CS 229 Machine Learning"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "afshinea/stanford-cs-229-machine-learning"
+  - kind: "fork"
+    name: "ds-cheatsheets"
+    top_feature: "List of Data Science Cheatsheets to rule the world"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "FavioVazquez/ds-cheatsheets"
+  - kind: "fork"
+    name: "AI-Project-Gallery"
+    top_feature: "This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and G"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "KalyanM45/AI-Project-Gallery"
+  - kind: "fork"
+    name: "stanford-cme-295-transformers-large-language-models"
+    top_feature: "VIP cheatsheet for Stanford's CME 295 Transformers and Large Language Models"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "afshinea/stanford-cme-295-transformers-large-language-models"
+  - kind: "fork"
+    name: "DataScienceResources"
+    top_feature: "Open Source Data Science Resources."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "jonathan-bower/DataScienceResources"
+  - kind: "fork"
+    name: "Strivers-A2Z-DSA-Sheet"
+    top_feature: "Contains everything related to Stiver's A2Z sheet along with question, approach and code."
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "Codensity30/Strivers-A2Z-DSA-Sheet"
+  - kind: "fork"
+    name: "RAG-Tutorials"
+    top_feature: "Learning resource"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "krishnaik06/RAG-Tutorials"
+  - kind: "fork"
+    name: "Pradeep-FNSPID_Financial_News_Dataset"
+    top_feature: "FNSPID: A Comprehensive Financial News Dataset in Time Series"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: true
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "Zdong104/FNSPID_Financial_News_Dataset"
+  - kind: "fork"
+    name: "Book-Agentic_Design_Patterns"
+    top_feature: "Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems by Antonio Gulli"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "AnkunHuang/Agentic_Design_Patterns"
+  - kind: "fork"
+    name: "Agentic-LanggraphCrash-course"
+    top_feature: "Learning resource"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "krishnaik06/Agentic-LanggraphCrash-course"
+  - kind: "fork"
+    name: "Langchain-V1-Crash-Course"
+    top_feature: "Learning resource"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "krishnaik06/Langchain-V1-Crash-Course"
+  - kind: "fork"
+    name: "MCPSERVERLangchain"
+    top_feature: "Learning resource"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "krishnaik06/MCPSERVERLangchain"
+  - kind: "fork"
+    name: "pradeep-MarketInsight"
+    top_feature: "This repository contains a comprehensive stock market analysis project that integrates historical data with re"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: true
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "KalyanM45/MarketInsight"
+  - kind: "fork"
+    name: "Strivers_A2Z_DSA-Python"
+    top_feature: "Solutions to problems from Striver's A2Z DSA Course, covering essential DSA concepts with problems sourced fro"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "SatyamVyas04/Strivers_A2Z_DSA"
+  - kind: "fork"
+    name: "Medical-Assisstant"
+    top_feature: "The Medical Query Generator is a web application that leverages Google's GenerativeAI to generate detailed and"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "KalyanM45/Medical-Assisstant"
+  - kind: "fork"
+    name: "Chatbot-Using-Langchain"
+    top_feature: "This Streamlit app, \"LangChain ChatBot,\" invites users to input queries, utilizing the LangChain library and"
+    place: "Library shelf in Skill Forge"
+    flagship: false
+    anonymous: false
+    group: "10"
+    verdict: "learn"  # doc 11: Learn
+    upstream: "KalyanM45/Chatbot-Using-Langchain"
