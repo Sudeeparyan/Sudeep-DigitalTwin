@@ -1,0 +1,432 @@
+{
+  "schema": "sdt.biography/1",
+  "person": {
+    "name": "G. Sudeep Aryan",
+    "headline": "AI and Forward-Deployed Engineer",
+    "summary": "AI and Forward-Deployed Engineer specializing in integrating production-grade LLM systems, agentic workflows, and ML models into complex legacy and enterprise environments across multiple industries. Combines full-stack and backend integration engineering with applied AI architecture to improve operational speed, accuracy, and reliability without disrupting mission-critical core systems.",
+    "location": "Dublin, Ireland",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Sudeeparyan"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sudeep-aryan/"
+      }
+    ]
+  },
+  "education": [
+    {
+      "id": "national-college-of-ireland",
+      "institution": "National College of Ireland",
+      "degree": "Master of Science",
+      "field": "Artificial Intelligence",
+      "start": "2025",
+      "end": "2026",
+      "location": "Ireland",
+      "era": "msc",
+      "highlights": []
+    },
+    {
+      "id": "amrita-vishwa-vidyapeetham",
+      "institution": "Amrita Vishwa Vidyapeetham",
+      "degree": "Bachelor of Technology",
+      "field": null,
+      "start": "2019",
+      "end": "2023",
+      "location": "Coimbatore",
+      "era": "btech",
+      "highlights": [
+        "Grade : First Class"
+      ]
+    },
+    {
+      "id": "sri-chaitanya-institutions",
+      "institution": "Sri Chaitanya Institutions",
+      "degree": "Higher Secondary Education",
+      "field": null,
+      "start": "2017",
+      "end": "2019",
+      "location": "Vijayawada",
+      "era": "school",
+      "highlights": [
+        "Percentage : 94%"
+      ]
+    },
+    {
+      "id": "sri-chaitanya-high-school",
+      "institution": "Sri Chaitanya High School",
+      "degree": "Secondary Education",
+      "field": null,
+      "start": "2016",
+      "end": "2017",
+      "location": "Vijayawada",
+      "era": "school",
+      "highlights": [
+        "Percentage : 93%"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "soliton-technologies",
+      "organisation": "Soliton Technologies",
+      "role": "Senior Project Engineer (R&D Department)",
+      "start": "2023-01",
+      "end": null,
+      "location": null,
+      "highlights": [
+        "Senior Project Engineer — AI R&D & Mentorship",
+        "Agent Protocols & Systems Architecture",
+        "AI R&D Leadership & Team Enablement",
+        "Business Integration & Proof-of-Concepts",
+        "Project Engineer — AI Solutions & GenAI Systems",
+        "AI Solutions for Engineering Workflows",
+        "Generative AI Systems & Advanced Techniques",
+        "AI Infrastructure Scaling & Latency Reduction",
+        "Internship — ML Validation Tool, Cloud Migration & Full-Stack Development",
+        "Built an Intelligent ML-Powered Validation Tool",
+        "Led Cloud Migration & Automated MLOps Pipeline",
+        "Mastered React, Python, and Full-Stack Development"
+      ],
+      "skills": []
+    },
+    {
+      "id": "edureka",
+      "organisation": "Edureka",
+      "role": "Full Stack Web Developer (Internship)",
+      "start": "2021-07",
+      "end": "2022-02",
+      "location": null,
+      "highlights": [
+        "Eight months Internship on Full-Stack Web Development with React Front-end and NodeJs Backend.",
+        "Edureka Internship — Full-Stack Web Development",
+        "Kickstarted My Software Development Journey During COVID",
+        "Built a Full-Stack Web Application (React, Node.js, Python)",
+        "Gained Expertise in Scalable Web Architecture"
+      ],
+      "skills": []
+    },
+    {
+      "id": "dr-narla-tatarao-thermal-power-station",
+      "organisation": "Dr. Narla Tatarao Thermal Power Station",
+      "role": "Implant Training",
+      "start": "2021-05",
+      "end": "2021-07",
+      "location": null,
+      "highlights": [
+        "Industrial Visits and Familiarization in working of thermal power plant.",
+        "Thermal Power Plant Training — VTPS",
+        "Explored Complete Thermal Power Generation Workflow",
+        "Hands-On Learning in Real Industrial Environment",
+        "Strengthened Engineering and System-Level Thinking"
+      ],
+      "skills": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "ai-academy",
+      "title": "AI Academy",
+      "summary": "To build an interactive platform that provides structured AI education through recorded classes, mentorship, real-world projects, and the latest AI updates empowering students and professionals to learn and apply AI skills effectively.",
+      "tech": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "TensorFlow",
+        "PyTorch",
+        "OpenAI APIs"
+      ],
+      "repo": null,
+      "url": "https://ai-academy-m8m2.onrender.com",
+      "image": null
+    },
+    {
+      "id": "ai-knowledge-base",
+      "title": "AI Knowledge Base",
+      "summary": "To create a centralized and intelligent documentation hub that captures AI research, best practices, reusable components, and expert insights—making it easier for teams to build, scale, and collaborate on Generative AI solutions..",
+      "tech": [
+        "React",
+        "GraphQL",
+        "MongoDB",
+        "Semantic Search",
+        "Vector Databases"
+      ],
+      "repo": "AI_Knowledge_Base",
+      "url": "https://ai-knowledgebase.onrender.com",
+      "image": "assets/ai-knowledge-base.png"
+    },
+    {
+      "id": "ai-notebook",
+      "title": "AI Notebook",
+      "summary": "To develop an AI-powered note-taking and study assistant that helps students upload, analyze, and interact with their academic content—delivering personalized insights, summaries, and academic recommendations through a custom language model.",
+      "tech": [
+        "Python",
+        "React",
+        "TensorFlow",
+        "NLP",
+        "Data Visualization Libraries"
+      ],
+      "repo": null,
+      "url": "https://studio--ai-notebook-for-bharat.us-central1.hosted.app/",
+      "image": "assets/ai-notebook.png"
+    },
+    {
+      "id": "ai-solution-builder",
+      "title": "AI Solution Builder",
+      "summary": "To develop a smart, question-driven platform that guides developers in designing and implementing optimal AI application architectures—reducing research time and enabling faster, more accurate solution building through automated suggestions and visual diagrams.",
+      "tech": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "D3.js",
+        "AI Decision Systems"
+      ],
+      "repo": null,
+      "url": "https://ai-solutionbuilder.onrender.com",
+      "image": "assets/ai-solution-builder.png"
+    },
+    {
+      "id": "ai-finance",
+      "title": "AI Finance",
+      "summary": "To build a secure, intelligent AI finance platform that transforms structured financial data into real-time, personalized insights—empowering individuals and families to make smarter financial decisions through an AI-powered assistant.",
+      "tech": [
+        "React",
+        "Python",
+        "GraphQL",
+        "Google Vertex AI",
+        "Firebase(Database&Auth)",
+        "Gemini",
+        "ADK",
+        "MCP Server",
+        "GCP"
+      ],
+      "repo": null,
+      "url": null,
+      "image": "assets/ai-finance.png"
+    },
+    {
+      "id": "s-cart-e-commerce-prototype",
+      "title": "S-Cart (E-commerce Prototype)",
+      "summary": "Created an e-commerce web page that incorporates all the concepts and skills I acquired during my internship.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "JavaScript",
+        "React",
+        "Nodejs",
+        "MongoDB",
+        "Express",
+        "Heroku",
+        "Docker",
+        "Kubernetes",
+        "Prometheus"
+      ],
+      "repo": "SudeepCart",
+      "url": "https://Sudeeparyan.github.io/SudeepCart",
+      "image": null
+    },
+    {
+      "id": "s-movies-e-commerce-prototype",
+      "title": "S-Movies (E-commerce Prototype)",
+      "summary": "To build a movie ticketing and streaming platform that handles large catalogs of content while providing personalized recommendations and a smooth user experience.",
+      "tech": [],
+      "repo": "S-Movies",
+      "url": null,
+      "image": null
+    },
+    {
+      "id": "weather-applications",
+      "title": "Weather Applications",
+      "summary": "To create a reliable and user-friendly weather application that provides accurate forecasts and visualizations while handling API rate limits and data inconsistencies from third-party weather services.",
+      "tech": [],
+      "repo": "WeatherApp.github.io",
+      "url": null,
+      "image": null
+    },
+    {
+      "id": "planner",
+      "title": "Planner",
+      "summary": "To build a comprehensive planning application that helps users manage their time efficiently while integrating with various calendar systems and accommodating recurring events and complex scheduling rules.",
+      "tech": [],
+      "repo": "Planner_final",
+      "url": null,
+      "image": null
+    },
+    {
+      "id": "self-driving-rover",
+      "title": "Self-Driving Rover",
+      "summary": "Implementation of self driving rover using ML(Reinforcement learning) with Raspberry pi, which is able to detect and avoid obstacles in its path and also able to move in the given lane.",
+      "tech": [
+        "Raspberry Pi 3b+",
+        "NVIDIA's CNN model",
+        "Ultra-sonic sensor",
+        "Pi camera",
+        "Servo motor",
+        "DC motors"
+      ],
+      "repo": null,
+      "url": null,
+      "image": "assets/self-driving-rover.jpg"
+    },
+    {
+      "id": "quadcopter",
+      "title": "Quadcopter",
+      "summary": "To build a drone with four wings and complete the given task.",
+      "tech": [
+        "Arduino UNO",
+        "ESC",
+        "Bluetooth Module",
+        "PDB"
+      ],
+      "repo": null,
+      "url": null,
+      "image": null
+    }
+  ],
+  "skill_groups": [
+    {
+      "group": "Artificial Intelligence",
+      "items": [
+        "Prompt Engineering",
+        "RAG",
+        "MCP",
+        "A2A",
+        "Agent Development Kit",
+        "Lang Chain",
+        "Llama Index",
+        "Fine Tuning",
+        "NLP",
+        "Deep Learning Architectures",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn"
+      ]
+    },
+    {
+      "group": "Programming Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "C",
+        "C++"
+      ]
+    },
+    {
+      "group": "Web Technologies",
+      "items": [
+        "React",
+        "Next.js",
+        "Redux Toolkit",
+        "VueJS",
+        "RTKQuery",
+        "Polymer",
+        "HTML",
+        "CSS",
+        "NodeJS"
+      ]
+    },
+    {
+      "group": "Cloud Platforms",
+      "items": [
+        "Microsoft Azure",
+        "Google Cloud Platform"
+      ]
+    },
+    {
+      "group": "DevOps Tools",
+      "items": [
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "Prometheus",
+        "Jenkins",
+        "Ansible"
+      ]
+    },
+    {
+      "group": "Tools & Services",
+      "items": [
+        "Microsoft Fabric",
+        "Firebase Studio",
+        "Data Modeling",
+        "Database Design",
+        "Data Visualization (Power BI)"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "issuer": "Coursera",
+      "date": null,
+      "url": null
+    },
+    {
+      "id": "neural-networks-and-deep-learning",
+      "name": "Neural Networks and Deep Learning",
+      "issuer": "Coursera",
+      "date": null,
+      "url": "https://coursera.org/share/fcb4031aa63c0af7e4b748f3048b5cc6"
+    },
+    {
+      "id": "full-stack-web-development",
+      "name": "Full Stack Web Development",
+      "issuer": "Edureka",
+      "date": null,
+      "url": "https://www.edureka.co/certificates/mycertificate/3a96f454fcc70b6179e000e39acb12db"
+    },
+    {
+      "id": "data-structures-and-algorithms",
+      "name": "Data structures and Algorithms",
+      "issuer": "Coursera",
+      "date": null,
+      "url": null
+    },
+    {
+      "id": "google-professional-workspace-administrator",
+      "name": "Google Professional Workspace Administrator",
+      "issuer": "Coursera",
+      "date": null,
+      "url": "https://coursera.org/share/6df1859e3ed67b74db0b2fcd49b0e245"
+    },
+    {
+      "id": "microsoft-azure-cloud-computing",
+      "name": "Microsoft Azure Cloud Computing",
+      "issuer": "Microsoft",
+      "date": null,
+      "url": "https://learn.microsoft.com/en-us/users/gaddameedisudeeparyan-0368/credentials/ae910c93a6319ac3"
+    },
+    {
+      "id": "prompt-engineering",
+      "name": "Prompt Engineering",
+      "issuer": "DeepLearning.AI",
+      "date": null,
+      "url": "https://learn.deeplearning.ai/accomplishments/2f77cd4e-0b44-4781-8326-22c620e64886?usp=sharing"
+    },
+    {
+      "id": "large-language-model",
+      "name": "Large Language Model",
+      "issuer": "DeepLearning.AI",
+      "date": null,
+      "url": "https://learn.deeplearning.ai/accomplishments/2f2020ba-f867-4db9-b564-7ae394d50541?usp=sharing"
+    },
+    {
+      "id": "fine-tuning",
+      "name": "Fine Tuning",
+      "issuer": "DeepLearning.AI",
+      "date": null,
+      "url": "https://learn.deeplearning.ai/accomplishments/6c2f4b32-a3d5-4dad-bd92-2be4aa8f8a7c?usp=sharing"
+    },
+    {
+      "id": "agents-lang-graph-agents",
+      "name": "Agents - Lang Graph Agents",
+      "issuer": "LangChain Academy",
+      "date": null,
+      "url": "https://academy.langchain.com/certificates/oax3vhmzud"
+    }
+  ]
+}

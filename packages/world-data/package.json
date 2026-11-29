@@ -8,11 +8,12 @@
     "codegen": "node scripts/codegen.mjs",
     "codegen:check": "node scripts/codegen.mjs --check",
     "verify": "node scripts/codegen.mjs --check",
-    "test": "npm run test:ts && npm run test:py && npm run test:curation && npm run test:scan",
+    "test": "npm run test:ts && npm run test:py && npm run test:curation && npm run test:scan && npm run test:bio",
     "test:ts": "node --test contract-tests/roundtrip.test.ts",
     "test:py": "uv run --quiet --no-project --with pydantic==2.14.4 --with jsonschema==4.26.0 --with pyyaml==6.0.3 python -m unittest discover -s contract-tests",
     "test:curation": "uv run --quiet --no-project --with pyyaml==6.0.3 --with pydantic==2.14.4 python -m unittest discover -s curation",
-    "test:scan": "node --test tests/privacy-scan.test.mjs"
+    "test:scan": "node --test tests/privacy-scan.test.mjs",
+    "test:bio": "node --test biography/biography.test.ts"
   },
   "dependencies": {
     "zod": "3.25.76"

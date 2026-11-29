@@ -1,0 +1,47 @@
+[
+  {
+    "file": "assets/ai-finance.png",
+    "source": "sudeeparyan.github.io@87bc39ee5c0d:src/Images/Projects/AI-Academy/AI_Finance4.png",
+    "author": "G. Sudeep Aryan (owner)",
+    "licence": "Owner-authored",
+    "sha256": "89799bcbb2b1a53c472dac5029f379ab34599aa7343d139273199ab81b911a0f",
+    "bytes": 97508,
+    "review": "empty chat screen; no figures or accounts"
+  },
+  {
+    "file": "assets/ai-knowledge-base.png",
+    "source": "sudeeparyan.github.io@87bc39ee5c0d:src/Images/Projects/AI-Academy/AI_KnowledgeBase.png",
+    "author": "G. Sudeep Aryan (owner)",
+    "licence": "Owner-authored",
+    "sha256": "1d2f7170544bef86c9e5d4cf4ff143863672f09d2c5ede428cd87c9b22e5e6b2",
+    "bytes": 166060,
+    "review": "UI screenshot; no personal data seen"
+  },
+  {
+    "file": "assets/ai-notebook.png",
+    "source": "sudeeparyan.github.io@87bc39ee5c0d:src/Images/Projects/AI-Academy/AI_Notebook.png",
+    "author": "G. Sudeep Aryan (owner)",
+    "licence": "Owner-authored",
+    "sha256": "ecbadbc4ef6d4bb6ab80278836623f1214e4febb227189441a445ca29334975f",
+    "bytes": 91251,
+    "review": "UI screenshot; only a reserved example.com placeholder account"
+  },
+  {
+    "file": "assets/ai-solution-builder.png",
+    "source": "sudeeparyan.github.io@87bc39ee5c0d:src/Images/Projects/AI-Academy/AI_Solution_Builder_1.png",
+    "author": "G. Sudeep Aryan (owner)",
+    "licence": "Owner-authored",
+    "sha256": "499d76f9ad700988b5e5b706ffdedcf6ecb14fa0dcc8d453ac0d78ce31f62fce",
+    "bytes": 383400,
+    "review": "UI screenshot; no personal data seen"
+  },
+  {
+    "file": "assets/self-driving-rover.jpg",
+    "source": "sudeeparyan.github.io@87bc39ee5c0d:src/Images/Projects/rover.jpg",
+    "author": "G. Sudeep Aryan (owner)",
+    "licence": "Owner-authored",
+    "sha256": "909e47fd93d9c10c23c605c8e846b4c319825c953174af1b711429181f80da1d",
+    "bytes": 97235,
+    "review": "photo of the rover hardware; no people; no EXIF"
+  }
+]

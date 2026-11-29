@@ -18,6 +18,8 @@ Third-party code and assets used in Sudeep-DigitalTwin. Rule: `AGENTS.md` R19 an
 
 The old portfolio ([Sudeeparyan/sudeeparyan.github.io](https://github.com/Sudeeparyan/sudeeparyan.github.io) at `87bc39ee5c0d`) was vendored until 2026-11-29 and is no longer redistributed here (`AGENTS.md` R16); only cleaned data derived from it is committed.
 
+The 5 images in `packages/world-data/biography/assets/` come from that portfolio at `87bc39ee5c0d` (owner-authored; per image in `biography/licences.json`). The AI Academy family screenshots show a co-founded product: the owner should confirm authorship (`Q23`).
+
 ## Skill packs (`.agents/skills/`)
 
 Added by `SDT-RES-004`. Read-only clones from the git-ignored `example_code/` ([docs/EXAMPLE_CODE.md](docs/EXAMPLE_CODE.md)), copied file by file; nothing was installed or run. Only rows whose verdict in [11 §4](docs/plans/11-GITHUB-REPO-INVENTORY.md) is *Vendor* or *Copy skills* were used (`AGENTS.md` R24). Each upstream licence (and `NOTICE`, where one exists) is kept in the pack's `LICENSES/` folder. The router is [.agents/SKILL_ROUTER.md](.agents/SKILL_ROUTER.md), which also records what was left out and why.

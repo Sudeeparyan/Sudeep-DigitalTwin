@@ -103,9 +103,9 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-007",
    "ports": "8142",
-   "state": "working",
-   "task": "SDT-DATA-002",
-   "since": "2026-11-29 00:14",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-29 01:48",
    "seen_how": null,
    "stop_at": null,
@@ -229,32 +229,6 @@
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-DATA-002",
-   "app": "SDT",
-   "title": "Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy",
-   "brief": "docs/plans/briefs/SDT-DATA-002.md",
-   "for": "sonnet5",
-   "state": "doing",
-   "needs": [
-    "SDT-DATA-001",
-    "SDT-OPS-002"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "scripts/extract-portfolio.mjs",
-    "packages/world-data/biography"
-   ],
-   "ms": "SDT-M1",
-   "branch": "lane/sonnet5/SDT-DATA-002",
-   "note": "committed d57d665 on lane/sonnet5/SDT-DATA-002 (not pushed); 15/15 tests; RESULT in docs/results/SDT-DATA-002.md; awaiting lead review (not marked done)",
-   "claim": 1,
-   "holder": "sonnet5",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1876,6 +1850,14 @@
  ],
  "done": [
   {
+   "id": "SDT-DATA-002",
+   "app": "SDT",
+   "title": "Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy",
+   "by": "sonnet5",
+   "finished": "2026-11-29 01:59",
+   "result": "merged: biography bundle (4 education, 3 experience, 11 projects, 10 certs, 39 skills, 5 reviewed images); extractor reads a local pinned clone; found personal data in the vendored portfolio, now removed (74e4c6f)"
+  },
+  {
    "id": "SDT-QA-001",
    "app": "SDT",
    "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
@@ -2135,6 +2117,13 @@
    "text": "Privacy (R16): the removed old-portfolio snapshot is still in this public repo's git history (and on the merged task/* branches). May claude rewrite history and force-push to purge it, and delete those merged branches? Default: no, nothing is rewritten without you. Also fix it at the source: your public sudeeparyan.github.io repo still publishes the same files.",
    "unblocks": "—",
    "asked": "2026-11-29 01:55"
+  },
+  {
+   "id": "Q23",
+   "app": "SDT",
+   "text": "Biography (SDT-DATA-002): confirm you authored the 4 AI Academy family screenshots (co-founded product); release the 3 held-back company projects? Default: keep them held back; images stay until you say otherwise.",
+   "unblocks": "—",
+   "asked": "2026-11-29 01:59"
   }
  ],
  "milestones": [
@@ -2150,7 +2139,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 5
+   "done": 6
   },
   {
    "id": "SDT-M2",
@@ -2207,6 +2196,6 @@
   }
  ],
  "holds": {},
- "next_q": 23,
- "render_hash": "c8249c2959f52d2841a6d682f1c68da9e36741ae1d9dcd23319063abeea740a7"
+ "next_q": 24,
+ "render_hash": "71d48ec5d2c57952315a2429f09399d1b51957b9c269c89eec9d7d7ae8bb3623"
 }
