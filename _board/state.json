@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "working",
-   "task": "SDT-JRV-001",
-   "since": "2026-11-29 09:07",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-29 09:07",
    "seen_how": null,
    "stop_at": null,
@@ -229,33 +229,6 @@
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-JRV-001",
-   "app": "SDT",
-   "title": "jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap",
-   "brief": "docs/plans/briefs/SDT-JRV-001.md",
-   "for": "claude",
-   "state": "doing",
-   "needs": [
-    "SDT-RES-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core",
-    "pyproject.toml",
-    "uv.lock",
-    "docs/results/SDT-JRV-001.md"
-   ],
-   "ms": "SDT-M1",
-   "branch": "task/SDT-JRV-001",
-   "note": "RES-003 split: Claude CLI half done here (claude.exe from the VS Code extension), agy half stays with RES-003/gemini. Owner asked to start the Jarvis brain 2026-11-29.",
-   "claim": 1,
-   "holder": "claude",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1729,6 +1702,14 @@
  ],
  "done": [
   {
+   "id": "SDT-JRV-001",
+   "app": "SDT",
+   "title": "jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap",
+   "by": "claude",
+   "finished": "2026-11-29 09:26",
+   "result": "merged: jarvis-core: router (4 tiers, policies, breaker with reset time, owner reserve), owner gate (token+loopback; no caller = visitor), daily cap (reserve before call). 69 tests, 6/6 mutants caught, CI 5/5. Live: Claude answered via real server in 3.0 s; Tiers 1/3/4 refuse with real reasons (no Ollama, no agy, cap 0)"
+  },
+  {
    "id": "SDT-OPS-010",
    "app": "SDT",
    "title": "Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges",
@@ -2074,7 +2055,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 8
+   "done": 9
   },
   {
    "id": "SDT-M2",
@@ -2134,5 +2115,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "a2bee5adab129950714bebc050d37fc2258759bdcfd6edf4e6527dd35a396d01"
+ "render_hash": "b2ca7c8bb82cf1e6a4f49168e07ba0c5a7ecb8a13535984e61b5d7109bea31ec"
 }

@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 09:07 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 09:26 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -31,7 +31,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | working | SDT-JRV-001: jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate f | 09:07 | 09:07 board | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 09:07 | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
@@ -77,7 +77,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | blocked | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
 | [SDT-REPO-001](./docs/plans/briefs/SDT-REPO-001.md) | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | todo | SDT-DATA-001 | — |
-| [SDT-JRV-001](./docs/plans/briefs/SDT-JRV-001.md) | SDT | jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap | claude | doing | SDT-RES-001 | task/SDT-JRV-001 · RES-003 split: Claude CLI half done here (claude.exe from the VS Code extension), agy half stays with RES-003/gemini. Owner asked to start th |
 | SDT-JRV-002 | SDT | Knowledge Vault | claude | todo | SDT-JRV-001, SDT-DATA-001 | — |
 | SDT-OPS-004 | SDT | Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a) | claude | todo | SDT-JRV-002 | — |
 | [SDT-OPS-007](./docs/plans/briefs/SDT-OPS-007.md) | SDT | Always-on builder runner (13 §4.1) | claude | todo | SDT-OPS-001, SDT-RES-003 | — |
@@ -143,7 +142,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | Milestone | App | Goal | Open tasks | Merged | State |
 |---|---|---|---|---|---|
 | SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 5 | 9 | open |
-| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 6 | 8 | open |
+| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 5 | 9 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 11 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
 | SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 14 | 0 | open |
@@ -157,6 +156,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-JRV-001 | SDT | jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap | claude | 09:26 | merged: jarvis-core: router (4 tiers, policies, breaker with reset time, owner reserve), owner gate (token+loopback; no caller = visitor), daily cap (reserve before call). 69 tests, 6/6 mutants caught, CI 5/5. Live: Claude answered via real server in 3.0 s; Tiers 1/3/4 refuse with real reasons (no Ollama, no agy, cap 0) |
 | SDT-OPS-010 | SDT | Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges | claude | 08:53 | merged: 158b4d8: load_state retries on Windows PermissionError; real-process test fails on old code, passes now; CI 5/5 green; stale Q/R ranges fixed |
 | SDT-HUB-002 | SDT | Agent Hub intake gate for new skills + weekly update check (15 §5) | claude | 02:56 | merged: intake gate (rejects find-skills' -g -y line; console-only owner approval), search-only find-skills, weekly update check; last30days upstream moved |
 | SDT-HUB-004 | SDT | 2D /hub page + Agent Office skill wall data layer (15 §8) | claude | 02:50 | merged: /hub page: 93 skills + 13 robots, search/filters, no 3D engine on the hub; capture determinism fixed (10/10) |
