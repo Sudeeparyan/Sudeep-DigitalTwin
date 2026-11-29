@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-28 23:59 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 00:02 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -23,20 +23,20 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 ## 2. Notices
 
-- 17:14: Research merged: RES-001 OpenJarvis map, RES-002 billion-context, RES-005 avatar (recommend pipeline B), RES-006 machines (AI_Academy too thin; VisionIreland_DUB14 suggested for Q3)
-- 16:57: Q7 answered: Standalone board in this repo (lead, 2026-11-28): the ai_world board resolves app desks under its own root, so a project outside it would need board.py changes on a live shared board. Can move later.
+- 28 Nov 17:14: Research merged: RES-001 OpenJarvis map, RES-002 billion-context, RES-005 avatar (recommend pipeline B), RES-006 machines (AI_Academy too thin; VisionIreland_DUB14 suggested for Q3)
+- 28 Nov 16:57: Q7 answered: Standalone board in this repo (lead, 2026-11-28): the ai_world board resolves app desks under its own root, so a project outside it would need board.py changes on a live shared board. Can move later.
 
 ## 3. Who is doing what
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | working | SDT-OPS-008: Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25 | 23:39 | 23:39 board | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 28 Nov 23:39 | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
-| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 23:50 | — |
+| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 28 Nov 23:50 | — |
 | **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
 | **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | — | — |
-| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 23:56 | — |
+| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 28 Nov 23:56 | — |
 
 ## 4. Waiting on you
 
@@ -128,7 +128,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
 | SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
 | SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
-| [SDT-OPS-008](./docs/plans/briefs/SDT-OPS-008.md) | SDT | Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25) | claude | doing | SDT-OPS-003 | task/SDT-OPS-008 · started: project-scoped /watch + /brag-slim |
 | [SDT-RES-010](./docs/plans/briefs/SDT-RES-010.md) | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet | todo | SDT-OPS-008 | — |
 | SDT-DATA-004 | SDT | WatchNote, HookPattern, TrailerManifest contracts (14, R20) | claude | todo | SDT-DATA-001 | — |
 | SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
@@ -145,7 +144,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | Milestone | App | Goal | Open tasks | Merged | State |
 |---|---|---|---|---|---|
 | SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 5 | 9 | open |
-| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 14 | 0 | open |
+| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 13 | 1 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 11 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
 | SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 14 | 0 | open |
@@ -159,12 +158,13 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
-| SDT-RES-007 | SDT | Code-graph spike (F-42, F-43) | sonnet5 | 23:59 | merged: code-review-graph 2.4.0 confirmed (ADR-010); export sdt.repo-graph/1 with caps; GitNexus rejected (licence, speed, size) |
-| SDT-RES-004 | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | sonnet2 | 23:59 | merged: 8 packs / 91 skills under .agents/, router, credits incl. claude-watch + brag; audit clean (no hooks, no network scripts, no secrets) |
-| SDT-OPS-003 | SDT | npm workspaces (apps/, packages/), uv workspace (services/), CI jobs | claude | 17:40 | merged: CI green on all 4 jobs (run after f1f5722); merged d1b2b6a |
-| SDT-RES-006 | SDT | Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce | sonnet4 | 17:13 | merged |
-| SDT-RES-005 | SDT | Compare 5 photo-likeness pipelines (02 §3) | sonnet3 | 17:13 | merged |
-| SDT-RES-002 | SDT | Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca | sonnet2 | 17:13 | merged |
-| SDT-RES-001 | SDT | Map OpenJarvis's 32 modules to our needs | sonnet | 17:13 | merged |
-| SDT-OPS-002 | SDT | Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl | claude | 17:13 | merged |
-| SDT-OPS-001 | SDT | Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de | claude | 17:00 | merged |
+| SDT-OPS-008 | SDT | Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25) | claude | 00:02 | merged: /watch (skim/watch/deep, local Whisper, R25 cloud gate, vault capture) + /brag-slim (gate refuses forks/private); 27+8 tests, CI green |
+| SDT-RES-007 | SDT | Code-graph spike (F-42, F-43) | sonnet5 | 28 Nov 23:59 | merged: code-review-graph 2.4.0 confirmed (ADR-010); export sdt.repo-graph/1 with caps; GitNexus rejected (licence, speed, size) |
+| SDT-RES-004 | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | sonnet2 | 28 Nov 23:59 | merged: 8 packs / 91 skills under .agents/, router, credits incl. claude-watch + brag; audit clean (no hooks, no network scripts, no secrets) |
+| SDT-OPS-003 | SDT | npm workspaces (apps/, packages/), uv workspace (services/), CI jobs | claude | 28 Nov 17:40 | merged: CI green on all 4 jobs (run after f1f5722); merged d1b2b6a |
+| SDT-RES-006 | SDT | Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce | sonnet4 | 28 Nov 17:13 | merged |
+| SDT-RES-005 | SDT | Compare 5 photo-likeness pipelines (02 §3) | sonnet3 | 28 Nov 17:13 | merged |
+| SDT-RES-002 | SDT | Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca | sonnet2 | 28 Nov 17:13 | merged |
+| SDT-RES-001 | SDT | Map OpenJarvis's 32 modules to our needs | sonnet | 28 Nov 17:13 | merged |
+| SDT-OPS-002 | SDT | Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl | claude | 28 Nov 17:13 | merged |
+| SDT-OPS-001 | SDT | Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de | claude | 28 Nov 17:00 | merged |

@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "working",
-   "task": "SDT-OPS-008",
-   "since": "2026-11-28 23:39",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -1629,33 +1629,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-OPS-008",
-   "app": "SDT",
-   "title": "Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25)",
-   "brief": "docs/plans/briefs/SDT-OPS-008.md",
-   "for": "claude",
-   "state": "doing",
-   "needs": [
-    "SDT-OPS-003"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:2"
-   ],
-   "touches": [
-    ".claude/skills/watch",
-    ".claude/skills/brag-slim",
-    "tools/skills",
-    ".gitignore"
-   ],
-   "ms": "SDT-M1",
-   "branch": "task/SDT-OPS-008",
-   "note": "started: project-scoped /watch + /brag-slim",
-   "claim": 1,
-   "holder": "claude",
-   "added": "2026-11-28 17:47"
-  },
-  {
    "id": "SDT-RES-010",
    "app": "SDT",
    "title": "Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14)",
@@ -1907,6 +1880,14 @@
  ],
  "done": [
   {
+   "id": "SDT-OPS-008",
+   "app": "SDT",
+   "title": "Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25)",
+   "by": "claude",
+   "finished": "2026-11-29 00:02",
+   "result": "merged: /watch (skim|watch|deep, local Whisper, R25 cloud gate, vault capture) + /brag-slim (gate refuses forks/private); 27+8 tests, CI green"
+  },
+  {
    "id": "SDT-RES-007",
    "app": "SDT",
    "title": "Code-graph spike (F-42, F-43)",
@@ -2120,7 +2101,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 0
+   "done": 1
   },
   {
    "id": "SDT-M2",
@@ -2178,5 +2159,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "c4bb43d3b522dc7cc609480e6f52946a5caf5ce414d094b482ddd9138b7c134a"
+ "render_hash": "a72f6292e9c4de32beb415a2854b282e94e8d870d2a9f6643b2bd50d5c74b0f4"
 }
