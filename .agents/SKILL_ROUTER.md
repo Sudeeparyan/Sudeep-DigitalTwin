@@ -20,6 +20,8 @@ Every AI worker reads this file first, finds its task area (`SDT-<AREA>-<NNN>`),
 
 Layout rules inside a pack: a skill is a folder with `SKILL.md`; its `references/` are loaded on demand; the pack's `LICENSES/` holds each upstream licence. Blender skills use `../references/` (shared, kept at `blender-3d/references/`).
 
+**Looking for something else?** The Agent Hub lists every stored skill with its origin, robots and notes: [docs/AGENT_HUB.md](../docs/AGENT_HUB.md), or `uv run tools/agent-hub/hub.py search <words>`. Changing a skill? Run `uv run tools/agent-hub/hub.py build` and commit the catalog (R26).
+
 ## Router: area -> skills
 
 Paths are relative to `.agents/skills/`.

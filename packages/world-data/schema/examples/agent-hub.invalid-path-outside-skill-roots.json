@@ -1,0 +1,45 @@
+{
+  "schema": "sdt.agent-hub/1",
+  "skills_cli": {
+    "package": "skills",
+    "version": "1.9.1"
+  },
+  "skills": [
+    {
+      "name": "example-skill",
+      "description": "Fictional example skill.",
+      "path": "docs/skill/SKILL.md",
+      "pack": "example",
+      "origin": "upstream",
+      "upstream": "example/skills",
+      "commit": "abc1234",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "OPS"
+      ],
+      "robots": [
+        "claude"
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "claude",
+      "robot": "Opus-01",
+      "workforce": "builders",
+      "role": "Example",
+      "status": "active",
+      "skills": [
+        "example-skill"
+      ],
+      "built_by": [
+        "SDT-HUB-001"
+      ],
+      "definition": null
+    }
+  ]
+}

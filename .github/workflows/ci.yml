@@ -54,7 +54,7 @@ jobs:
         run: npm run privacy:scan
 
   skills:
-    name: project skills (/watch, /brag-slim) and provenance
+    name: skills, Agent Hub and provenance
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -63,8 +63,18 @@ jobs:
           python-version-file: .python-version
       - name: ffmpeg (the cloud-gate tests need it; without it they would skip)
         run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg)
+      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
       - name: provenance and no-hooks check (ADR-015, R25)
         run: python tools/skills/check.py
+      - name: Agent Hub tests (ADR-016, R26)
+        run: uv run --quiet --no-project --with pyyaml==6.0.3 python -m unittest discover -s tools/agent-hub/tests -v
+      - name: Agent Hub audit and catalog freshness
+        run: uv run --quiet tools/agent-hub/hub.py audit && uv run --quiet tools/agent-hub/hub.py build --check
+      - name: the pinned skills CLI lists exactly the catalog (telemetry off)
+        run: uv run --quiet tools/agent-hub/hub.py cli-check
       - name: /watch tests (upstream + SDT, incl. no upload without --cloud-whisper)
         run: python -m unittest discover -s .claude/skills/watch/scripts/tests -v
       - name: /brag-slim gate tests
