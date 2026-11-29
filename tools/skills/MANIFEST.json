@@ -26,10 +26,6 @@
           "from": "scripts/pacing.py",
           "sha256": "26e4becba9a405d89df7ceee551fd829bc5b92625fa19563d0228f8306bf99a5"
         },
-        "scripts/transcribe.py": {
-          "from": "scripts/transcribe.py",
-          "sha256": "f9736e126d3f3c41d72cceed75e50b7bdeb0f8a9bdafe5bdbdd8592ea8af7ab6"
-        },
         "scripts/tests/__init__.py": {
           "from": "scripts/tests/__init__.py",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -56,7 +52,7 @@
         "scripts/watch.py": {
           "from": "scripts/watch.py",
           "upstream_sha256": "be69d5e79a425c10d48f5e35c0b71fc5817f15550b0c4b5158799c33dc9bef6f",
-          "why": "--depth skim|watch|deep, --local-whisper, --cloud-whisper; captions -> local -> cloud order; report gets video_id/depth/channel; UTF-8 output on Windows; argv for tests."
+          "why": "--depth skim|watch|deep, --local-whisper, --cloud-whisper; captions -> local -> cloud order; report gets video_id/depth/channel; UTF-8 output on Windows; argv for tests. SDT-OPS-009: pacing from all detected cuts; hook for short videos; Deep default 12 frames."
         },
         "scripts/download.py": {
           "from": "scripts/download.py",
@@ -71,7 +67,7 @@
         "scripts/hook.py": {
           "from": "scripts/hook.py",
           "upstream_sha256": "cf9ac820da5174a15fe246b8698a246c140ccbb3cd2a4a6b269d77c589cfce94",
-          "why": "Upstream looked up a cloud key on its own, so audio could be uploaded even with --no-whisper; now local Whisper by default, cloud only through the gate."
+          "why": "Upstream looked up a cloud key on its own, so audio could be uploaded even with --no-whisper; now local Whisper by default, cloud only through the gate. SDT-OPS-009: short videos get the hook microscope too."
         },
         "scripts/report.py": {
           "from": "scripts/report.py",
@@ -81,19 +77,25 @@
         "scripts/frames.py": {
           "from": "scripts/frames.py",
           "upstream_sha256": "926c37b79320a84fab22039b7f44ff81ebf75f05339af881905c3185007fdfbd",
-          "why": "-vsync was removed in ffmpeg 7+ (this PC runs ffmpeg 9); use -fps_mode vfr. Upstream scene-change tests failed without this."
+          "why": "-vsync was removed in ffmpeg 7+ (this PC runs ffmpeg 9); use -fps_mode vfr. Upstream scene-change tests failed without this. SDT-OPS-009: round=up so uniform frames show their labelled time; scene detection over the whole range, frames spread with a maximum gap, exact-time extraction (RES-010 §4.1-4.2)."
         },
         "scripts/setup.py": {
           "from": "scripts/setup.py",
           "upstream_sha256": "ad5190134e398095b34cdd6331c3e625ba26a63107199c0662b31711665f13b9",
           "why": "Check and print commands only: no brew/apt/winget runs, no ~/.config/watch/.env scaffolding; a cloud key is optional; uvx counts as yt-dlp."
+        },
+        "scripts/transcribe.py": {
+          "from": "scripts/transcribe.py",
+          "upstream_sha256": "f9736e126d3f3c41d72cceed75e50b7bdeb0f8a9bdafe5bdbdd8592ea8af7ab6",
+          "why": "SDT-OPS-009: rolling YouTube auto-captions (detected by word-timing tags) no longer appear twice (RES-010 measured 1.98x)."
         }
       },
       "added": {
         "scripts/local_whisper.py": "Local transcription: faster-whisper 1.2.1 (+ av 15.1.0) through `uv run --no-project --with`, CUDA then CPU int8.",
         "scripts/local_whisper_worker.py": "Runs inside the uv environment; prints segments and word timings as JSON.",
         "scripts/vault.py": "Vault path (WATCH_VAULT_DIR or private_vault/SecondBrain), git-ignore guard, dedupe by video ID, staging with <= 6 hero frames, Angle sections.",
-        "scripts/tests/test_sdt.py": "Tests for the adaptations: vault path, skim arguments, no Whisper request without --cloud-whisper (with a positive control), staging, dedupe, YAML quoting."
+        "scripts/tests/test_sdt.py": "Tests for the adaptations: vault path, skim arguments, no Whisper request without --cloud-whisper (with a positive control), staging, dedupe, YAML quoting.",
+        "scripts/tests/test_sdt_res010.py": "SDT-OPS-009 regression tests with synthetic videos and caption files for the defects measured in SDT-RES-010."
       },
       "not_copied": [
         ".claude-plugin/",

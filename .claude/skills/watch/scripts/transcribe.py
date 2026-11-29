@@ -3,6 +3,11 @@
 
 YouTube auto-subs emit rolling-duplicate cues (each line appears 2-3 times as it
 scrolls). We dedupe consecutive identical cues and merge their time ranges.
+
+SDT: auto captions (they carry word-timing tags like <00:00:01.079>) repeat the previous
+line at the top of the next cue, which came through about twice (SDT-RES-010 §4.3,
+measured 1.98x on a real file). In those files that carried-over first line is dropped.
+Hand-made captions have no such tags and are left as they are.
 """
 from __future__ import annotations
 
@@ -15,6 +20,7 @@ TS_RE = re.compile(
     r"(\d{2}):(\d{2}):(\d{2})[.,](\d{3})\s+-->\s+(\d{2}):(\d{2}):(\d{2})[.,](\d{3})"
 )
 TAG_RE = re.compile(r"<[^>]+>")
+ROLLING_RE = re.compile(r"<\d{2}:\d{2}:\d{2}\.\d{3}>")  # SDT: word timings = auto captions
 
 
 def _to_seconds(h: str, m: str, s: str, ms: str) -> float:
@@ -24,6 +30,8 @@ def _to_seconds(h: str, m: str, s: str, ms: str) -> float:
 def parse_vtt(path: str) -> list[dict]:
     text = Path(path).read_text(encoding="utf-8", errors="ignore")
     lines = text.splitlines()
+    rolling = bool(ROLLING_RE.search(text))  # SDT
+    previous_last = None  # SDT: the last line shown by the previous cue
 
     segments: list[dict] = []
     i = 0
@@ -43,6 +51,14 @@ def parse_vtt(path: str) -> list[dict]:
             if cleaned:
                 cue_lines.append(cleaned)
             i += 1
+
+        if rolling and cue_lines:  # SDT: drop the line carried over from the previous cue
+            if cue_lines[0] == previous_last:
+                cue_lines = cue_lines[1:]
+            if cue_lines:
+                previous_last = cue_lines[-1]
+            elif segments:
+                segments[-1]["end"] = round(end, 2)
 
         cue_text = " ".join(cue_lines).strip()
         if cue_text:

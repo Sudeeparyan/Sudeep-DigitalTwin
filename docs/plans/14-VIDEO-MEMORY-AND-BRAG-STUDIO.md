@@ -147,7 +147,7 @@ Note frontmatter = SecondBrain's (`title`, `type: resource`, `status`, `tags`, `
 | # | Gate | Fails when |
 |---|---|---|
 | 1 | `npm run privacy:scan` over `brag-plan.md`, `share-copy.txt` and the composition source (R16, R21) | Emails, keys, private paths, private repo names, canary tokens |
-| 2 | **Self-watch:** run the watch pipeline (Deep, it is only 20 s) on `brag.mp4`; the reviewer reads every frame | On-screen secrets, hostnames, real people's data; hook later than 2 s; any line on screen shorter than ~0.3 s per word |
+| 2 | **Self-watch:** run the watch pipeline (Deep, it is only 20 s) on `brag.mp4`; the reviewer reads every frame | On-screen secrets, hostnames, real people's data; hook later than 2 s; any line **meant to be read** on screen shorter than ~0.3 s per word (text that is only texture is allowed, as in brag-slim; clarified after SDT-RES-010) |
 | 3 | File checks from brag-slim | Frame count ≠ duration × fps; poster not frame 0; wrong size |
 | 4 | Licence manifest | Any audio or image without a CC0 / CC BY / MIT / Apache-2.0 / own-work entry |
 | 5 | **Your approval tray** (`SDT-JRV-007`): Approve · Re-roll a scene · Change tone · Drop | Nothing is ever published without your tap (R23, R25) |

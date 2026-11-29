@@ -51,7 +51,7 @@ Separate the video source from the question. The question (or a short inferred o
 |---|---|---|---|
 | `skim` | Default for URLs; the user wants the gist or a memory of it | Captions + metadata only, no download, no frames | Text only |
 | `watch` | Default for local files; visuals matter (slides, code, a demo), or the user asks | + scene-change frames, 512 px, max 40 | Frames dominate (about 50–80k image tokens per 80 frames at 512 px, upstream's measure) |
-| `deep` | The user names a moment, or asks about the hook / editing | + 0–10 s hook microscope with word timings, 1024 px, max 30; always pass `--start/--end` | Highest |
+| `deep` | The user names a moment, or asks about the hook / editing | + 0–10 s hook microscope with word timings (also for short videos), 1024 px, max 12 (raise `--max-frames` when on-screen text changes fast); always pass `--start/--end` | Highest |
 
 Before running, check whether this video already has a note:
 
@@ -70,6 +70,8 @@ python "${CLAUDE_SKILL_DIR}/scripts/watch.py" "<source>" --depth <skim|watch|dee
 Optional flags:
 - `--start T` / `--end T` — focus on a section (`SS`, `MM:SS`, `HH:MM:SS`); denser frames, transcript filtered to the range. Use it for any named moment and for anything long.
 - `--max-frames N`, `--resolution W`, `--fps F` — override the depth defaults (hard caps: 100 frames, 2 fps).
+
+Frames are labelled with the time they really show. At `watch` depth, frames follow the cuts across the whole video, and long stretches without a cut get extra frames (no gap longer than 30 s, or two budget slots on long videos).
 - `--local-whisper off|tiny|base|small` — local transcription model when captions are missing (default `base`).
 - `--cloud-whisper` — only when the user asked for cloud transcription of this video. `--whisper groq|openai` picks the backend.
 - `--no-whisper` — captions only, no transcription at all.
