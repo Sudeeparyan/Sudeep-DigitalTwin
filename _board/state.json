@@ -13,10 +13,10 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "idle",
-   "task": null,
-   "since": null,
-   "seen": "2026-11-28 23:39",
+   "state": "working",
+   "task": "SDT-JRV-001",
+   "since": "2026-11-29 09:07",
+   "seen": "2026-11-29 09:07",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -235,26 +235,27 @@
    "id": "SDT-JRV-001",
    "app": "SDT",
    "title": "jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-001.md",
    "for": "claude",
-   "state": "todo",
+   "state": "doing",
    "needs": [
-    "SDT-RES-001",
-    "SDT-RES-003"
+    "SDT-RES-001"
    ],
    "tags": [
     "tier:high",
     "pts:5"
    ],
    "touches": [
-    "services/jarvis-core/app/core",
-    "services/jarvis-core/app/providers"
+    "services/jarvis-core",
+    "pyproject.toml",
+    "uv.lock",
+    "docs/results/SDT-JRV-001.md"
    ],
    "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
+   "branch": "task/SDT-JRV-001",
+   "note": "RES-003 split: Claude CLI half done here (claude.exe from the VS Code extension), agy half stays with RES-003/gemini. Owner asked to start the Jarvis brain 2026-11-29.",
+   "claim": 1,
+   "holder": "claude",
    "added": "2026-11-28 16:56"
   },
   {
@@ -2133,5 +2134,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "05dadb54a5548dbdfe60655e3332ecde02dce988ec03481f1f45cfc6af3e8612"
+ "render_hash": "a2bee5adab129950714bebc050d37fc2258759bdcfd6edf4e6527dd35a396d01"
 }

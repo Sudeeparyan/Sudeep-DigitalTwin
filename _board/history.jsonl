@@ -249,3 +249,7 @@
 {"t": "2026-11-29 08:45", "who": "claude", "what": "claim", "id": "SDT-OPS-010", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 08:45", "who": "claude", "what": "set SDT-OPS-010", "result": "SDT-OPS-010: state=doing"}
 {"t": "2026-11-29 08:53", "who": "claude", "what": "review SDT-OPS-010 merged", "result": "SDT-OPS-010 merged"}
+{"t": "2026-11-29 09:07", "who": "claude", "what": "set SDT-JRV-001", "result": "SDT-JRV-001: needs=SDT-RES-001, brief=docs/plans/briefs/SDT-JRV-001.md, touches=services/jarvis-core/, pyproject.toml, uv.lock, docs/results/SDT-JRV-001.md"}
+{"t": "2026-11-29 09:07", "who": "claude", "what": "claim", "id": "SDT-JRV-001", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 09:07", "who": "claude", "what": "set SDT-JRV-001", "result": "SDT-JRV-001: state=doing"}
+{"t": "2026-11-29 09:07", "who": "claude", "what": "note SDT-JRV-001", "result": "noted on SDT-JRV-001"}
