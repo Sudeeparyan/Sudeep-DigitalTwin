@@ -2,6 +2,9 @@
 name: sdt-qa
 description: Test a running web build of the world or the 2D /portfolio route like a user, find bugs, and write a report. Use for QA tasks, regression passes, and the milestone gates SDT-M0..M7. Uses gstack's QA issue taxonomy and report templates.
 source: SDT-authored by SDT-RES-004; it reads the MIT-licensed gstack files under ../gstack/qa/ (see ../LICENSES/)
+# SDT: only works inside this repo, so the skills CLI hides it from outside discovery.
+metadata:
+  internal: true
 ---
 
 # SDT QA

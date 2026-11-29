@@ -1,6 +1,9 @@
 ---
 name: brag-slim
 description: Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled assets — built entirely by the model with the tools already on the machine. Use when someone says "/brag-slim", "let's /brag about this", "brag about a website", "make a launch video", or wants to show off what they built. If the /brag skill is also installed, let /brag handle those phrases; it hands off here on Opus 5.5, Sonnet 5.5 and Fable 5.2.
+# SDT: only works inside this repo, so the skills CLI hides it from outside discovery.
+metadata:
+  internal: true
 ---
 
 # /brag-slim

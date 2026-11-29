@@ -8,6 +8,9 @@ repository: https://github.com/taoufik123-collab/claude-watch
 author: taoufik
 license: MIT
 user-invocable: true
+# SDT: only works inside this repo, so the skills CLI hides it from outside discovery.
+metadata:
+  internal: true
 ---
 
 <!-- SDT: adapted for Sudeep-DigitalTwin by SDT-OPS-008 from claude-watch 7711231e4c47 (MIT,
