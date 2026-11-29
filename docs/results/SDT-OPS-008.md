@@ -36,8 +36,8 @@
 
 ```text
 $ python -m unittest discover -s .claude/skills/watch/scripts/tests
-Ran 26 tests in 4.497s
-OK                                   # 7 upstream + 19 SDT
+Ran 27 tests
+OK                                   # 7 upstream + 20 SDT
 
 $ python -m unittest discover -s tools/skills/tests
 Ran 8 tests in 0.013s
@@ -50,6 +50,8 @@ FAIL watch: forbidden folder hooks (no hooks or plugin manifests)
 
 $ python .claude/skills/watch/scripts/setup.py --check   # exit 0, silent
 ```
+
+CI on `task/SDT-OPS-008` (`86132c9`): all 5 jobs green, including the new `skills` job. The first run failed because the skim test relied on `uvx` being installed (the runner has none); the test now mocks the lookup, and a new test covers the PATH → uvx → error order.
 
 **Live `/watch` (skim)** on `https://www.youtube.com/watch?v=jNQXAC9IVRw` ("Me at the zoo", 19 s, captioned): 5.6 s wall time, no video downloaded, 6 caption segments. Report filled and staged:
 
