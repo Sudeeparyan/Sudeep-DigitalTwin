@@ -1,0 +1,36 @@
+{
+  "schema": "sdt.privacy-canaries/1",
+  "description": "Fake marker strings for the privacy scan (SDT-QA-001, AGENTS.md R16, R21). Seed one into each kind of private fixture. If any token (or its base64 form) shows up in a scanned build, the scan fails. They are random and carry no personal data, so they are safe to commit. Never put real data in this file: the scanner only accepts SDT-CANARY-<hex> tokens.",
+  "canaries": [
+    {
+      "id": "vault-note",
+      "token": "SDT-CANARY-155deb5e223c4bf4ac76357f",
+      "seed": "a note file under private_vault/"
+    },
+    {
+      "id": "vault-person",
+      "token": "SDT-CANARY-7520dad081bac8614ca7a234",
+      "seed": "a contact entry under people/"
+    },
+    {
+      "id": "vault-daily",
+      "token": "SDT-CANARY-b245e6d4d6f808f66673a51c",
+      "seed": "a journal entry under daily/"
+    },
+    {
+      "id": "vault-photo-meta",
+      "token": "SDT-CANARY-dc48281420a499ee8654232d",
+      "seed": "the metadata (EXIF/XMP comment) of a reference photo under private_inputs/"
+    },
+    {
+      "id": "vault-repo-private",
+      "token": "SDT-CANARY-6c6b8930d1ec541bd682678e",
+      "seed": "a record about a private GitHub repository"
+    },
+    {
+      "id": "owner-secret",
+      "token": "SDT-CANARY-83a227bd7655153fa0716b55",
+      "seed": "an owner-only setting or credential placeholder (.env fixture)"
+    }
+  ]
+}

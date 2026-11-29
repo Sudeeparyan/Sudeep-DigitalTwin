@@ -14,8 +14,8 @@
    "desk": "main folder",
    "ports": "8140-8155",
    "state": "working",
-   "task": "SDT-WLD-001",
-   "since": "2026-11-29 00:22",
+   "task": "SDT-HUB-001",
+   "since": "2026-11-29 01:48",
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -58,10 +58,10 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-004",
    "ports": "8139",
-   "state": "working",
-   "task": "SDT-QA-001",
-   "since": "2026-11-29 00:14",
-   "seen": "2026-11-29 01:44",
+   "state": "idle",
+   "task": null,
+   "since": null,
+   "seen": "2026-11-29 01:48",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -106,7 +106,7 @@
    "state": "working",
    "task": "SDT-DATA-002",
    "since": "2026-11-29 00:14",
-   "seen": "2026-11-29 01:45",
+   "seen": "2026-11-29 01:48",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -252,34 +252,9 @@
    ],
    "ms": "SDT-M1",
    "branch": "lane/sonnet5/SDT-DATA-002",
-   "note": "resume here: extractor + biography.test.ts done, 15/15 pass, deterministic, 5 images; next: docs/results/SDT-DATA-002.md and commit",
+   "note": "committed d57d665 on lane/sonnet5/SDT-DATA-002 (not pushed); 15/15 tests; RESULT in docs/results/SDT-DATA-002.md; awaiting lead review (not marked done)",
    "claim": 1,
    "holder": "sonnet5",
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-QA-001",
-   "app": "SDT",
-   "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
-   "brief": "docs/plans/briefs/SDT-QA-001.md",
-   "for": "sonnet2",
-   "state": "doing",
-   "needs": [
-    "SDT-DATA-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "scripts/privacy-scan.mjs",
-    "packages/world-data/tests"
-   ],
-   "ms": "SDT-M1",
-   "branch": "lane/sonnet2/SDT-QA-001",
-   "note": "resumed after limit reset: scanner + canaries + allowlist done, 55/55 tests pass, privacy:scan exit 0 (nothing to scan); next: RESULT.md and commit on lane/sonnet2/SDT-QA-001",
-   "claim": 1,
-   "holder": "sonnet2",
    "added": "2026-11-28 16:56"
   },
   {
@@ -416,7 +391,7 @@
    "title": "Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking",
    "brief": null,
    "for": "claude",
-   "state": "doing",
+   "state": "ready",
    "needs": [
     "SDT-OPS-003"
    ],
@@ -433,7 +408,7 @@
    "branch": "task/SDT-WLD-001",
    "note": null,
    "claim": 1,
-   "holder": "claude",
+   "holder": null,
    "added": "2026-11-28 16:56"
   },
   {
@@ -1809,7 +1784,7 @@
    "title": "Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15)",
    "brief": null,
    "for": "claude",
-   "state": "ready",
+   "state": "doing",
    "needs": [
     "SDT-RES-004",
     "SDT-OPS-008",
@@ -1825,10 +1800,10 @@
     "docs/AGENT_HUB.md"
    ],
    "ms": "",
-   "branch": null,
+   "branch": "task/SDT-HUB-001",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "claude",
    "added": "2026-11-29 01:47"
   },
   {
@@ -1900,6 +1875,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-QA-001",
+   "app": "SDT",
+   "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
+   "by": "sonnet2",
+   "finished": "2026-11-29 01:56",
+   "result": "merged: privacy scan v0, 58 tests; wired test:scan into world-data tests; lead sweep of own tracked files found no further personal data"
+  },
   {
    "id": "SDT-DATA-004",
    "app": "SDT",
@@ -2145,6 +2128,13 @@
    "text": "Agent Hub: may agents run npx skills find (sends search words to skills.sh)? Default: only when you ask; generic words only, telemetry off (docs/plans/15 §9).",
    "unblocks": "—",
    "asked": "2026-11-29 01:47"
+  },
+  {
+   "id": "Q22",
+   "app": "SDT",
+   "text": "Privacy (R16): the removed old-portfolio snapshot is still in this public repo's git history (and on the merged task/* branches). May claude rewrite history and force-push to purge it, and delete those merged branches? Default: no, nothing is rewritten without you. Also fix it at the source: your public sudeeparyan.github.io repo still publishes the same files.",
+   "unblocks": "—",
+   "asked": "2026-11-29 01:55"
   }
  ],
  "milestones": [
@@ -2160,7 +2150,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 4
+   "done": 5
   },
   {
    "id": "SDT-M2",
@@ -2217,6 +2207,6 @@
   }
  ],
  "holds": {},
- "next_q": 22,
- "render_hash": "58e9419fb9c5f5661cfc4c085b75fb3e0efdb0bcbcf75d33f2c1a8beee2fcf48"
+ "next_q": 23,
+ "render_hash": "c8249c2959f52d2841a6d682f1c68da9e36741ae1d9dcd23319063abeea740a7"
 }

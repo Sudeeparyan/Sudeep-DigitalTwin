@@ -218,3 +218,10 @@
 {"t": "2026-11-29 01:47", "who": "claude", "what": "ask", "result": "added Q20"}
 {"t": "2026-11-29 01:47", "who": "claude", "what": "ask", "result": "added Q21"}
 {"t": "2026-11-29 01:47", "who": "board.py", "what": "refresh", "result": "refreshed"}
+{"t": "2026-11-29 01:48", "who": "sonnet2", "what": "note SDT-QA-001", "result": "noted on SDT-QA-001"}
+{"t": "2026-11-29 01:48", "who": "claude", "what": "set SDT-WLD-001", "result": "SDT-WLD-001: state=ready"}
+{"t": "2026-11-29 01:48", "who": "claude", "what": "claim", "id": "SDT-HUB-001", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 01:48", "who": "claude", "what": "set SDT-HUB-001", "result": "SDT-HUB-001: state=doing"}
+{"t": "2026-11-29 01:48", "who": "sonnet5", "what": "note SDT-DATA-002", "result": "noted on SDT-DATA-002"}
+{"t": "2026-11-29 01:55", "who": "claude", "what": "ask", "result": "added Q22"}
+{"t": "2026-11-29 01:56", "who": "claude", "what": "review SDT-QA-001 merged", "result": "SDT-QA-001 merged"}

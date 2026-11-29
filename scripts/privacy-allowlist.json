@@ -1,0 +1,36 @@
+{
+  "schema": "sdt.privacy-allowlist/1",
+  "description": "Strings that match a privacy-scan rule but are public or fictional on purpose (SDT-QA-001, AGENTS.md R16). Keep it small. Every entry needs a reason, an exact value, and as narrow a path as possible (a repo-relative file, or a folder ending in /). Changes are reviewed by claude. Canaries, API-key shapes and PEM headers can never be allowlisted. The owner's public GitHub URL needs no entry: no rule matches a plain URL.",
+  "entries": [
+    {
+      "rule": "email",
+      "value": "someone@example.com",
+      "path": "packages/world-data/schema/examples/biography.invalid-email-field.json",
+      "reason": "Fictional negative fixture: proves the biography contract rejects an email field (privacy by shape, SDT-DATA-001). Never part of a build."
+    },
+    {
+      "rule": "local-path",
+      "value": "C:\\\\Users\\\\",
+      "path": "packages/world-data/schema/examples/repo-graph.invalid-absolute-path.json",
+      "reason": "Fictional negative fixture: proves repo-graph rejects drive letters and backslashes in paths (SDT-DATA-001). Never part of a build."
+    },
+    {
+      "rule": "private-path",
+      "value": "00-inbox",
+      "path": "packages/world-data/schema/examples/hook-pattern.valid.json",
+      "reason": "Fictional fixture of the owner-private hook-pattern contract, whose source_note is a vault-relative path by design (SDT-DATA-004). Never part of a build."
+    },
+    {
+      "rule": "private-path",
+      "value": "00-inbox",
+      "path": "packages/world-data/schema/examples/hook-pattern.invalid-note-too-long.json",
+      "reason": "Fictional fixture of the owner-private hook-pattern contract, whose source_note is a vault-relative path by design (SDT-DATA-004). Never part of a build."
+    },
+    {
+      "rule": "private-path",
+      "value": "00-inbox",
+      "path": "packages/world-data/schema/examples/hook-pattern.invalid-unknown-pattern.json",
+      "reason": "Fictional fixture of the owner-private hook-pattern contract, whose source_note is a vault-relative path by design (SDT-DATA-004). Never part of a build."
+    }
+  ]
+}
