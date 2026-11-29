@@ -2,20 +2,47 @@
 
 Jarvis, the brain behind Sudeep's Digital World. It is built on the vendored [OpenJarvis](../../vendor/OpenJarvis)
 (registered engines plus OpenJarvis's own API server), never a fork of it. Design: [plan 04](../../docs/plans/04-OPENJARVIS-MEMORY-AND-CLI-ROUTER.md),
-[ADR-006](../../docs/plans/10-ARCHITECTURE-DECISIONS.md), task `SDT-JRV-001`.
+[ADR-006](../../docs/plans/10-ARCHITECTURE-DECISIONS.md), tasks `SDT-JRV-001` (router) and `SDT-JRV-002` (memory).
 
 ## Run it
 
 ```powershell
 uv sync --all-packages                      # once, from the repository root
-uv run python -m app ask "What can you do?" # one answer, as the owner, through the router
-uv run python -m app status                 # each tier, its health, quota and today's spend
+uv run python -m app ask "What can you do?" # one answer, as the owner, using your notes
+uv run python -m app capture "a thought"    # into your vault inbox, searchable at once (--title, --tag)
+uv run python -m app search "words"         # your notes; --as-visitor shows what a visitor could find
+uv run python -m app sync                   # re-scan the vault (serve does this every 20 s)
+uv run python -m app status                 # each tier, its health, quota, today's spend, the memory indexes
 uv run python -m app serve                  # API on http://127.0.0.1:8040 (this machine only)
 uv run python -m app token                  # where the owner token is kept
 ```
 
-The API needs `Authorization: Bearer <owner token>` on every `/v1` route: `POST /v1/jarvis/ask`
-(`{"prompt": "...", "policy": "quick|deep|research|background"}`) and `GET /v1/jarvis/status`.
+The API needs `Authorization: Bearer <owner token>` on every `/v1` route:
+
+| Route | Who | What |
+|---|---|---|
+| `POST /v1/jarvis/ask` | everyone | `{"prompt", "policy", "use_memory": true}`; the answer cites notes as `[1]`, listed in `sources` |
+| `GET /v1/jarvis/status` | owner | tiers, spend, memory |
+| `POST /v1/jarvis/memory/capture` | owner | `{"text", "title"?, "tags"?}` → a note in the vault inbox |
+| `POST /v1/jarvis/memory/voice` | owner | the recording as the body (`audio/webm`, `ogg`, `mp3`, `m4a`, `wav`, `flac`; up to 25 MB) |
+| `GET /v1/jarvis/memory/search?q=` | everyone | the owner searches every note; anyone else only public notes |
+| `POST /v1/jarvis/memory/sync` | owner | re-scan the vault now |
+
+## Memory (the Knowledge Vault)
+
+- **Where:** your SecondBrain vault (default: the git-ignored vault folder in this repository; a vault inside the
+  repository that git does not ignore is refused). Notes are read with the vendored SecondBrain engine.
+- **Who sees what:** a note is public only if its front matter says `visibility: public` **and** it is not in the
+  inbox, `daily/` or `people/`. Everything else, captures and watch notes included, is yours alone.
+- **Two index files** in the Jarvis home: `owner_index.sqlite3` (every note) and `public_index.sqlite3` (public notes
+  only). A visitor's request only ever holds the public one. When a note stops being public, its text is wiped from the
+  public file, not just hidden.
+- **Search:** keyword search (BM25 with stemming) through OpenJarvis's `KnowledgeStore` and `HybridSearch`. When an
+  Ollama embedding model answers (`nomic-embed-text` by default), every note is re-embedded and search becomes hybrid
+  (keywords + meaning) on its own.
+- **Voice notes** are kept in the vault inbox and transcribed on this machine with faster-whisper (pinned, run through
+  `uv`, nothing installed). If that cannot run, the recording is kept and the note says the transcript is pending.
+- **Graph links:** each search hit lists the notes it links to, the notes linking to it, and notes sharing a tag.
 
 ## Which model answers
 
@@ -34,7 +61,11 @@ three times rests a minute, doubling up to 16. Jobs that run on their own leave 
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `JARVIS_HOME` | `%LOCALAPPDATA%\sdt-jarvis` | State: owner token, spend ledger, OpenJarvis traces. Refused if inside the repository |
+| `JARVIS_HOME` | `%LOCALAPPDATA%\sdt-jarvis` | State: owner token, spend ledger, memory indexes, OpenJarvis traces. Refused if inside the repository |
+| `JARVIS_VAULT` | the git-ignored vault folder | Your SecondBrain vault |
+| `JARVIS_EMBED_MODEL` | `nomic-embed-text` | Ollama embedding model, used once it answers; empty turns vectors off |
+| `JARVIS_MEMORY_SYNC_S` | `20` | How often `serve` re-scans the vault; `0` turns the watcher off |
+| `JARVIS_WHISPER_MODEL` | `base` | Voice-note transcription model: `tiny`, `base` or `small` |
 | `JARVIS_DAILY_CAP_USD` | `0` | Paid API spend per day (Dublin calendar day); `0` keeps Tier 4 off |
 | `JARVIS_CLOUD_MODEL` / `JARVIS_CLOUD_PRICE_PER_MTOK` | empty | Tier 4 model; a price (`input,output` USD per million tokens) for models OpenJarvis cannot price |
 | `JARVIS_PUBLIC_CLOUD` | `false` | May visitors' requests use Tier 4 |
@@ -45,10 +76,13 @@ three times rests a minute, doubling up to 16. Jobs that run on their own leave 
 
 ## Not yet
 
-Memory and the knowledge vault (`SDT-JRV-002`), persona (`SDT-JRV-003`), passkeys for your phone (`SDT-PRV-001`; until
-then only this machine counts as you), the 24/7 daemon (`SDT-JRV-004`), the chat panel in the world (`SDT-UI-001`).
+Persona (`SDT-JRV-003`), passkeys for your phone (`SDT-PRV-001`; until then only this machine counts as you, so capture
+works from this PC only), encrypted vault backups (`SDT-OPS-004`), converters for PDFs and other files (`SDT-JRV-006`),
+the librarian that files the inbox, the 24/7 daemon (`SDT-JRV-004`), the chat panel in the world (`SDT-UI-001`).
 
 ## Tests
 
 `uv run pytest -q` from the repository root: router, daily cap, owner gate, both CLI bridges (Claude against a recorded
-real stream; Antigravity against a hand-written one until `SDT-RES-003` records it), settings and the HTTP API.
+real stream; Antigravity against a hand-written one until `SDT-RES-003` records it), settings, the HTTP API, and the
+Knowledge Vault: parsing and capture, indexing and graph links, the public/owner boundary (canary notes, file bytes),
+voice notes, and the 30-question recall eval on a fictional vault (`tests/fixtures/vault`).
