@@ -362,6 +362,26 @@
       ]
     },
     {
+      "name": "find-skills",
+      "description": "Find a skill for a job. Use when asked \"is there a skill for X\", \"find a skill for X\", or \"how do I do X\" and a reusable skill might help. Searches the skills stored in this project first; searches online only if the owner asks; never installs.",
+      "path": ".agents/skills/agent-hub/find-skills/SKILL.md",
+      "pack": "agent-hub",
+      "origin": "adapted",
+      "upstream": "vercel-labs/skills",
+      "commit": "e7fd0e9e52f0",
+      "licence": "MIT",
+      "internal": true,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "HUB"
+      ],
+      "robots": [
+        "repo-gardener"
+      ]
+    },
+    {
       "name": "founder-board",
       "description": "Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers lens (from Alex Hormozi's $100M Offers), the Monopoly lens (from Peter Thiel's Zero to One) and the Product lens (from Walter Isaacson's biography of Steve Jobs). Each member scores the idea, names the risks that would kill it and votes fund, fund with conditions, or pass. Use when the user says \"test my business idea\", \"would this work\", \"pressure-test this\", \"what would a board say\", \"is this a good business\", or starts the founder pack on a new idea.",
       "path": ".agents/skills/operators/founder/founder-board/SKILL.md",
@@ -1883,7 +1903,8 @@
       "skills": [
         "knowledge-graph",
         "domain-modeling",
-        "codebase-design"
+        "codebase-design",
+        "find-skills"
       ],
       "built_by": [
         "SDT-REPO-002",

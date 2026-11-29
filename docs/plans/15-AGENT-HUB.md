@@ -41,7 +41,7 @@ flowchart LR
 
 The first run of the real CLI against this repo found **two stored skills that no tool could load** (invalid YAML): `blender-director` (duplicate `role` key, from upstream) and `sdt-ship` (unquoted colon, ours). Both are fixed in `SDT-HUB-001`, and the hub's checks now fail on any such file.
 
-**Measured by the catalog** (`SDT-HUB-001`): 48 skills are carried by at least one robot; 21 are not portable; 13 ship helper scripts; 6 work only inside this repo. The live browsable index is [AGENT_HUB.md](../AGENT_HUB.md).
+**Measured by the catalog** (2026-11-29, after `SDT-HUB-002` added the search-only `find-skills`): 94 skills; 49 carried by at least one robot; 21 not portable; 13 ship helper scripts; 7 work only inside this repo. The live browsable index is [AGENT_HUB.md](../AGENT_HUB.md), and the `/hub` page shows the same data.
 
 ---
 
@@ -92,6 +92,8 @@ Skills are instructions that an agent will follow, sometimes with scripts. Insta
 4. **Report** with the flagged lines.
 5. **Owner approval** in the approval tray (ADR-011: new tools and data sources always need the owner).
 6. **Adopt:** copy into `.agents/skills/<pack>/` (licence inside the folder), add to `packs.json`, record commit + hash, rebuild the catalog.
+
+**As built (`SDT-HUB-002`, `tools/agent-hub/intake.py`):** `fetch` / `scan` / `adopt` / `updates`. Step 5 is enforced by requiring a **real console** (the Windows console API, not just `isatty`, which also says yes to the null device) and the owner typing the report's 8-character code; the code changes if any file changes after review. This stops background and scripted agents; it cannot stop someone who controls your own terminal. The weekly check also runs as `.github/workflows/hub-updates.yml`.
 
 **Updates:** Repo-Gardener runs the update check weekly. An upstream change is treated as a new intake (new content from outside), never auto-adopted; the improvement loop's automatic path (R23) covers only skill text this project authored.
 
@@ -152,6 +154,6 @@ The Agent Office (`SDT-WLD-007`, [13 §7](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORK
 | ID | Agent | Needs | Pts | Deliverable and "Done when" |
 |---|---|---|---:|---|
 | **`SDT-HUB-001`** | `claude` | `SDT-RES-004`, `SDT-OPS-008`, `SDT-DATA-001` | 5 | Fix the 2 broken skills; licences into third-party skill folders; internal flags; `agent-hub` contract; `hub.py` (build / audit / search / show / robot / cli-check) with tests; `packs.json`, `agents.json`; generated `catalog.json` + `docs/AGENT_HUB.md`; CI. **Done when:** audit and `build --check` pass in CI; the pinned CLI lists exactly the catalog's installable skills; every router path and loadout skill resolves |
-| **`SDT-HUB-002`** | `claude` (high: supply-chain security) | `SDT-HUB-001` | 5 | Intake gate (§5), weekly update check, adapted `find-skills`, `skills-lock.json` for CLI-installed sources. **Done when:** a fixture skill with a hook, a binary, a global-install line or an injection line is rejected with the reason; a clean fixture reaches the approval step and nothing is adopted without approval |
+| **`SDT-HUB-002`** | `claude` (high: supply-chain security) | `SDT-HUB-001` | 5 | Intake gate (§5), weekly update check, adapted `find-skills`, `skills-lock.json` for CLI-installed sources. **Done when:** a fixture skill with a hook, a binary, a global-install line or an injection line is rejected with the reason; a clean fixture reaches the approval step and nothing is adopted without approval. **Done 2026-11-29** ([result](../results/SDT-HUB-002.md)) |
 | **`SDT-HUB-003`** | `claude` | `SDT-HUB-001`, `SDT-JRV-001` | 3 | Builder agent definitions (`.claude/agents/sonnet-worker.md` and a low-tier worker) and Jarvis loadout dispatch with `skills use`. **Done when:** a dispatched robot gets exactly its loadout, offline test |
 | **`SDT-HUB-004`** | `sonnet` | `SDT-HUB-001`, `SDT-WLD-001` | 3 | 2D `/hub` route and the Agent Office skill wall data layer. **Done when:** E2E at 3 viewports; search finds a skill and shows its robots. **Done 2026-11-29** ([result](../results/SDT-HUB-004.md)): `apps/world/src/hub/`, `/hub` + `#hub`; the in-world wall renders from `wallTiles()` with `SDT-WLD-007` |

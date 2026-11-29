@@ -1,0 +1,28 @@
+# Weekly Agent Hub update check (SDT-HUB-002, docs/plans/15 §5). Read-only: it lists upstream skill repos
+# that moved past their pinned commit in the run summary. It changes nothing; a move is a new intake that
+# the owner reviews (AGENTS.md R26). Disable under the repository's Actions tab if unwanted.
+name: hub-updates
+
+on:
+  schedule:
+    - cron: "23 6 * * 1" # Mondays 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  updates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - name: upstream skill repos that moved
+        shell: bash
+        run: |
+          {
+            echo "## Agent Hub: weekly update check"
+            echo '```'
+            uv run --quiet tools/agent-hub/intake.py updates
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
