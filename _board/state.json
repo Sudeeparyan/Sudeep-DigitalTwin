@@ -360,32 +360,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-WLD-001",
-   "app": "SDT",
-   "title": "Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking",
-   "brief": null,
-   "for": "claude",
-   "state": "ready",
-   "needs": [
-    "SDT-OPS-003"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "apps/world",
-    "src/core",
-    "src/world"
-   ],
-   "ms": "SDT-M1",
-   "branch": "task/SDT-WLD-001",
-   "note": null,
-   "claim": 1,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
    "id": "SDT-SIM-001",
    "app": "SDT",
    "title": "Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo",
@@ -1798,6 +1772,14 @@
  ],
  "done": [
   {
+   "id": "SDT-WLD-001",
+   "app": "SDT",
+   "title": "Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking",
+   "by": "claude",
+   "finished": "2026-11-29 02:26",
+   "result": "merged: walkable Nexus with 223 repo islands, 36 draw calls, two-thumb touch, deterministic capture; privacy gate on dist green"
+  },
+  {
    "id": "SDT-OPS-009",
    "app": "SDT",
    "title": "/watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget",
@@ -2111,7 +2093,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 7
+   "done": 8
   },
   {
    "id": "SDT-M2",
@@ -2169,5 +2151,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "e848bc62d9699caab811f21bc935d1573c695cb3ed965a8886e4d3dd9aeb46d3"
+ "render_hash": "7a510e5937d36e42ac43043ac47883ccc30da9b6810723ab91fbb46dfe6367a1"
 }

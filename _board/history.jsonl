@@ -234,3 +234,6 @@
 {"t": "2026-11-29 02:05", "who": "claude", "what": "claim", "id": "SDT-OPS-009", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 02:05", "who": "claude", "what": "set SDT-OPS-009", "result": "SDT-OPS-009: state=doing"}
 {"t": "2026-11-29 02:13", "who": "claude", "what": "review SDT-OPS-009 merged", "result": "SDT-OPS-009 merged"}
+{"t": "2026-11-29 02:13", "who": "claude", "what": "claim", "id": "SDT-WLD-001", "claim": 2, "how": "set by claude"}
+{"t": "2026-11-29 02:13", "who": "claude", "what": "set SDT-WLD-001", "result": "SDT-WLD-001: state=doing"}
+{"t": "2026-11-29 02:26", "who": "claude", "what": "review SDT-WLD-001 merged", "result": "SDT-WLD-001 merged"}
