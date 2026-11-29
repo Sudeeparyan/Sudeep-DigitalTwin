@@ -193,7 +193,7 @@ class TestRealRepo(unittest.TestCase):
         self.assertGreaterEqual(len(skills), 93)
         self.assertEqual(len(robots), 13)
         self.assertEqual(sorted(s["name"] for s in skills if s["internal"]),
-                         ["brag-slim", "sdt-qa", "sdt-review", "sdt-security-audit", "sdt-ship", "watch"])
+                         ["brag-slim", "find-skills", "sdt-qa", "sdt-review", "sdt-security-audit", "sdt-ship", "watch"])
 
 
 if __name__ == "__main__":

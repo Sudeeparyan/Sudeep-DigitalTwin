@@ -54,6 +54,7 @@ Added by `SDT-RES-004`. Read-only clones from the git-ignored `example_code/` ([
 - **Licences inside each skill folder:** every upstream skill folder now carries a byte-identical copy of its pack's `LICENSE` (and `NOTICE` for gamedev-threejs), so a single-skill install keeps it (checked by `tools/agent-hub/hub.py audit`).
 - **Modified:** `blender-3d/blender-director/SKILL.md` had a duplicate `role` key upstream that made it unloadable; `role: specialist` was removed with an `# SDT:` comment.
 - **Tool used, not copied:** [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT), pinned `skills@1.9.1`, run with `npx` for listing and using skills.
+- **Adapted:** its `find-skills` skill at `e7fd0e9e52f0` as `.agents/skills/agent-hub/find-skills/` (search and propose only; no installs) (`SDT-HUB-002`). The intake gate's lock hash follows the CLI's documented algorithm.
 
 ## Video skills credited for `SDT-OPS-008`
 
