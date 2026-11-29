@@ -20,6 +20,15 @@ The old portfolio ([Sudeeparyan/sudeeparyan.github.io](https://github.com/Sudeep
 
 The 5 images in `packages/world-data/biography/assets/` come from that portfolio at `87bc39ee5c0d` (owner-authored; per image in `biography/licences.json`). The AI Academy family screenshots show a co-founded product: the owner should confirm authorship (`Q23`).
 
+## World app (`apps/world/`)
+
+| Asset | Source | Licence |
+|---|---|---|
+| Placeholder avatars `public/avatars/look-a.vrm`, `look-b.vrm` | pixiv VRoid beta sample models (via madjin/vrm-samples) | CC0-1.0 |
+| Motion set `public/avatars/motion.json` | Quaternius Universal Animation Library, retargeted in the owner's AI_World | CC0-1.0 |
+
+Per-file hashes and evidence: `apps/world/public/avatars/licences.json` (checked by a test). Movement, input, avatar loader, motion decoder and instancing are ported from the owner's AI_World. Libraries (npm, MIT): React, three.js, React Three Fiber, @pixiv/three-vrm, Vite, Vitest, Playwright (Apache-2.0).
+
 ## Skill packs (`.agents/skills/`)
 
 Added by `SDT-RES-004`. Read-only clones from the git-ignored `example_code/` ([docs/EXAMPLE_CODE.md](docs/EXAMPLE_CODE.md)), copied file by file; nothing was installed or run. Only rows whose verdict in [11 §4](docs/plans/11-GITHUB-REPO-INVENTORY.md) is *Vendor* or *Copy skills* were used (`AGENTS.md` R24). Each upstream licence (and `NOTICE`, where one exists) is kept in the pack's `LICENSES/` folder. The router is [.agents/SKILL_ROUTER.md](.agents/SKILL_ROUTER.md), which also records what was left out and why.

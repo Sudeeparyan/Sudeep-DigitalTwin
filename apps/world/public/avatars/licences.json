@@ -1,0 +1,32 @@
+[
+  {
+    "path": "avatars/look-a.vrm",
+    "title": "Sendagaya Shibu (VRoid Studio sample model), placeholder look A",
+    "author": "pixiv Inc. (VRoid project)",
+    "licence": "CC0-1.0",
+    "source_url": "https://github.com/madjin/vrm-samples/blob/e16eb187100149a315ad92c3c9968f1d5baa6c7d/vroid/beta/Sendagaya_Shibu.vrm",
+    "licence_evidence": "VRM metadata embedded in the source file: licenseName CC0, commercial use Allow, allowed user Everyone; VRoid help article 4402614652569 lists the beta sample models under CC0.",
+    "modifications": "As prepared in the owner's AI_World (textures re-encoded as WebP, mesh parts merged, unused buffers dropped).",
+    "sha256": "e54898d16ece0a74bb48583046e491b4707de4daa63d7796d0b0788a72c42afc"
+  },
+  {
+    "path": "avatars/look-b.vrm",
+    "title": "Sakurada Fumiriya (VRoid Studio sample model), placeholder look B",
+    "author": "pixiv Inc. (VRoid project)",
+    "licence": "CC0-1.0",
+    "source_url": "https://github.com/madjin/vrm-samples/blob/e16eb187100149a315ad92c3c9968f1d5baa6c7d/vroid/beta/Sakurada_Fumiriya.vrm",
+    "licence_evidence": "VRM metadata embedded in the source file: licenseName CC0, commercial use Allow, allowed user Everyone; VRoid help article 4402614652569 lists the beta sample models under CC0.",
+    "modifications": "As prepared in the owner's AI_World (textures re-encoded as WebP, mesh parts merged, unused buffers dropped).",
+    "sha256": "dd8c6ead0dcfb72e0e86830aa85edf1263b2af25f9d5a9b28f174817bf435442"
+  },
+  {
+    "path": "avatars/motion.json",
+    "title": "Body motion set (idle, walk, run, sprint, jump, land and more)",
+    "author": "Quaternius (Universal Animation Library, standard edition); retargeted to the VRM humanoid rig in the owner's AI_World",
+    "licence": "CC0-1.0",
+    "source_url": "https://github.com/J-Ponzo/gltf-universal-animation-library/tree/e24c23cf2a1323488a3faa226ea7ea21f644b73e/glTF",
+    "licence_evidence": "LICENSE (CC0 1.0 Universal) and README in the source repository; quaternius.com lists the pack as CC0.",
+    "modifications": "Clips resampled at 30 fps and retargeted (AI_World scripts/build-motion.mjs).",
+    "sha256": "8055c927a702b616adbedadcb66f57146bb17b00c68b194ab27f82c0a14d8aff"
+  }
+]

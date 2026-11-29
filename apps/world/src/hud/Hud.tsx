@@ -1,0 +1,83 @@
+// HUD overlay: title, controls hint, floating joystick, jump and sprint buttons, look switch, island
+// labels and the loading card. Panels only; no game logic here.
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { input, queueJump, router, stickListeners } from "../core/input";
+import { JOYSTICK_RADIUS } from "../domain/controls";
+import { labelStore, type Label } from "../world/Probe";
+import { worldState } from "../world/worldState";
+
+function useStick() {
+  const [stick, setStick] = useState(router.stick);
+  useEffect(() => {
+    const on = () => setStick(router.stick ? { ...router.stick } : null);
+    stickListeners.add(on);
+    return () => { stickListeners.delete(on); };
+  }, []);
+  return stick;
+}
+
+function useLabels(): Label[] {
+  return useSyncExternalStore(
+    (cb) => { labelStore.listeners.add(cb); return () => labelStore.listeners.delete(cb); },
+    () => labelStore.labels,
+  );
+}
+
+const isTouch = () => typeof window !== "undefined" && window.matchMedia?.("(pointer: coarse)").matches;
+
+export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look: "a" | "b"; onToggleLook: () => void }) {
+  const stick = useStick();
+  const labels = useLabels();
+  const [ready, setReady] = useState(false);
+  const [sprint, setSprint] = useState(input.touchSprint);
+  const touch = isTouch();
+
+  useEffect(() => {
+    if (ready) return;
+    const t = window.setInterval(() => { if (worldState.avatarReady && worldState.framesDrawn > 3) setReady(true); }, 150);
+    return () => window.clearInterval(t);
+  }, [ready]);
+
+  return (
+    <div className="hud">
+      <header className="hud-title">
+        <strong>Sudeep&rsquo;s Digital World</strong>
+        <span>Command Nexus · {repoCount} public repos in the sky</span>
+      </header>
+      <button type="button" className="hud-look" onClick={onToggleLook} aria-label="Switch placeholder avatar look">
+        Look {look.toUpperCase()}
+      </button>
+      <p className="hud-hint">
+        {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
+      </p>
+      {touch && (
+        <div className="hud-buttons">
+          <button type="button" aria-pressed={sprint} className={sprint ? "on" : ""}
+            onClick={() => { input.touchSprint = !sprint; setSprint(!sprint); }}>
+            Sprint
+          </button>
+          <button type="button" className="jump" onPointerDown={(e) => { e.preventDefault(); queueJump(); }}>
+            Jump
+          </button>
+        </div>
+      )}
+      {stick && (
+        <>
+          <div className="stick-base" style={{ left: stick.origin.x - JOYSTICK_RADIUS, top: stick.origin.y - JOYSTICK_RADIUS }} />
+          <div className="stick-knob" style={{ left: stick.knob.x - 24, top: stick.knob.y - 24 }} />
+        </>
+      )}
+      {ready && labels.map((l) => (
+        <span key={l.key} className="island-label" style={{ transform: `translate(${l.x}px, ${l.y}px) translate(-50%, -100%)` }}>
+          {l.text}
+        </span>
+      ))}
+      {!ready && (
+        <div className="hud-loading" role="status">
+          <strong>Opening the Nexus…</strong>
+          <span>Loading the avatar</span>
+        </div>
+      )}
+    </div>
+  );
+}
