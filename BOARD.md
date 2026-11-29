@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 01:59 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 02:03 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -34,7 +34,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
-| **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | working | SDT-RES-010: Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-sli | 00:02 | 01:42 board | — |
+| **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 02:01 | — |
 | **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 00:19 | — |
 | **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
 
@@ -128,7 +128,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
 | SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
 | SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
-| [SDT-RES-010](./docs/plans/briefs/SDT-RES-010.md) | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet3 | doing | SDT-OPS-008 | lane/sonnet3/SDT-RES-010 · resume here: Watch table + Whisper CPU/CUDA (3 runs each) done; now: brag render of DSA; then doc |
 | SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
 | SDT-GEN-004 | SDT | Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5) | sonnet | todo | SDT-OPS-008, SDT-RES-010, SDT-REPO-001, SDT-DATA-004 | — |
 | SDT-QA-007 | SDT | Video privacy guard tests (R25) | sonnet | todo | SDT-JRV-011, SDT-GEN-004 | — |
@@ -141,13 +140,14 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-HUB-002 | SDT | Agent Hub intake gate for new skills + weekly update check (15 §5) | claude | todo | SDT-HUB-001 | — |
 | SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
 | SDT-HUB-004 | SDT | 2D /hub page + Agent Office skill wall data layer (15 §8) | sonnet | todo | SDT-HUB-001, SDT-WLD-001 | — |
+| SDT-OPS-009 | SDT | /watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget | claude | ready | SDT-RES-010 | — |
 
 ## 6. Goals and milestones
 
 | Milestone | App | Goal | Open tasks | Merged | State |
 |---|---|---|---|---|---|
 | SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 5 | 9 | open |
-| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 8 | 6 | open |
+| SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 7 | 7 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 11 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
 | SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 14 | 0 | open |
@@ -161,6 +161,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-RES-010 | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet3 | 02:03 | merged: defaults and go/no-go measured; 3 /watch defects -> SDT-OPS-009; CUDA recipe for local Whisper |
 | SDT-DATA-002 | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet5 | 01:59 | merged: biography bundle (4 education, 3 experience, 11 projects, 10 certs, 39 skills, 5 reviewed images); extractor reads a local pinned clone; found personal data in the vendored portfolio, now removed (74e4c6f) |
 | SDT-QA-001 | SDT | Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes | sonnet2 | 01:56 | merged: privacy scan v0, 58 tests; wired test:scan into world-data tests; lead sweep of own tracked files found no further personal data |
 | SDT-DATA-004 | SDT | WatchNote, HookPattern, TrailerManifest contracts (14, R20) | claude | 00:21 | merged: watch-note/hook-pattern/trailer-manifest + live watch-note contract test (found and fixed YAML base-60 duration bug) |

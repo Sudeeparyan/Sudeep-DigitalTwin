@@ -73,10 +73,10 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-005",
    "ports": "8140",
-   "state": "working",
-   "task": "SDT-RES-010",
-   "since": "2026-11-29 00:02",
-   "seen": "2026-11-29 01:42",
+   "state": "idle",
+   "task": null,
+   "since": null,
+   "seen": "2026-11-29 02:01",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -1528,30 +1528,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-RES-010",
-   "app": "SDT",
-   "title": "Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14)",
-   "brief": "docs/plans/briefs/SDT-RES-010.md",
-   "for": "sonnet3",
-   "state": "doing",
-   "needs": [
-    "SDT-OPS-008"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-010-video-in-out.md"
-   ],
-   "ms": "SDT-M1",
-   "branch": "lane/sonnet3/SDT-RES-010",
-   "note": "resume here: Watch table + Whisper CPU/CUDA (3 runs each) done; now: brag render of DSA; then doc",
-   "claim": 1,
-   "holder": "sonnet3",
-   "added": "2026-11-28 17:47"
-  },
-  {
    "id": "SDT-JRV-011",
    "app": "SDT",
    "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
@@ -1846,9 +1822,39 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-29 01:47"
+  },
+  {
+   "id": "SDT-OPS-009",
+   "app": "SDT",
+   "title": "/watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget",
+   "brief": null,
+   "for": "claude",
+   "state": "ready",
+   "needs": [
+    "SDT-RES-010"
+   ],
+   "tags": [],
+   "touches": [
+    ".claude/skills/watch",
+    "tools/skills/MANIFEST.json"
+   ],
+   "ms": null,
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-11-29 02:03"
   }
  ],
  "done": [
+  {
+   "id": "SDT-RES-010",
+   "app": "SDT",
+   "title": "Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14)",
+   "by": "sonnet3",
+   "finished": "2026-11-29 02:03",
+   "result": "merged: defaults and go/no-go measured; 3 /watch defects -> SDT-OPS-009; CUDA recipe for local Whisper"
+  },
   {
    "id": "SDT-DATA-002",
    "app": "SDT",
@@ -2139,7 +2145,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 6
+   "done": 7
   },
   {
    "id": "SDT-M2",
@@ -2197,5 +2203,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "71d48ec5d2c57952315a2429f09399d1b51957b9c269c89eec9d7d7ae8bb3623"
+ "render_hash": "9798c0c9fa99e38f1594b0f0c7423c873902268815eb0c6e2014719e0d3c5814"
 }

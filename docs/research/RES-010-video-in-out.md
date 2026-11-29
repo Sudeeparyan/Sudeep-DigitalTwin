@@ -6,6 +6,8 @@
 
 Every figure below was measured unless it is marked **estimate** or **extrapolation**. Section 9 lists what could not be measured.
 
+> **Lead note (2026-11-29, review):** after this run, `SDT-QA-001` merged `scripts/privacy-scan.mjs`, so the automated gate 1 is now buildable (`SDT-GEN-004`). The `/watch` defects of §4 and the self-review gaps of §7 are task `SDT-OPS-009`.
+
 ---
 
 ## 1. Answer first

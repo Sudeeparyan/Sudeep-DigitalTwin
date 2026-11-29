@@ -227,3 +227,6 @@
 {"t": "2026-11-29 01:56", "who": "claude", "what": "review SDT-QA-001 merged", "result": "SDT-QA-001 merged"}
 {"t": "2026-11-29 01:59", "who": "claude", "what": "review SDT-DATA-002 merged", "result": "SDT-DATA-002 merged"}
 {"t": "2026-11-29 01:59", "who": "claude", "what": "ask", "result": "added Q23"}
+{"t": "2026-11-29 02:01", "who": "sonnet3", "what": "note SDT-RES-010", "result": "noted on SDT-RES-010"}
+{"t": "2026-11-29 02:03", "who": "claude", "what": "review SDT-RES-010 merged", "result": "SDT-RES-010 merged"}
+{"t": "2026-11-29 02:03", "who": "claude", "what": "add SDT-OPS-009", "result": "added SDT-OPS-009 (ready, for claude)"}
