@@ -25,6 +25,9 @@ verification-shots/
 media/
 brag-output*/
 
+# Never vendored (R16): the old portfolio carries personal data (see vendor/MANIFEST.json).
+vendor/portfolio-legacy/
+
 # Local, read-only clones of useful repos (index: docs/EXAMPLE_CODE.md). Never committed.
 example_code/
 

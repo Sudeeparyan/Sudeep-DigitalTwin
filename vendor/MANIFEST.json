@@ -1,5 +1,5 @@
 {
-  "about": "Filtered snapshots of the 4 must-have repos (SDT-OPS-002, ADR-002 amended 2026-11-28). Re-create with: python vendor/sync.py. Never edit vendor/<name>/ by hand; change the commit here and re-sync.",
+  "about": "Filtered snapshots of the must-have repos (SDT-OPS-002, ADR-002 amended 2026-11-28 and 2026-11-29). Re-create with: python vendor/sync.py. Never edit vendor/<name>/ by hand; change the commit here and re-sync.",
   "repos": [
     {
       "name": "SecondBrain",
@@ -44,19 +44,15 @@
       "file_count": 2645,
       "bytes": 48556312,
       "content_sha256": "882b21f89d21969f24705c36ab9ea8889389b2ca140bfcb8ac89adfae0052dff"
-    },
+    }
+  ],
+  "not_vendored": [
     {
       "name": "portfolio-legacy",
-      "local": "portfolio-legacy",
       "url": "https://github.com/Sudeeparyan/sudeeparyan.github.io.git",
-      "branch": "main",
       "commit": "87bc39ee5c0de475a8754f50de5eff62a3aae0cc",
-      "upstream_parent": null,
-      "license": "owner's own code (no LICENSE file)",
-      "exclude": [],
-      "file_count": 111,
-      "bytes": 23396641,
-      "content_sha256": "5bde45f5b1dc8f7cc738b1077dbd8797234b89b7b55355f91abda6a2957b7f42"
+      "removed": "2026-11-29",
+      "reason": "AGENTS.md R16: the old portfolio carries personal data that this public repo must not redistribute. Keep a local, git-ignored clone in example_code/core/portfolio-legacy; only cleaned data (packages/world-data/biography/) is committed."
     }
   ]
 }

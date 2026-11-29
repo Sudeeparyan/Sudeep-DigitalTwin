@@ -3,7 +3,7 @@
 > **What this is:** read-only, shallow clones (latest commit only) of the repos the plans reuse, downloaded on 2026-11-28 at the owner's request.
 > **Not on GitHub:** `example_code/` is listed in `.gitignore`. Only this index is committed, so any machine can re-create the folder (§3).
 > **Nothing installed or run:** no `npm install`, no `pip install`, no scripts. Treat the code as untrusted until a task brief says otherwise.
-> **Not vendoring:** the 4 must-have repos are vendored separately into `vendor/` as filtered snapshots (`vendor/sync.py`, `SDT-OPS-002`, merged 2026-11-28).
+> **Not vendoring:** the must-have repos are vendored separately into `vendor/` as filtered snapshots (`vendor/sync.py`, `SDT-OPS-002`). The old portfolio is **not** vendored (since 2026-11-29, `AGENTS.md` R16): its local clone here is the only copy this project reads.
 
 ---
 

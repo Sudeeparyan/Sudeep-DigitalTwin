@@ -42,7 +42,7 @@ When `IMPLEMENTATION: ON` is enabled in [TASKS.md](TASKS.md), Task `SDT-OPS-002`
 1. **`Sudeeparyan/SecondBrain` (`main`)** → `vendor/SecondBrain/` — 5-Level PARA Markdown vault, `scripts/brain.py`, `.claude/skills/*`, and autonomous `librarian` agent.
 2. **`Sudeeparyan/OpenJarvis` (`main`)** → `vendor/OpenJarvis/` — Stanford local-first personal AI backend (`src/openjarvis/`: daemon, memory, traces, evals, MCP, speech, scheduler).
 3. **`Sudeeparyan/billion-context` (`master`)** → `vendor/billion-context/` — 5× token-compression engine for month-long single sessions across CLI agents and Jarvis threads.
-4. **`Sudeeparyan/sudeeparyan.github.io` (`main`)** → `vendor/portfolio-legacy/` — Existing React/Vite portfolio seed (Education, Experience, Projects, Skills, Certifications, Resume) + live sync of all **219+ public GitHub repositories**.
+4. **`Sudeeparyan/sudeeparyan.github.io` (`main`)** → read from a local, git-ignored clone (`example_code/core/portfolio-legacy`), **not vendored** since 2026-11-29 because it carries personal data (R16). The cleaned biography data lives in `packages/world-data/biography/`; repo data comes from the live GitHub sync.
 
 > Note: `Sudeeparyan/OpenJarvis` and `Sudeeparyan/billion-context` are forks of `open-jarvis/OpenJarvis` and `ranxianglei/billion-context` (recorded in `vendor/MANIFEST.json`).
 

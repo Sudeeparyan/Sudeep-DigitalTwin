@@ -17,7 +17,7 @@ flowchart TB
             VSB["vendor/SecondBrain\n(PARA + brain.py + 9 Skills)"]
             VOJ["vendor/OpenJarvis\n(Local-First Agent Daemon, Eval, MCP, Speech)"]
             VBC["vendor/billion-context\n(5x Context Compression Kernel)"]
-            VPF["vendor/portfolio-legacy\n(sudeeparyan.github.io Seed)"]
+            VPF["packages/world-data/biography\n(cleaned from the old portfolio; source not vendored)"]
         end
 
         subgraph Data["packages/world-data/ (Pure Zod-Validated Bundles)"]
@@ -109,7 +109,7 @@ Sudeep-DigitalTwin/
 │   ├── SecondBrain/                  # Public template & brain.py from Sudeeparyan/SecondBrain
 │   ├── OpenJarvis/                   # Stanford local-first AI stack from Sudeeparyan/OpenJarvis
 │   ├── billion-context/              # Context compression plugin from Sudeeparyan/billion-context
-│   └── portfolio-legacy/             # Portfolio source & assets from Sudeeparyan/sudeeparyan.github.io
+│   └── (portfolio: not vendored, R16) # Cleaned data only, in packages/world-data/biography/
 │
 ├── private_inputs/                   # GIT-IGNORED: Sudeep's reference photos, voice dumps, raw notes
 ├── private_vault/                    # GIT-IGNORED: Encrypted personal SecondBrain vault & secrets
