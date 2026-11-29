@@ -1,0 +1,24 @@
+[project]
+name = "jarvis-core"
+version = "0.1.0"
+description = "Sudeep's Digital World: the Jarvis service, built on the vendored OpenJarvis (SDT-JRV-001)."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Extends OpenJarvis (registers its own engines, then calls create_app); never patches vendor/OpenJarvis.
+    "openjarvis[server]",
+    # The daily spend ledger counts days in Europe/Dublin; Windows has no system time-zone database.
+    "tzdata>=2025.3",
+]
+
+[project.scripts]
+jarvis-core = "app.core.launcher:main"
+
+[tool.uv.sources]
+openjarvis = { path = "../../vendor/OpenJarvis", editable = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

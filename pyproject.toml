@@ -2,3 +2,10 @@
 # Each member pins requires-python ">=3.12,<3.13" (OpenJarvis needs < 3.14; this PC also has 3.14 installed).
 [tool.uv.workspace]
 members = ["services/*"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+# Only our services' tests: never vendor/OpenJarvis/tests or the git-ignored reference clones.
+testpaths = ["services"]
