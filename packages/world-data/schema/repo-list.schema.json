@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/repo-list.schema.json",
+  "title": "Repo list",
+  "description": "All repository islands (SDT-REPO-001). Deterministic: no fetch timestamps, sorted by created_at then name.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "owner",
+    "count",
+    "repos"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.repo-list/1",
+      "description": "Format name and version of this document."
+    },
+    "owner": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-]+$",
+      "maxLength": 39
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "repos": {
+      "type": "array",
+      "items": {
+        "$ref": "repo.schema.json"
+      }
+    }
+  }
+}

@@ -54,7 +54,7 @@ To visually embody your multi-agent architecture (`ai_world` + `OpenJarvis` + `S
 When multiple parallel subagents spin up (e.g., 3 `sonnet` or `gemini` sub-tasks), `RobotCrew.tsx` spawns lightweight **GPU-instanced Mini-Drone Helpers** (`0` extra draw calls) tethered to their parent robot!
 
 ### Robot Factory (round 2)
-Seven specialist Operator robots join the five above (Career-Scout, Radar-Owl, Studio-Cam, Founder Board, Repo-Gardener, Sentinel, Chrono), and any agent added later is assembled automatically from a modular kit of 6 chassis, 6 heads, 4 locomotion types, 4 back modules and 10 palettes (5,760 combinations, ≤ 1 extra draw call each). Full roster and rules: [13 §3](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md).
+Seven specialist Operator robots join the five above (Career-Scout, Radar-Owl, Studio-Cam, Founder Board, Repo-Gardener, Sentinel, Chrono), and any agent added later is assembled automatically from a modular kit of 6 chassis, 6 heads, 4 locomotion types, 4 back modules and 12 palettes (6,912 combinations, ≤ 1 extra draw call each). Full roster and rules: [13 §3](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md).
 
 ### Emissive Telemetry Color Code (Universal Across All Robots)
 - **Cyan Pulse:** Active / Working (`in_progress`)

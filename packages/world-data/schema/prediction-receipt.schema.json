@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/prediction-receipt.schema.json",
+  "title": "Prediction receipt",
+  "description": "Written by every simulation before action and scored with a Brier score at the Friday review (08 §6, ADR-008). Owner-private.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "receipt_id",
+    "created_at",
+    "mode",
+    "seed",
+    "question",
+    "decision_id",
+    "council",
+    "predictions",
+    "predicted_risks",
+    "confidence",
+    "outcome"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.prediction-receipt/1",
+      "description": "Format name and version of this document."
+    },
+    "receipt_id": {
+      "type": "string",
+      "pattern": "^R-[0-9]{8}-[0-9]{2}$",
+      "description": "R-YYYYMMDD-NN."
+    },
+    "created_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "fork",
+        "premortem",
+        "conversation",
+        "bandwidth",
+        "architecture"
+      ],
+      "description": "Simulation mode 1-5 (08 §4)."
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Seed of the run, so it can be replayed (F-61, ADR-012)."
+    },
+    "question": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "decision_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^D-[0-9]{8}-[0-9]{2}$"
+    },
+    "council": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent",
+          "tier"
+        ],
+        "properties": {
+          "agent": {
+            "type": "string",
+            "enum": [
+              "twin",
+              "critic",
+              "strategist",
+              "chair"
+            ]
+          },
+          "tier": {
+            "type": "string",
+            "enum": [
+              "local",
+              "claude",
+              "antigravity",
+              "api"
+            ]
+          }
+        }
+      },
+      "maxItems": 4,
+      "description": "Which router tier each council agent ran on (F-60)."
+    },
+    "predictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "statement",
+          "probability",
+          "expected_hours",
+          "resolves_on"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "maxLength": 80,
+            "description": "Lower-case id with hyphens."
+          },
+          "statement": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "probability": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "expected_hours": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "resolves_on": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+            "description": "Calendar date, YYYY-MM-DD."
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "predicted_risks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 300
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "resolved_at",
+        "results",
+        "brier"
+      ],
+      "properties": {
+        "resolved_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+          "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "prediction_id",
+              "happened"
+            ],
+            "properties": {
+              "prediction_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "maxLength": 80,
+                "description": "Lower-case id with hyphens."
+              },
+              "happened": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "brier": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Mean (p - outcome)^2 over resolved predictions."
+        }
+      },
+      "description": "Filled at the weekly review; empty results and nulls until then."
+    }
+  }
+}

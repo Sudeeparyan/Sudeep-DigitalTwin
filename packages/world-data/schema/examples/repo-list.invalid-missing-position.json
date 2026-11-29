@@ -1,0 +1,44 @@
+{
+  "schema": "sdt.repo-list/1",
+  "owner": "example",
+  "count": 1,
+  "repos": [
+    {
+      "name": "DSA",
+      "kind": "original",
+      "visibility": "public",
+      "description": "Example description",
+      "url": "https://github.com/example/DSA",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 120000,
+        "TypeScript": 80000
+      },
+      "topics": [
+        "algorithms"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "created_at": "2024-01-02T03:04:05Z",
+      "pushed_at": "2026-11-28T10:00:00Z",
+      "archived": false,
+      "upstream": null,
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "ring": 2,
+      "tree": {
+        "dirs": [
+          "lessons",
+          "src"
+        ],
+        "key_files": [
+          "README.md",
+          "package.json"
+        ]
+      },
+      "readme_excerpt": "A study site for understanding the NeetCode 150."
+    }
+  ]
+}

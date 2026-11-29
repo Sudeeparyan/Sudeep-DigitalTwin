@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/world-state.schema.json",
+  "title": "World state",
+  "description": "Public snapshot the world reads at load: zones, streak, headline stats and public priorities. No private data (R16).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "updated_at",
+    "zones",
+    "streak",
+    "stats",
+    "priorities"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.world-state/1",
+      "description": "Format name and version of this document."
+    },
+    "updated_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+    },
+    "zones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "unlocked"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "z1-nexus",
+              "z2-odyssey",
+              "z3-archipelago",
+              "z4-forge",
+              "z5-horizon",
+              "z6-privacy"
+            ],
+            "description": "World zone (01 §1)."
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "unlocked": {
+            "type": "boolean"
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 6
+    },
+    "streak": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "days",
+        "best"
+      ],
+      "properties": {
+        "days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "best": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repos",
+        "commits_shipped",
+        "tasks_done",
+        "xp"
+      ],
+      "properties": {
+        "repos": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "commits_shipped": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tasks_done": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "xp": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "priorities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "maxLength": 80,
+            "description": "Lower-case id with hyphens."
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 120
+          }
+        }
+      },
+      "maxItems": 10,
+      "description": "Public priorities shown in the Nexus."
+    }
+  }
+}

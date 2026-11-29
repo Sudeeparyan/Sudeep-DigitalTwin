@@ -1,0 +1,378 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/biography.schema.json",
+  "title": "Biography",
+  "description": "Public career data for Zone 2 (Career Odyssey) and the 2D /portfolio route. Public only: there are no email, phone or address fields, and additionalProperties false keeps them out (R16).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "person",
+    "education",
+    "experience",
+    "projects",
+    "skill_groups",
+    "certifications"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.biography/1",
+      "description": "Format name and version of this document."
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "headline",
+        "summary",
+        "location",
+        "links"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "headline": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 1500
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80,
+          "description": "City and country only."
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "url"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https://[^\\s]+$",
+                "maxLength": 500,
+                "description": "Public https URL."
+              }
+            }
+          },
+          "maxItems": 10,
+          "description": "Public profile links only (GitHub, LinkedIn, site)."
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/education"
+      }
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/experience"
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/project"
+      }
+    },
+    "skill_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "group",
+          "items"
+        ],
+        "properties": {
+          "group": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 60
+            },
+            "minItems": 1
+          }
+        }
+      },
+      "description": "Skills as shown on the old portfolio."
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/certification"
+      }
+    }
+  },
+  "$defs": {
+    "education": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "institution",
+        "degree",
+        "field",
+        "start",
+        "end",
+        "location",
+        "era",
+        "highlights"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "maxLength": 80,
+          "description": "Lower-case id with hyphens."
+        },
+        "institution": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "degree": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "field": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 120
+        },
+        "start": {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2})?$",
+          "description": "Year or year-month, YYYY or YYYY-MM."
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2})?$",
+          "description": "Year or year-month, YYYY or YYYY-MM."
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "era": {
+          "type": "string",
+          "enum": [
+            "school",
+            "btech",
+            "msc",
+            "industry"
+          ],
+          "description": "Career Odyssey era (01 Zone 2)."
+        },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "experience": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "organisation",
+        "role",
+        "start",
+        "end",
+        "location",
+        "highlights",
+        "skills"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "maxLength": 80,
+          "description": "Lower-case id with hyphens."
+        },
+        "organisation": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "start": {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2})?$",
+          "description": "Year or year-month, YYYY or YYYY-MM."
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2})?$",
+          "description": "Year or year-month, YYYY or YYYY-MM."
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        }
+      }
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "summary",
+        "tech",
+        "repo",
+        "url",
+        "image"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "maxLength": 80,
+          "description": "Lower-case id with hyphens."
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "tech": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "repo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "maxLength": 100,
+          "description": "GitHub repository name (no owner)."
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^\\s]+$",
+          "maxLength": 500,
+          "description": "Public https URL."
+        },
+        "image": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^assets/[A-Za-z0-9_./-]+$",
+          "description": "Path under packages/world-data/biography/."
+        }
+      }
+    },
+    "certification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "issuer",
+        "date",
+        "url"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "maxLength": 80,
+          "description": "Lower-case id with hyphens."
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "issuer": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}(-[0-9]{2})?$",
+          "description": "Year or year-month, YYYY or YYYY-MM."
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^\\s]+$",
+          "maxLength": 500,
+          "description": "Public https URL."
+        }
+      }
+    }
+  }
+}

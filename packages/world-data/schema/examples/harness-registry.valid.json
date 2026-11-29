@@ -1,0 +1,24 @@
+{
+  "schema": "sdt.harness-registry/1",
+  "entries": [
+    {
+      "agent": "librarian",
+      "version": 2,
+      "kind": "retrieval",
+      "change_summary": "top-k 8 -> 6 with reranker",
+      "approval": "auto",
+      "eval": {
+        "target_metric": "recall@6",
+        "before": 0.71,
+        "after": 0.76,
+        "suites_worse": 0,
+        "privacy_pass": true,
+        "cost_delta_pct": -4.0
+      },
+      "status": "adopted",
+      "adopted_at": "2026-11-28T10:00:00Z",
+      "watch_until": "2026-11-29T10:00:00Z",
+      "reason": null
+    }
+  ]
+}

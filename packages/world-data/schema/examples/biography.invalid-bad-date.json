@@ -1,0 +1,78 @@
+{
+  "schema": "sdt.biography/1",
+  "person": {
+    "name": "Example Person",
+    "headline": "AI engineer (fictional example)",
+    "summary": "Builds retrieval systems and 3D worlds.",
+    "location": "Dublin, Ireland",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/example"
+      }
+    ]
+  },
+  "education": [
+    {
+      "id": "msc-ai",
+      "institution": "Example College",
+      "degree": "MSc",
+      "field": "Artificial Intelligence",
+      "start": "2023/09",
+      "end": "2024-12",
+      "location": "Dublin",
+      "era": "msc",
+      "highlights": [
+        "Thesis on agent simulation"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "example-co",
+      "organisation": "Example Co",
+      "role": "Engineer",
+      "start": "2021-06",
+      "end": null,
+      "location": null,
+      "highlights": [
+        "Shipped a RAG assistant"
+      ],
+      "skills": [
+        "Python",
+        "RAG"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "world",
+      "title": "Digital World",
+      "summary": "A 3D portfolio.",
+      "tech": [
+        "three.js"
+      ],
+      "repo": "Sudeep-DigitalTwin",
+      "url": null,
+      "image": "assets/world.webp"
+    }
+  ],
+  "skill_groups": [
+    {
+      "group": "AI",
+      "items": [
+        "RAG",
+        "Agents"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "name": "Example Certificate",
+      "issuer": "Example Org",
+      "date": "2022",
+      "url": null
+    }
+  ]
+}

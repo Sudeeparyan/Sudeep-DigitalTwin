@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/harness-registry.schema.json",
+  "title": "Harness registry",
+  "description": "Versioned harness changes of the improvement loop (ADR-011, 13 §5). Only harnesses change, never model weights.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "entries"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.harness-registry/1",
+      "description": "Format name and version of this document."
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent",
+          "version",
+          "kind",
+          "change_summary",
+          "approval",
+          "eval",
+          "status",
+          "adopted_at",
+          "watch_until",
+          "reason"
+        ],
+        "properties": {
+          "agent": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "maxLength": 40
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "prompt",
+              "skill",
+              "retrieval",
+              "routing",
+              "tool-allowlist"
+            ]
+          },
+          "change_summary": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "approval": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "owner"
+            ],
+            "description": "owner for new tools, data sources, persona changes and anything that sends or publishes (13 §5.1)."
+          },
+          "eval": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "target_metric",
+              "before",
+              "after",
+              "suites_worse",
+              "privacy_pass",
+              "cost_delta_pct"
+            ],
+            "properties": {
+              "target_metric": {
+                "type": "string",
+                "maxLength": 80
+              },
+              "before": {
+                "type": "number"
+              },
+              "after": {
+                "type": "number"
+              },
+              "suites_worse": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "privacy_pass": {
+                "type": "boolean"
+              },
+              "cost_delta_pct": {
+                "type": "number"
+              }
+            },
+            "description": "Gate: better on target, no suite worse, privacy tests pass, cost <= +10%."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "proposed",
+              "adopted",
+              "rejected",
+              "rolled-back"
+            ]
+          },
+          "adopted_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+            "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+          },
+          "watch_until": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+            "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          }
+        }
+      }
+    }
+  }
+}

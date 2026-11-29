@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/repo-graph.schema.json",
+  "title": "Repo graph",
+  "description": "Per-repo code graph for Lite Labs (RES-007 §2.2, format sdt.repo-graph/1). Names only: no code, docstrings, absolute paths, authors or timestamps. Caps: 450 nodes, 900 arcs, 64 districts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "repo",
+    "engine",
+    "commit",
+    "stats",
+    "districts",
+    "nodes",
+    "arcs",
+    "tests"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.repo-graph/1",
+      "description": "Format name and version of this document."
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$",
+      "maxLength": 100,
+      "description": "GitHub repository name (no owner)."
+    },
+    "engine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "enum": [
+            "code-review-graph",
+            "tree-sitter"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$",
+      "description": "Git commit id (short or full)."
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "files",
+        "src_files",
+        "files_shown",
+        "arcs",
+        "arcs_shown",
+        "truncated",
+        "langs"
+      ],
+      "properties": {
+        "files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "src_files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "files_shown": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "arcs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "arcs_shown": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 900
+        },
+        "truncated": {
+          "type": "boolean"
+        },
+        "langs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "districts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "path",
+          "files"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^d[0-9]+$"
+          },
+          "path": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "files": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "maxItems": 64
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "d",
+          "p",
+          "l",
+          "loc",
+          "fn",
+          "cls",
+          "top",
+          "sh"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(n|rd)[0-9]+$",
+            "description": "nN file node, rdN rubble node."
+          },
+          "d": {
+            "type": "string",
+            "pattern": "^d[0-9]+$"
+          },
+          "p": {
+            "type": "string",
+            "maxLength": 300,
+            "pattern": "^[^:\\\\]*$",
+            "description": "Repo-relative path (no drive letters or backslashes)."
+          },
+          "l": {
+            "type": "string",
+            "maxLength": 20
+          },
+          "loc": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fn": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cls": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "top": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 48
+            },
+            "maxItems": 6
+          },
+          "sh": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Test files that import or call it (shield strength)."
+          },
+          "rest": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Rubble nodes only: how many files it stands for."
+          }
+        }
+      },
+      "maxItems": 450
+    },
+    "arcs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "s",
+          "t",
+          "k",
+          "w"
+        ],
+        "properties": {
+          "s": {
+            "type": "string",
+            "pattern": "^(n|rd)[0-9]+$"
+          },
+          "t": {
+            "type": "string",
+            "pattern": "^(n|rd)[0-9]+$"
+          },
+          "k": {
+            "type": "string",
+            "enum": [
+              "i",
+              "c",
+              "ic"
+            ]
+          },
+          "w": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "maxItems": 900
+    },
+    "tests": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "files",
+        "covered",
+        "uncovered"
+      ],
+      "properties": {
+        "files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "covered": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "uncovered": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

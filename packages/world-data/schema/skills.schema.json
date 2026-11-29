@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/skills.schema.json",
+  "title": "Skills",
+  "description": "Skill Forge constellation (01 Zone 4): 4 pillars and skill stars with deterministic XP.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "pillars",
+    "skills"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.skills/1",
+      "description": "Format name and version of this document."
+    },
+    "pillars": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "maxLength": 80,
+            "description": "Lower-case id with hyphens."
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 300
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "pillar",
+          "level",
+          "xp",
+          "confidence",
+          "last_applied",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "maxLength": 80,
+            "description": "Lower-case id with hyphens."
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "pillar": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "maxLength": 80,
+            "description": "Lower-case id with hyphens."
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "xp": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "confidence": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Owner's confidence, 0-100 (08 §3 store 1)."
+          },
+          "last_applied": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+            "description": "Calendar date, YYYY-MM-DD."
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "ref"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "repo",
+                    "note",
+                    "certificate",
+                    "role",
+                    "video"
+                  ]
+                },
+                "ref": {
+                  "type": "string",
+                  "maxLength": 200
+                }
+              }
+            },
+            "maxItems": 50
+          }
+        }
+      }
+    }
+  }
+}

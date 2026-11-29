@@ -1,0 +1,74 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "DSA",
+  "engine": {
+    "name": "code-review-graph",
+    "version": "2.4.0"
+  },
+  "commit": "09b408c",
+  "stats": {
+    "files": 400,
+    "src_files": 60,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "python": 40,
+      "tsx": 20
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "lessons",
+      "files": 30
+    },
+    {
+      "id": "d1",
+      "path": "src",
+      "files": 30
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "lessons/build.py",
+      "l": "python",
+      "loc": 210,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "Builder",
+        "build"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "rd1",
+      "d": "d1",
+      "p": "src/…",
+      "l": "mixed",
+      "loc": 4000,
+      "fn": 0,
+      "cls": 0,
+      "top": [],
+      "sh": 0,
+      "rest": 28
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "rd1",
+      "k": "i",
+      "w": 3
+    }
+  ],
+  "tests": {
+    "files": 6,
+    "covered": 20,
+    "uncovered": 40
+  }
+}

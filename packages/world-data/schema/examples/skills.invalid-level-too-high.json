@@ -1,0 +1,27 @@
+{
+  "schema": "sdt.skills/1",
+  "pillars": [
+    {
+      "id": "applied-ai",
+      "name": "Applied AI, RAG and Agents",
+      "description": "Retrieval and agent systems."
+    }
+  ],
+  "skills": [
+    {
+      "id": "rag",
+      "name": "Retrieval-augmented generation",
+      "pillar": "applied-ai",
+      "level": 11,
+      "xp": 1250,
+      "confidence": 80,
+      "last_applied": "2026-11-20",
+      "evidence": [
+        {
+          "kind": "repo",
+          "ref": "DSW-Local-RAG"
+        }
+      ]
+    }
+  ]
+}

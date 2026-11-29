@@ -38,7 +38,7 @@ jobs:
       - run: python vendor/sync.py --verify
 
   node:
-    name: node workspaces (verify, test, privacy scan)
+    name: node workspaces (verify incl. codegen:check, test, privacy scan)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -46,6 +46,7 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+      - uses: astral-sh/setup-uv@v10.4.0  # world-data codegen (Pydantic) and its Python round-trip tests
       - run: npm ci --no-audit --no-fund
       - run: npm run verify
       - run: npm test

@@ -1,0 +1,35 @@
+{
+  "schema": "sdt.goals/1",
+  "north_star": "Ship the Digital World and land an FDE role.",
+  "goals": [
+    {
+      "id": "world-m1",
+      "horizon": "5y",
+      "title": "Digital World milestone 1",
+      "why_it_matters": "A living portfolio.",
+      "deadline": "2027-02-01",
+      "status": "active",
+      "visibility": "public",
+      "leading_metrics": [
+        {
+          "name": "Zones playable",
+          "unit": "zones",
+          "target": 2,
+          "current": 0
+        }
+      ],
+      "anti_goals": [
+        "Sleep"
+      ],
+      "dependencies": [],
+      "checkpoints": [
+        {
+          "id": "walk",
+          "title": "Avatar walks on phone",
+          "done": false,
+          "date": null
+        }
+      ]
+    }
+  ]
+}

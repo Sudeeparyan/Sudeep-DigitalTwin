@@ -1,0 +1,32 @@
+{
+  "schema": "sdt.world-state/2",
+  "updated_at": "2026-11-28T10:00:00Z",
+  "zones": [
+    {
+      "id": "z1-nexus",
+      "name": "Command Nexus",
+      "unlocked": true
+    },
+    {
+      "id": "z6-privacy",
+      "name": "Privacy World",
+      "unlocked": false
+    }
+  ],
+  "streak": {
+    "days": 3,
+    "best": 12
+  },
+  "stats": {
+    "repos": 219,
+    "commits_shipped": 1500,
+    "tasks_done": 14,
+    "xp": 4200
+  },
+  "priorities": [
+    {
+      "id": "sprint-1",
+      "title": "Sprint 1: contracts and first walk"
+    }
+  ]
+}
