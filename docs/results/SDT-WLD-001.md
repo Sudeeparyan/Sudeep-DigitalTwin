@@ -27,6 +27,15 @@ $ npm run -w @sdt/world capture    -> verification-shots/capture/walk.mp4, 960×
 
 Screenshots (git-ignored): `apps/world/verification-shots/desktop-1440x900.png`, `phone-390x844.png`, `phone-landscape-844x390.png` (+ `-after-input`, `look-b.png`). Looking at them led to three fixes: black island undersides (added self-light), a washed-out core (lower glow), and labels that rarely showed (up to 3 on-screen islands within 60 m, no overlaps).
 
+## Follow-up (found after merge, fixed on `task/SDT-HUB-004`)
+
+Repeated runs showed the first determinism check was too lucky: about 1 run in 3 had one differing frame.
+1. **Real bug:** the Nexus animated before the player advanced the simulation clock, so the core could be drawn a step behind. Fixed: the player loop runs at priority −1.
+2. A capture step now resolves after two animation frames, so a screenshot cannot catch the previous image.
+3. What remained was GPU noise: a 4×2-pixel patch off by 1/255. The check now compares pixels (tolerance 2/255, with a positive control that two different moments differ) instead of PNG hashes. After these: **10 of 10** runs pass (max difference 0–1/255).
+
+Also hardened: the preview server is now detected by an HTTP request, not by reading its console text.
+
 ## Choices
 
 - **Versions:** React 19.3.1, three 0.187.0, R3F 9.8.2, **@pixiv/three-vrm 3.6.0** (the newest; renders both looks with no errors), Vite 7.3.8, Vitest 3.2.7, TypeScript 5.9.3 (AI_World's proven majors rather than Vite 8 / TS 7), Playwright 1.65.1. No drei or zustand: not needed yet.

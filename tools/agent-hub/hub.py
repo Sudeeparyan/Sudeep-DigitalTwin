@@ -78,6 +78,18 @@ def untracked_skill_files(root: Path) -> list[str]:
     return sorted(p for p in out.decode("utf-8").split("\0") if p and "__pycache__" not in p)
 
 
+# The catalog ships in the world app, whose leak gate (scripts/privacy-scan.mjs) rejects private vault
+# paths. Public skill descriptions that name a vault folder are reworded, so the gate never needs an
+# exception that would also let a real vault path through.
+PUBLIC_REWORDINGS = ((re.compile(r"`?00-inbox/?`?"), "the inbox"),)
+
+
+def public_text(text: str) -> str:
+    for pattern, replacement in PUBLIC_REWORDINGS:
+        text = pattern.sub(replacement, text)
+    return text
+
+
 def frontmatter(text: str) -> dict:
     m = re.match(r"^---\n(.*?)\n---\s*(\n|$)", text.replace("\r\n", "\n").lstrip("﻿"), re.S)
     if not m:
@@ -189,7 +201,7 @@ def analyse(root: Path, files: list[str] | None = None) -> tuple[list[str], list
         internal = bool((meta.get("metadata") or {}).get("internal")) if isinstance(meta.get("metadata"), dict) else False
         skills.append({
             "name": name,
-            "description": " ".join(description.split()),
+            "description": public_text(" ".join(description.split())),
             "path": f,
             "pack": pack["id"],
             "origin": pack["origin"],

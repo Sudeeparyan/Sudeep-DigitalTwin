@@ -113,9 +113,13 @@ export function Player({ avatarUrl }: { avatarUrl: string }) {
     if (cap?.resolve) {
       const done = cap.resolve;
       cap.resolve = null;
-      requestAnimationFrame(() => done()); // after this frame has been drawn
+      // Two frames: the first draws this state, the second guarantees it has been presented before a screenshot
+      // (one frame sometimes caught the previous image). Capture time does not advance in between.
+      requestAnimationFrame(() => requestAnimationFrame(() => done()));
     }
-  });
+    // Priority -1: this runs before every other animation, so they all read this frame's simTime (otherwise
+    // the core could be drawn one step behind and captured frames differed). Negative keeps auto-rendering.
+  }, -1);
 
   return (
     <>

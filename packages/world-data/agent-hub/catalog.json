@@ -145,7 +145,7 @@
     },
     {
       "name": "capture",
-      "description": "Frictionless capture. Use when the user says \"capture this\", \"note this down\", \"remember…\", \"add to my brain/inbox\", or dumps a raw thought/idea/link/quote they want saved without deciding where it goes. Writes a timestamped Markdown note into 00-inbox/.",
+      "description": "Frictionless capture. Use when the user says \"capture this\", \"note this down\", \"remember…\", \"add to my brain/inbox\", or dumps a raw thought/idea/link/quote they want saved without deciding where it goes. Writes a timestamped Markdown note into the inbox.",
       "path": ".agents/skills/secondbrain/skills/capture/SKILL.md",
       "pack": "secondbrain",
       "origin": "owner",
@@ -1002,7 +1002,7 @@
     },
     {
       "name": "organize-inbox",
-      "description": "Process and file the inbox. Use when the user says \"organize my inbox\", \"process my notes\", \"sort my captures\", \"clean up the inbox\", or \"file these\". Reads every note in 00-inbox/, classifies each with the PARA method, moves it to the right folder, links it, and updates MEMORY.md.",
+      "description": "Process and file the inbox. Use when the user says \"organize my inbox\", \"process my notes\", \"sort my captures\", \"clean up the inbox\", or \"file these\". Reads every note in the inbox, classifies each with the PARA method, moves it to the right folder, links it, and updates MEMORY.md.",
       "path": ".agents/skills/secondbrain/skills/organize-inbox/SKILL.md",
       "pack": "secondbrain",
       "origin": "owner",

@@ -44,9 +44,12 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <strong>Sudeep&rsquo;s Digital World</strong>
         <span>Command Nexus · {repoCount} public repos in the sky</span>
       </header>
-      <button type="button" className="hud-look" onClick={onToggleLook} aria-label="Switch placeholder avatar look">
-        Look {look.toUpperCase()}
-      </button>
+      <div className="hud-top-right">
+        <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
+        <button type="button" className="hud-look" onClick={onToggleLook} aria-label="Switch placeholder avatar look">
+          Look {look.toUpperCase()}
+        </button>
+      </div>
       <p className="hud-hint">
         {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
       </p>

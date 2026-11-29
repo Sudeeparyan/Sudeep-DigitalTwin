@@ -14,7 +14,8 @@
     "fixture": "node scripts/build-fixture.mjs",
     "shots": "node scripts/shots.mjs",
     "perf": "node scripts/perf-breakdown.mjs",
-    "capture": "node scripts/capture.mjs"
+    "capture": "node scripts/capture.mjs",
+    "shots:hub": "node scripts/shots-hub.mjs"
   },
   "dependencies": {
     "@pixiv/three-vrm": "3.6.0",

@@ -20,12 +20,23 @@ export async function startPreview() {
   const port = await freePort();
   const vite = createRequire(import.meta.url).resolve("vite/package.json");
   const server = spawn(process.execPath, [join(dirname(vite), "bin", "vite.js"), "preview", "--host", "127.0.0.1", "--port", String(port), "--strictPort"], { cwd: APP, stdio: ["ignore", "pipe", "pipe"] });
-  await new Promise((res, rej) => {
-    const timer = setTimeout(() => rej(new Error("vite preview did not start in 30 s")), 30000);
-    server.stdout.on("data", (d) => { if (String(d).includes(String(port))) { clearTimeout(timer); res(); } });
-    server.once("exit", (code) => rej(new Error(`vite preview exited with ${code}`)));
-  });
-  return { url: `http://127.0.0.1:${port}/`, stop: () => server.kill() };
+  const url = `http://127.0.0.1:${port}/`;
+  let log = "";
+  server.stdout.on("data", (d) => { log += d; });
+  server.stderr.on("data", (d) => { log += d; });
+  // Ready when it answers (console text can arrive split, so it is not a reliable signal).
+  const deadline = Date.now() + 30000;
+  for (;;) {
+    if (server.exitCode !== null) throw new Error(`vite preview exited with ${server.exitCode}:
+${log}`);
+    try {
+      if ((await fetch(url)).ok) break;
+    } catch { /* not listening yet */ }
+    if (Date.now() > deadline) { server.kill(); throw new Error(`vite preview did not answer in 30 s:
+${log}`); }
+    await new Promise((r) => setTimeout(r, 200));
+  }
+  return { url, stop: () => server.kill() };
 }
 
 export async function launchBrowser() {
