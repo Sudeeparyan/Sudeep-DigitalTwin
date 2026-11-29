@@ -65,10 +65,10 @@
 - Anything in `apps/world/dist/` is public. Private content streams only after WebAuthn unlock.
 - **Exception to "never delete" (`AGENTS.md` R12a):** private vault entries can be crypto-erased (key destroyed, ciphertext removed, backups rotated) on the owner's instruction: needed for secrets and for GDPR requests about people in `people/`.
 
-## ADR-010 — Code-Graph Engine (Proposed)
+## ADR-010 — Code-Graph Engine (Accepted 2026-11-29, confirmed by `SDT-RES-007`)
 - **Decision:** Lite Labs and "Ask Jarvis about this repo" use **`code-review-graph`** (MIT): Tree-sitter parsing into one SQLite file, incremental updates, blast-radius queries, an MCP server. `SDT-REPO-002` exports a small per-repo graph JSON for the world.
 - **Not chosen:** `GitNexus`. Its graph explorer is strong, but its licence is PolyForm Noncommercial. It may run on the owner's machine as a tool for comparison; nothing from it is vendored or shipped.
-- **Confirm in:** `SDT-RES-007` (5 sample repos, Windows).
+- **Confirmed by `SDT-RES-007`** ([RES-007](../research/RES-007-code-graph.md)): `code-review-graph` 2.4.0, 1–18 s builds, ~2 s one-file updates, notebooks parsed. Run it in a throw-away clone with `CRG_DATA_DIR` set and never ship `graph.db` (absolute paths, up to 407 MB). Export format `sdt.repo-graph/1` = `packages/world-data/schema/repo-graph.schema.json`. Fallback: plain tree-sitter exporter.
 
 ## ADR-011 — Self-Improvement Scope and Guardrails (Proposed)
 - **Decision:** the improvement loop ([13 §5](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md)) changes **harnesses only**: prompts, skills, retrieval settings, routing, tool allowlists. Model weights stay fixed in v1 (Harness² approach). Every adopted change is versioned in a registry, gated by evals (target better, no suite worse, privacy tests green, cost ≤ +10%), watched for 24 hours, and rolled back automatically on regression.

@@ -73,9 +73,9 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-005",
    "ports": "8140",
-   "state": "off",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-RES-010",
+   "since": "2026-11-29 00:02",
    "seen": null,
    "seen_how": null,
    "stop_at": null,
@@ -202,31 +202,6 @@
    "ms": "SDT-M0",
    "branch": null,
    "note": "Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve",
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-DATA-001",
-   "app": "SDT",
-   "title": "JSON Schema single source + generated Zod & Pydantic for biography, repos, skills, goals, decision-ledger, pre",
-   "brief": "docs/plans/briefs/SDT-DATA-001.md",
-   "for": "claude",
-   "state": "ready",
-   "needs": [
-    "SDT-OPS-003"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:3"
-   ],
-   "touches": [
-    "packages/world-data/schema",
-    "packages/world-data/generated"
-   ],
-   "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
    "claim": 0,
    "holder": null,
    "added": "2026-11-28 16:56"
@@ -1633,8 +1608,8 @@
    "app": "SDT",
    "title": "Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14)",
    "brief": "docs/plans/briefs/SDT-RES-010.md",
-   "for": "sonnet",
-   "state": "todo",
+   "for": "sonnet3",
+   "state": "doing",
    "needs": [
     "SDT-OPS-008"
    ],
@@ -1646,10 +1621,10 @@
     "docs/research/RES-010-video-in-out.md"
    ],
    "ms": "SDT-M1",
-   "branch": null,
+   "branch": "lane/sonnet3/SDT-RES-010",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "sonnet3",
    "added": "2026-11-28 17:47"
   },
   {
@@ -1880,6 +1855,14 @@
  ],
  "done": [
   {
+   "id": "SDT-DATA-001",
+   "app": "SDT",
+   "title": "JSON Schema single source + generated Zod & Pydantic for biography, repos, skills, goals, decision-ledger, pre",
+   "by": "claude",
+   "finished": "2026-11-29 00:14",
+   "result": "merged: 15 schemas / 14 contracts, Zod + Pydantic codegen with --check, 3-validator round-trip tests; CI green on Linux"
+  },
+  {
    "id": "SDT-OPS-008",
    "app": "SDT",
    "title": "Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25)",
@@ -2101,7 +2084,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 1
+   "done": 2
   },
   {
    "id": "SDT-M2",
@@ -2159,5 +2142,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "a72f6292e9c4de32beb415a2854b282e94e8d870d2a9f6643b2bd50d5c74b0f4"
+ "render_hash": "496110831df2bfc22dc4f528e804741e34b5576c606785eb579e2660b890dbbc"
 }
