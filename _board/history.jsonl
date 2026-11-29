@@ -242,3 +242,6 @@
 {"t": "2026-11-29 02:27", "who": "claude", "what": "claim", "id": "SDT-HUB-004", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 02:27", "who": "claude", "what": "set SDT-HUB-004", "result": "SDT-HUB-004: state=doing"}
 {"t": "2026-11-29 02:50", "who": "claude", "what": "review SDT-HUB-004 merged", "result": "SDT-HUB-004 merged"}
+{"t": "2026-11-29 02:51", "who": "claude", "what": "claim", "id": "SDT-HUB-002", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 02:51", "who": "claude", "what": "set SDT-HUB-002", "result": "SDT-HUB-002: state=doing"}
+{"t": "2026-11-29 02:56", "who": "claude", "what": "review SDT-HUB-002 merged", "result": "SDT-HUB-002 merged"}

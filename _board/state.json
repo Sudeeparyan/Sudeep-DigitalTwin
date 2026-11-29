@@ -1703,28 +1703,6 @@
    "added": "2026-11-28 17:47"
   },
   {
-   "id": "SDT-HUB-002",
-   "app": "SDT",
-   "title": "Agent Hub intake gate for new skills + weekly update check (15 §5)",
-   "brief": null,
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-HUB-001"
-   ],
-   "tags": [],
-   "touches": [
-    "tools/agent-hub/intake",
-    ".agents/skills/agent-hub"
-   ],
-   "ms": "",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-29 01:47"
-  },
-  {
    "id": "SDT-HUB-003",
    "app": "SDT",
    "title": "Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7)",
@@ -1749,6 +1727,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-HUB-002",
+   "app": "SDT",
+   "title": "Agent Hub intake gate for new skills + weekly update check (15 §5)",
+   "by": "claude",
+   "finished": "2026-11-29 02:56",
+   "result": "merged: intake gate (rejects find-skills' -g -y line; console-only owner approval), search-only find-skills, weekly update check; last30days upstream moved"
+  },
   {
    "id": "SDT-HUB-004",
    "app": "SDT",
@@ -2137,5 +2123,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "b3fea0fed463946fd0f85145d6990ed8053e287de908f91c71ffbea880daee78"
+ "render_hash": "da9922702c742c0736baf4d0d37ef0b4bb0aa4518bc3901f8a2f825d9fab70b1"
 }
