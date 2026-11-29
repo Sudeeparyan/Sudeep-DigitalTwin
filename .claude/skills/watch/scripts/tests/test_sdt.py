@@ -91,7 +91,7 @@ class TestVaultPath(unittest.TestCase):
 class TestSkimArguments(unittest.TestCase):
 
     def test_skim_never_downloads_video(self):
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(download.subprocess, "run") as run:
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(download.subprocess, "run") as run,                 mock.patch.object(download, "ytdlp_cmd", return_value=["yt-dlp"]):
             run.return_value = subprocess.CompletedProcess([], 0)
             _quiet(download.download_captions, "https://youtu.be/jNQXAC9IVRw", Path(d))
             cmd = run.call_args[0][0]
@@ -100,6 +100,18 @@ class TestSkimArguments(unittest.TestCase):
         self.assertNotIn("-f", cmd, "skim must not pick a video format")
         self.assertNotIn("--merge-output-format", cmd)
         self.assertEqual(cmd[-2:], ["--", "https://youtu.be/jNQXAC9IVRw"])
+
+    def test_ytdlp_lookup_order(self):
+        def which(*present):
+            return lambda name: f"/bin/{name}" if name in present else None
+        with mock.patch.object(download.shutil, "which", which("yt-dlp", "uvx")):
+            self.assertEqual(download.ytdlp_cmd(), ["yt-dlp"])
+        with mock.patch.object(download.shutil, "which", which("uvx", "node")):
+            self.assertEqual(download.ytdlp_cmd(),
+                             ["uvx", "--from", f"yt-dlp[default]=={download.YTDLP_PIN}", "yt-dlp",
+                              "--js-runtimes", "node"])
+        with mock.patch.object(download.shutil, "which", which()), self.assertRaises(SystemExit):
+            download.ytdlp_cmd()
 
     def test_url_defaults_to_skim(self):
         with tempfile.TemporaryDirectory() as d:
