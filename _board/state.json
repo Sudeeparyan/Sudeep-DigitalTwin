@@ -58,9 +58,9 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-004",
    "ports": "8139",
-   "state": "working",
-   "task": "SDT-QA-001",
-   "since": "2026-11-29 00:14",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-29 01:48",
    "seen_how": null,
    "stop_at": null,
@@ -255,31 +255,6 @@
    "note": "committed d57d665 on lane/sonnet5/SDT-DATA-002 (not pushed); 15/15 tests; RESULT in docs/results/SDT-DATA-002.md; awaiting lead review (not marked done)",
    "claim": 1,
    "holder": "sonnet5",
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-QA-001",
-   "app": "SDT",
-   "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
-   "brief": "docs/plans/briefs/SDT-QA-001.md",
-   "for": "sonnet2",
-   "state": "doing",
-   "needs": [
-    "SDT-DATA-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "scripts/privacy-scan.mjs",
-    "packages/world-data/tests"
-   ],
-   "ms": "SDT-M1",
-   "branch": "lane/sonnet2/SDT-QA-001",
-   "note": "committed on lane/sonnet2/SDT-QA-001 (not pushed): 58/58 tests, also pass on a copy of main 0e3c818; added 3 allowlist entries for DATA-004 hook-pattern fixtures; RESULT in docs/results; ready for lead review",
-   "claim": 1,
-   "holder": "sonnet2",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1901,6 +1876,14 @@
  ],
  "done": [
   {
+   "id": "SDT-QA-001",
+   "app": "SDT",
+   "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
+   "by": "sonnet2",
+   "finished": "2026-11-29 01:56",
+   "result": "merged: privacy scan v0, 58 tests; wired test:scan into world-data tests; lead sweep of own tracked files found no further personal data"
+  },
+  {
    "id": "SDT-DATA-004",
    "app": "SDT",
    "title": "WatchNote, HookPattern, TrailerManifest contracts (14, R20)",
@@ -2167,7 +2150,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 4
+   "done": 5
   },
   {
    "id": "SDT-M2",
@@ -2225,5 +2208,5 @@
  ],
  "holds": {},
  "next_q": 23,
- "render_hash": "1337657d3fcb967a15151a604b101bce63b692386889db41c1249a8463e4881d"
+ "render_hash": "c8249c2959f52d2841a6d682f1c68da9e36741ae1d9dcd23319063abeea740a7"
 }
