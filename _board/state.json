@@ -1746,31 +1746,17 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-29 01:47"
-  },
+  }
+ ],
+ "done": [
   {
    "id": "SDT-HUB-004",
    "app": "SDT",
    "title": "2D /hub page + Agent Office skill wall data layer (15 §8)",
-   "brief": null,
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-HUB-001",
-    "SDT-WLD-001"
-   ],
-   "tags": [],
-   "touches": [
-    "apps/world/src/hub"
-   ],
-   "ms": "",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-29 01:47"
-  }
- ],
- "done": [
+   "by": "claude",
+   "finished": "2026-11-29 02:50",
+   "result": "merged: /hub page: 93 skills + 13 robots, search/filters, no 3D engine on the hub; capture determinism fixed (10/10)"
+  },
   {
    "id": "SDT-WLD-001",
    "app": "SDT",
@@ -2151,5 +2137,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "7a510e5937d36e42ac43043ac47883ccc30da9b6810723ab91fbb46dfe6367a1"
+ "render_hash": "b3fea0fed463946fd0f85145d6990ed8053e287de908f91c71ffbea880daee78"
 }

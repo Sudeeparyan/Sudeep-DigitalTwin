@@ -237,3 +237,8 @@
 {"t": "2026-11-29 02:13", "who": "claude", "what": "claim", "id": "SDT-WLD-001", "claim": 2, "how": "set by claude"}
 {"t": "2026-11-29 02:13", "who": "claude", "what": "set SDT-WLD-001", "result": "SDT-WLD-001: state=doing"}
 {"t": "2026-11-29 02:26", "who": "claude", "what": "review SDT-WLD-001 merged", "result": "SDT-WLD-001 merged"}
+{"t": "2026-11-29 02:27", "who": "claude", "what": "give", "id": "SDT-HUB-004", "to": "claude"}
+{"t": "2026-11-29 02:27", "who": "claude", "what": "set SDT-HUB-004", "result": "SDT-HUB-004: given to claude"}
+{"t": "2026-11-29 02:27", "who": "claude", "what": "claim", "id": "SDT-HUB-004", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 02:27", "who": "claude", "what": "set SDT-HUB-004", "result": "SDT-HUB-004: state=doing"}
+{"t": "2026-11-29 02:50", "who": "claude", "what": "review SDT-HUB-004 merged", "result": "SDT-HUB-004 merged"}
