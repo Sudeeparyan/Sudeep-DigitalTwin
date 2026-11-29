@@ -1,0 +1,34 @@
+/* The hub page scrolls (the world page does not). */
+body:has(.hubpage) { overflow: auto; }
+.hubpage { max-width: 960px; margin: 0 auto; padding: 16px max(16px, env(safe-area-inset-left)) 48px; }
+.hubpage header h1 { margin: 8px 0 4px; }
+.hubpage header p { margin: 0; color: #94a3b8; }
+.hubpage .back, .hubpage a { color: #67e8f9; }
+.hubpage h2 { font-size: 1.05rem; margin: 24px 0 10px; }
+.hubpage button { font: inherit; color: inherit; cursor: pointer; min-height: 40px; border-radius: 10px;
+  background: #1e293b; border: 1px solid #334155; padding: 6px 10px; }
+.hubpage button[aria-pressed="true"] { background: #0f766e; border-color: #5eead4; }
+
+.robots { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.robots button { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+.robots small { color: #94a3b8; }
+.status { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+.status.active { color: #5eead4; }
+.status.planned { color: #a5b4fc; }
+.robot-role { color: #cbd5e1; }
+
+.hubpage input[type="search"] { width: 100%; min-height: 44px; font: inherit; color: inherit; background: #0f172a;
+  border: 1px solid #334155; border-radius: 10px; padding: 8px 12px; }
+.packs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.packs span { color: #94a3b8; font-size: 12px; }
+.count { color: #94a3b8; font-size: 13px; }
+
+.skills { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.skills li { background: #111a2e; border: 1px solid #25304a; border-radius: 12px; padding: 12px 14px; }
+.skills .row { display: flex; justify-content: space-between; gap: 10px; align-items: center; flex-wrap: wrap; }
+.skills h3 { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
+.skills p { margin: 8px 0 0; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.skills .meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: #94a3b8; }
+.skills .meta span { border: 1px solid #25304a; border-radius: 999px; padding: 2px 8px; }
+.skills .meta .carriers { color: #99f6e4; }
+.skills .meta .note { color: #fcd34d; }

@@ -11,15 +11,19 @@ body {
 .hud-title {
   position: absolute; left: max(12px, env(safe-area-inset-left)); top: max(12px, env(safe-area-inset-top));
   display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; border-radius: 12px;
-  background: rgba(15, 23, 42, 0.62); border: 1px solid rgba(148, 163, 184, 0.18); max-width: calc(100vw - 120px);
+  background: rgba(15, 23, 42, 0.62); border: 1px solid rgba(148, 163, 184, 0.18); max-width: calc(100vw - 140px);
 }
 .hud-title strong { font-size: 15px; }
 .hud-title span { font-size: 12px; color: #94a3b8; }
-.hud-look {
+.hud-top-right {
   position: absolute; right: max(12px, env(safe-area-inset-right)); top: max(12px, env(safe-area-inset-top));
-  min-height: 44px; min-width: 72px; padding: 0 12px; border-radius: 12px;
-  background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(94, 234, 212, 0.35);
+  display: flex; flex-direction: column; gap: 8px; align-items: flex-end;
 }
+.hud-look, .hud-hub {
+  min-height: 44px; min-width: 72px; padding: 0 12px; border-radius: 12px; pointer-events: auto;
+  background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(94, 234, 212, 0.35); color: inherit; font-size: 14px;
+}
+.hud-hub { display: flex; align-items: center; justify-content: center; text-decoration: none; }
 .hud-hint {
   position: absolute; left: 50%; bottom: max(8px, env(safe-area-inset-bottom)); transform: translateX(-50%);
   margin: 0; font-size: 12px; color: #cbd5e1; background: rgba(15, 23, 42, 0.55); padding: 5px 10px;

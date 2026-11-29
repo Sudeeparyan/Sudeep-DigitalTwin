@@ -166,6 +166,15 @@ class TestUntracked(Fixture):
         self.assertNotIn(".agents/skills/own/beta/SKILL.md", new)
 
 
+class TestPublicText(Fixture):
+    def test_vault_folder_names_are_reworded_for_the_public_catalog(self):
+        self.files[".agents/skills/own/beta/SKILL.md"] = "---\nname: beta\ndescription: Writes into `00-inbox/`. Reads 00-inbox/ too.\n---\n"
+        errors, skills, _ = self.run_audit()
+        self.assertEqual(errors, [])
+        beta = next(s for s in skills if s["name"] == "beta")
+        self.assertEqual(beta["description"], "Writes into the inbox. Reads the inbox too.")
+
+
 class TestCliParsing(unittest.TestCase):
     SAMPLE = ("\x1b[36m◇\x1b[0m  Found \x1b[32m2\x1b[0m skills\n│\n│  Available Skills\n│\n│    alpha\n│\n"
               "│      Description line that must not count.\n│\n│    beta-two\n│\n│      Other.\n")

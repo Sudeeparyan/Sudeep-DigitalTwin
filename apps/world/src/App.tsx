@@ -1,33 +1,15 @@
-import { useState } from "react";
-import { repoList } from "./domain/repos";
-import { Fallback2D } from "./hud/Fallback2D";
-import { Hud } from "./hud/Hud";
-import { hasWebGL2 } from "./webgl";
-import { World } from "./world/World";
+import { lazy, Suspense, useState } from "react";
+import { isHubRoute } from "./route";
 
-const LOOK_KEY = "sdt.look";
+// Separate chunks: the 2D hub never downloads three.js, and the world never downloads the hub.
+const WorldScreen = lazy(() => import("./WorldScreen"));
+const HubPage = lazy(() => import("./hub/HubPage"));
 
 export default function App() {
-  const [webgl] = useState(() => hasWebGL2());
-  const [look, setLook] = useState<"a" | "b">(() => (readLook() === "b" ? "b" : "a"));
-  if (!webgl) return <Fallback2D repos={repoList.repos} />;
-  const toggle = () => {
-    const next = look === "a" ? "b" : "a";
-    setLook(next);
-    writeLook(next);
-  };
+  const [hub] = useState(() => isHubRoute(window.location.pathname, window.location.hash));
   return (
-    <>
-      <World repos={repoList.repos} avatarUrl={`${import.meta.env.BASE_URL}avatars/look-${look}.vrm`} />
-      <Hud repoCount={repoList.repos.length} look={look} onToggleLook={toggle} />
-    </>
+    <Suspense fallback={<div className="boot" role="status">Opening…</div>}>
+      {hub ? <HubPage /> : <WorldScreen />}
+    </Suspense>
   );
-}
-
-// Private-mode browsers can throw on storage access; the choice is just not remembered then.
-function readLook(): string | null {
-  try { return window.localStorage.getItem(LOOK_KEY); } catch { return null; }
-}
-function writeLook(value: string) {
-  try { window.localStorage.setItem(LOOK_KEY, value); } catch { /* not remembered */ }
 }
