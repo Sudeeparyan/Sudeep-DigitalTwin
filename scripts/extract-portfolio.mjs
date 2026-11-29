@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// SDT-DATA-002: turns the vendored snapshot of the owner's old portfolio (vendor/portfolio-legacy) and the
+// SDT-DATA-002: turns a LOCAL clone of the owner's old portfolio (not vendored: it carries personal data,
+// AGENTS.md R16) and the
 // profile identity paragraph in VISION.md §4 into packages/world-data/biography/ (biography.json, assets/,
 // licences.json). Brief: docs/plans/briefs/SDT-DATA-002.md.
 //
@@ -7,11 +8,14 @@
 //   node scripts/extract-portfolio.mjs --check       exit 1 if the committed bundle differs from a fresh run
 //   node scripts/extract-portfolio.mjs --out <dir>   write the bundle somewhere else (used by the test)
 //
+// Source: $SDT_PORTFOLIO_DIR, else example_code/core/portfolio-legacy (git-ignored). It must be a git clone
+// of sudeeparyan.github.io at PORTFOLIO_COMMIT, so every run reads the same bytes.
+//
 // Parsing: the JSX is read with @babel/parser, pinned below and fetched into a temp folder, so the repo gets
 // no new dependency. The npm lockfile integrity of that folder must equal PARSER_INTEGRITY. Set
 // SDT_PARSER_DIR to use another folder. No source file is ever executed.
 //
-// Exit codes: 0 ok · 1 extraction, validation or --check failure · 2 bad arguments · 3 parser unavailable.
+// Exit codes: 0 ok · 1 extraction, validation or --check failure · 2 bad arguments · 3 parser or source unavailable.
 //
 // This repository is PUBLIC (AGENTS.md R16). Anything doubtful is left out and printed under "left out".
 // Never add a phone number, e-mail address or private repository name to this file.
@@ -28,7 +32,9 @@ const PARSER_INTEGRITY =
   "sha512-4GgRzy/+fsBa72/RZVJmGKPmZu9Byn8o4MoLpmNe1m8ZfYnz5emHLQz3U4gLud6Zwl0RZIcgiLD7Uq7ySFuDLA==";
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const SRC = join(REPO, "vendor", "portfolio-legacy", "src");
+export const PORTFOLIO_COMMIT = "87bc39ee5c0d";
+const PORTFOLIO = resolve(process.env.SDT_PORTFOLIO_DIR || join(REPO, "example_code", "core", "portfolio-legacy"));
+const SRC = join(PORTFOLIO, "src");
 const BUNDLE = join(REPO, "packages", "world-data", "biography");
 
 // ---- Reviewed decisions (change these, never the output by hand) ----------------------------------------
@@ -44,19 +50,14 @@ const GITHUB_OWNER = "sudeeparyan";
 const PUBLIC_REPOS = new Set(["ai_knowledge_base", "sudeepcart", "s-movies", "weatherapp.github.io", "planner_final"]);
 
 // Images are copied only after a person or agent has looked at them: no personal data, and plausibly the
-// owner's own work. Unlisted images are never copied. Reasons for a refusal stay general on purpose: this
-// file is public and must not point at what a refused image shows.
+// owner's own work. Unlisted images are never copied, so images that failed review are simply not listed
+// (this file is public and must not point at them).
 const MAX_IMAGE_BYTES = 500 * 1024;
-const NEEDS_OWNER = "not approved for publication; needs the owner's review (R16)";
 const NOT_OWN_WORK = "cannot be confirmed as wholly owner-authored (R19)";
 const IMAGE_REVIEW = {
-  "Images/Projects/AI-Academy/AI_Academy2.png": { ok: false, note: NEEDS_OWNER },
-  "Images/Projects/AI-Academy/AI_Academy3.png": { ok: false, note: NEEDS_OWNER },
   "Images/Projects/AI-Academy/AI_KnowledgeBase.png": { ok: true, note: "UI screenshot; no personal data seen" },
   "Images/Projects/AI-Academy/AI_Notebook.png": { ok: true, note: "UI screenshot; only a reserved example.com placeholder account" },
   "Images/Projects/AI-Academy/AI_Solution_Builder_1.png": { ok: true, note: "UI screenshot; no personal data seen" },
-  "Images/Projects/AI-Academy/AI_Finance1.png": { ok: false, note: NEEDS_OWNER },
-  "Images/Projects/AI-Academy/AI_Finance2.png": { ok: false, note: NEEDS_OWNER },
   "Images/Projects/AI-Academy/AI_Finance4.png": { ok: true, note: "empty chat screen; no figures or accounts" },
   "Images/Projects/S-cart3.png": { ok: false, note: NOT_OWN_WORK },
   "Images/Projects/weather_app.jpg": { ok: false, note: NOT_OWN_WORK },
@@ -380,7 +381,7 @@ function extractProjects(parser, notes) {
         bytes,
         row: {
           file: image,
-          source: relative(REPO, file).split(sep).join("/"),
+          source: `sudeeparyan.github.io@${PORTFOLIO_COMMIT}:src/${key}`,
           author: IMAGE_AUTHOR,
           licence: IMAGE_LICENCE,
           sha256: sha256(bytes),
@@ -453,8 +454,21 @@ function parseArgs(argv) {
   throw Object.assign(new Error("usage: extract-portfolio.mjs [--check | --out <dir>]"), { exitCode: 2 });
 }
 
+function requireSource() {
+  let head = "";
+  try {
+    head = execSync("git rev-parse HEAD", { cwd: PORTFOLIO, stdio: "pipe" }).toString().trim();
+  } catch {
+    throw Object.assign(new Error(`no portfolio clone at ${PORTFOLIO} (set SDT_PORTFOLIO_DIR)`), { exitCode: 3 });
+  }
+  if (!head.startsWith(PORTFOLIO_COMMIT)) {
+    throw Object.assign(new Error(`portfolio clone is at ${head.slice(0, 12)}, expected ${PORTFOLIO_COMMIT}`), { exitCode: 3 });
+  }
+}
+
 async function main() {
   const { check, out } = parseArgs(process.argv.slice(2));
+  requireSource();
   const parser = loadParser();
   const notes = [];
   const person = extractPerson(parser);

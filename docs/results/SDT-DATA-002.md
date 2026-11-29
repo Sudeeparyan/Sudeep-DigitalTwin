@@ -3,6 +3,8 @@
 - **Agent:** `sonnet5` · **Date:** 2026-11-29 · **Branch:** `lane/sonnet5/SDT-DATA-002` (from `4918e87`, not pushed)
 - **Brief:** [SDT-DATA-002](../plans/briefs/SDT-DATA-002.md) · `AGENTS.md` R16, R19, R20
 
+> **Lead fixup (2026-11-29, `claude`):** after this task ran, `vendor/portfolio-legacy` was removed from the public repo (R16). The extractor now reads a local, git-ignored clone pinned to `87bc39ee5c0d`; `licences.json` sources name that commit; source-comparison tests skip with a reason when the clone is absent. Lines naming unapproved screenshots were removed from this file. The outputs below are from the original run.
+
 ## What changed
 
 | Path | What |
@@ -123,16 +125,11 @@ left out or changed (44):
   - 3 projects held back: category 'soliton' is marked confidential in the portfolio
   - project "AI Academy": repo is null: the linked repository is not on the verified public list
   - project "AI Academy": image not copied: Images/Projects/AI-Academy/AI_Academy.png (not reviewed)
-  - project "AI Academy": image not copied: Images/Projects/AI-Academy/AI_Academy2.png (not approved for publication; needs the owner's review (R16))
-  - project "AI Academy": image not copied: Images/Projects/AI-Academy/AI_Academy3.png (not approved for publication; needs the owner's review (R16))
   - project "AI Academy": image is null
   - project "AI Notebook": repo is null: it belongs to another GitHub owner, which the schema cannot express
   - project "AI Solution Builder": repo is null: the linked repository is not on the verified public list
   - project "AI Finance": live link dropped: contains a long account-like number
   - project "AI Finance": repo is null: the linked repository is not on the verified public list
-  - project "AI Finance": image not copied: Images/Projects/AI-Academy/AI_Finance1.png (not approved for publication; needs the owner's review (R16))
-  - project "AI Finance": image not copied: Images/Projects/AI-Academy/AI_Finance2.png (not approved for publication; needs the owner's review (R16))
-  - project "AI Finance": image not copied: Images/Projects/AI-Academy/AI_Finance3.png (not reviewed)
   - project "S-Cart (E-commerce Prototype)": image not copied: Images/Projects/S-cart.png (not reviewed)
   - project "S-Cart (E-commerce Prototype)": image not copied: Images/Projects/S-cart1.png (not reviewed)
   - project "S-Cart (E-commerce Prototype)": image not copied: Images/Projects/S-cart2.png (not reviewed)

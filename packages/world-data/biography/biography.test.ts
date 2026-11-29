@@ -1,5 +1,6 @@
-// Field-level test for the biography bundle (SDT-DATA-002). Every entry is compared with the vendored
-// portfolio source, read here with plain regular expressions so the test does not share the extractor's
+// Field-level test for the biography bundle (SDT-DATA-002). Every entry is compared with a local clone of the
+// portfolio (not vendored, R16: $SDT_PORTFOLIO_DIR or example_code/core/portfolio-legacy). Without the clone,
+// the source comparisons are skipped with a reason; the bundle, privacy and asset checks always run. The source is read here with plain regular expressions so the test does not share the extractor's
 // parser. Only the last test runs the extractor (and so needs @babel/parser, fetched into a temp folder).
 // Run from packages/world-data: node --test biography/biography.test.ts
 // This repository is PUBLIC: all sample values below are fictional. Never paste real contact data or the
@@ -16,7 +17,9 @@ import { biographySchema } from "../generated/ts/index.ts";
 
 const BUNDLE = dirname(fileURLToPath(import.meta.url));
 const REPO = join(BUNDLE, "..", "..", "..");
-const PORTFOLIO = join(REPO, "vendor", "portfolio-legacy", "src");
+const CLONE = process.env.SDT_PORTFOLIO_DIR || join(REPO, "example_code", "core", "portfolio-legacy");
+const PORTFOLIO = join(CLONE, "src");
+const needsSource = { skip: existsSync(PORTFOLIO) ? false : "portfolio clone not present (not vendored, R16)" };
 const EXTRACTOR = join(REPO, "scripts", "extract-portfolio.mjs");
 
 const text = (path: string) => readFileSync(path, "utf8").replace(/\r\n/g, "\n");
@@ -41,7 +44,7 @@ test("ids are unique inside each section", () => {
   }
 });
 
-test("education: each entry matches its <EducationItem> in Education.jsx", () => {
+test("education: each entry matches its <EducationItem> in Education.jsx", needsSource, () => {
   const items = [...source("components/Education.jsx").matchAll(/<EducationItem\s+([\s\S]*?)\/>/g)].map((m) =>
     Object.fromEntries([...m[1].matchAll(/(\w+)="([^"]*)"/g)].map((a) => [a[1], a[2]])),
   );
@@ -57,7 +60,7 @@ test("education: each entry matches its <EducationItem> in Education.jsx", () =>
   assert.deepEqual(bio.education.map((e: any) => e.era), ["msc", "btech", "school", "school"]);
 });
 
-test("experience: each entry matches its card in Experience.jsx", () => {
+test("experience: each entry matches its card in Experience.jsx", needsSource, () => {
   // A card's own keys are indented 8 spaces, role block titles 12 and section titles 16.
   const cards = source("components/Experience.jsx").split(/^ {8}caption: /m).slice(1);
   assert.equal(bio.experience.length, cards.length);
@@ -99,7 +102,7 @@ function sourceProjects() {
   });
 }
 
-test("projects: each entry matches its object in Projects.jsx", () => {
+test("projects: each entry matches its object in Projects.jsx", needsSource, () => {
   const all = sourceProjects();
   const published = all.filter((p) => p.category !== "soliton");
   assert.ok(published.length < all.length, "expected confidential projects in the source");
@@ -127,7 +130,7 @@ test("projects: each entry matches its object in Projects.jsx", () => {
     if (entry.image !== null) {
       const row = licences.find((r) => r.file === entry.image);
       assert.ok(row, `${entry.id}: no licence row`);
-      assert.ok(from.images.some((path) => row.source.endsWith(`/${path}`)), `${entry.id}: image of another project`);
+      assert.ok(from.images.some((path) => row.source.endsWith(`:src/${path}`)), `${entry.id}: image of another project`);
     }
   }
 });
@@ -146,7 +149,7 @@ test("projects: exactly the reviewed repos, links and images are published", () 
   ]);
 });
 
-test("projects: nothing from a held-back project is in the bundle", () => {
+test("projects: nothing from a held-back project is in the bundle", needsSource, () => {
   const lower = bundleText.toLowerCase();
   for (const held of sourceProjects().filter((p) => p.category === "soliton")) {
     // Compare without printing the value, so a failure does not copy it into a CI log.
@@ -156,7 +159,7 @@ test("projects: nothing from a held-back project is in the bundle", () => {
   }
 });
 
-test("skills: groups match Skills.jsx", () => {
+test("skills: groups match Skills.jsx", needsSource, () => {
   const expected = [...source("components/Skills.jsx").matchAll(/title: "([^"]*)",\s*skills: \[([^\]]*)\]/g)].map((m) => ({
     group: m[1],
     items: [...m[2].matchAll(/"([^"]*)"/g)].map((s) => s[1].trim()),
@@ -165,7 +168,7 @@ test("skills: groups match Skills.jsx", () => {
   assert.deepEqual(bio.skill_groups, expected);
 });
 
-test("certifications: each entry matches its line in dashboard.jsx", () => {
+test("certifications: each entry matches its line in dashboard.jsx", needsSource, () => {
   const file = source("dashboard.jsx");
   const block = file.slice(file.indexOf("const certificatesData = ["), file.indexOf("const publicationsData = ["));
   const lines = [...block.matchAll(/\{ href: "([^"]+)", title: "([^"]+)"/g)].map((m) => ({ href: m[1], title: m[2] }));
@@ -187,7 +190,7 @@ test("certifications: each entry matches its line in dashboard.jsx", () => {
   });
 });
 
-test("person: matches VISION.md §4 and the profile links in Contact.jsx", () => {
+test("person: matches VISION.md §4 and the profile links in Contact.jsx", needsSource, () => {
   const { name, headline, summary, location, links } = bio.person;
   assert.ok(text(join(REPO, "VISION.md")).includes(`**${name}** — ${summary}\n`));
   assert.ok(summary.startsWith(`${headline} specializing in `));
@@ -232,7 +235,7 @@ test("privacy: no e-mail, phone number or street address in the bundle", () => {
   }
 });
 
-test("privacy: the contact details and other people named in the source are not in the bundle", () => {
+test("privacy: the contact details and other people named in the source are not in the bundle", needsSource, () => {
   const everything = `${bundleText}\n${licenceText}`.toLowerCase();
   const digits = everything.replace(/\D/g, "");
   for (const [, scheme, value] of source("components/Contact.jsx").matchAll(/href="(tel:|mailto:|https:\/\/wa\.me\/)([^"]+)"/g)) {
@@ -282,17 +285,24 @@ test("assets: each image is referenced, licensed, small, an exact copy and free 
     assert.equal(data.length, row.bytes, row.file);
     assert.ok(data.length <= 500 * 1024, `${row.file} is over 500 KB`);
     assert.equal(sha256(data), row.sha256, row.file);
-    assert.ok(data.equals(readFileSync(join(REPO, row.source))), `${row.file} differs from ${row.source}`);
     assert.deepEqual(metadata(data), [], row.file);
   }
 });
 
-test("extractor: two runs are byte-identical and equal the committed bundle", (t) => {
+test("assets: each image is an exact copy of its source", needsSource, () => {
+  for (const row of licences) {
+    const rel = /^sudeeparyan\.github\.io@[0-9a-f]+:(src\/.+)$/.exec(row.source)?.[1];
+    assert.ok(rel, `${row.file}: source must be sudeeparyan.github.io@<commit>:src/...`);
+    assert.ok(readFileSync(join(BUNDLE, row.file)).equals(readFileSync(join(CLONE, rel))), `${row.file} differs from ${row.source}`);
+  }
+});
+
+test("extractor: two runs are byte-identical and equal the committed bundle", needsSource, (t) => {
   const runs = [1, 2].map(() => mkdtempSync(join(tmpdir(), "sdt-biography-")));
   try {
     for (const out of runs) {
       const run = spawnSync(process.execPath, [EXTRACTOR, "--out", out], { encoding: "utf8" });
-      if (run.status === 3) return t.skip(`parser unavailable: ${run.stderr.trim()}`);
+      if (run.status === 3) return t.skip(`parser or source unavailable: ${run.stderr.trim()}`);
       assert.equal(run.status, 0, run.stderr);
     }
     const files = (root: string) => [
