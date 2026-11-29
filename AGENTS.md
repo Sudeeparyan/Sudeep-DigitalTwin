@@ -27,7 +27,7 @@
 | **`claude`** | `OPS` (board/infra), `WLD` (3D zones & engine), `AVT` (rigging/VRM integration), `MOB` (PUBG/Temple-Run controls & Capacitor), `JRV` (OpenJarvis/RAG/CLI router), `SIM` (self-simulation, mistake shield & goal GPS), `PRV` (WebAuthn & E2EE vault), `DOC` (specs) |
 | **`gemini`** | `RES` (research), `REPO` (230-repo indexing & AST metadata), `BLD` (Blender MCP 3D modeling & baking), `IMG` (PBR textures, turnarounds, holo-cards), `GEN` (eval/simulation golden datasets & audio) |
 | **`sonnet`** | `QA` (Playwright, Vitest, draw-call & privacy checks), `UI` (HUD panels, simulation UI, 2D `/portfolio` fallback, search modals), `DATA` (portfolio/decision-ledger extractors & Zod validators) |
-| **`owner`** | `OWN` (context batches, likeness approvals, real-phone playtest, Q1–Q10) |
+| **`owner`** | `OWN` (context batches, likeness approvals, real-phone playtest, the Owner Questions on BOARD.md) |
 
 ---
 
