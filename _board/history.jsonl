@@ -255,3 +255,7 @@
 {"t": "2026-11-29 09:07", "who": "claude", "what": "note SDT-JRV-001", "result": "noted on SDT-JRV-001"}
 {"t": "2026-11-29 09:26", "who": "claude", "what": "set SDT-JRV-001", "result": "SDT-JRV-001: touches=services/jarvis-core/, pyproject.toml, uv.lock, README.md, docs/results/SDT-JRV-001.md"}
 {"t": "2026-11-29 09:26", "who": "claude", "what": "review SDT-JRV-001 merged", "result": "SDT-JRV-001 merged"}
+{"t": "2026-11-29 09:58", "who": "claude", "what": "set SDT-JRV-002", "result": "SDT-JRV-002: brief=docs/plans/briefs/SDT-JRV-002.md, touches=services/jarvis-core/app/memory/, services/jarvis-core/app/ingest/, services/jarvis-core/app/core/, services/jarvis-core/tests/, services/j"}
+{"t": "2026-11-29 09:58", "who": "claude", "what": "claim", "id": "SDT-JRV-002", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 09:58", "who": "claude", "what": "set SDT-JRV-002", "result": "SDT-JRV-002: state=doing"}
+{"t": "2026-11-29 09:58", "who": "claude", "what": "note SDT-JRV-002", "result": "noted on SDT-JRV-002"}

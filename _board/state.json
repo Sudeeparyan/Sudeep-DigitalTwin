@@ -13,10 +13,10 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "idle",
-   "task": null,
-   "since": null,
-   "seen": "2026-11-29 09:07",
+   "state": "working",
+   "task": "SDT-JRV-002",
+   "since": "2026-11-29 09:58",
+   "seen": "2026-11-29 09:58",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -235,9 +235,9 @@
    "id": "SDT-JRV-002",
    "app": "SDT",
    "title": "Knowledge Vault",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-002.md",
    "for": "claude",
-   "state": "todo",
+   "state": "doing",
    "needs": [
     "SDT-JRV-001",
     "SDT-DATA-001"
@@ -248,13 +248,17 @@
    ],
    "touches": [
     "services/jarvis-core/app/memory",
-    "services/jarvis-core/app/ingest"
+    "services/jarvis-core/app/ingest",
+    "services/jarvis-core/app/core",
+    "services/jarvis-core/tests",
+    "services/jarvis-core/README.md",
+    "docs/results/SDT-JRV-002.md"
    ],
    "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
+   "branch": "task/SDT-JRV-002",
+   "note": "started: owner said skip Ollama for now (disk); BM25 search, vector half switches on when an Ollama embedder answers",
+   "claim": 1,
+   "holder": "claude",
    "added": "2026-11-28 16:56"
   },
   {
@@ -2115,5 +2119,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "b2ca7c8bb82cf1e6a4f49168e07ba0c5a7ecb8a13535984e61b5d7109bea31ec"
+ "render_hash": "30f99f76c18244d6f208271aec06bf8fcb4eb663d0521c7a595c6472e747af05"
 }
