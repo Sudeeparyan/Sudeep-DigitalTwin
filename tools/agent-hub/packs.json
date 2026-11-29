@@ -1,0 +1,19 @@
+{
+  "about": "Provenance of every stored skill folder (Agent Hub, docs/plans/15). The longest matching prefix wins. origin: upstream (copied; the licence must sit inside each skill folder), adapted (upstream copy changed for this project, see tools/skills/MANIFEST.json), sdt (written for this repo), owner (the owner's own repo). Commits match CREDITS.md.",
+  "packs": [
+    {"prefix": ".agents/skills/blender-3d/", "id": "blender-3d", "origin": "upstream", "upstream": "arjun988/blender-skills", "commit": "904f095d8f36", "licence": "MIT", "licence_file": ".agents/skills/blender-3d/LICENSES/blender-skills-arjun988.LICENSE"},
+    {"prefix": ".agents/skills/gamedev-threejs/", "id": "gamedev-threejs", "origin": "upstream", "upstream": "gamedev-skills/awesome-gamedev-agent-skills", "commit": "c6ca6c41c839", "licence": "Apache-2.0", "licence_file": ".agents/skills/gamedev-threejs/LICENSES/awesome-gamedev-agent-skills.LICENSE", "notice_file": ".agents/skills/gamedev-threejs/LICENSES/awesome-gamedev-agent-skills.NOTICE"},
+    {"prefix": ".agents/skills/engineering-core/", "id": "engineering-core", "origin": "upstream", "upstream": "mattpocock/skills", "commit": "bbadaa631c37", "licence": "MIT", "licence_file": ".agents/skills/engineering-core/LICENSES/mattpocock-skills.LICENSE"},
+    {"prefix": ".agents/skills/security-and-qa/", "id": "security-and-qa", "origin": "sdt", "upstream": null, "commit": null, "licence": null},
+    {"prefix": ".agents/skills/ui-quality/modern-web-guidance/", "id": "ui-quality", "origin": "upstream", "upstream": "GoogleChrome/modern-web-guidance", "commit": "2b4aa13a72dd", "licence": "Apache-2.0", "licence_file": ".agents/skills/ui-quality/LICENSES/modern-web-guidance.LICENSE"},
+    {"prefix": ".agents/skills/ui-quality/emil-skills/", "id": "ui-quality", "origin": "upstream", "upstream": "emilkowalski/skills", "commit": "64eb3deb9a5f", "licence": "MIT", "licence_file": ".agents/skills/ui-quality/LICENSES/emil-skills.LICENSE"},
+    {"prefix": ".agents/skills/ui-quality/taste-skill/", "id": "ui-quality", "origin": "upstream", "upstream": "Leonxlnx/taste-skill", "commit": "952435f63ace", "licence": "MIT", "licence_file": ".agents/skills/ui-quality/LICENSES/taste-skill.LICENSE"},
+    {"prefix": ".agents/skills/operators/last30days/", "id": "operators", "origin": "upstream", "upstream": "mvanhorn/last30days-skill", "commit": "5aabbc227096", "licence": "MIT", "licence_file": ".agents/skills/operators/LICENSES/last30days-skill.LICENSE"},
+    {"prefix": ".agents/skills/operators/founder/", "id": "operators", "origin": "upstream", "upstream": "Jakeschincariol/founder-skill", "commit": "fd9385b0cfe1", "licence": "MIT", "licence_file": ".agents/skills/operators/LICENSES/founder-skill.LICENSE"},
+    {"prefix": ".agents/skills/operators/linkedin/", "id": "operators", "origin": "upstream", "upstream": "Jakeschincariol/linkedin-agent-skill", "commit": "add2c23882fe", "licence": "MIT", "licence_file": ".agents/skills/operators/LICENSES/linkedin-agent-skill.LICENSE"},
+    {"prefix": ".agents/skills/youtube-showcase/", "id": "youtube-showcase", "origin": "upstream", "upstream": "Jakeschincariol/youtube-agent-skill", "commit": "a2feb2104981", "licence": "MIT", "licence_file": ".agents/skills/youtube-showcase/LICENSES/youtube-agent-skill.LICENSE"},
+    {"prefix": ".agents/skills/secondbrain/", "id": "secondbrain", "origin": "owner", "upstream": "Sudeeparyan/SecondBrain", "commit": "378fe7987887", "licence": null},
+    {"prefix": ".claude/skills/watch/", "id": "video", "origin": "adapted", "upstream": "taoufik123-collab/claude-watch", "commit": "7711231e4c47", "licence": "MIT", "licence_file": ".claude/skills/watch/LICENSE"},
+    {"prefix": ".claude/skills/brag-slim/", "id": "video", "origin": "adapted", "upstream": "latent-spaces/brag", "commit": "06379432a924", "licence": "MIT", "licence_file": ".claude/skills/brag-slim/LICENSE"}
+  ]
+}

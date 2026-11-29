@@ -40,6 +40,12 @@ Added by `SDT-RES-004`. Read-only clones from the git-ignored `example_code/` ([
 | `youtube-showcase/` | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | `a2feb2104981` | MIT, © 2026 Jake Schincariol | 11 `yt-*` skill folders, `templates/`, `LICENSE`. |
 | `secondbrain/` | [Sudeeparyan/SecondBrain](https://github.com/Sudeeparyan/SecondBrain) | `378fe7987887` | Owner's own work | The 9 `.claude/skills/*` folders and `.claude/agents/librarian.md`. No vault content (R16). |
 
+## Agent Hub changes to stored skills (`SDT-HUB-001`)
+
+- **Licences inside each skill folder:** every upstream skill folder now carries a byte-identical copy of its pack's `LICENSE` (and `NOTICE` for gamedev-threejs), so a single-skill install keeps it (checked by `tools/agent-hub/hub.py audit`).
+- **Modified:** `blender-3d/blender-director/SKILL.md` had a duplicate `role` key upstream that made it unloadable; `role: specialist` was removed with an `# SDT:` comment.
+- **Tool used, not copied:** [vercel-labs/skills](https://github.com/vercel-labs/skills) (MIT), pinned `skills@1.9.1`, run with `npx` for listing and using skills.
+
 ## Video skills credited for `SDT-OPS-008`
 
 `SDT-OPS-008` owns the copies in `.claude/skills/watch/` and `.claude/skills/brag-slim/` and their `tools/skills/MANIFEST.json`; `SDT-RES-004` copied nothing from these two repos and records the credits here ([14](docs/plans/14-VIDEO-MEMORY-AND-BRAG-STUDIO.md), ADR-015).

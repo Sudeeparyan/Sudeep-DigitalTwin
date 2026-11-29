@@ -29,6 +29,12 @@ test("every schema has a valid and an invalid example", () => {
   }
 });
 
+test("zod: the committed Agent Hub catalog validates", () => {
+  const catalog = JSON.parse(readFileSync(join(PKG, "agent-hub", "catalog.json"), "utf8"));
+  const result = zodFor("agent-hub").safeParse(catalog);
+  assert.ok(result.success, JSON.stringify(result.error?.issues?.[0] ?? null));
+});
+
 for (const file of examples) {
   const name = file.split(".")[0];
   const expectValid = file.includes(".valid.");

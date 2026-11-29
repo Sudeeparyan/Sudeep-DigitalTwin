@@ -1,7 +1,10 @@
 ---
 name: sdt-ship
-description: Final gate before a worker branch is reported done or a milestone is tagged. Use when finishing any task: verify, write RESULT.md, commit, and hand over to the lead. This is the SDT version of a ship checklist; it does not push to main.
+description: "Final gate before a worker branch is reported done or a milestone is tagged. Use when finishing any task: verify, write RESULT.md, commit, and hand over to the lead. This is the SDT version of a ship checklist; it does not push to main."
 source: SDT-authored by SDT-RES-004 from the SDT rules (AGENTS.md R6, R7, R11); gstack's own ship skill is tied to its runtime and was not copied
+# SDT: only works inside this repo, so the skills CLI hides it from outside discovery.
+metadata:
+  internal: true
 ---
 
 # SDT Ship

@@ -1,0 +1,1926 @@
+{
+  "schema": "sdt.agent-hub/1",
+  "skills_cli": {
+    "package": "skills",
+    "version": "1.9.1"
+  },
+  "skills": [
+    {
+      "name": "animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+      "path": ".agents/skills/ui-quality/emil-skills/animate/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "animation",
+      "description": "Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.",
+      "path": ".agents/skills/blender-3d/animation/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "animation-performance",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
+      "path": ".agents/skills/ui-quality/emil-skills/animation-performance/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+      "path": ".agents/skills/ui-quality/emil-skills/animation-vocabulary/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "asset-optimization",
+      "description": "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP.",
+      "path": ".agents/skills/blender-3d/asset-optimization/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "blender-director",
+      "description": "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art. Invoke for game-ready assets, hard surface, environment, character, creature, export, or any multi-skill Blender workflow.",
+      "path": ".agents/skills/blender-3d/blender-director/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "BLD"
+      ],
+      "robots": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "brag-slim",
+      "description": "Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled assets — built entirely by the model with the tools already on the machine. Use when someone says \"/brag-slim\", \"let's /brag about this\", \"brag about a website\", \"make a launch video\", or wants to show off what they built. If the /brag skill is also installed, let /brag handle those phrases; it hands off here on Opus 5.5, Sonnet 5.5 and Fable 5.2.",
+      "path": ".claude/skills/brag-slim/SKILL.md",
+      "pack": "video",
+      "origin": "adapted",
+      "upstream": "latent-spaces/brag",
+      "commit": "06379432a924",
+      "licence": "MIT",
+      "internal": true,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "studio-cam"
+      ]
+    },
+    {
+      "name": "camera-systems",
+      "description": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, jitters while following, shows past the level edge, clips through walls or changes with frame rate. Not for shake (`game-feel`) or physics timestep jitter (`physics-tuning`).",
+      "path": ".agents/skills/gamedev-threejs/camera-systems/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "MOB"
+      ],
+      "robots": []
+    },
+    {
+      "name": "capture",
+      "description": "Frictionless capture. Use when the user says \"capture this\", \"note this down\", \"remember…\", \"add to my brain/inbox\", or dumps a raw thought/idea/link/quote they want saved without deciding where it goes. Writes a timestamped Markdown note into 00-inbox/.",
+      "path": ".agents/skills/secondbrain/skills/capture/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "OWN"
+      ],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "character-artist",
+      "description": "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP.",
+      "path": ".agents/skills/blender-3d/character-artist/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "AVT"
+      ],
+      "robots": []
+    },
+    {
+      "name": "choreograph",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
+      "path": ".agents/skills/ui-quality/emil-skills/choreograph/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "code-review",
+      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+      "path": ".agents/skills/engineering-core/code-review/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "path": ".agents/skills/engineering-core/codebase-design/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "repo-gardener"
+      ]
+    },
+    {
+      "name": "create-game-assets",
+      "description": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking Steam AI disclosure. Not for engine import (`godot-tilemap`, `godot-animation`, `unity-tilemap-2d`), UI layout (`game-ui-ux`) or sound (`audio-design`).",
+      "path": ".agents/skills/gamedev-threejs/create-game-assets/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 2,
+      "flags": [],
+      "areas": [
+        "IMG"
+      ],
+      "robots": []
+    },
+    {
+      "name": "daily-note",
+      "description": "Create or open today's daily note. Use when the user says \"start my day\", \"daily note\", \"today's note\", \"log this\", \"add to today\", \"what's on for today\", or wants a dated journal/log entry. Manages daily/YYYY-MM-DD.md.",
+      "path": ".agents/skills/secondbrain/skills/daily-note/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "design-taste-frontend",
+      "description": "tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet micro-interactions, and a checker and finish gate that enforce it in a real browser. Use this whenever you build, design, redesign, restyle, polish or review a landing page, company, product, shop, cafe, hotel, studio, SaaS, AI, developer-tool or game site, as static HTML/CSS or inside an existing React, Next.js, Vue, Svelte, Astro or Tailwind project, or when the user says a page looks generic, templated or \"AI-made\".",
+      "path": ".agents/skills/ui-quality/taste-skill/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "Leonxlnx/taste-skill",
+      "commit": "952435f63ace",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "IMG",
+        "UI"
+      ],
+      "robots": []
+    },
+    {
+      "name": "domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "path": ".agents/skills/engineering-core/domain-modeling/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "DATA",
+        "REPO"
+      ],
+      "robots": [
+        "repo-gardener"
+      ]
+    },
+    {
+      "name": "emil-design-eng",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+      "path": ".agents/skills/ui-quality/emil-skills/emil-design-eng/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "UI"
+      ],
+      "robots": []
+    },
+    {
+      "name": "environment-artist",
+      "description": "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP.",
+      "path": ".agents/skills/blender-3d/environment-artist/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "export-pipeline",
+      "description": "Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP.",
+      "path": ".agents/skills/blender-3d/export-pipeline/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "BLD"
+      ],
+      "robots": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "founder-board",
+      "description": "Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers lens (from Alex Hormozi's $100M Offers), the Monopoly lens (from Peter Thiel's Zero to One) and the Product lens (from Walter Isaacson's biography of Steve Jobs). Each member scores the idea, names the risks that would kill it and votes fund, fund with conditions, or pass. Use when the user says \"test my business idea\", \"would this work\", \"pressure-test this\", \"what would a board say\", \"is this a good business\", or starts the founder pack on a new idea.",
+      "path": ".agents/skills/operators/founder/founder-board/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "SIM"
+      ],
+      "robots": [
+        "chrono",
+        "founder-board"
+      ]
+    },
+    {
+      "name": "founder-brand",
+      "description": "Your brand designer. Names the business (with the trademark, domain and handle checks to run before falling in love with a name), writes the voice, a one-line promise and a tagline, and briefs the look: colours, type, logo and the first things a customer sees, so they match the positioning the marketing director chose. Use when the user says \"name my business\", \"brand this\", \"logo\", \"brand identity\", \"what should it look like\", \"tagline\", or \"brand voice\".",
+      "path": ".agents/skills/operators/founder/founder-brand/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "founder-cfo",
+      "description": "Your CFO. Builds the unit economics of a business before money is spent: what one unit earns after its direct costs, the real profit margin at the planned volume, the break-even point in units a day, year 1 month by month, the cash needed before it pays for itself, how long the startup spend takes to earn back, and what happens if the price drops, sales come in low or costs rise. Every number traces to an input the user can check. Use when the user says \"find the profit margins\", \"do the numbers\", \"is this profitable\", \"break-even\", \"unit economics\", \"how much do I need to start\", or \"run the CFO\".",
+      "path": ".agents/skills/operators/founder/founder-cfo/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "founder-competitors",
+      "description": "Maps every competitor and the gap they leave. Finds the direct competitors, indirect ones and the substitutes a buyer would use instead, from public sources only, and records what each sells, at what price, how they position themselves and what their customers complain about in public reviews, every fact with a link. Ends with a positioning map and the gap the new business can own. Use when the user says \"who are my competitors\", \"is this market crowded\", \"what else is out there\", \"competitor analysis\", \"find the gap\", or \"who am I up against\".",
+      "path": ".agents/skills/operators/founder/founder-competitors/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "founder-board"
+      ]
+    },
+    {
+      "name": "founder-consumer",
+      "description": "The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age, buying behaviour and objection, shows every one the same pitch, and runs the business through 100 buyer scenarios to see who buys, who doesn't, and why. Tallies the answers into buy rates by segment, the reasons people pass in their own words, what would flip a no, and price answers for founder-pricing. Use when the user says \"would people buy this\", \"test it on customers\", \"run the consumer panel\", \"simulate buyers\", \"who is my customer\", or \"validate demand\".",
+      "path": ".agents/skills/operators/founder/founder-consumer/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "founder-board"
+      ]
+    },
+    {
+      "name": "founder-launch",
+      "description": "Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world test first (a waitlist, a pre-sale or a pop-up with a real price, so real buyers confirm what the simulated panel said), then the countdown to opening day with owners and deadlines, the launch-day run sheet, and the first 30 days of what to measure and what to change. Use when the user says \"how do I launch\", \"launch plan\", \"when can I open\", \"launch checklist\", \"go live\", or \"soft open\".",
+      "path": ".agents/skills/operators/founder/founder-launch/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "founder-marketing",
+      "description": "Your marketing director. Turns the buyer panel and the competitor map into positioning, the channels the target customer actually uses, a 30-day launch campaign with dated posts and ads, the first ten hooks, a budget split and the numbers to watch. Every message answers an objection real or simulated buyers raised. Use when the user says \"how do I market this\", \"marketing plan\", \"launch campaign\", \"how do I get customers\", \"where do I advertise\", \"write my ads\", or \"positioning\".",
+      "path": ".agents/skills/operators/founder/founder-marketing/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "founder-offer",
+      "description": "Builds an offer too good to refuse. Lists every problem the buyer hits on the way to the result they want, turns each into a solution, trims to what is cheap to deliver and valuable to the buyer, and stacks it with honest bonuses, a guarantee the CFO can afford, real urgency and a clear name. Scores it on the value equation (outcome, likelihood, time, effort) and re-tests it on a quick buyer panel. Use when the user says \"make my offer better\", \"why won't people buy\", \"what should I include\", \"guarantee\", \"bonuses\", \"grand slam offer\", or after the panel shows people passing.",
+      "path": ".agents/skills/operators/founder/founder-offer/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "founder-board"
+      ]
+    },
+    {
+      "name": "founder-ops",
+      "description": "Your operations manager. Works out how the business actually runs on day one: suppliers and what they cost, who works when, the step-by-step routines for opening, serving or shipping and closing, the tools to run it, the licences and permits to check, and a risk register with what to do when each thing goes wrong. Feeds real costs back to the CFO. Use when the user says \"how do I run this\", \"operations\", \"suppliers\", \"staffing\", \"SOPs\", \"what do I need to open\", \"permits\", or \"day one\".",
+      "path": ".agents/skills/operators/founder/founder-ops/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "founder-plan",
+      "description": "Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's numbers, marketing, brand, operations and the launch plan) into one business plan with a verdict at the top that is computed from the numbers, never written by hand: Profitable, Not yet (with the failing numbers) or Incomplete. Adds an executive summary and a one-page version for a partner, lender or investor. Use when the user says \"write my business plan\", \"put it all together\", \"is it profitable\", \"give me the plan\", or at the end of the founder pack.",
+      "path": ".agents/skills/operators/founder/founder-plan/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "founder-board"
+      ]
+    },
+    {
+      "name": "founder-pricing",
+      "description": "Finds the price buyers will actually pay. Reads the consumer panel's four price answers per buyer into a Van Westendorp price-sensitivity range (too cheap, a bargain, getting expensive, too expensive), sets it against what competitors really charge and against the CFO's margin, and recommends a price, a price ladder (good / better / best) and an opening offer to test. Use when the user says \"how much should I charge\", \"price this\", \"is $X too expensive\", \"pricing strategy\", \"what price\", or after the consumer panel.",
+      "path": ".agents/skills/operators/founder/founder-pricing/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "founder-board"
+      ]
+    },
+    {
+      "name": "game-feel",
+      "description": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input buffering (`input-systems`), camera follow (`camera-systems`) or HUD layout (`game-ui-ux`).",
+      "path": ".agents/skills/gamedev-threejs/game-feel/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "game-ui-ux",
+      "description": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that break on ultrawide or phones. Pair with `godot-ui-control` or `roblox-ui`. Not for button juice (`game-feel`) or rebinding (`input-systems`).",
+      "path": ".agents/skills/gamedev-threejs/game-ui-ux/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "gestures",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+      "path": ".agents/skills/ui-quality/emil-skills/gestures/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "MOB"
+      ],
+      "robots": []
+    },
+    {
+      "name": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "path": ".agents/skills/engineering-core/grill-me/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "DOC",
+        "OWN"
+      ],
+      "robots": [
+        "jarvis-prime"
+      ]
+    },
+    {
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "path": ".agents/skills/engineering-core/grilling/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "SIM"
+      ],
+      "robots": [
+        "chrono"
+      ]
+    },
+    {
+      "name": "hard-surface",
+      "description": "AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Blender via MCP.",
+      "path": ".agents/skills/blender-3d/hard-surface/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "BLD"
+      ],
+      "robots": []
+    },
+    {
+      "name": "implement",
+      "description": "Implement a piece of work based on a spec or set of tickets.",
+      "path": ".agents/skills/engineering-core/implement/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "sonnet"
+      ]
+    },
+    {
+      "name": "input-systems",
+      "description": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped press. Not for coyote time (`platformer`) or Unity and Unreal input assets (`unity-input-system`, `unreal-enhanced-input`).",
+      "path": ".agents/skills/gamedev-threejs/input-systems/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "MOB"
+      ],
+      "robots": []
+    },
+    {
+      "name": "knowledge-graph",
+      "description": "Build and explore the knowledge graph (Level 4). Use when the user says \"build my knowledge graph\", \"show connections\", \"how are these notes related\", \"what connects to X\", \"find hidden links/patterns\", or wants the visual map. Extracts notes, [[links]] and tags into a graph + Mermaid diagram.",
+      "path": ".agents/skills/secondbrain/skills/knowledge-graph/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "REPO"
+      ],
+      "robots": [
+        "librarian",
+        "repo-gardener"
+      ]
+    },
+    {
+      "name": "last30days",
+      "description": "Research the last 30 days; doctor diagnoses broken sources.",
+      "path": ".agents/skills/operators/last30days/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "mvanhorn/last30days-skill",
+      "commit": "5aabbc227096",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [
+        "global-install-text"
+      ],
+      "areas": [
+        "JRV",
+        "REPO",
+        "RES"
+      ],
+      "robots": [
+        "radar-owl"
+      ]
+    },
+    {
+      "name": "li-audit",
+      "description": "Post-mortem on what the user has already published - which posts actually worked, why, and what to stop doing. Use when the user pastes their LinkedIn analytics or past posts and asks \"what's working\", \"why did this flop\", \"read my analytics\", \"audit my content\", or wants to know what to double down on.",
+      "path": ".agents/skills/operators/linkedin/li-audit/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "career-scout"
+      ]
+    },
+    {
+      "name": "li-carousel",
+      "description": "Build a LinkedIn document post (carousel) - slide-by-slide copy, the cover that earns the swipe, and the PDF to upload. Use when the user says \"carousel\", \"document post\", \"slides for LinkedIn\", \"turn this into a carousel\", or has a list-shaped idea that would die as a text post.",
+      "path": ".agents/skills/operators/linkedin/li-carousel/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "li-comment",
+      "description": "Write comments on other people's LinkedIn posts that read as a person with an opinion, not a bot. Use when the user pastes a post and wants a comment, says \"comment on this\", \"engage with this\", \"what do I say here\", or wants a batch of comments for their engagement round.",
+      "path": ".agents/skills/operators/linkedin/li-comment/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "li-dm",
+      "description": "Write connection notes and DM follow-ups that get replies - the 200-character invite, the first message, and the two follow-ups. Use when the user says \"write a connection request\", \"DM this person\", \"outreach message\", \"how do I follow up\", or is reaching out to someone specific on LinkedIn.",
+      "path": ".agents/skills/operators/linkedin/li-dm/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "li-human",
+      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, \"does this sound like AI\", \"remove the em dashes\", \"de-slop this\", \"will this get flagged\", or before any LinkedIn post, comment, reply or DM is shown to the user.",
+      "path": ".agents/skills/operators/linkedin/li-human/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 2,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "career-scout"
+      ]
+    },
+    {
+      "name": "li-inbox",
+      "description": "Triage the LinkedIn inbox - sort connection requests and DMs into leads, recruiters, peers and spam, and draft the replies worth sending. Use when the user says \"my inbox is a mess\", \"triage my DMs\", \"should I reply to this\", pastes a batch of LinkedIn messages, or is drowning in connection requests.",
+      "path": ".agents/skills/operators/linkedin/li-inbox/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "li-plan",
+      "description": "Build the week on LinkedIn - what to post, when to post it, and who to engage with. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\", \"I have nothing to post about\", or wants a posting schedule and an engagement list.",
+      "path": ".agents/skills/operators/linkedin/li-plan/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "career-scout"
+      ]
+    },
+    {
+      "name": "li-post",
+      "description": "Write a LinkedIn post from a raw idea using 21 proven hook formulas, in the user's own voice, humanized so it does not read as AI. Use whenever the user wants a LinkedIn post, a hook, a draft for the feed, \"post about X\", \"turn this into a LinkedIn post\", or asks for hook options. Produces three hook options, one full draft, and a copy-ready block that is never published without an explicit yes.",
+      "path": ".agents/skills/operators/linkedin/li-post/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "career-scout"
+      ]
+    },
+    {
+      "name": "li-profile",
+      "description": "Score a LinkedIn profile out of 100 against a 12-part rubric and rewrite the parts that lose points - headline, about, experience, featured, banner. Use when the user says \"optimize my profile\", \"score my LinkedIn\", \"rewrite my headline\", \"fix my about section\", or pastes their profile and asks how it reads.",
+      "path": ".agents/skills/operators/linkedin/li-profile/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "career-scout"
+      ]
+    },
+    {
+      "name": "li-reply",
+      "description": "Handle the replies under the user's own LinkedIn posts - draft answers to every comment, sorted by which ones are worth answering. Use when the user pastes the comments on their post, says \"reply to these\", \"handle my comments\", \"someone said X on my post\", or is dealing with a critic or a lead in the comments.",
+      "path": ".agents/skills/operators/linkedin/li-reply/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "li-repurpose",
+      "description": "Turn one long asset - a YouTube video, podcast, newsletter, blog post, transcript or client call - into a week of LinkedIn posts. Use when the user says \"repurpose this\", \"turn this into posts\", \"I have a video/newsletter/ transcript\", or pastes a long piece of content and wants it on LinkedIn.",
+      "path": ".agents/skills/operators/linkedin/li-repurpose/SKILL.md",
+      "pack": "operators",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "link-check",
+      "description": "Audit the wiki graph (Level 2/4). Use when the user says \"check my links\", \"find broken links\", \"what notes are unlinked/orphaned\", \"find missing notes\", or \"tidy up the wiki\". Reports [[links]] that point to notes that don't exist yet, and orphan notes with no connections.",
+      "path": ".agents/skills/secondbrain/skills/link-check/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "mobile-native",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
+      "path": ".agents/skills/ui-quality/emil-skills/mobile-native/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "modern-web-guidance",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, view transitions, scroll-driven animations, parallax/reveals, forms, validation, autofill, accessibility, custom selects, scrollbars, CWV (LCP, INP, CLS), content-visibility, fetch priority, image optimization, security, passkeys, HTML sanitization, web components, dates/timezones, built-in AI, WebAssembly, standard HTML/CSS/DOM in frameworks, etc. DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.",
+      "path": ".agents/skills/ui-quality/modern-web-guidance/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "GoogleChrome/modern-web-guidance",
+      "commit": "2b4aa13a72dd",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "UI"
+      ],
+      "robots": [
+        "sonnet"
+      ]
+    },
+    {
+      "name": "new-note",
+      "description": "Create a properly structured note from a template (Level 2 wiki layer). Use when the user says \"new note\", \"create a project/area/resource/person note\", \"add a note about…\", or wants a permanent note (not a quick capture). Fills frontmatter, places it in the right PARA folder, adds [[wiki-links]], and updates the index.",
+      "path": ".agents/skills/secondbrain/skills/new-note/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "organize-inbox",
+      "description": "Process and file the inbox. Use when the user says \"organize my inbox\", \"process my notes\", \"sort my captures\", \"clean up the inbox\", or \"file these\". Reads every note in 00-inbox/, classifies each with the PARA method, moves it to the right folder, links it, and updates MEMORY.md.",
+      "path": ".agents/skills/secondbrain/skills/organize-inbox/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "OWN"
+      ],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "performance-optimization",
+      "description": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or profile. Not for build size (`unity-build-size`), physics jitter (`physics-tuning`) or network lag (`roblox-networking`, `godot-multiplayer`).",
+      "path": ".agents/skills/gamedev-threejs/performance-optimization/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "QA",
+        "WLD"
+      ],
+      "robots": []
+    },
+    {
+      "name": "physics-tuning",
+      "description": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices. Use when bodies jitter, fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs (`godot-physics`, `unity-physics`, `roblox-physics`, `phaser-arcade-physics`) or jump feel (`platformer`).",
+      "path": ".agents/skills/gamedev-threejs/physics-tuning/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "recall",
+      "description": "Search the second brain and answer from it. Use when the user asks \"what do I know about X\", \"find my notes on…\", \"recall…\", \"have I written anything about…\", \"what did I save about…\", or any question that should be answered from their own notes before general knowledge. Searches all folders, cites sources, synthesizes.",
+      "path": ".agents/skills/secondbrain/skills/recall/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "jarvis-prime",
+        "librarian"
+      ]
+    },
+    {
+      "name": "research",
+      "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+      "path": ".agents/skills/engineering-core/research/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "RES"
+      ],
+      "robots": [
+        "gemini",
+        "radar-owl"
+      ]
+    },
+    {
+      "name": "retopology",
+      "description": "Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP.",
+      "path": ".agents/skills/blender-3d/retopology/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "retro",
+      "description": "Conduct a retrospective on a coding session.",
+      "path": ".agents/skills/engineering-core/retro/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "SIM"
+      ],
+      "robots": [
+        "chrono",
+        "claude"
+      ]
+    },
+    {
+      "name": "review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "path": ".agents/skills/ui-quality/emil-skills/review-animations/SKILL.md",
+      "pack": "ui-quality",
+      "origin": "upstream",
+      "upstream": "emilkowalski/skills",
+      "commit": "64eb3deb9a5f",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "rigging",
+      "description": "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP.",
+      "path": ".agents/skills/blender-3d/rigging/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "AVT"
+      ],
+      "robots": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "sdt-qa",
+      "description": "Test a running web build of the world or the 2D /portfolio route like a user, find bugs, and write a report. Use for QA tasks, regression passes, and the milestone gates SDT-M0..M7. Uses gstack's QA issue taxonomy and report templates.",
+      "path": ".agents/skills/security-and-qa/sdt-qa/SKILL.md",
+      "pack": "security-and-qa",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": true,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "QA"
+      ],
+      "robots": [
+        "sonnet"
+      ]
+    },
+    {
+      "name": "sdt-review",
+      "description": "Review a diff or worker branch before it is merged into Sudeep-DigitalTwin. Use when reviewing a lane/<agent>/<ID> branch, a PR, or your own changes before marking a task done. Applies gstack's pre-landing checklist and specialist lenses plus the SDT hard rules (R10-R25).",
+      "path": ".agents/skills/security-and-qa/sdt-review/SKILL.md",
+      "pack": "security-and-qa",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": true,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "PRV"
+      ],
+      "robots": [
+        "claude",
+        "sentinel"
+      ]
+    },
+    {
+      "name": "sdt-security-audit",
+      "description": "Security audit of a change or a subsystem (OWASP Top 10 plus STRIDE) for the Privacy World, WebAuthn vault, Jarvis CLI bridges, and any code that touches private data. Use for PRV and JRV work and before a milestone tag. Read-only.",
+      "path": ".agents/skills/security-and-qa/sdt-security-audit/SKILL.md",
+      "pack": "security-and-qa",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": true,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "HUB",
+        "PRV"
+      ],
+      "robots": [
+        "claude",
+        "sentinel"
+      ]
+    },
+    {
+      "name": "sdt-ship",
+      "description": "Final gate before a worker branch is reported done or a milestone is tagged. Use when finishing any task: verify, write RESULT.md, commit, and hand over to the lead. This is the SDT version of a ship checklist; it does not push to main.",
+      "path": ".agents/skills/security-and-qa/sdt-ship/SKILL.md",
+      "pack": "security-and-qa",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": true,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "OPS"
+      ],
+      "robots": [
+        "claude",
+        "sonnet"
+      ]
+    },
+    {
+      "name": "semantic-search",
+      "description": "Meaning-based search over the whole brain (Level 3). Use when keyword recall isn't enough — \"find notes related to X conceptually\", \"what's similar to…\", \"search by meaning\", or when the user's words won't literally appear in the note. Uses vector embeddings (falls back to TF-IDF if not installed).",
+      "path": ".agents/skills/secondbrain/skills/semantic-search/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "JRV"
+      ],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "stylized-style",
+      "description": "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects.",
+      "path": ".agents/skills/blender-3d/stylized-style/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "sync-brain",
+      "description": "Maintenance — keep the whole brain consistent (Level 5). Use when the user says \"sync my brain\", \"update everything\", \"rebuild the index/graph\", \"run maintenance\", or after a batch of edits. Runs reindex + index + graph + link-check in one pass.",
+      "path": ".agents/skills/secondbrain/skills/sync-brain/SKILL.md",
+      "pack": "secondbrain",
+      "origin": "owner",
+      "upstream": "Sudeeparyan/SecondBrain",
+      "commit": "378fe7987887",
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "librarian"
+      ]
+    },
+    {
+      "name": "tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "path": ".agents/skills/engineering-core/tdd/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "DATA",
+        "GEN",
+        "HUB",
+        "JRV",
+        "PRV",
+        "QA"
+      ],
+      "robots": [
+        "claude",
+        "sonnet"
+      ]
+    },
+    {
+      "name": "texture-workflow",
+      "description": "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP.",
+      "path": ".agents/skills/blender-3d/texture-workflow/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "IMG"
+      ],
+      "robots": [
+        "gemini"
+      ]
+    },
+    {
+      "name": "threejs-gltf-loading",
+      "description": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not for scene setup (`threejs-scene-setup`) or lighting (`threejs-materials-lighting`).",
+      "path": ".agents/skills/gamedev-threejs/threejs-gltf-loading/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "AVT"
+      ],
+      "robots": []
+    },
+    {
+      "name": "threejs-materials-lighting",
+      "description": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup (`threejs-scene-setup`), model loading (`threejs-gltf-loading`) or custom shaders (`shader-programming`).",
+      "path": ".agents/skills/gamedev-threejs/threejs-materials-lighting/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "WLD"
+      ],
+      "robots": []
+    },
+    {
+      "name": "threejs-scene-setup",
+      "description": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on \"Failed to resolve module specifier three\", a black canvas or nothing animating. Not for GLB loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber.",
+      "path": ".agents/skills/gamedev-threejs/threejs-scene-setup/SKILL.md",
+      "pack": "gamedev-threejs",
+      "origin": "upstream",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "c6ca6c41c839",
+      "licence": "Apache-2.0",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "WLD"
+      ],
+      "robots": []
+    },
+    {
+      "name": "to-spec",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "path": ".agents/skills/engineering-core/to-spec/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "DOC",
+        "OPS"
+      ],
+      "robots": [
+        "claude"
+      ]
+    },
+    {
+      "name": "triage",
+      "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+      "path": ".agents/skills/engineering-core/triage/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "OPS"
+      ],
+      "robots": [
+        "claude"
+      ]
+    },
+    {
+      "name": "uv-workflow",
+      "description": "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP.",
+      "path": ".agents/skills/blender-3d/uv-workflow/SKILL.md",
+      "pack": "blender-3d",
+      "origin": "upstream",
+      "upstream": "arjun988/blender-skills",
+      "commit": "904f095d8f36",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "watch",
+      "description": "Watch a video (URL or local path) like an editor and remember it. Skim reads captions only; Watch adds scene-change frames; Deep adds a 0-10s hook microscope and a focused range. Transcripts come from captions or local Whisper (cloud Whisper only when the user asks for it for that video). The filled report is captured into the owner's private SecondBrain inbox, keyed by video ID, tied to *why* the user watched it.",
+      "path": ".claude/skills/watch/SKILL.md",
+      "pack": "video",
+      "origin": "adapted",
+      "upstream": "taoufik123-collab/claude-watch",
+      "commit": "7711231e4c47",
+      "licence": "MIT",
+      "internal": true,
+      "portable": true,
+      "scripts": 17,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "reel-scout"
+      ]
+    },
+    {
+      "name": "writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "path": ".agents/skills/engineering-core/writing-for-agents/SKILL.md",
+      "pack": "engineering-core",
+      "origin": "upstream",
+      "upstream": "mattpocock/skills",
+      "commit": "bbadaa631c37",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "DOC",
+        "HUB",
+        "RES"
+      ],
+      "robots": [
+        "claude"
+      ]
+    },
+    {
+      "name": "yt-audit",
+      "description": "Audit a YouTube channel end to end - packaging, consistency, the first fifteen seconds, and what to fix first. Use for \"audit my channel\", \"why isn't my channel growing\", \"review my videos\", or a pasted channel URL.",
+      "path": ".agents/skills/youtube-showcase/yt-audit/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "yt-chapters",
+      "description": "Write YouTube chapters from a transcript, validated against YouTube's own rules so they actually render. Use for \"add chapters\", \"timestamps\", \"break this video into sections\".",
+      "path": ".agents/skills/youtube-showcase/yt-chapters/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "yt-comment",
+      "description": "Draft replies to YouTube comments in the creator's voice, triaged by which ones are worth answering. Use for \"reply to my comments\", \"handle the comment section\", \"someone asked X\", or a pasted comment thread.",
+      "path": ".agents/skills/youtube-showcase/yt-comment/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "yt-edit",
+      "description": "Turn a raw recording's transcript into an edit decision list - dead air, filler cues and retakes, with timecodes. Use for \"edit this\", \"cut the dead space\", \"tighten this video\", \"I rambled\", or any request to shorten footage from a transcript.",
+      "path": ".agents/skills/youtube-showcase/yt-edit/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "yt-package",
+      "description": "Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for \"title ideas\", \"what should I call this\", \"thumbnail text\", \"my CTR is bad\", packaging, or any request to rename or repackage an existing video.",
+      "path": ".agents/skills/youtube-showcase/yt-package/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [
+        "GEN"
+      ],
+      "robots": []
+    },
+    {
+      "name": "yt-plan",
+      "description": "Plan a week or a month of YouTube uploads - what to post, when, and in what order, sized to the creator's actual capacity. Use for \"plan my week\", \"content calendar\", \"what should I post\", \"I have no idea what to make next\".",
+      "path": ".agents/skills/youtube-showcase/yt-plan/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "studio-cam"
+      ]
+    },
+    {
+      "name": "yt-retention",
+      "description": "Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for \"why do people stop watching\", \"my retention is bad\", a pasted retention chart or CSV, or \"fix my pacing\".",
+      "path": ".agents/skills/youtube-showcase/yt-retention/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    },
+    {
+      "name": "yt-script",
+      "description": "Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, \"what should I say\", \"write my next video\", or is about to record and does not have the first fifteen seconds yet.",
+      "path": ".agents/skills/youtube-showcase/yt-script/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 1,
+      "flags": [],
+      "areas": [
+        "GEN"
+      ],
+      "robots": [
+        "studio-cam"
+      ]
+    },
+    {
+      "name": "yt-seo",
+      "description": "Write the description, tags and search-facing text for a YouTube video, aimed at the query a real person types. Use for \"write my description\", \"tags\", \"SEO\", \"help this video get found\", \"nobody is finding this\".",
+      "path": ".agents/skills/youtube-showcase/yt-seo/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "studio-cam"
+      ]
+    },
+    {
+      "name": "yt-shorts",
+      "description": "Find the Shorts hiding inside a long video and write them, using the transcript to pick self-contained moments. Use for \"cut this into shorts\", \"clip this\", \"repurpose this video\", \"what should I clip\".",
+      "path": ".agents/skills/youtube-showcase/yt-shorts/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 0,
+      "flags": [],
+      "areas": [],
+      "robots": [
+        "studio-cam"
+      ]
+    },
+    {
+      "name": "yt-viral",
+      "description": "Find what is actually working in the user's niche on YouTube and rank it by how far each video beat its own channel, then name the formula. Use for \"what's working right now\", \"find viral videos in my niche\", \"why did this blow up\", competitor research, or a swipe file.",
+      "path": ".agents/skills/youtube-showcase/yt-viral/SKILL.md",
+      "pack": "youtube-showcase",
+      "origin": "upstream",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981",
+      "licence": "MIT",
+      "internal": false,
+      "portable": false,
+      "scripts": 1,
+      "flags": [],
+      "areas": [],
+      "robots": []
+    }
+  ],
+  "agents": [
+    {
+      "id": "claude",
+      "robot": "Opus-01",
+      "workforce": "builders",
+      "role": "Lead architect: plans, briefs, reviews, merges, high-tier tasks",
+      "status": "active",
+      "skills": [
+        "triage",
+        "to-spec",
+        "writing-for-agents",
+        "tdd",
+        "sdt-review",
+        "sdt-security-audit",
+        "sdt-ship",
+        "retro"
+      ],
+      "built_by": [
+        "SDT-OPS-007"
+      ],
+      "definition": null
+    },
+    {
+      "id": "sonnet",
+      "robot": "Sonnet-Unit",
+      "workforce": "builders",
+      "role": "Parallel mid and low tier workers in their own desks",
+      "status": "active",
+      "skills": [
+        "tdd",
+        "implement",
+        "sdt-qa",
+        "sdt-ship",
+        "modern-web-guidance"
+      ],
+      "built_by": [
+        "SDT-HUB-003"
+      ],
+      "definition": null
+    },
+    {
+      "id": "gemini",
+      "robot": "Gemini-Scout",
+      "workforce": "builders",
+      "role": "Research, Blender 3D art, datasets (owner starts it)",
+      "status": "planned",
+      "skills": [
+        "blender-director",
+        "rigging",
+        "animation",
+        "texture-workflow",
+        "export-pipeline",
+        "research"
+      ],
+      "built_by": [
+        "SDT-BLD-001"
+      ],
+      "definition": null
+    },
+    {
+      "id": "jarvis-prime",
+      "robot": "Jarvis Prime",
+      "workforce": "operators",
+      "role": "Principal: routes requests, answers the owner",
+      "status": "planned",
+      "skills": [
+        "recall",
+        "grill-me"
+      ],
+      "built_by": [
+        "SDT-JRV-001"
+      ],
+      "definition": null
+    },
+    {
+      "id": "librarian",
+      "robot": "Librarian-L5",
+      "workforce": "operators",
+      "role": "Memory: captures, files, links and recalls the Second Brain",
+      "status": "planned",
+      "skills": [
+        "capture",
+        "organize-inbox",
+        "recall",
+        "semantic-search",
+        "knowledge-graph",
+        "link-check",
+        "daily-note",
+        "new-note",
+        "sync-brain"
+      ],
+      "built_by": [
+        "SDT-JRV-002"
+      ],
+      "definition": ".agents/skills/secondbrain/agents/librarian.md"
+    },
+    {
+      "id": "reel-scout",
+      "robot": "Reel-Scout",
+      "workforce": "operators",
+      "role": "Video memory: watches queued videos into notes",
+      "status": "active",
+      "skills": [
+        "watch"
+      ],
+      "built_by": [
+        "SDT-OPS-008",
+        "SDT-JRV-012"
+      ],
+      "definition": null
+    },
+    {
+      "id": "studio-cam",
+      "robot": "Studio-Cam",
+      "workforce": "operators",
+      "role": "Content studio: launch videos and showcase drafts, owner approves",
+      "status": "active",
+      "skills": [
+        "brag-slim",
+        "yt-plan",
+        "yt-script",
+        "yt-shorts",
+        "yt-seo"
+      ],
+      "built_by": [
+        "SDT-OPS-008",
+        "SDT-JRV-012"
+      ],
+      "definition": null
+    },
+    {
+      "id": "radar-owl",
+      "robot": "Radar-Owl",
+      "workforce": "operators",
+      "role": "Research radar over new forks and trends",
+      "status": "planned",
+      "skills": [
+        "last30days",
+        "research"
+      ],
+      "built_by": [
+        "SDT-JRV-007"
+      ],
+      "definition": null
+    },
+    {
+      "id": "career-scout",
+      "robot": "Career-Scout",
+      "workforce": "operators",
+      "role": "Career agent: profile and post drafts; never sends",
+      "status": "planned",
+      "skills": [
+        "li-profile",
+        "li-plan",
+        "li-post",
+        "li-audit",
+        "li-human"
+      ],
+      "built_by": [
+        "SDT-JRV-007"
+      ],
+      "definition": null
+    },
+    {
+      "id": "founder-board",
+      "robot": "Founder Board",
+      "workforce": "operators",
+      "role": "Stress-tests business ideas",
+      "status": "planned",
+      "skills": [
+        "founder-board",
+        "founder-offer",
+        "founder-competitors",
+        "founder-consumer",
+        "founder-pricing",
+        "founder-plan"
+      ],
+      "built_by": [
+        "SDT-JRV-007"
+      ],
+      "definition": null
+    },
+    {
+      "id": "repo-gardener",
+      "robot": "Repo-Gardener",
+      "workforce": "operators",
+      "role": "GitHub pulse, code graphs, Agent Hub update checks",
+      "status": "planned",
+      "skills": [
+        "knowledge-graph",
+        "domain-modeling",
+        "codebase-design"
+      ],
+      "built_by": [
+        "SDT-REPO-002",
+        "SDT-HUB-002"
+      ],
+      "definition": null
+    },
+    {
+      "id": "sentinel",
+      "robot": "Sentinel",
+      "workforce": "operators",
+      "role": "Privacy and security guard at every vault door",
+      "status": "planned",
+      "skills": [
+        "sdt-security-audit",
+        "sdt-review"
+      ],
+      "built_by": [
+        "SDT-JRV-007"
+      ],
+      "definition": null
+    },
+    {
+      "id": "chrono",
+      "robot": "Chrono",
+      "workforce": "operators",
+      "role": "Chairs the self-simulation council",
+      "status": "planned",
+      "skills": [
+        "grilling",
+        "founder-board",
+        "retro"
+      ],
+      "built_by": [
+        "SDT-SIM-003"
+      ],
+      "definition": null
+    }
+  ]
+}

@@ -32,14 +32,16 @@ flowchart LR
 
 | Stored content | Count | Where |
 |---|---:|---|
-| Installable skills (`SKILL.md`) | 91 | 89 in `.agents/skills/` (8 packs), 2 in `.claude/skills/` |
+| Installable skills (`SKILL.md`) | 93 | 91 in `.agents/skills/` (8 packs), 2 in `.claude/skills/` (2 of them did not load before `SDT-HUB-001`) |
 | SecondBrain originals | 9 | `vendor/SecondBrain/.claude/skills/` (byte-identical to `.agents/skills/secondbrain/`; the hub counts each once) |
 | Agent definition files | 1 | `librarian.md` (vendored copy + hub copy). `CLAUDE.md` names `.claude/agents/sonnet-worker.md`, which does not exist yet (`SDT-HUB-003`) |
-| Routing table | 17 task areas | `.agents/SKILL_ROUTER.md` |
+| Routing table | 18 task areas (with `HUB`) | `.agents/SKILL_ROUTER.md` |
 | Robot roster | 13 robots | [13 §3.1](13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md) |
 | Forks with licence verdicts | 124 | `packages/world-data/curation/` (read-only references; copying follows [ADR-014](10-ARCHITECTURE-DECISIONS.md)) |
 
 The first run of the real CLI against this repo found **two stored skills that no tool could load** (invalid YAML): `blender-director` (duplicate `role` key, from upstream) and `sdt-ship` (unquoted colon, ours). Both are fixed in `SDT-HUB-001`, and the hub's checks now fail on any such file.
+
+**Measured by the catalog** (`SDT-HUB-001`): 48 skills are carried by at least one robot; 21 are not portable; 13 ship helper scripts; 6 work only inside this repo. The live browsable index is [AGENT_HUB.md](../AGENT_HUB.md).
 
 ---
 

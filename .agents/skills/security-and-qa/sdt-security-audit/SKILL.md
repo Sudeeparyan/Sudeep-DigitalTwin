@@ -2,6 +2,9 @@
 name: sdt-security-audit
 description: Security audit of a change or a subsystem (OWASP Top 10 plus STRIDE) for the Privacy World, WebAuthn vault, Jarvis CLI bridges, and any code that touches private data. Use for PRV and JRV work and before a milestone tag. Read-only.
 source: SDT-authored by SDT-RES-004. gstack removed its own security-audit skill upstream, so this one is a short SDT checklist that reuses ../gstack/review/specialists/security.md and red-team.md (MIT, see ../LICENSES/)
+# SDT: only works inside this repo, so the skills CLI hides it from outside discovery.
+metadata:
+  internal: true
 ---
 
 # SDT Security Audit (OWASP + STRIDE)

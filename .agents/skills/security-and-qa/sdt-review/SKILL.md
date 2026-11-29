@@ -2,6 +2,9 @@
 name: sdt-review
 description: Review a diff or worker branch before it is merged into Sudeep-DigitalTwin. Use when reviewing a lane/<agent>/<ID> branch, a PR, or your own changes before marking a task done. Applies gstack's pre-landing checklist and specialist lenses plus the SDT hard rules (R10-R25).
 source: SDT-authored by SDT-RES-004; it reads the MIT-licensed gstack files under ../gstack/ (see ../LICENSES/)
+# SDT: only works inside this repo, so the skills CLI hides it from outside discovery.
+metadata:
+  internal: true
 ---
 
 # SDT Review

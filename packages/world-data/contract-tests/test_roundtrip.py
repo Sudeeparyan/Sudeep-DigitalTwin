@@ -88,6 +88,13 @@ class TestExamples(unittest.TestCase):
                 dumped = model_for(name).model_validate(data).model_dump(mode="json", by_alias=True, exclude_unset=True)
                 self.assertEqual(dumped, data)
 
+    def test_generated_agent_hub_catalog_matches_contract(self):
+        """The committed Agent Hub catalog (tools/agent-hub/hub.py build) validates in both validators."""
+        data = json.loads((PKG / "agent-hub" / "catalog.json").read_text(encoding="utf-8"))
+        model_for("agent-hub").model_validate(data)
+        errors = list(Draft202012Validator(SCHEMAS["agent-hub"], registry=REGISTRY).iter_errors(data))
+        self.assertEqual(errors, [], errors[0].message if errors else "")
+
     def test_schemas_are_valid_and_strict(self):
         for name, schema in SCHEMAS.items():
             with self.subTest(schema=name):
