@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  background: #0b1120; color: #e2e8f0; overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.surface { position: fixed; inset: 0; touch-action: none; user-select: none; -webkit-user-select: none; }
+.hud { position: fixed; inset: 0; pointer-events: none; }
+.hud button { pointer-events: auto; font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+
+.hud-title {
+  position: absolute; left: max(12px, env(safe-area-inset-left)); top: max(12px, env(safe-area-inset-top));
+  display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; border-radius: 12px;
+  background: rgba(15, 23, 42, 0.62); border: 1px solid rgba(148, 163, 184, 0.18); max-width: calc(100vw - 120px);
+}
+.hud-title strong { font-size: 15px; }
+.hud-title span { font-size: 12px; color: #94a3b8; }
+.hud-look {
+  position: absolute; right: max(12px, env(safe-area-inset-right)); top: max(12px, env(safe-area-inset-top));
+  min-height: 44px; min-width: 72px; padding: 0 12px; border-radius: 12px;
+  background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(94, 234, 212, 0.35);
+}
+.hud-hint {
+  position: absolute; left: 50%; bottom: max(8px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  margin: 0; font-size: 12px; color: #cbd5e1; background: rgba(15, 23, 42, 0.55); padding: 5px 10px;
+  border-radius: 999px; white-space: nowrap;
+}
+.hud-buttons {
+  position: absolute; right: max(16px, env(safe-area-inset-right)); bottom: calc(max(16px, env(safe-area-inset-bottom)) + 34px);
+  display: flex; gap: 14px; align-items: flex-end;
+}
+.hud-buttons button {
+  width: 64px; height: 64px; border-radius: 50%; font-size: 13px;
+  background: rgba(30, 41, 59, 0.78); border: 1px solid rgba(148, 163, 184, 0.35);
+}
+.hud-buttons button.jump { width: 76px; height: 76px; border-color: rgba(94, 234, 212, 0.6); }
+.hud-buttons button.on { background: rgba(13, 148, 136, 0.75); }
+
+.stick-base, .stick-knob { position: absolute; border-radius: 50%; }
+.stick-base { width: 120px; height: 120px; border: 2px solid rgba(165, 243, 252, 0.45); background: rgba(8, 47, 73, 0.25); }
+.stick-knob { width: 48px; height: 48px; background: rgba(165, 243, 252, 0.65); }
+
+.island-label {
+  position: absolute; left: 0; top: 0; font-size: 12px; padding: 2px 8px; border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.25); white-space: nowrap;
+  max-width: 60vw; overflow: hidden; text-overflow: ellipsis;
+}
+.hud-loading {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  background: radial-gradient(120% 90% at 50% 18%, #1e2f66 0%, #111b40 46%, #0b1120 100%);
+}
+.hud-loading span { color: #94a3b8; font-size: 14px; }
+
+.fallback { height: 100%; overflow: auto; padding: 20px; max-width: 720px; margin: 0 auto; }
+.fallback li { margin: 8px 0; display: flex; flex-direction: column; }
+.fallback a { color: #67e8f9; }
+.fallback small { color: #94a3b8; }
