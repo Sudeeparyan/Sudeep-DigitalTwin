@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/agent-telemetry.schema.json",
+  "title": "Agent telemetry",
+  "description": "Robot crew state (13 §3, §7). audience 'public' documents must have task null for every agent (enforced by SDT-AVT-002 tests); visitors see generic states only.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "audience",
+    "updated_at",
+    "agents"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.agent-telemetry/1",
+      "description": "Format name and version of this document."
+    },
+    "audience": {
+      "type": "string",
+      "enum": [
+        "public",
+        "owner"
+      ]
+    },
+    "updated_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "robot",
+          "workforce",
+          "state",
+          "task",
+          "parent",
+          "fuel",
+          "harness_version"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "maxLength": 40,
+            "description": "Agent id, e.g. claude, sonnet3, reel-scout."
+          },
+          "robot": {
+            "type": "string",
+            "maxLength": 60,
+            "description": "Display name, e.g. Opus-01."
+          },
+          "workforce": {
+            "type": "string",
+            "enum": [
+              "builders",
+              "operators"
+            ]
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "working",
+              "reviewing",
+              "done",
+              "idle",
+              "paused"
+            ],
+            "description": "Colour language (13 §3.2): cyan working, gold reviewing, emerald done, violet idle, amber paused."
+          },
+          "task": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 160,
+            "description": "Task id and title; owner audience only."
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "description": "Parent agent for sub-agent mini-drones."
+          },
+          "fuel": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "used",
+              "budget"
+            ],
+            "properties": {
+              "used": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "budget": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "description": "Token budget ring (13 §6)."
+          },
+          "harness_version": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

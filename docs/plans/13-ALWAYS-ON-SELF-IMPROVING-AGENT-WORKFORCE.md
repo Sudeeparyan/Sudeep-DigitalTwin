@@ -59,9 +59,9 @@ You will add agents for years, so drawing a new robot for each one by hand does 
 | Head | visor · lens · dish · face-screen · antenna crown · camera (6) |
 | Locomotion | stride · hover · wheels · six legs (4) |
 | Back module | satchel · thrusters · antenna mast · tool arm (4) |
-| Emissive palette | 10 colour pairs (cyan, gold, blue, emerald, amber, teal, magenta, white-gold, leaf, crimson) |
+| Emissive palette | 12 colour pairs (cyan, gold, blue, emerald, amber, teal, magenta, white-gold, leaf, crimson, coral, violet; coral and violet added in `SDT-DATA-001` because Reel-Scout and Chrono use them) |
 
-That kit gives 6 × 6 × 4 × 4 × 10 = **5,760 distinct robots**.
+That kit gives 6 × 6 × 4 × 4 × 12 = **6,912 distinct robots**. The recipe contract is `packages/world-data/schema/agent-recipe.schema.json`.
 
 - **Recipe:** `agents.yaml` names a recipe for each known agent. An unknown agent gets a **deterministic recipe from a hash of its ID**, so it always looks the same and never clashes with the roster above.
 - **Budget:** one shared skeleton per chassis, one texture atlas, and instanced parts, so a new robot costs **≤ 1 extra draw call** and ≤ 4,000 triangles on the Mobile tier.

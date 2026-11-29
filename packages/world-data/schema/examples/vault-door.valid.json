@@ -1,0 +1,41 @@
+{
+  "schema": "sdt.vault-door/1",
+  "doors": [
+    {
+      "id": "commits-250",
+      "type": "goal-locked",
+      "zone": "z1-nexus",
+      "title": "Unlocks at 250 shipped commits",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "rule": {
+        "kind": "metric",
+        "metric": "stats.commits_shipped",
+        "threshold": 250
+      },
+      "progress": 0.4,
+      "state": "sealed"
+    },
+    {
+      "id": "owner-vault",
+      "type": "biometric",
+      "zone": "z6-privacy",
+      "title": "Owner vault",
+      "position": {
+        "x": -20,
+        "y": -4,
+        "z": 0
+      },
+      "rule": {
+        "kind": "owner-passkey",
+        "metric": null,
+        "threshold": null
+      },
+      "progress": null,
+      "state": "sealed"
+    }
+  ]
+}

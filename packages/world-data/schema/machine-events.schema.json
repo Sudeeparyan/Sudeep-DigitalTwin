@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/machine-events.schema.json",
+  "title": "Machine events",
+  "description": "Output of a pure, seeded simulate(config) (ADR-012). 3D machine rooms, Chrono-Mirror timelines and devlog scenes replay this file, so words, numbers and pictures cannot disagree.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "machine",
+    "seed",
+    "config_hash",
+    "events"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.machine-events/1",
+      "description": "Format name and version of this document."
+    },
+    "machine": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80,
+      "description": "Lower-case id with hyphens."
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "config_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{12,64}$",
+      "description": "Hash of the config passed to simulate()."
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "step",
+          "part",
+          "action",
+          "cards_in_context",
+          "evidence",
+          "verdict",
+          "cost",
+          "caption",
+          "trace"
+        ],
+        "properties": {
+          "step": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "part": {
+            "type": "string",
+            "maxLength": 60,
+            "description": "Machine part that acts (e.g. retriever, critic)."
+          },
+          "action": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "cards_in_context": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "description": "Ids of the context cards the part sees at this step."
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 300
+            }
+          },
+          "verdict": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 120
+          },
+          "cost": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tokens",
+              "ms"
+            ],
+            "properties": {
+              "tokens": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "ms": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "caption": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "trace": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 200,
+            "description": "Trace or span id."
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

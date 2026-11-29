@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/vault-door.schema.json",
+  "title": "Vault doors",
+  "description": "Doors, vaults and secrets (05 §2). Public file: door placement and rules only, never what is inside a biometric vault.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "doors"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.vault-door/1",
+      "description": "Format name and version of this document."
+    },
+    "doors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "zone",
+          "title",
+          "position",
+          "rule",
+          "progress",
+          "state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "maxLength": 80,
+            "description": "Lower-case id with hyphens."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "milestone",
+              "goal-locked",
+              "biometric"
+            ]
+          },
+          "zone": {
+            "type": "string",
+            "enum": [
+              "z1-nexus",
+              "z2-odyssey",
+              "z3-archipelago",
+              "z4-forge",
+              "z5-horizon",
+              "z6-privacy"
+            ],
+            "description": "World zone (01 §1)."
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "position": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "x",
+              "y",
+              "z"
+            ],
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "z": {
+                "type": "number"
+              }
+            },
+            "description": "World-space position in metres."
+          },
+          "rule": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "metric",
+              "threshold"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "puzzle",
+                  "visit-all",
+                  "metric",
+                  "owner-passkey"
+                ]
+              },
+              "metric": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z0-9_.]+$",
+                "description": "world-state stat for 'metric' rules, e.g. stats.commits_shipped."
+              },
+              "threshold": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          },
+          "progress": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "sealed",
+              "open"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

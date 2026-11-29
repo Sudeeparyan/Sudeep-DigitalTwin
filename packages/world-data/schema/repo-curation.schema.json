@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/repo-curation.schema.json",
+  "title": "Repo curation",
+  "description": "Hand-written columns of doc 11 as data (SDT-DATA-003). Originals have no verdict or upstream; forks must have both.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "entries"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.repo-curation/1",
+      "description": "Format name and version of this document."
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/original"
+          },
+          {
+            "$ref": "#/$defs/fork"
+          }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "original": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "name",
+        "top_feature",
+        "place",
+        "flagship",
+        "anonymous",
+        "group"
+      ],
+      "properties": {
+        "kind": {
+          "const": "original"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "maxLength": 100,
+          "description": "GitHub repository name (no owner)."
+        },
+        "top_feature": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "place": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Where it lives in the world."
+        },
+        "flagship": {
+          "type": "boolean"
+        },
+        "anonymous": {
+          "type": "boolean",
+          "description": "Peer project: no personal names in any caption (doc 11 §5 H6, Q13)."
+        },
+        "group": {
+          "type": "string",
+          "pattern": "^[A-G]$",
+          "description": "Doc 11 §3 group A-G."
+        }
+      }
+    },
+    "fork": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "name",
+        "top_feature",
+        "place",
+        "flagship",
+        "anonymous",
+        "group",
+        "verdict",
+        "upstream"
+      ],
+      "properties": {
+        "kind": {
+          "const": "fork"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$",
+          "maxLength": 100,
+          "description": "GitHub repository name (no owner)."
+        },
+        "top_feature": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "place": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Where it lives in the world."
+        },
+        "flagship": {
+          "type": "boolean"
+        },
+        "anonymous": {
+          "type": "boolean",
+          "description": "Peer project: no personal names in any caption (doc 11 §5 H6, Q13)."
+        },
+        "group": {
+          "type": "string",
+          "pattern": "^([1-9]|10)$",
+          "description": "Doc 11 §4 group 1-10."
+        },
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "vendor",
+            "adopt",
+            "copy-skills",
+            "pattern",
+            "tool",
+            "external",
+            "learn",
+            "skip"
+          ],
+          "description": "Binding licence verdict (ADR-014)."
+        },
+        "upstream": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        }
+      }
+    }
+  }
+}

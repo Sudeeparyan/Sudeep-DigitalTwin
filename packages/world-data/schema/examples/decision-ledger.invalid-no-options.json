@@ -1,0 +1,22 @@
+{
+  "schema": "sdt.decision-ledger/1",
+  "entries": [
+    {
+      "decision_id": "D-20261128-01",
+      "date": "2026-11-28",
+      "domain": "architecture",
+      "title": "Code-graph engine",
+      "options_considered": [],
+      "what_i_chose": "code-review-graph",
+      "assumptions_made": [
+        "MIT licence fits"
+      ],
+      "actual_outcome": null,
+      "mistake_root_cause": null,
+      "rule_for_next_time": null,
+      "tags": [
+        "repo-graph"
+      ]
+    }
+  ]
+}

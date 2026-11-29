@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/agent-recipe.schema.json",
+  "title": "Agent recipes",
+  "description": "Robot Factory recipes (ADR-013, 13 §3.2). Known agents come from the roster; unknown agents get a deterministic recipe from a hash of their id.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "recipes"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.agent-recipe/1",
+      "description": "Format name and version of this document."
+    },
+    "recipes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent",
+          "robot",
+          "source",
+          "chassis",
+          "head",
+          "locomotion",
+          "back",
+          "palette",
+          "trim_level"
+        ],
+        "properties": {
+          "agent": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "maxLength": 40
+          },
+          "robot": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "roster",
+              "hash"
+            ]
+          },
+          "chassis": {
+            "type": "string",
+            "enum": [
+              "android",
+              "mech",
+              "drone",
+              "biped",
+              "hover-sphere",
+              "crawler"
+            ]
+          },
+          "head": {
+            "type": "string",
+            "enum": [
+              "visor",
+              "lens",
+              "dish",
+              "face-screen",
+              "antenna-crown",
+              "camera"
+            ]
+          },
+          "locomotion": {
+            "type": "string",
+            "enum": [
+              "stride",
+              "hover",
+              "wheels",
+              "six-legs"
+            ]
+          },
+          "back": {
+            "type": "string",
+            "enum": [
+              "satchel",
+              "thrusters",
+              "antenna-mast",
+              "tool-arm"
+            ]
+          },
+          "palette": {
+            "type": "string",
+            "enum": [
+              "cyan",
+              "gold",
+              "blue",
+              "emerald",
+              "amber",
+              "teal",
+              "magenta",
+              "white-gold",
+              "leaf",
+              "crimson",
+              "coral",
+              "violet"
+            ]
+          },
+          "trim_level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10,
+            "description": "Grows with harness versions (13 §3.2)."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "sdt.machine-events/1",
+  "machine": "rag-lab",
+  "seed": 7,
+  "config_hash": "a1b2c3d4e5f6",
+  "events": [
+    {
+      "step": 0,
+      "part": "retriever",
+      "action": "search",
+      "cards_in_context": [
+        "q1"
+      ],
+      "evidence": [
+        "3 chunks found"
+      ],
+      "verdict": null,
+      "cost": {
+        "tokens": 120,
+        "ms": 35
+      },
+      "caption": "The retriever looks for 3 chunks.",
+      "trace": null
+    },
+    {
+      "step": 1,
+      "part": "critic",
+      "action": "judge",
+      "cards_in_context": [
+        "q1",
+        "c1",
+        "c2"
+      ],
+      "evidence": [
+        "c2 cites the source"
+      ],
+      "verdict": "grounded",
+      "cost": {
+        "tokens": 300,
+        "ms": 80
+      },
+      "caption": "The critic checks the answer.",
+      "trace": "span-2"
+    }
+  ]
+}

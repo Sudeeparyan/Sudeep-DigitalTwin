@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/repo.schema.json",
+  "title": "Repo",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "kind",
+    "visibility",
+    "description",
+    "url",
+    "homepage",
+    "language",
+    "languages",
+    "topics",
+    "stars",
+    "forks",
+    "created_at",
+    "pushed_at",
+    "archived",
+    "upstream",
+    "group",
+    "flagship",
+    "lab",
+    "position",
+    "ring",
+    "tree",
+    "readme_excerpt"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$",
+      "maxLength": 100,
+      "description": "GitHub repository name (no owner)."
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "original",
+        "fork"
+      ]
+    },
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "public",
+        "private-shell"
+      ],
+      "description": "private-shell: owner-approved private repo shown as title and stack only (Q12)."
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 400
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 500,
+      "description": "Public https URL."
+    },
+    "homepage": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 500,
+      "description": "Public https URL."
+    },
+    "language": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 40
+    },
+    "languages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Bytes of code per language, as GitHub reports it."
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 50
+      },
+      "maxItems": 30
+    },
+    "stars": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "forks": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "created_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+    },
+    "pushed_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "Timestamp, RFC 3339 with a time zone (e.g. 2026-11-28T10:00:00Z)."
+    },
+    "archived": {
+      "type": "boolean"
+    },
+    "upstream": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+      "description": "owner/name of the parent, forks only."
+    },
+    "group": {
+      "type": "string",
+      "pattern": "^([A-G]|[1-9]|10|unreviewed)$",
+      "description": "Group from doc 11 (A-G originals, 1-10 forks) or 'unreviewed'."
+    },
+    "flagship": {
+      "type": "boolean"
+    },
+    "lab": {
+      "type": "string",
+      "enum": [
+        "flagship",
+        "lite",
+        "shelf",
+        "none"
+      ],
+      "description": "flagship lab, generated Lite Lab, Skill Forge shelf (learning forks), or none."
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "z"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        }
+      },
+      "description": "World-space position in metres."
+    },
+    "ring": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9
+    },
+    "tree": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dirs",
+        "key_files"
+      ],
+      "properties": {
+        "dirs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "maxItems": 40
+        },
+        "key_files": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "maxItems": 40
+        }
+      },
+      "description": "Top-level folders and key files (names only)."
+    },
+    "readme_excerpt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 600
+    }
+  },
+  "description": "One repository island."
+}

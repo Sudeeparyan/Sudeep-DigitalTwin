@@ -1,0 +1,37 @@
+{
+  "schema": "sdt.prediction-receipt/1",
+  "receipt_id": "R-20261128-01",
+  "created_at": "2026-11-28T10:00:00Z",
+  "mode": "bandwidth",
+  "seed": 42,
+  "question": "Can Sprint 1 finish this week?",
+  "decision_id": null,
+  "council": [
+    {
+      "agent": "twin",
+      "tier": "local"
+    },
+    {
+      "agent": "critic",
+      "tier": "claude"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "sprint-1-done",
+      "statement": "All Sprint 1 tasks merged by Friday",
+      "probability": 1.5,
+      "expected_hours": 30,
+      "resolves_on": "2026-12-04"
+    }
+  ],
+  "predicted_risks": [
+    "Rate limits pause workers"
+  ],
+  "confidence": 0.55,
+  "outcome": {
+    "resolved_at": null,
+    "results": [],
+    "brier": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "sdt.repo-curation/1",
+  "entries": [
+    {
+      "kind": "original",
+      "name": "DSA",
+      "top_feature": "Line-by-line 3D walkthroughs",
+      "place": "Skill Forge Code Realm",
+      "flagship": false,
+      "anonymous": false,
+      "group": "G",
+      "verdict": "vendor"
+    },
+    {
+      "kind": "fork",
+      "name": "claude-watch",
+      "top_feature": "Watch videos into memory",
+      "place": "Memory Cinema",
+      "flagship": false,
+      "anonymous": false,
+      "group": "6",
+      "verdict": "copy-skills",
+      "upstream": "taoufik123-collab/claude-watch"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Sudeeparyan/Sudeep-DigitalTwin/main/packages/world-data/schema/decision-ledger.schema.json",
+  "title": "Decision and mistake ledger",
+  "description": "Owner-private decisions and lessons (08 §3 store 2); feeds the Pre-Mortem Mistake Shield. Never public.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "entries"
+  ],
+  "properties": {
+    "schema": {
+      "const": "sdt.decision-ledger/1",
+      "description": "Format name and version of this document."
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "decision_id",
+          "date",
+          "domain",
+          "title",
+          "options_considered",
+          "what_i_chose",
+          "assumptions_made",
+          "actual_outcome",
+          "mistake_root_cause",
+          "rule_for_next_time",
+          "tags"
+        ],
+        "properties": {
+          "decision_id": {
+            "type": "string",
+            "pattern": "^D-[0-9]{8}-[0-9]{2}$",
+            "description": "D-YYYYMMDD-NN."
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+            "description": "Calendar date, YYYY-MM-DD."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "career",
+              "architecture",
+              "time",
+              "study",
+              "product",
+              "people"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "options_considered": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 300
+            },
+            "minItems": 1
+          },
+          "what_i_chose": {
+            "type": "string",
+            "maxLength": 600
+          },
+          "assumptions_made": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 300
+            }
+          },
+          "actual_outcome": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 1000
+          },
+          "mistake_root_cause": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 600
+          },
+          "rule_for_next_time": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 40
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "sdt.agent-telemetry/1",
+  "audience": "public",
+  "updated_at": "2026-11-28T10:00:00Z",
+  "agents": [
+    {
+      "id": "claude",
+      "robot": "Opus-01",
+      "workforce": "builders",
+      "state": "working",
+      "task": null,
+      "parent": null,
+      "fuel": {
+        "used": 1200,
+        "budget": null
+      },
+      "harness_version": 3
+    },
+    {
+      "id": "sonnet3",
+      "robot": "Sonnet-Unit",
+      "workforce": "builders",
+      "state": "idle",
+      "task": null,
+      "parent": "claude",
+      "fuel": {
+        "used": 0,
+        "budget": 50000
+      },
+      "harness_version": null
+    }
+  ]
+}
