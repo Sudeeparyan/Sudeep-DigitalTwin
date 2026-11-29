@@ -198,3 +198,8 @@
 {"t": "2026-11-29 00:15", "who": "claude", "what": "set SDT-DATA-003", "result": "SDT-DATA-003: given to sonnet4"}
 {"t": "2026-11-29 00:15", "who": "sonnet4", "what": "claim", "id": "SDT-DATA-003", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 00:15", "who": "claude", "what": "set SDT-DATA-003", "result": "SDT-DATA-003: state=doing"}
+{"t": "2026-11-29 00:16", "who": "claude", "what": "claim", "id": "SDT-DATA-004", "claim": 1, "how": "set by claude"}
+{"t": "2026-11-29 00:16", "who": "claude", "what": "set SDT-DATA-004", "result": "SDT-DATA-004: state=doing"}
+{"t": "2026-11-29 00:16", "who": "sonnet3", "what": "note SDT-RES-010", "result": "noted on SDT-RES-010"}
+{"t": "2026-11-29 00:19", "who": "sonnet4", "what": "note SDT-DATA-003", "result": "noted on SDT-DATA-003"}
+{"t": "2026-11-29 00:20", "who": "claude", "what": "review SDT-DATA-003 merged", "result": "SDT-DATA-003 merged"}

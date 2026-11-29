@@ -201,7 +201,7 @@ On 2026-11-28, using the owner's logged-in `gh` session:
 | [`AI_Learnings_HandsOn`](https://github.com/Sudeeparyan/AI_Learnings_HandsOn) | 2024-09 | — | 0 KB | Empty | — | archive (empty) |
 | [`Personal_PPT`](https://github.com/Sudeeparyan/Personal_PPT) | 2025-07 | — | 143.1 MB | Presentation files (~146 MB) | — | archive |
 
-## 4. Your 122 Forks (the repositories you picked as top references)
+## 4. Your 122 Forks (the repositories you picked as top references; 124 since `claude-watch` and `brag` were forked after the snapshot)
 
 Upstream, stars and licence come from the upstream repository on 2026-11-28. **Verdict:** *Vendor* = copied into `vendor/`; *Adopt* = run as a dependency or local service; *Copy skills* = selected skill files into `.agents/` with credit; *Pattern* = re-implement the idea, copy no code; *Tool* = install and use, nothing copied; *Learn* = Skill Forge library shelf; *Skip* = no role here.
 

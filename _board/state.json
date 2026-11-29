@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "idle",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-DATA-004",
+   "since": "2026-11-29 00:16",
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -76,7 +76,7 @@
    "state": "working",
    "task": "SDT-RES-010",
    "since": "2026-11-29 00:02",
-   "seen": null,
+   "seen": "2026-11-29 00:16",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -88,10 +88,10 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-006",
    "ports": "8141",
-   "state": "working",
-   "task": "SDT-DATA-003",
-   "since": "2026-11-29 00:15",
-   "seen": null,
+   "state": "idle",
+   "task": null,
+   "since": null,
+   "seen": "2026-11-29 00:19",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -384,30 +384,6 @@
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-DATA-003",
-   "app": "SDT",
-   "title": "Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test",
-   "brief": "docs/plans/briefs/SDT-DATA-003.md",
-   "for": "sonnet4",
-   "state": "doing",
-   "needs": [
-    "SDT-DATA-001"
-   ],
-   "tags": [
-    "tier:low",
-    "pts:2"
-   ],
-   "touches": [
-    "packages/world-data/curation"
-   ],
-   "ms": "SDT-M1",
-   "branch": "lane/sonnet4/SDT-DATA-003",
-   "note": null,
-   "claim": 1,
-   "holder": "sonnet4",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1622,7 +1598,7 @@
    ],
    "ms": "SDT-M1",
    "branch": "lane/sonnet3/SDT-RES-010",
-   "note": null,
+   "note": "resume here: Skim/Watch/Deep done for A (CC BY talk), B (CC BY tutorial), C (PD NASA clip); Whisper CPU table in progress; next: CUDA attempt via nvidia wheels, brag run, doc",
    "claim": 1,
    "holder": "sonnet3",
    "added": "2026-11-28 17:47"
@@ -1633,7 +1609,7 @@
    "title": "WatchNote, HookPattern, TrailerManifest contracts (14, R20)",
    "brief": null,
    "for": "claude",
-   "state": "todo",
+   "state": "doing",
    "needs": [
     "SDT-DATA-001"
    ],
@@ -1645,10 +1621,10 @@
     "packages/world-data/schema/video"
    ],
    "ms": "SDT-M1",
-   "branch": null,
+   "branch": "task/SDT-DATA-004",
    "note": null,
-   "claim": 0,
-   "holder": null,
+   "claim": 1,
+   "holder": "claude",
    "added": "2026-11-28 17:47"
   },
   {
@@ -1854,6 +1830,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-DATA-003",
+   "app": "SDT",
+   "title": "Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test",
+   "by": "sonnet4",
+   "finished": "2026-11-29 00:20",
+   "result": "merged: 221 entries (97 originals + 124 forks; 2 forks post-snapshot), 12 flagships, 14 anonymous; test parses doc 11 so they cannot drift"
+  },
   {
    "id": "SDT-DATA-001",
    "app": "SDT",
@@ -2084,7 +2068,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 2
+   "done": 3
   },
   {
    "id": "SDT-M2",
@@ -2142,5 +2126,5 @@
  ],
  "holds": {},
  "next_q": 20,
- "render_hash": "bc2ce918975aab21e669e6a261a6f60399e2b4ed5eab90e75166ea8c4a74465e"
+ "render_hash": "f2c73ed8e3ac67d118bba5439b899b2738ee913027636e365e7afdc40032b339"
 }
