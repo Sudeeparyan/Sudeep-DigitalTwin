@@ -17,6 +17,7 @@ npm run -w @sdt/world dev     # the world: http://127.0.0.1:5173  ·  Agent Hub:
 |---|---|
 | **The 3D world** | Walk the Command Nexus with every public repo floating as an island ([apps/world](apps/world/README.md)) |
 | **Agent Hub** | Every stored skill and robot: the `/hub` page, [docs/AGENT_HUB.md](docs/AGENT_HUB.md), or `uv run tools/agent-hub/hub.py search <words>` |
+| **Ask Jarvis** | `uv sync --all-packages`, then `uv run python -m app ask "<question>"` or `uv run python -m app serve` ([services/jarvis-core](services/jarvis-core/README.md); answers through your Claude subscription today, no memory yet) |
 | **Watch a video into memory** | In Claude Code in this folder: `/watch <video link> [why]` |
 | **Launch video for a repo** | `/brag-slim` (your public, non-fork repos only; nothing is published without you) |
 
