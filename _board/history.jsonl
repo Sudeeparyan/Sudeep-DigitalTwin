@@ -259,3 +259,4 @@
 {"t": "2026-11-29 09:58", "who": "claude", "what": "claim", "id": "SDT-JRV-002", "claim": 1, "how": "set by claude"}
 {"t": "2026-11-29 09:58", "who": "claude", "what": "set SDT-JRV-002", "result": "SDT-JRV-002: state=doing"}
 {"t": "2026-11-29 09:58", "who": "claude", "what": "note SDT-JRV-002", "result": "noted on SDT-JRV-002"}
+{"t": "2026-11-29 10:23", "who": "claude", "what": "review SDT-JRV-002 merged", "result": "SDT-JRV-002 merged"}

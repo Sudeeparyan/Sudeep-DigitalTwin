@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "working",
-   "task": "SDT-JRV-002",
-   "since": "2026-11-29 09:58",
+   "state": "idle",
+   "task": null,
+   "since": null,
    "seen": "2026-11-29 09:58",
    "seen_how": null,
    "stop_at": null,
@@ -229,36 +229,6 @@
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-JRV-002",
-   "app": "SDT",
-   "title": "Knowledge Vault",
-   "brief": "docs/plans/briefs/SDT-JRV-002.md",
-   "for": "claude",
-   "state": "doing",
-   "needs": [
-    "SDT-JRV-001",
-    "SDT-DATA-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core/app/memory",
-    "services/jarvis-core/app/ingest",
-    "services/jarvis-core/app/core",
-    "services/jarvis-core/tests",
-    "services/jarvis-core/README.md",
-    "docs/results/SDT-JRV-002.md"
-   ],
-   "ms": "SDT-M1",
-   "branch": "task/SDT-JRV-002",
-   "note": "started: owner said skip Ollama for now (disk); BM25 search, vector half switches on when an Ollama embedder answers",
-   "claim": 1,
-   "holder": "claude",
    "added": "2026-11-28 16:56"
   },
   {
@@ -1706,6 +1676,14 @@
  ],
  "done": [
   {
+   "id": "SDT-JRV-002",
+   "app": "SDT",
+   "title": "Knowledge Vault",
+   "by": "claude",
+   "finished": "2026-11-29 10:23",
+   "result": "merged: CI green (run 46251892850); 123 tests; recall 28/30 first run; 10/10 mutants caught; live capture 0.18 s, watcher 13.8 s, local voice transcript, cited answer"
+  },
+  {
    "id": "SDT-JRV-001",
    "app": "SDT",
    "title": "jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap",
@@ -2059,7 +2037,7 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 9
+   "done": 10
   },
   {
    "id": "SDT-M2",
@@ -2119,5 +2097,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "30f99f76c18244d6f208271aec06bf8fcb4eb663d0521c7a595c6472e747af05"
+ "render_hash": "4723e01c64a670d6befef0ca7489d142ce075a41a2c0487338440206b34030d0"
 }
