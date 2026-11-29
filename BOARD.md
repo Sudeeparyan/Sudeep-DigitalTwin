@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 02:56 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-11-29 08:45 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -30,7 +30,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 28 Nov 23:39 | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | SILENT since 28 Nov 23:39: restart it | SDT-OPS-010: Board reads survive a concurrent write on Windows (CI race in test_eight_ais) | 08:45 | 28 Nov 23:39 board | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
@@ -136,6 +136,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-UI-007 | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | todo | SDT-JRV-011, SDT-UI-001 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
 | SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
+| SDT-OPS-010 | SDT | Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges | claude | doing | — | task/SDT-OPS-010 |
 
 ## 6. Goals and milestones
 

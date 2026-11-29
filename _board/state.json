@@ -13,9 +13,9 @@
    "tool": "Claude Code (Opus 5.5): lead, high tier",
    "desk": "main folder",
    "ports": "8140-8155",
-   "state": "idle",
-   "task": null,
-   "since": null,
+   "state": "working",
+   "task": "SDT-OPS-010",
+   "since": "2026-11-29 08:45",
    "seen": "2026-11-28 23:39",
    "seen_how": null,
    "stop_at": null,
@@ -1724,6 +1724,31 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-29 01:47"
+  },
+  {
+   "id": "SDT-OPS-010",
+   "app": "SDT",
+   "title": "Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges",
+   "brief": null,
+   "for": "claude",
+   "state": "doing",
+   "needs": [],
+   "tags": [],
+   "touches": [
+    "_board/board.py",
+    "_board/test_board.py",
+    "README.md",
+    "AGENTS.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "docs/plans/00-MASTER-ARCHITECTURE.md"
+   ],
+   "ms": null,
+   "branch": "task/SDT-OPS-010",
+   "note": null,
+   "claim": 1,
+   "holder": "claude",
+   "added": "2026-11-29 08:45"
   }
  ],
  "done": [
@@ -2110,7 +2135,9 @@
    "done": 0
   }
  ],
- "counters": {},
+ "counters": {
+  "SDT-OPS": 10
+ },
  "notices": [
   {
    "t": "2026-11-28 17:14",
@@ -2123,5 +2150,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "da9922702c742c0736baf4d0d37ef0b4bb0aa4518bc3901f8a2f825d9fab70b1"
+ "render_hash": "84ffc7c96fd9cef4b3ee63a688f47645f81f057f0803647ee0b815830a7ab24f"
 }
