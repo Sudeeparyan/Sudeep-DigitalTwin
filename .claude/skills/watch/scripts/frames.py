@@ -163,7 +163,9 @@ def extract(
 
     cmd += [
         "-i", str(Path(video_path).resolve()),
-        "-vf", f"fps={fps},scale={resolution}:-2",
+        # SDT: round=up, so frame i really shows time i/fps (default rounding labelled frames
+        # about half a sampling interval early; SDT-RES-010 §4.1).
+        "-vf", f"fps={fps}:round=up,scale={resolution}:-2",
         "-frames:v", str(max_frames),
         "-q:v", "4",
         output_pattern,
@@ -185,6 +187,110 @@ def extract(
     ]
 
 
+# SDT: the helpers below replace upstream's single ffmpeg pass (SDT-RES-010 §4.2): with -frames:v it kept
+# only the FIRST max_frames cuts (a long video was covered only at its start), and a slide recording with few
+# cuts could leave minutes without any frame.
+MIN_MAX_GAP_SECONDS = 30.0
+SAME_SHOT_SECONDS = 0.5
+
+
+def _parse_pts_times(*streams: str) -> list[float]:
+    times: list[float] = []
+    for stream in streams:
+        for line in stream.splitlines():
+            for tok in line.split():
+                for sep in (":", "="):
+                    if tok.startswith("pts_time" + sep):
+                        try:
+                            times.append(float(tok.split(sep, 1)[1]))
+                        except ValueError:
+                            pass
+    return times
+
+
+def detect_scenes(
+    video_path: str,
+    scene_threshold: float = 0.3,
+    start_seconds: float | None = None,
+    end_seconds: float | None = None,
+) -> list[float]:
+    """SDT: absolute times of every scene cut in the range (no images written, no cap)."""
+    if shutil.which("ffmpeg") is None:
+        raise SystemExit("ffmpeg is not installed. Install with: brew install ffmpeg")
+    cmd: list[str] = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostats"]
+    if start_seconds is not None:
+        cmd += ["-ss", f"{start_seconds:.3f}"]
+    if end_seconds is not None:
+        cmd += ["-to", f"{end_seconds:.3f}"]
+    cmd += [
+        "-i", str(Path(video_path).resolve()),
+        "-an", "-sn",
+        "-vf", f"select='gt(scene\\,{scene_threshold})',metadata=mode=print:file=-",
+        "-f", "null", "-",
+    ]
+    result = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
+    if result.returncode != 0:
+        raise SystemExit(f"ffmpeg scene detection failed: {result.stderr.strip()}")
+    offset = start_seconds or 0.0
+    return sorted({round(offset + t, 3) for t in _parse_pts_times(result.stdout, result.stderr)})
+
+
+def pick_times(cuts: list[float], start: float, end: float, max_frames: int,
+               max_gap: float | None = None) -> list[tuple[float, bool]]:
+    """SDT: up to max_frames (time, is_cut) pairs that cover [start, end].
+
+    The range start and the cuts are candidates. With more candidates than frames, the range is split into
+    max_frames equal bins and the first candidate of each bin is kept, so the whole range stays covered.
+    Then the widest gaps longer than max_gap (default: the larger of 30 s and two bins) are filled with
+    evenly placed extra frames while the budget lasts.
+    """
+    if end <= start or max_frames < 1:
+        return [(start, False)]
+    candidates = [(start, False)]
+    for c in sorted(cuts):
+        if start < c < end and c - candidates[-1][0] >= SAME_SHOT_SECONDS:
+            candidates.append((c, True))
+    if len(candidates) > max_frames:
+        width = (end - start) / max_frames
+        by_bin: dict[int, tuple[float, bool]] = {}
+        for t, is_cut in candidates:
+            by_bin.setdefault(min(int((t - start) / width), max_frames - 1), (t, is_cut))
+        candidates = [by_bin[k] for k in sorted(by_bin)]
+    if max_gap is None:
+        max_gap = max(MIN_MAX_GAP_SECONDS, 2 * (end - start) / max_frames)
+    chosen = candidates[:]
+    while len(chosen) < max_frames:
+        edges = [t for t, _ in chosen] + [end]
+        gaps = [(edges[i + 1] - edges[i], i) for i in range(len(chosen))]
+        width, i = max(gaps)
+        if width <= max_gap:
+            break
+        chosen.insert(i + 1, (round(edges[i] + width / 2, 3), False))
+    return chosen
+
+
+def extract_at(video_path: str, out_dir: Path, times: list[tuple[float, bool]], resolution: int = 512) -> list[dict]:
+    """SDT: one frame at each exact time (input-side -ss is frame-accurate when re-encoding)."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for existing in out_dir.glob("frame_*.jpg"):
+        existing.unlink()
+    frames: list[dict] = []
+    for t, is_cut in times:
+        out = out_dir / f"frame_{len(frames) + 1:04d}.jpg"
+        result = subprocess.run(
+            ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{t:.3f}",
+             "-i", str(Path(video_path).resolve()), "-frames:v", "1", "-vf", f"scale={resolution}:-2",
+             "-q:v", "4", str(out)],
+            capture_output=True, text=True, errors="replace",
+        )
+        if result.returncode != 0:
+            raise SystemExit(f"ffmpeg frame extraction failed: {result.stderr.strip()}")
+        if out.is_file():  # a time at the very end can fall after the last frame
+            frames.append({"index": len(frames), "timestamp_seconds": round(t, 2), "path": str(out),
+                           "source": "scene-change", "cut": is_cut})
+    return frames
+
+
 def extract_scene_change(
     video_path: str,
     out_dir: Path,
@@ -194,102 +300,29 @@ def extract_scene_change(
     uniform_fallback_min: int = 10,
     start_seconds: float | None = None,
     end_seconds: float | None = None,
+    cuts: list[float] | None = None,
 ) -> list[dict]:
-    """One frame per detected shot. Falls back to uniform sampling when too few scenes.
+    """One frame per detected shot, spread over the whole range. Falls back to uniform sampling
+    when there are too few shots (screen recordings, long talking heads).
 
-    Uses ffmpeg's `select='gt(scene,T)'` filter — scene change scores in [0,1],
-    higher = more visual difference between frames. 0.3 is a permissive cut
-    detector that catches hard cuts and most dissolves without firing on motion.
-
-    Always emits the first frame of the range (scene filter only fires on
-    *changes*, so without this you'd miss the opening shot).
-
-    On `uniform_fallback_min`: static or near-static videos (screen recordings,
-    long talking heads) yield very few scene changes. Fall back to uniform
-    sampling — sparse frames > almost no frames.
+    0.3 is a permissive cut detector that catches hard cuts and most dissolves without firing on
+    motion. SDT: `cuts` may pass in a detect_scenes() result so detection runs once.
     """
-    if shutil.which("ffmpeg") is None:
-        raise SystemExit("ffmpeg is not installed. Install with: brew install ffmpeg")
+    if cuts is None:
+        cuts = detect_scenes(video_path, scene_threshold, start_seconds, end_seconds)
+    meta = get_metadata(video_path)
+    eff_start = start_seconds if start_seconds is not None else 0.0
+    eff_end = end_seconds if end_seconds is not None else meta["duration_seconds"]
 
-    out_dir.mkdir(parents=True, exist_ok=True)
-    for existing in out_dir.glob("frame_*.jpg"):
-        existing.unlink()
-
-    # Build a select expression that emits frame 0 + every scene-change frame.
-    select_expr = f"eq(n\\,0)+gt(scene\\,{scene_threshold})"
-    vf = f"select='{select_expr}',metadata=mode=print:file=-,scale={resolution}:-2"
-
-    output_pattern = str(out_dir / "frame_%04d.jpg")
-    cmd: list[str] = [
-        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-    ]
-    if start_seconds is not None:
-        cmd += ["-ss", f"{start_seconds:.3f}"]
-    if end_seconds is not None:
-        cmd += ["-to", f"{end_seconds:.3f}"]
-    cmd += [
-        "-i", str(Path(video_path).resolve()),
-        "-vf", vf,
-        # SDT: ffmpeg 7+ removed `-vsync` (this PC has ffmpeg 9); `-fps_mode` exists since ffmpeg 5.1.
-        "-fps_mode", "vfr",
-        "-frames:v", str(max_frames),
-        "-q:v", "4",
-        output_pattern,
-    ]
-
-    result = subprocess.run(cmd, capture_output=True, text=True)
-    if result.returncode != 0:
-        raise SystemExit(f"ffmpeg scene-change extraction failed: {result.stderr.strip()}")
-
-    # Parse pts_time lines from stdout/stderr (ffmpeg version variance).
-    pts_times: list[float] = []
-    for stream in (result.stdout, result.stderr):
-        for line in stream.splitlines():
-            line = line.strip()
-            if "pts_time" in line:
-                for tok in line.split():
-                    if tok.startswith("pts_time:"):
-                        try:
-                            pts_times.append(float(tok.split(":", 1)[1]))
-                        except ValueError:
-                            pass
-                    elif tok.startswith("pts_time="):
-                        try:
-                            pts_times.append(float(tok.split("=", 1)[1]))
-                        except ValueError:
-                            pass
-
-    frames = sorted(out_dir.glob("frame_*.jpg"))
-
-    # Fallback: too few scene frames means this video is static-ish.
-    if len(frames) < uniform_fallback_min:
-        for f in frames:
-            f.unlink()
-        meta = get_metadata(video_path)
-        full_duration = meta["duration_seconds"]
-        eff_start = start_seconds if start_seconds is not None else 0.0
-        eff_end = end_seconds if end_seconds is not None else full_duration
-        eff_duration = max(0.1, eff_end - eff_start)
-        fps, _ = auto_fps(eff_duration, max_frames=max_frames)
+    if len(cuts) + 1 < uniform_fallback_min:
+        fps, _ = auto_fps(max(0.1, eff_end - eff_start), max_frames=max_frames)
         return extract(
             video_path, out_dir,
             fps=fps, resolution=resolution, max_frames=max_frames,
             start_seconds=start_seconds, end_seconds=end_seconds,
         )
 
-    offset = start_seconds or 0.0
-    if len(pts_times) < len(frames):
-        pts_times += [0.0] * (len(frames) - len(pts_times))
-
-    return [
-        {
-            "index": i,
-            "timestamp_seconds": round(offset + pts_times[i], 2),
-            "path": str(p),
-            "source": "scene-change",
-        }
-        for i, p in enumerate(frames)
-    ]
+    return extract_at(video_path, out_dir, pick_times(cuts, eff_start, eff_end, max_frames), resolution)
 
 
 def select_hero_frames(

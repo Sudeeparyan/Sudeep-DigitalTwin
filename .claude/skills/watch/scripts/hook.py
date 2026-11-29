@@ -44,16 +44,15 @@ def analyse_hook(
     SDT: `local_model` (tiny/base/small) transcribes on this machine; a cloud
     backend is used only if given AND cloud_allowed(). Neither: frames only.
     """
-    if full_video_duration > 0 and full_video_duration < 30.0:
-        return {"frames": [], "words": [], "segments": [], "ran": False,
-                "skipped_reason": "video <30s"}
+    # SDT: short videos get the microscope too (upstream skipped anything under 30 s).
+    hook_end = min(HOOK_DURATION_SECONDS, full_video_duration) if full_video_duration > 0 else HOOK_DURATION_SECONDS
 
     out_dir.mkdir(parents=True, exist_ok=True)
     hook_frames_dir = out_dir / "hook_frames"
     hook_frames = extract(
         video_path, hook_frames_dir,
         fps=HOOK_FPS, resolution=512, max_frames=25,
-        start_seconds=0.0, end_seconds=HOOK_DURATION_SECONDS,
+        start_seconds=0.0, end_seconds=hook_end,
     )
 
     words: list[dict] = []

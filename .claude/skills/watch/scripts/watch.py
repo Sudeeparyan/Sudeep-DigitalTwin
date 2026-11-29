@@ -28,7 +28,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 from download import download, download_captions, is_url, video_id_for  # noqa: E402  (SDT)
 from frames import (  # noqa: E402
-    MAX_FPS, auto_fps, auto_fps_focus, extract, extract_scene_change,
+    MAX_FPS, auto_fps, auto_fps_focus, detect_scenes, extract, extract_scene_change,
     format_time, get_metadata, parse_time, select_hero_frames,
 )
 from hook import analyse_hook  # noqa: E402
@@ -42,7 +42,9 @@ from whisper import allow_cloud, extract_audio, load_api_key, transcribe_video  
 # SDT: per-depth defaults (doc 14 §4.2). Hard cap stays 100 frames.
 DEPTH_DEFAULTS = {
     "watch": {"max_frames": 40, "resolution": 512},
-    "deep": {"max_frames": 30, "resolution": 1024},
+    # SDT: 12, not 30: 30 frames of a 30 s range held only a few distinct slides (SDT-RES-010 §1);
+    # raise --max-frames when on-screen text changes quickly.
+    "deep": {"max_frames": 12, "resolution": 1024},
 }
 
 
@@ -78,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:  # SDT: argv for tests
              "for it for this video (R25).",
     )
     ap.add_argument("--max-frames", type=int, default=None,
-                    help="Cap on frame count (default: watch 40, deep 30; hard max 100)")
+                    help="Cap on frame count (default: watch 40, deep 12; hard max 100)")
     ap.add_argument("--resolution", type=int, default=None,
                     help="Frame width in pixels (default: watch 512, deep 1024)")
     ap.add_argument("--fps", type=float, default=None, help="Override auto-fps")
@@ -140,6 +142,7 @@ def main(argv: list[str] | None = None) -> int:  # SDT: argv for tests
     focused = start_sec is not None or end_sec is not None
 
     frames: list[dict] = []
+    cuts: list[float] | None = None  # SDT: every detected cut (None = not detected)
     meta: dict = {}
     fps, target, max_frames, resolution = 0.0, 0, 0, 0
     sampling_mode = "none"
@@ -188,6 +191,12 @@ def main(argv: list[str] | None = None) -> int:  # SDT: argv for tests
         )
         print(f"[watch] extracting ~{target} frames at {fps:.3f} fps over {scope}…", file=sys.stderr)
 
+        # SDT: find every cut once: it drives frame choice AND pacing (also in focused ranges).
+        try:
+            cuts = detect_scenes(video_path, 0.3, start_sec, end_sec)
+        except SystemExit as exc:
+            print(f"[watch] {exc}", file=sys.stderr)
+
         use_scene = (not args.no_scene_change) and not focused and args.fps is None
         if use_scene:
             print("[watch] extracting scene-change frames (one per shot)…", file=sys.stderr)
@@ -200,6 +209,7 @@ def main(argv: list[str] | None = None) -> int:  # SDT: argv for tests
                 uniform_fallback_min=10,
                 start_seconds=start_sec,
                 end_seconds=end_sec,
+                cuts=cuts,
             )
             sampling_mode = (
                 "scene-change" if frames and frames[0].get("source") == "scene-change"
@@ -217,20 +227,24 @@ def main(argv: list[str] | None = None) -> int:  # SDT: argv for tests
             )
             sampling_mode = "uniform"
 
-    # Pacing: derive scene-change timestamps from frame metadata.
-    scene_times = [f["timestamp_seconds"] for f in frames] if sampling_mode == "scene-change" else []
+    # SDT: pacing from ALL detected cuts, not from the sampled frames (SDT-RES-010 §7). Times are
+    # relative to the range for the maths, then shifted back to the video timeline.
+    scene_times = [0.0] + [c - effective_start for c in cuts if c > effective_start] if cuts is not None else []
     pacing = compute_pacing(
         scene_times=scene_times,
         video_duration=effective_duration,
         motion_scores=None,
     )
+    for shot in pacing["shots"]:
+        shot["start_seconds"] = round(shot["start_seconds"] + effective_start, 2)
 
     cloud_backend, cloud_key = (None, None)
     if use_cloud:
         cloud_backend, cloud_key = load_api_key(args.whisper)
 
-    # SDT: hook microscope only at deep depth, also in focused mode (doc 14 §4.2).
-    if depth == "deep" and not args.no_hook_microscope and full_duration >= 30.0:
+    # SDT: hook microscope at deep depth, also in focused mode and for short videos: a 20 s launch
+    # video's first 10 s matter most (SDT-RES-010 §7, gate 2).
+    if depth == "deep" and not args.no_hook_microscope and full_duration > 0:
         print("[watch] running hook microscope on first 10s…", file=sys.stderr)
         hook_result = analyse_hook(
             video_path, work,
@@ -240,7 +254,7 @@ def main(argv: list[str] | None = None) -> int:  # SDT: argv for tests
         )
     elif depth == "deep":
         hook_result["skipped_reason"] = (
-            "--no-hook-microscope" if args.no_hook_microscope else "video <30s"
+            "--no-hook-microscope" if args.no_hook_microscope else "unknown video length"
         )
 
     transcript_segments: list[dict] = []

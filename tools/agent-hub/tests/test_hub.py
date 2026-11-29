@@ -5,6 +5,7 @@ Run: uv run --no-project --with pyyaml==6.0.3 python -m unittest discover -s too
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -153,6 +154,16 @@ class TestCatalog(Fixture):
         md = first[hub.MARKDOWN]
         self.assertIn("a \\| b &lt;tag>.", md)
         self.assertNotIn("Second.", md)
+
+
+class TestUntracked(Fixture):
+    def test_untracked_skill_files_are_reported(self):
+        self.run_audit()
+        subprocess.run(["git", "init", "-q"], cwd=self.root, check=True)
+        subprocess.run(["git", "add", ".agents/skills/own/beta/SKILL.md"], cwd=self.root, check=True)
+        new = hub.untracked_skill_files(self.root)
+        self.assertIn(".agents/skills/up/alpha/SKILL.md", new)
+        self.assertNotIn(".agents/skills/own/beta/SKILL.md", new)
 
 
 class TestCliParsing(unittest.TestCase):

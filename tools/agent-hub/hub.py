@@ -71,6 +71,13 @@ def tracked_files(root: Path) -> list[str]:
     return sorted(p for p in out.decode("utf-8").split("\0") if p and (root / p).is_file())
 
 
+def untracked_skill_files(root: Path) -> list[str]:
+    """Files in skill folders that git does not track yet: the catalog cannot see them until `git add`."""
+    out = subprocess.run(["git", "ls-files", "-z", "--others", "--exclude-standard", "--", *GUARDED_ROOTS],
+                         cwd=root, capture_output=True, check=True).stdout
+    return sorted(p for p in out.decode("utf-8").split("\0") if p and "__pycache__" not in p)
+
+
 def frontmatter(text: str) -> dict:
     m = re.match(r"^---\n(.*?)\n---\s*(\n|$)", text.replace("\r\n", "\n").lstrip("﻿"), re.S)
     if not m:
@@ -376,6 +383,9 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     errors, skills, robots = analyse(ROOT)
+    if args.cmd in ("audit", "build") and (new := untracked_skill_files(ROOT)):
+        print(f"warning: {len(new)} untracked file(s) in skill folders are not checked or counted yet; "
+              f"`git add` them, then re-run: {', '.join(new[:5])}", file=sys.stderr)
     if args.cmd in ("audit", "build", "cli-check") and errors:
         for e in errors:
             print(f"FAIL {e}")

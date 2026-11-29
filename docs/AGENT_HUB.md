@@ -171,7 +171,7 @@ From: latent-spaces/brag @ `06379432a924` (MIT); taoufik123-collab/claude-watch 
 | Skill | What it does | Areas | Robots | Notes |
 |---|---|---|---|---|
 | [`brag-slim`](../.claude/skills/brag-slim/SKILL.md) | Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. |  | studio-cam | repo only |
-| [`watch`](../.claude/skills/watch/SKILL.md) | Watch a video (URL or local path) like an editor and remember it. |  | reel-scout | repo only, 17 scripts |
+| [`watch`](../.claude/skills/watch/SKILL.md) | Watch a video (URL or local path) like an editor and remember it. |  | reel-scout | repo only, 18 scripts |
 
 ### `youtube-showcase` (11)
 
