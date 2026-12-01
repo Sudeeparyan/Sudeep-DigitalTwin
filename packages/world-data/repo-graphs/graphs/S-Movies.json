@@ -1,0 +1,100 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "S-Movies",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "b460a55c613e",
+  "stats": {
+    "files": 3,
+    "src_files": 3,
+    "files_shown": 3,
+    "arcs": 2,
+    "arcs_shown": 2,
+    "truncated": false,
+    "langs": {
+      "html": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "bower_components",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "src",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "bower_components/module",
+      "l": "html",
+      "loc": 269,
+      "fn": 7,
+      "cls": 1,
+      "top": [
+        "bower_components",
+        "ui"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "index.html",
+      "l": "html",
+      "loc": 179,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "index",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d2",
+      "p": "src/module",
+      "l": "html",
+      "loc": 269,
+      "fn": 7,
+      "cls": 1,
+      "top": [
+        "src",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 3
+  }
+}

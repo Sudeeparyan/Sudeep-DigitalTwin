@@ -1,0 +1,369 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "VisionIreland_DUB14",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "61a84b27c67b",
+  "stats": {
+    "files": 14,
+    "src_files": 14,
+    "files_shown": 14,
+    "arcs": 20,
+    "arcs_shown": 20,
+    "truncated": false,
+    "langs": {
+      "python": 14
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "Kiro_gen",
+      "files": 12
+    },
+    {
+      "id": "d2",
+      "path": "pdf",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/bedrock_analysis/character_identifier.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "characters",
+        "Character",
+        "character_identifier"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/bedrock_analysis/narrative_generator.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "narrator",
+        "Narration",
+        "narrative_generator"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/bedrock_analysis/panel_analyzer.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "panel_reader",
+        "Panel",
+        "panel_analyzer"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/error_handling/fallback_handler.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "fallback",
+        "fallback_handler"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/error_handling/retry_handler.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "retry",
+        "retry_handler"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/monitoring/cost_monitor.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "cost",
+        "cost_monitor"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/pdf_processing/extractor.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "extractor",
+        "PDF"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/polly_generation/generator.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "speaker",
+        "Speech",
+        "generator"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/polly_generation/voice_assignment.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "voices",
+        "Voice",
+        "voice_assignment"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/processing/cache_manager.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "cache",
+        "Response",
+        "cache_manager"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/processing/pipeline_orchestrator.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "orchestrator",
+        "Pipeline",
+        "pipeline_orchestrator"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d1",
+      "p": "Kiro_gen/backend/src/storage/library_manager.py",
+      "l": "python",
+      "loc": 1235,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "library",
+        "Audio",
+        "library_manager"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d0",
+      "p": "LICENSE",
+      "l": "python",
+      "loc": 556,
+      "fn": 12,
+      "cls": 1,
+      "top": [
+        "LICENSE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d2",
+      "p": "pdf/module",
+      "l": "python",
+      "loc": 556,
+      "fn": 14,
+      "cls": 1,
+      "top": [
+        "pdf",
+        "module"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n6",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n8",
+      "k": "ic",
+      "w": 3
+    },
+    {
+      "s": "n1",
+      "t": "n9",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n0",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n6",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n8",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n9",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n5",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n11",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n2",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n9",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n7",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 14
+  }
+}

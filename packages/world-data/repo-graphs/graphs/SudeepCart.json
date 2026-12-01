@@ -1,0 +1,355 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "SudeepCart",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "4b6c694c3c56",
+  "stats": {
+    "files": 11,
+    "src_files": 11,
+    "files_shown": 11,
+    "arcs": 19,
+    "arcs_shown": 19,
+    "truncated": false,
+    "langs": {
+      "docker": 1,
+      "javascript": 5,
+      "json": 2,
+      "jsx": 1,
+      "markdown": 1,
+      "yaml": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 7
+    },
+    {
+      "id": "d1",
+      "path": "kubernetes",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "prometheus",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "public",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "src",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Database.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Database",
+        "data",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "Dockerfile",
+      "l": "docker",
+      "loc": 488,
+      "fn": 13,
+      "cls": 2,
+      "top": [
+        "Dockerfile",
+        "config",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "docker-compose.yml",
+      "l": "yaml",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "docker-compose",
+        "service",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "kubernetes/module",
+      "l": "javascript",
+      "loc": 732,
+      "fn": 20,
+      "cls": 4,
+      "top": [
+        "kubernetes",
+        "service",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d2",
+      "p": "prometheus/module",
+      "l": "javascript",
+      "loc": 732,
+      "fn": 20,
+      "cls": 4,
+      "top": [
+        "prometheus",
+        "service",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d3",
+      "p": "public/module",
+      "l": "jsx",
+      "loc": 732,
+      "fn": 20,
+      "cls": 4,
+      "top": [
+        "public",
+        "ui",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "request.http",
+      "l": "javascript",
+      "loc": 488,
+      "fn": 13,
+      "cls": 2,
+      "top": [
+        "request",
+        "service",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "server.js",
+      "l": "javascript",
+      "loc": 488,
+      "fn": 13,
+      "cls": 2,
+      "top": [
+        "server",
+        "entrypoint",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d4",
+      "p": "src/module",
+      "l": "javascript",
+      "loc": 732,
+      "fn": 20,
+      "cls": 4,
+      "top": [
+        "src",
+        "service",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n1",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n8",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 11
+  }
+}

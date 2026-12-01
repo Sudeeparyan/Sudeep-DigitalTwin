@@ -1,0 +1,181 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "public-resume-builder",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "43827259b048",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "markdown": 3,
+      "tex": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    },
+    {
+      "id": "d1",
+      "path": "context",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "jobs",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "resumes",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "AGENTS_SKILLS_WORKFLOW.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "AGENTS_SKILLS_WORKFLOW",
+        "docs",
+        "ResumeBuilder",
+        "Public"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "ResumeBuilder",
+        "Public"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "SYSTEM_DOCUMENTATION.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "SYSTEM_DOCUMENTATION",
+        "docs",
+        "ResumeBuilder",
+        "Public"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "context/module",
+      "l": "tex",
+      "loc": 7008,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "context",
+        "service",
+        "ResumeBuilder",
+        "Public",
+        "Template"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "jobs/module",
+      "l": "tex",
+      "loc": 7008,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "jobs",
+        "service",
+        "ResumeBuilder",
+        "Public",
+        "Template"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d3",
+      "p": "resumes/module",
+      "l": "tex",
+      "loc": 7008,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "resumes",
+        "service",
+        "ResumeBuilder",
+        "Public",
+        "Template"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

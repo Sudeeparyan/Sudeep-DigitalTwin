@@ -1,0 +1,76 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Data_Visualization",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "4a97d027128f",
+  "stats": {
+    "files": 2,
+    "src_files": 2,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "javascript": 1,
+      "jsx": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "Client",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "server",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Client/module",
+      "l": "jsx",
+      "loc": 1470,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Client",
+        "ui"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "server/module",
+      "l": "javascript",
+      "loc": 1470,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "server",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 2
+  }
+}

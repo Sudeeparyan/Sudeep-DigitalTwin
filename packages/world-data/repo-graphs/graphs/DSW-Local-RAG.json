@@ -1,0 +1,258 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "DSW-Local-RAG",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "db78376da77f",
+  "stats": {
+    "files": 11,
+    "src_files": 11,
+    "files_shown": 11,
+    "arcs": 10,
+    "arcs_shown": 10,
+    "truncated": false,
+    "langs": {
+      "config": 1,
+      "markdown": 2,
+      "notebook": 1,
+      "python": 5,
+      "shell": 1,
+      "text": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 9
+    },
+    {
+      "id": "d1",
+      "path": "compliance-rag-assistant",
+      "files": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "QUICKSTART.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "QUICKSTART"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "compliance-rag-assistant/compliance_utils.py",
+      "l": "python",
+      "loc": 469,
+      "fn": 14,
+      "cls": 2,
+      "top": [
+        "confidence",
+        "self_eval",
+        "Self-evaluation",
+        "compliance_utils"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "compliance-rag-assistant/offline/rag_engine.py",
+      "l": "python",
+      "loc": 361,
+      "fn": 10,
+      "cls": 1,
+      "top": [
+        "answer",
+        "rag_engine"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "local_rag_system.py",
+      "l": "python",
+      "loc": 1643,
+      "fn": 50,
+      "cls": 4,
+      "top": [
+        "library",
+        "splitter",
+        "embedder",
+        "vector_store",
+        "retriever",
+        "tray"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "main.py",
+      "l": "python",
+      "loc": 162,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "main"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "playground.ipynb",
+      "l": "notebook",
+      "loc": 162,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "playground"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "rag_cli.py",
+      "l": "python",
+      "loc": 162,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "rag_cli"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "requirements.txt",
+      "l": "config",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "requirements"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "sample_document.txt",
+      "l": "text",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "sample_document"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d0",
+      "p": "setup.sh",
+      "l": "shell",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "setup"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 11
+  }
+}

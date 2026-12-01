@@ -1,0 +1,317 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "ChatBot",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "58d8d1240595",
+  "stats": {
+    "files": 10,
+    "src_files": 10,
+    "files_shown": 10,
+    "arcs": 22,
+    "arcs_shown": 22,
+    "truncated": false,
+    "langs": {
+      "batch": 2,
+      "config": 1,
+      "docs": 1,
+      "notebook": 3,
+      "python": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 9
+    },
+    {
+      "id": "d1",
+      "path": "content",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Setup Instructions.pdf",
+      "l": "docs",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Setup_Instructions",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "app.py",
+      "l": "python",
+      "loc": 80,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "app",
+        "entrypoint"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "content/module",
+      "l": "notebook",
+      "loc": 120,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "content",
+        "data"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "demo.http",
+      "l": "notebook",
+      "loc": 80,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "demo",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "demo.ipynb",
+      "l": "notebook",
+      "loc": 80,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "demo",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "launch_jupyter_notebook.bat",
+      "l": "batch",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "launch_jupyter_notebook",
+        "config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "llm.py",
+      "l": "python",
+      "loc": 80,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "llm",
+        "agent"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "main.py",
+      "l": "python",
+      "loc": 80,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "main",
+        "entrypoint"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "requirements.txt",
+      "l": "config",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "requirements",
+        "config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "venv_setup.bat",
+      "l": "batch",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "venv_setup",
+        "config"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 10
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Transformer-Neural-Network",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "fcecb68bae5b",
+  "stats": {
+    "files": 14,
+    "src_files": 14,
+    "files_shown": 14,
+    "arcs": 24,
+    "arcs_shown": 24,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "notebook": 12,
+      "python": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 12
+    },
+    {
+      "id": "d1",
+      "path": "dataset",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "slides",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Layer_Normalization.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Layer_Normalization",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "Mutlihead_Attention.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Mutlihead_Attention",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "Positional_Encoding_in_Transformer_neural_networks.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Positional_Encoding_in_Transformer_neural_networ",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "Self_Attention_for_Transformer_Neural_Networks.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Self_Attention_for_Transformer_Neural_Networks",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "Sentence_Tokenization.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Sentence_Tokenization",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "Transformer_Architecture_complete.drawio",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Transformer_Architecture_complete",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "Transformer_Architecture_complete.png",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Transformer_Architecture_complete",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "Transformer_Decoder_EXPLAINED!.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Transformer_Decoder_EXPLAINED",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "Transformer_Encoder_EXPLAINED!.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Transformer_Encoder_EXPLAINED",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d0",
+      "p": "Transformer_Trainer_Notebook.ipynb",
+      "l": "notebook",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "Transformer_Trainer_Notebook",
+        "service",
+        "Transformer",
+        "neural"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d1",
+      "p": "dataset/module",
+      "l": "notebook",
+      "loc": 1984,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "dataset",
+        "data",
+        "Transformer",
+        "neural",
+        "network"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d2",
+      "p": "slides/module",
+      "l": "notebook",
+      "loc": 1984,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "slides",
+        "service",
+        "Transformer",
+        "neural",
+        "network"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d0",
+      "p": "transformer.py",
+      "l": "python",
+      "loc": 1322,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "transformer",
+        "service",
+        "neural"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 14
+  }
+}

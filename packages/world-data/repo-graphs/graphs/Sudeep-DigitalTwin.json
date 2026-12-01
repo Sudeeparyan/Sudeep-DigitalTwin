@@ -1,0 +1,431 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Sudeep-DigitalTwin",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "c10b02ae319e",
+  "stats": {
+    "files": 17,
+    "src_files": 17,
+    "files_shown": 17,
+    "arcs": 12,
+    "arcs_shown": 12,
+    "truncated": false,
+    "langs": {
+      "json": 1,
+      "markdown": 7,
+      "python": 8,
+      "toml": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 9
+    },
+    {
+      "id": "d1",
+      "path": "_board",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "apps",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "docs",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "packages",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "scripts",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "services",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "tools",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "vendor",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "AGENTS.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "AGENTS",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "BOARD.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "BOARD",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "CLAUDE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CLAUDE",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "CREDITS.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CREDITS",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "TASKS.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "TASKS",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "VISION.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "VISION",
+        "docs",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d1",
+      "p": "_board/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "board",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d2",
+      "p": "apps/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "apps",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d3",
+      "p": "docs/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "docs",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d4",
+      "p": "packages/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "packages",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d0",
+      "p": "pyproject.toml",
+      "l": "toml",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "pyproject",
+        "config",
+        "Sudeep",
+        "Digital"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d5",
+      "p": "scripts/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "scripts",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d6",
+      "p": "services/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "services",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d7",
+      "p": "tools/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "tools",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d8",
+      "p": "vendor/module",
+      "l": "python",
+      "loc": 3456,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "vendor",
+        "service",
+        "Sudeep",
+        "Digital",
+        "World"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n16",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 17
+  }
+}

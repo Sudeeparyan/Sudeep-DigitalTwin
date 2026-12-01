@@ -1,0 +1,71 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "automation",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "d4fa767d4490",
+  "stats": {
+    "files": 2,
+    "src_files": 2,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "python": 1,
+      "text": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "number.txt",
+      "l": "text",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "number",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "update_number.py",
+      "l": "python",
+      "loc": 26,
+      "fn": 1,
+      "cls": 0,
+      "top": [
+        "update_number",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 2
+  }
+}

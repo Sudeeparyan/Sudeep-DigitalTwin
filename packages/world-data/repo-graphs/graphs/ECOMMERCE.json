@@ -1,0 +1,153 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "ECOMMERCE",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "aacc16ba3aa5",
+  "stats": {
+    "files": 5,
+    "src_files": 5,
+    "files_shown": 5,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "javascript": 2,
+      "jsx": 2,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    },
+    {
+      "id": "d1",
+      "path": "components",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "pages",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "App.js",
+      "l": "javascript",
+      "loc": 83,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "App",
+        "entrypoint",
+        "ECOMMERCE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "ECOMMERCE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "components/module",
+      "l": "jsx",
+      "loc": 125,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "components",
+        "ui",
+        "ECOMMERCE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "index.js",
+      "l": "javascript",
+      "loc": 83,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "index",
+        "docs",
+        "ECOMMERCE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "pages/module",
+      "l": "jsx",
+      "loc": 125,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "pages",
+        "ui",
+        "ECOMMERCE"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 5
+  }
+}

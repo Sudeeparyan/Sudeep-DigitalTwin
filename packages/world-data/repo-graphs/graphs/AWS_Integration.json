@@ -1,0 +1,291 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "AWS_Integration",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "0f68c924053a",
+  "stats": {
+    "files": 15,
+    "src_files": 13,
+    "files_shown": 13,
+    "arcs": 10,
+    "arcs_shown": 10,
+    "truncated": false,
+    "langs": {
+      "batch": 1,
+      "config": 1,
+      "markdown": 7,
+      "python": 4
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 11
+    },
+    {
+      "id": "d1",
+      "path": "deployment",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "mcp_servers",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "AWS_SETUP_GUIDE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "AWS_SETUP_GUIDE",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "IMPLEMENTATION_SUMMARY.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "IMPLEMENTATION_SUMMARY",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "INDEX.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "INDEX",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "QUICK_REFERENCE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "QUICK_REFERENCE",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "README_AWS.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README_AWS",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "START_HERE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "START_HERE",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "TESTING_CHECKLIST.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "TESTING_CHECKLIST",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d1",
+      "p": "deployment/module",
+      "l": "python",
+      "loc": 640,
+      "fn": 18,
+      "cls": 3,
+      "top": [
+        "deployment",
+        "service"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n8",
+      "d": "d2",
+      "p": "mcp_servers/module",
+      "l": "python",
+      "loc": 640,
+      "fn": 18,
+      "cls": 3,
+      "top": [
+        "mcp_servers",
+        "service"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "principal_agent_aws.py",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "principal_agent_aws",
+        "agent"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n10",
+      "d": "d0",
+      "p": "quick_start.bat",
+      "l": "batch",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "quick_start",
+        "config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d0",
+      "p": "requirements.txt",
+      "l": "config",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "requirements",
+        "config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d0",
+      "p": "verify_deployment.py",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "verify_deployment",
+        "service"
+      ],
+      "sh": 2
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n12",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n8",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 2,
+    "covered": 4,
+    "uncovered": 9
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "AI_Academy",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "ce933aaed020",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "html": 1,
+      "powershell": 1,
+      "python": 1,
+      "tsx": 1,
+      "typescript": 1,
+      "yaml": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".github",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "Client",
+      "files": 3
+    },
+    {
+      "id": "d2",
+      "path": "Server",
+      "files": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": ".github/workflows/scheduled_request.yml",
+      "l": "yaml",
+      "loc": 176,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "cron",
+        "Scheduled",
+        "scheduled_request"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "Client/build_and_transfer.ps1",
+      "l": "powershell",
+      "loc": 176,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "build",
+        "build_and_transfer"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "Client/src/App.tsx",
+      "l": "tsx",
+      "loc": 176,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "browser",
+        "Learner_s",
+        "App"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "Client/src/data/mockData.ts",
+      "l": "typescript",
+      "loc": 176,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "sample_data",
+        "Sample",
+        "mockData"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "Server/app/main.py",
+      "l": "python",
+      "loc": 176,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "server",
+        "FastAPI",
+        "main"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "Server/static/index.html",
+      "l": "html",
+      "loc": 176,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "bundle",
+        "Static",
+        "index"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n1",
+      "t": "n5",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n0",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

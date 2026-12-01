@@ -1,0 +1,127 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "UniFund",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "b2d69eddcae5",
+  "stats": {
+    "files": 4,
+    "src_files": 4,
+    "files_shown": 4,
+    "arcs": 3,
+    "arcs_shown": 3,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "tsx": 1,
+      "typescript": 2
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "backend",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "frontend",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "test_receipts",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "PROJECT_REPORT.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "PROJECT_REPORT",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "backend/module",
+      "l": "typescript",
+      "loc": 3923,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "backend",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d2",
+      "p": "frontend/module",
+      "l": "tsx",
+      "loc": 3923,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "frontend",
+        "ui"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d3",
+      "p": "test_receipts/module",
+      "l": "typescript",
+      "loc": 3923,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "test_receipts",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 4
+  }
+}

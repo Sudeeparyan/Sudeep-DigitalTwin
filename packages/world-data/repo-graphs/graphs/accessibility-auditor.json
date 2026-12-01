@@ -1,0 +1,223 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "accessibility-auditor",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "88e5d2baa70d",
+  "stats": {
+    "files": 8,
+    "src_files": 8,
+    "files_shown": 8,
+    "arcs": 9,
+    "arcs_shown": 9,
+    "truncated": false,
+    "langs": {
+      "javascript": 5,
+      "jsx": 1,
+      "markdown": 1,
+      "yaml": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "aws",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "local",
+      "files": 6
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "aws/serverless.yml",
+      "l": "yaml",
+      "loc": 751,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "queue",
+        "Job",
+        "serverless"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d2",
+      "p": "local/dashboard/src/components/ScoreGauge.jsx",
+      "l": "jsx",
+      "loc": 751,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "dashboard",
+        "Score",
+        "ScoreGauge"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d2",
+      "p": "local/src/analyzer/combiner.js",
+      "l": "javascript",
+      "loc": 976,
+      "fn": 25,
+      "cls": 2,
+      "top": [
+        "combiner",
+        "scorer",
+        "Score"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "local/src/analyzer/llm-analyzer.js",
+      "l": "javascript",
+      "loc": 751,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "reader",
+        "GPT-4o",
+        "llm-analyzer"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "local/src/api/server.js",
+      "l": "javascript",
+      "loc": 751,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "url",
+        "Page",
+        "server"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d2",
+      "p": "local/src/orchestrator/job-manager.js",
+      "l": "javascript",
+      "loc": 751,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "manager",
+        "Job",
+        "job-manager"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d2",
+      "p": "local/src/scraper/puppeteer-scraper.js",
+      "l": "javascript",
+      "loc": 976,
+      "fn": 25,
+      "cls": 2,
+      "top": [
+        "scraper",
+        "axe",
+        "Headless",
+        "axe-core",
+        "puppeteer-scraper"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n1",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n4",
+      "k": "c",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 8
+  }
+}

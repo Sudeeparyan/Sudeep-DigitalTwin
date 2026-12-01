@@ -1,0 +1,385 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "resume-builder",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "dc536f019c5b",
+  "stats": {
+    "files": 12,
+    "src_files": 12,
+    "files_shown": 12,
+    "arcs": 18,
+    "arcs_shown": 18,
+    "truncated": false,
+    "langs": {
+      "markdown": 3,
+      "python": 1,
+      "tex": 8
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 4
+    },
+    {
+      "id": "d1",
+      "path": "config",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "context",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "data",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "example",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "interview-prep",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "jobs",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "modes",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "resumes",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "ResumeBuilder",
+        "AI-Powered"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "SUDEEP_PROFILE_MEMORY.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "SUDEEP_PROFILE_MEMORY",
+        "docs",
+        "ResumeBuilder",
+        "AI-Powered"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "SYSTEM_DOCUMENTATION.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "SYSTEM_DOCUMENTATION",
+        "docs",
+        "ResumeBuilder",
+        "AI-Powered"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "config/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "config",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "context/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "context",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d3",
+      "p": "data/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "data",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d4",
+      "p": "example/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "example",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d5",
+      "p": "interview-prep/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "interview-prep",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d6",
+      "p": "jobs/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "jobs",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d7",
+      "p": "modes/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "modes",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d8",
+      "p": "resumes/module",
+      "l": "tex",
+      "loc": 12445,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "resumes",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered",
+        "Search"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d0",
+      "p": "tmp_filter.py",
+      "l": "python",
+      "loc": 8297,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "tmp_filter",
+        "service",
+        "ResumeBuilder",
+        "AI-Powered"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 12
+  }
+}

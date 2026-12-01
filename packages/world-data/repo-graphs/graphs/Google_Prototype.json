@@ -1,0 +1,391 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Google_Prototype",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "a590236402d9",
+  "stats": {
+    "files": 14,
+    "src_files": 14,
+    "files_shown": 14,
+    "arcs": 19,
+    "arcs_shown": 19,
+    "truncated": false,
+    "langs": {
+      "css": 1,
+      "html": 1,
+      "json": 3,
+      "markdown": 2,
+      "tsx": 2,
+      "typescript": 5
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 12
+    },
+    {
+      "id": "d1",
+      "path": "prompts",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "services",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "App.tsx",
+      "l": "tsx",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "App",
+        "entrypoint",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "IMPROVEMENTS_TASKS.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "IMPROVEMENTS_TASKS",
+        "docs",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "constants.ts",
+      "l": "typescript",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "constants",
+        "service",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "index.css",
+      "l": "css",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "index",
+        "docs",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "index.html",
+      "l": "html",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "index",
+        "docs",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "index.tsx",
+      "l": "tsx",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "index",
+        "docs",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "metadata.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "metadata",
+        "data",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d1",
+      "p": "prompts/module",
+      "l": "typescript",
+      "loc": 361,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "prompts",
+        "data",
+        "deploy",
+        "Studio",
+        "contains"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d2",
+      "p": "services/module",
+      "l": "typescript",
+      "loc": 361,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "services",
+        "service",
+        "deploy",
+        "Studio",
+        "contains"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d0",
+      "p": "tsconfig.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "tsconfig",
+        "config",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d0",
+      "p": "types.ts",
+      "l": "typescript",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "types",
+        "service",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d0",
+      "p": "vite.config.ts",
+      "l": "typescript",
+      "loc": 241,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "vite.config",
+        "config",
+        "deploy",
+        "Studio"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n12",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 14
+  }
+}

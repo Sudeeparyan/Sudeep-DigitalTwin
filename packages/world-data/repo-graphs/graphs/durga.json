@@ -1,0 +1,300 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "durga",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "2c0171e67c38",
+  "stats": {
+    "files": 11,
+    "src_files": 11,
+    "files_shown": 11,
+    "arcs": 13,
+    "arcs_shown": 13,
+    "truncated": false,
+    "langs": {
+      "html": 1,
+      "json": 3,
+      "markdown": 1,
+      "tsx": 3,
+      "typescript": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 10
+    },
+    {
+      "id": "d1",
+      "path": "components",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "App.tsx",
+      "l": "tsx",
+      "loc": 130,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "App",
+        "entrypoint",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "components/module",
+      "l": "tsx",
+      "loc": 194,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "components",
+        "ui",
+        "durga",
+        "website",
+        "Locally"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "constants.ts",
+      "l": "typescript",
+      "loc": 130,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "constants",
+        "service",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "index.html",
+      "l": "html",
+      "loc": 130,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "index",
+        "docs",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "index.tsx",
+      "l": "tsx",
+      "loc": 130,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "index",
+        "docs",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "metadata.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "metadata",
+        "data",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "tsconfig.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "tsconfig",
+        "config",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "types.ts",
+      "l": "typescript",
+      "loc": 130,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "types",
+        "service",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d0",
+      "p": "vite.config.ts",
+      "l": "typescript",
+      "loc": 130,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "vite.config",
+        "config",
+        "durga",
+        "website"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 11
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Simple_AI_Chatbot",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "6650c41fd7da",
+  "stats": {
+    "files": 2,
+    "src_files": 2,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "css": 1,
+      "jsx": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "client",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "server",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "client/module",
+      "l": "jsx",
+      "loc": 560,
+      "fn": 16,
+      "cls": 3,
+      "top": [
+        "client",
+        "ui"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "server/module",
+      "l": "css",
+      "loc": 560,
+      "fn": 16,
+      "cls": 3,
+      "top": [
+        "server",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 2
+  }
+}

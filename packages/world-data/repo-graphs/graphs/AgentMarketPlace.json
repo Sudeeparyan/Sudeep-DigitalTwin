@@ -1,0 +1,102 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "AgentMarketPlace",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "7e371f3ba67a",
+  "stats": {
+    "files": 3,
+    "src_files": 3,
+    "files_shown": 3,
+    "arcs": 2,
+    "arcs_shown": 2,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "tsx": 1,
+      "typescript": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "backend",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "frontend",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "backend/module",
+      "l": "typescript",
+      "loc": 3791,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "backend",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d2",
+      "p": "frontend/module",
+      "l": "tsx",
+      "loc": 3791,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "frontend",
+        "ui"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "plan-agentVerse.prompt.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "plan-agentVerse.prompt",
+        "docs"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 3
+  }
+}

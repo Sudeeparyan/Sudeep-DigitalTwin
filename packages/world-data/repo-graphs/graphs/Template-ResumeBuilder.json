@@ -1,0 +1,181 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Template-ResumeBuilder",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "41c36e99803e",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "markdown": 3,
+      "python": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    },
+    {
+      "id": "d1",
+      "path": "context",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "output",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "system",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "CLAUDE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CLAUDE",
+        "docs",
+        "Resume",
+        "Builder"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Resume",
+        "Builder"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "START_HERE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "START_HERE",
+        "docs",
+        "Resume",
+        "Builder"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "context/module",
+      "l": "python",
+      "loc": 865,
+      "fn": 24,
+      "cls": 4,
+      "top": [
+        "context",
+        "service",
+        "Resume",
+        "Builder",
+        "Ireland"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "output/module",
+      "l": "python",
+      "loc": 865,
+      "fn": 24,
+      "cls": 4,
+      "top": [
+        "output",
+        "service",
+        "Resume",
+        "Builder",
+        "Ireland"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d3",
+      "p": "system/module",
+      "l": "python",
+      "loc": 865,
+      "fn": 24,
+      "cls": 4,
+      "top": [
+        "system",
+        "service",
+        "Resume",
+        "Builder",
+        "Ireland"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

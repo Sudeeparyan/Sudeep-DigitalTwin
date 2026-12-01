@@ -1,0 +1,175 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Planner_drag-and-drop",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "68e6da0a5729",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 7,
+    "arcs_shown": 7,
+    "truncated": false,
+    "langs": {
+      "javascript": 2,
+      "json": 3,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 5
+    },
+    {
+      "id": "d1",
+      "path": "views",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Planner_drag-and-drop"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "database.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "database",
+        "data",
+        "Planner_drag-and-drop"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Planner_drag-and-drop"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "server.js",
+      "l": "javascript",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "server",
+        "entrypoint",
+        "Planner_drag-and-drop"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "userdetails.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "userdetails",
+        "data",
+        "Planner_drag-and-drop"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": "views/module",
+      "l": "javascript",
+      "loc": 512,
+      "fn": 14,
+      "cls": 2,
+      "top": [
+        "views",
+        "service",
+        "Planner_drag-and-drop"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n5",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

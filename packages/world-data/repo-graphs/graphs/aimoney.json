@@ -1,0 +1,176 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "aimoney",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "db157fe5504c",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "jsx": 1,
+      "markdown": 2,
+      "python": 1,
+      "shell": 1,
+      "toml": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 4
+    },
+    {
+      "id": "d1",
+      "path": "client",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "server",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "GEMINI.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "GEMINI",
+        "docs",
+        "Flask",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Flask",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "client/module",
+      "l": "jsx",
+      "loc": 145388,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "client",
+        "ui",
+        "Flask",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "devserver.sh",
+      "l": "shell",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "devserver",
+        "service",
+        "Flask",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "pyproject.toml",
+      "l": "toml",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "pyproject",
+        "config",
+        "Flask",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "server/module",
+      "l": "python",
+      "loc": 145388,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "server",
+        "service",
+        "Flask",
+        "Starter"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

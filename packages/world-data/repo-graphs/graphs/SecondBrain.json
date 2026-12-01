@@ -1,0 +1,993 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "SecondBrain",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "378fe7987887",
+  "stats": {
+    "files": 35,
+    "src_files": 35,
+    "files_shown": 35,
+    "arcs": 55,
+    "arcs_shown": 55,
+    "truncated": false,
+    "langs": {
+      "config": 1,
+      "markdown": 32,
+      "python": 2
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 6
+    },
+    {
+      "id": "d1",
+      "path": ".claude",
+      "files": 12
+    },
+    {
+      "id": "d2",
+      "path": "01-projects",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "02-areas",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "03-resources",
+      "files": 3
+    },
+    {
+      "id": "d5",
+      "path": "04-archive",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "maps",
+      "files": 3
+    },
+    {
+      "id": "d7",
+      "path": "scripts",
+      "files": 2
+    },
+    {
+      "id": "d8",
+      "path": "templates",
+      "files": 6
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": ".claude/agents/librarian.md",
+      "l": "markdown",
+      "loc": 42,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Your_routine_run_in_order",
+        "Report_format",
+        "Guardrails",
+        "librarian"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": ".claude/skills/capture/SKILL.md",
+      "l": "markdown",
+      "loc": 36,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Capture_Skill",
+        "Purpose",
+        "When_to_use",
+        "Steps",
+        "Note_format",
+        "Rules"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": ".claude/skills/daily-note/SKILL.md",
+      "l": "markdown",
+      "loc": 40,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Daily_Note_Skill",
+        "Purpose",
+        "Steps",
+        "Default_structure",
+        "Weekday_Month_DD_YYYY",
+        "Tasks"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": ".claude/skills/knowledge-graph/SKILL.md",
+      "l": "markdown",
+      "loc": 29,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Knowledge_Graph_Skill",
+        "Purpose",
+        "Steps",
+        "Rules",
+        "SKILL"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": ".claude/skills/link-check/SKILL.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Link_Check_Skill",
+        "Purpose",
+        "Steps",
+        "Rules",
+        "SKILL"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": ".claude/skills/new-note/SKILL.md",
+      "l": "markdown",
+      "loc": 29,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "New_Note_Skill",
+        "Purpose",
+        "Steps",
+        "Rules",
+        "SKILL"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d1",
+      "p": ".claude/skills/organize-inbox/SKILL.md",
+      "l": "markdown",
+      "loc": 35,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Organize_Inbox_Skill",
+        "Purpose",
+        "PARA_decision_rule_apply_per_item",
+        "Steps",
+        "Rules",
+        "SKILL"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d1",
+      "p": ".claude/skills/recall/SKILL.md",
+      "l": "markdown",
+      "loc": 32,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Recall_Skill",
+        "Purpose",
+        "Steps",
+        "Output_format",
+        "Rules",
+        "SKILL"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d1",
+      "p": ".claude/skills/semantic-search/SKILL.md",
+      "l": "markdown",
+      "loc": 35,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Semantic_Search_Skill",
+        "Purpose",
+        "How_it_works",
+        "Steps",
+        "When_to_use_which",
+        "Rules"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d1",
+      "p": ".claude/skills/sync-brain/SKILL.md",
+      "l": "markdown",
+      "loc": 27,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Sync_Brain_Skill",
+        "Purpose",
+        "Steps",
+        "When_to_use",
+        "Rules",
+        "SKILL"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d1",
+      "p": ".claude/workflows/daily-routine.md",
+      "l": "markdown",
+      "loc": 13,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Daily_Routine_Level_5_autonomous",
+        "Morning_2_min",
+        "Evening_3_min",
+        "daily-routine"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d1",
+      "p": ".claude/workflows/weekly-review.md",
+      "l": "markdown",
+      "loc": 14,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Weekly_Review_Level_5_autonomous",
+        "Steps",
+        "weekly-review"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d2",
+      "p": "01-projects/README.md",
+      "l": "markdown",
+      "loc": 5,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Projects",
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d3",
+      "p": "02-areas/README.md",
+      "l": "markdown",
+      "loc": 4,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Areas",
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d4",
+      "p": "03-resources/README.md",
+      "l": "markdown",
+      "loc": 4,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Resources",
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d4",
+      "p": "03-resources/github-projects.md",
+      "l": "markdown",
+      "loc": 336,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "GitHub_Projects",
+        "Original_projects",
+        "AI_ML_GenAI_18",
+        "Web_Full",
+        "Data_Notebooks_12",
+        "Learning_Practice_1"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d4",
+      "p": "03-resources/welcome.md",
+      "l": "markdown",
+      "loc": 23,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Welcome",
+        "Key_points",
+        "Try_it_now",
+        "Related"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n17",
+      "d": "d5",
+      "p": "04-archive/README.md",
+      "l": "markdown",
+      "loc": 3,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Archive",
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n18",
+      "d": "d0",
+      "p": "CLAUDE.md",
+      "l": "markdown",
+      "loc": 72,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Second_Brain",
+        "What_this_is",
+        "Folder_map_where_things_live",
+        "The_golden_rules",
+        "Note_frontmatter_use_on_every_note",
+        "How_to_operate_skills"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n19",
+      "d": "d0",
+      "p": "LEVELS.md",
+      "l": "markdown",
+      "loc": 55,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "The_5_Levels",
+        "Level_1",
+        "Level_2",
+        "Level_3",
+        "Level_4",
+        "Level_5"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n20",
+      "d": "d0",
+      "p": "MEMORY.md",
+      "l": "markdown",
+      "loc": 16,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "MEMORY",
+        "Projects_active_with_a_deadline",
+        "Areas_ongoing_responsibilities",
+        "Resources_topics_reference",
+        "People",
+        "Archive"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n21",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 82,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Second_Brain",
+        "Folder_Structure",
+        "The_PARA_method_how_things_are_sorted",
+        "The_skills",
+        "Quick_Start",
+        "The_5_Levels"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n22",
+      "d": "d0",
+      "p": "SCHEDULING.md",
+      "l": "markdown",
+      "loc": 34,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Scheduling",
+        "Option_A",
+        "Option_B",
+        "Option_C",
+        "What_fully_autonomous_looks_like_the_goal"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n23",
+      "d": "d6",
+      "p": "maps/README.md",
+      "l": "markdown",
+      "loc": 8,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Maps_of_Content_MOCs",
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n24",
+      "d": "d6",
+      "p": "maps/career-moc.md",
+      "l": "markdown",
+      "loc": 22,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Career",
+        "Active_job_search",
+        "Areas_I_maintain",
+        "Knowledge_that_supports_it",
+        "career-moc"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n25",
+      "d": "d6",
+      "p": "maps/knowledge-graph.md",
+      "l": "markdown",
+      "loc": 10,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Knowledge_Graph",
+        "Most",
+        "knowledge-graph"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n26",
+      "d": "d0",
+      "p": "requirements.txt",
+      "l": "config",
+      "loc": 11,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "requirements"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n27",
+      "d": "d7",
+      "p": "scripts/brain.py",
+      "l": "python",
+      "loc": 387,
+      "fn": 23,
+      "cls": 1,
+      "top": [
+        "Note",
+        "title",
+        "type",
+        "tags",
+        "hook",
+        "mtime"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n28",
+      "d": "d7",
+      "p": "scripts/gh_catalog.py",
+      "l": "python",
+      "loc": 289,
+      "fn": 8,
+      "cls": 0,
+      "top": [
+        "get_json",
+        "fetch_tree",
+        "fetch_repos",
+        "fetch_readme",
+        "summarize",
+        "categorize"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n29",
+      "d": "d8",
+      "p": "templates/area.md",
+      "l": "markdown",
+      "loc": 17,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Area_name",
+        "Current_focus",
+        "Standing_notes",
+        "Related",
+        "area"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n30",
+      "d": "d8",
+      "p": "templates/daily.md",
+      "l": "markdown",
+      "loc": 14,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Weekday_Month_DD_YYYY",
+        "Tasks",
+        "Log",
+        "Quick_captures",
+        "Touched_today",
+        "daily"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n31",
+      "d": "d8",
+      "p": "templates/meeting.md",
+      "l": "markdown",
+      "loc": 19,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Meeting_topic",
+        "Purpose",
+        "Notes",
+        "Action_items",
+        "Related",
+        "meeting"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n32",
+      "d": "d8",
+      "p": "templates/person.md",
+      "l": "markdown",
+      "loc": 18,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Full_name",
+        "Interactions",
+        "Follow",
+        "Related",
+        "person"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n33",
+      "d": "d8",
+      "p": "templates/project.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Project_name",
+        "Next_actions",
+        "Log",
+        "Resources_links",
+        "Definition_of_done",
+        "project"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n34",
+      "d": "d8",
+      "p": "templates/resource.md",
+      "l": "markdown",
+      "loc": 17,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Topic",
+        "Key_points",
+        "Examples_snippets",
+        "Related",
+        "resource"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n18",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n30",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n22",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n22",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n25",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n33",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n29",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n34",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n18",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n26",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n28",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n16",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n16",
+      "t": "n21",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n19",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n0",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n10",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n11",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n22",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n24",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n25",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n26",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n30",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n20",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n21",
+      "t": "n18",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n21",
+      "t": "n19",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n21",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n21",
+      "t": "n22",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n21",
+      "t": "n26",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n21",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n22",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n23",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n23",
+      "t": "n24",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n23",
+      "t": "n25",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n23",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n25",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n25",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n26",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n20",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n22",
+      "k": "c",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n27",
+      "k": "c",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 35
+  }
+}

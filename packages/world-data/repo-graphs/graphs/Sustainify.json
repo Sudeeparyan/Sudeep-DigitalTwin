@@ -1,0 +1,222 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Sustainify",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "34ac0528ad8a",
+  "stats": {
+    "files": 8,
+    "src_files": 8,
+    "files_shown": 8,
+    "arcs": 7,
+    "arcs_shown": 7,
+    "truncated": false,
+    "langs": {
+      "html": 1,
+      "javascript": 3,
+      "json": 1,
+      "jsx": 1,
+      "markdown": 2
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 6
+    },
+    {
+      "id": "d1",
+      "path": "public",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "src",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Sustainify",
+        "React"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "eslint.config.js",
+      "l": "javascript",
+      "loc": 1306,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "eslint.config",
+        "config",
+        "Sustainify",
+        "React"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "index.html",
+      "l": "html",
+      "loc": 1306,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "index",
+        "docs",
+        "Sustainify",
+        "React"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Sustainify",
+        "React"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "pdf.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "pdf",
+        "docs",
+        "Sustainify",
+        "React"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": "public/module",
+      "l": "jsx",
+      "loc": 1960,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "public",
+        "ui",
+        "Sustainify",
+        "React",
+        "Documentation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d2",
+      "p": "src/module",
+      "l": "javascript",
+      "loc": 1960,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "src",
+        "service",
+        "Sustainify",
+        "React",
+        "Documentation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "vite.config.js",
+      "l": "javascript",
+      "loc": 1306,
+      "fn": 37,
+      "cls": 7,
+      "top": [
+        "vite.config",
+        "config",
+        "Sustainify",
+        "React"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 8
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Bank_service",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "a77d092fab98",
+  "stats": {
+    "files": 4,
+    "src_files": 4,
+    "files_shown": 4,
+    "arcs": 3,
+    "arcs_shown": 3,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "mixed": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    },
+    {
+      "id": "d1",
+      "path": "bank_service",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "sample_bank_frontend",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "LICENSE",
+      "l": "mixed",
+      "loc": 60,
+      "fn": 3,
+      "cls": 0,
+      "top": [
+        "LICENSE",
+        "service",
+        "py-workshop-05-23",
+        "examples"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "py-workshop-05-23",
+        "examples"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "bank_service/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "bank_service",
+        "service",
+        "py-workshop-05-23",
+        "examples",
+        "python"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d2",
+      "p": "sample_bank_frontend/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "sample_bank_frontend",
+        "ui",
+        "py-workshop-05-23",
+        "examples",
+        "python"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 4
+  }
+}

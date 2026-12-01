@@ -1,0 +1,5642 @@
+{
+  "schema": "sdt.repo-graph-index/1",
+  "graph_schema": "sdt.repo-graph/1",
+  "owner": "Sudeeparyan",
+  "counts": {
+    "originals": 97,
+    "flagships": 12,
+    "forks_summarized": 135,
+    "total_nodes": 678,
+    "total_arcs": 789
+  },
+  "repos": {
+    "3d-car": {
+      "repo": "3d-car",
+      "graph_file": "graphs/3d-car.json",
+      "group": "E",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 19,
+      "edges": 23,
+      "arcs": 23,
+      "districts": 12,
+      "bytes": 8378,
+      "gzip_bytes": 1072,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "run.py",
+          "viewer.html",
+          "Mustang_Gift_Package.zip",
+          "PACKAGE_SHA256SUMS.txt"
+        ],
+        "summary": "19 nodes across 12 district(s) (config, html, json); 23 arc(s)."
+      }
+    },
+    "AI_2027": {
+      "repo": "AI_2027",
+      "graph_file": "graphs/AI_2027.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 9,
+      "edges": 8,
+      "arcs": 8,
+      "districts": 8,
+      "bytes": 4281,
+      "gzip_bytes": 696,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "CODEBASE_GUIDE.md",
+          "README.md",
+          "context/module",
+          "curriculum/module"
+        ],
+        "summary": "9 nodes across 8 district(s) (markdown, notebook); 8 arc(s)."
+      }
+    },
+    "AI_Academy": {
+      "repo": "AI_Academy",
+      "graph_file": "graphs/AI_Academy.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "typescript",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 3,
+      "bytes": 2666,
+      "gzip_bytes": 674,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "entrypoint",
+          "ui"
+        ],
+        "entrypoints": [
+          "Client/src/App.tsx",
+          "Server/app/main.py",
+          "Client/build_and_transfer.ps1",
+          "Client/src/data/mockData.ts"
+        ],
+        "summary": "6 nodes across 3 district(s) (html, powershell, python); 5 arc(s); flagship machine: The Academy Request Path."
+      }
+    },
+    "AI_Assignments": {
+      "repo": "AI_Assignments",
+      "graph_file": "graphs/AI_Assignments.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "mixed",
+      "nodes": 0,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 0,
+      "bytes": 435,
+      "gzip_bytes": 237,
+      "truncated": false,
+      "wall_map": {
+        "layers": [],
+        "entrypoints": [],
+        "summary": "Empty or anonymized seed repository (0 nodes, 0 arcs)."
+      }
+    },
+    "AI_Implementation": {
+      "repo": "AI_Implementation",
+      "graph_file": "graphs/AI_Implementation.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 11,
+      "edges": 26,
+      "arcs": 26,
+      "districts": 11,
+      "bytes": 6252,
+      "gzip_bytes": 823,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "adk-deploy-agents-samples-master/module",
+          "adk-rag-agent/module",
+          "adk-voice-agent/module",
+          "deploy-adk-agent-engine/module"
+        ],
+        "summary": "11 nodes across 11 district(s) (markdown, python); 26 arc(s)."
+      }
+    },
+    "AI_Knowledge_Base": {
+      "repo": "AI_Knowledge_Base",
+      "graph_file": "graphs/AI_Knowledge_Base.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "html",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1192,
+      "gzip_bytes": 434,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md",
+          "chatbot/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (html, markdown); 1 arc(s)."
+      }
+    },
+    "AI_Learnings_HandsOn": {
+      "repo": "AI_Learnings_HandsOn",
+      "graph_file": "graphs/AI_Learnings_HandsOn.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "mixed",
+      "nodes": 0,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 0,
+      "bytes": 441,
+      "gzip_bytes": 244,
+      "truncated": false,
+      "wall_map": {
+        "layers": [],
+        "entrypoints": [],
+        "summary": "Empty or anonymized seed repository (0 nodes, 0 arcs)."
+      }
+    },
+    "API-design": {
+      "repo": "API-design",
+      "graph_file": "graphs/API-design.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 4,
+      "bytes": 2117,
+      "gzip_bytes": 525,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "aws/module",
+          "final/module",
+          "local/module"
+        ],
+        "summary": "4 nodes across 4 district(s) (javascript, markdown); 3 arc(s)."
+      }
+    },
+    "AWS": {
+      "repo": "AWS",
+      "graph_file": "graphs/AWS.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 11,
+      "edges": 26,
+      "arcs": 26,
+      "districts": 11,
+      "bytes": 6238,
+      "gzip_bytes": 825,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "adk-deploy-agents-samples-master/module",
+          "adk-rag-agent/module",
+          "adk-voice-agent/module",
+          "deploy-adk-agent-engine/module"
+        ],
+        "summary": "11 nodes across 11 district(s) (markdown, python); 26 arc(s)."
+      }
+    },
+    "AWS_Integration": {
+      "repo": "AWS_Integration",
+      "graph_file": "graphs/AWS_Integration.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 13,
+      "edges": 10,
+      "arcs": 10,
+      "districts": 3,
+      "bytes": 4517,
+      "gzip_bytes": 793,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "config",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "principal_agent_aws.py",
+          "AWS_SETUP_GUIDE.md",
+          "IMPLEMENTATION_SUMMARY.md",
+          "INDEX.md"
+        ],
+        "summary": "13 nodes across 3 district(s) (batch, config, markdown); 10 arc(s)."
+      }
+    },
+    "AgentMarketPlace": {
+      "repo": "AgentMarketPlace",
+      "graph_file": "graphs/AgentMarketPlace.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "typescript",
+      "nodes": 3,
+      "edges": 2,
+      "arcs": 2,
+      "districts": 3,
+      "bytes": 1566,
+      "gzip_bytes": 490,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "frontend/module",
+          "plan-agentVerse.prompt.md",
+          "backend/module"
+        ],
+        "summary": "3 nodes across 3 district(s) (markdown, tsx, typescript); 2 arc(s)."
+      }
+    },
+    "Bank_service": {
+      "repo": "Bank_service",
+      "graph_file": "graphs/Bank_service.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 3,
+      "bytes": 2074,
+      "gzip_bytes": 542,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "sample_bank_frontend/module",
+          "LICENSE",
+          "README.md",
+          "bank_service/module"
+        ],
+        "summary": "4 nodes across 3 district(s) (markdown, mixed); 3 arc(s)."
+      }
+    },
+    "Bootstrap": {
+      "repo": "Bootstrap",
+      "graph_file": "graphs/Bootstrap.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "html",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1156,
+      "gzip_bytes": 417,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "bootstrap/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (html, markdown); 1 arc(s)."
+      }
+    },
+    "ChatBot": {
+      "repo": "ChatBot",
+      "graph_file": "graphs/ChatBot.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 10,
+      "edges": 22,
+      "arcs": 22,
+      "districts": 2,
+      "bytes": 4584,
+      "gzip_bytes": 725,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "config",
+          "data",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "app.py",
+          "main.py",
+          "llm.py",
+          "Setup Instructions.pdf"
+        ],
+        "summary": "10 nodes across 2 district(s) (batch, config, docs); 22 arc(s)."
+      }
+    },
+    "DSA": {
+      "repo": "DSA",
+      "graph_file": "graphs/DSA.json",
+      "group": "G",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 24,
+      "edges": 23,
+      "arcs": 23,
+      "districts": 8,
+      "bytes": 8375,
+      "gzip_bytes": 1213,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "content/catalog.json",
+          "content/lessons/two-sum.json",
+          "lessons/build.py",
+          "lessons/engine/core.py"
+        ],
+        "summary": "24 nodes across 8 district(s) (javascript, json, markdown); 23 arc(s); flagship machine: The Lesson Recorder."
+      }
+    },
+    "DSW-Local-RAG": {
+      "repo": "DSW-Local-RAG",
+      "graph_file": "graphs/DSW-Local-RAG.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 11,
+      "edges": 10,
+      "arcs": 10,
+      "districts": 2,
+      "bytes": 3989,
+      "gzip_bytes": 808,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "main.py",
+          "rag_cli.py",
+          "local_rag_system.py",
+          "compliance-rag-assistant/compliance_utils.py"
+        ],
+        "summary": "11 nodes across 2 district(s) (config, markdown, notebook); 10 arc(s); flagship machine: The Open-Book Exam."
+      }
+    },
+    "DV": {
+      "repo": "DV",
+      "graph_file": "graphs/DV.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 3,
+      "bytes": 2666,
+      "gzip_bytes": 594,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "index.html",
+          "package.json"
+        ],
+        "summary": "6 nodes across 3 district(s) (html, javascript, json); 5 arc(s)."
+      }
+    },
+    "Data_Visualization": {
+      "repo": "Data_Visualization",
+      "graph_file": "graphs/Data_Visualization.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1149,
+      "gzip_bytes": 406,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "Client/module",
+          "server/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (javascript, jsx); 1 arc(s)."
+      }
+    },
+    "DevOps_learning": {
+      "repo": "DevOps_learning",
+      "graph_file": "graphs/DevOps_learning.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 13,
+      "edges": 12,
+      "arcs": 12,
+      "districts": 13,
+      "bytes": 6608,
+      "gzip_bytes": 927,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "demo-kubernetes-components/module",
+          "README.md",
+          "basic-kubectl-commands/module",
+          "container-communication-k8s-networking/module"
+        ],
+        "summary": "13 nodes across 13 district(s) (markdown, mixed); 12 arc(s)."
+      }
+    },
+    "ECOMMERCE": {
+      "repo": "ECOMMERCE",
+      "graph_file": "graphs/ECOMMERCE.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 5,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 3,
+      "bytes": 2275,
+      "gzip_bytes": 534,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "entrypoint",
+          "ui"
+        ],
+        "entrypoints": [
+          "App.js",
+          "components/module",
+          "pages/module",
+          "README.md"
+        ],
+        "summary": "5 nodes across 3 district(s) (javascript, jsx, markdown); 5 arc(s)."
+      }
+    },
+    "GRASP": {
+      "repo": "GRASP",
+      "graph_file": "graphs/GRASP.json",
+      "group": "D",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 8,
+      "edges": 8,
+      "arcs": 8,
+      "districts": 5,
+      "bytes": 3736,
+      "gzip_bytes": 803,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "data",
+          "service"
+        ],
+        "entrypoints": [
+          "Final_submission/python/grasp_agent.py",
+          "Final_submission/python/environments.py",
+          "Final_submission/python/knowledge_base.py",
+          "Final_submission/python/metrics.py"
+        ],
+        "summary": "8 nodes across 5 district(s) (json, python); 8 arc(s); flagship machine: The Seven-Step Driving Brain."
+      }
+    },
+    "Google_Prototype": {
+      "repo": "Google_Prototype",
+      "graph_file": "graphs/Google_Prototype.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "typescript",
+      "nodes": 14,
+      "edges": 19,
+      "arcs": 19,
+      "districts": 3,
+      "bytes": 5854,
+      "gzip_bytes": 815,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "App.tsx",
+          "constants.ts",
+          "types.ts",
+          "services/module"
+        ],
+        "summary": "14 nodes across 3 district(s) (css, html, json); 19 arc(s)."
+      }
+    },
+    "HackStartPrototype": {
+      "repo": "HackStartPrototype",
+      "graph_file": "graphs/HackStartPrototype.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1149,
+      "gzip_bytes": 423,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "Prototype submission.pptx"
+        ],
+        "summary": "2 nodes across 1 district(s) (markdown, mixed); 1 arc(s)."
+      }
+    },
+    "Hooks": {
+      "repo": "Hooks",
+      "graph_file": "graphs/Hooks.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 3,
+      "bytes": 2000,
+      "gzip_bytes": 531,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "package.json",
+          "src/module"
+        ],
+        "summary": "4 nodes across 3 district(s) (javascript, json, jsx); 3 arc(s)."
+      }
+    },
+    "HotelBooking": {
+      "repo": "HotelBooking",
+      "graph_file": "graphs/HotelBooking.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 4,
+      "bytes": 2660,
+      "gzip_bytes": 593,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "Dockerfile",
+          "README.md",
+          "kubernetes/module"
+        ],
+        "summary": "6 nodes across 4 district(s) (docker, javascript, json); 5 arc(s)."
+      }
+    },
+    "ICARE": {
+      "repo": "ICARE",
+      "graph_file": "graphs/ICARE.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 17,
+      "edges": 40,
+      "arcs": 40,
+      "districts": 5,
+      "bytes": 8185,
+      "gzip_bytes": 1001,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "data",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "demo_icare_principal_full.py",
+          "icare_principal/agent.py",
+          "icare_principal/child_agents/control_child.py",
+          "icare_principal/child_agents/planning_child.py"
+        ],
+        "summary": "17 nodes across 5 district(s) (python); 40 arc(s); flagship machine: The Three-Tier Command Chain."
+      }
+    },
+    "MCP_Chatbot_exmaples": {
+      "repo": "MCP_Chatbot_exmaples",
+      "graph_file": "graphs/MCP_Chatbot_exmaples.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 783,
+      "gzip_bytes": 348,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md"
+        ],
+        "summary": "1 nodes across 1 district(s) (markdown); 0 arc(s)."
+      }
+    },
+    "MLOps_Data_Visualization": {
+      "repo": "MLOps_Data_Visualization",
+      "graph_file": "graphs/MLOps_Data_Visualization.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 5,
+      "bytes": 2826,
+      "gzip_bytes": 619,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "Client/module",
+          "ML/module",
+          "README.md",
+          "docker-compose.yml"
+        ],
+        "summary": "6 nodes across 5 district(s) (javascript, markdown, tsx); 5 arc(s)."
+      }
+    },
+    "NCI-Thesis": {
+      "repo": "NCI-Thesis",
+      "graph_file": "graphs/NCI-Thesis.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 3,
+      "edges": 2,
+      "arcs": 2,
+      "districts": 1,
+      "bytes": 1412,
+      "gzip_bytes": 456,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/notebook",
+          "layers/python",
+          "layers/tex"
+        ],
+        "summary": "3 nodes across 1 district(s) (notebook, python, tex); 2 arc(s)."
+      }
+    },
+    "Neetcode150": {
+      "repo": "Neetcode150",
+      "graph_file": "graphs/Neetcode150.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 21,
+      "edges": 20,
+      "arcs": 20,
+      "districts": 20,
+      "bytes": 9389,
+      "gzip_bytes": 1154,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "01_Arrays_&_Hashing/module",
+          "02_Two_Pointers/module",
+          "03_Sliding_Window/module",
+          "04_Stack/module"
+        ],
+        "summary": "21 nodes across 20 district(s) (markdown, python); 20 arc(s)."
+      }
+    },
+    "Personal-App": {
+      "repo": "Personal-App",
+      "graph_file": "graphs/Personal-App.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "typescript",
+      "nodes": 22,
+      "edges": 45,
+      "arcs": 45,
+      "districts": 6,
+      "bytes": 10282,
+      "gzip_bytes": 1120,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "App.tsx",
+          "constants.ts",
+          "contexts/module",
+          "example/module"
+        ],
+        "summary": "22 nodes across 6 district(s) (docker, html, json); 45 arc(s)."
+      }
+    },
+    "Personal_PPT": {
+      "repo": "Personal_PPT",
+      "graph_file": "graphs/Personal_PPT.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "docs",
+      "nodes": 8,
+      "edges": 7,
+      "arcs": 7,
+      "districts": 1,
+      "bytes": 3212,
+      "gzip_bytes": 648,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "Agents.zip",
+          "DV_Catalyst'23 Finale.pptx",
+          "Final_Personal_PPT.pptx",
+          "HealthCard4070512268.pdf"
+        ],
+        "summary": "8 nodes across 1 district(s) (docs, markdown, mixed); 7 arc(s)."
+      }
+    },
+    "Planner_drag-and-drop": {
+      "repo": "Planner_drag-and-drop",
+      "graph_file": "graphs/Planner_drag-and-drop.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 6,
+      "edges": 7,
+      "arcs": 7,
+      "districts": 2,
+      "bytes": 2698,
+      "gzip_bytes": 586,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "server.js",
+          "views/module",
+          "README.md",
+          "package.json"
+        ],
+        "summary": "6 nodes across 2 district(s) (javascript, json, markdown); 7 arc(s)."
+      }
+    },
+    "Planner_final": {
+      "repo": "Planner_final",
+      "graph_file": "graphs/Planner_final.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 7,
+      "edges": 11,
+      "arcs": 11,
+      "districts": 2,
+      "bytes": 3196,
+      "gzip_bytes": 601,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "server.js",
+          "server1.js",
+          "views/module",
+          "README.md"
+        ],
+        "summary": "7 nodes across 2 district(s) (javascript, json, markdown); 11 arc(s)."
+      }
+    },
+    "PythonLearning": {
+      "repo": "PythonLearning",
+      "graph_file": "graphs/PythonLearning.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 745,
+      "gzip_bytes": 337,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md"
+        ],
+        "summary": "1 nodes across 1 district(s) (markdown); 0 arc(s)."
+      }
+    },
+    "Quadcopter": {
+      "repo": "Quadcopter",
+      "graph_file": "graphs/Quadcopter.json",
+      "group": "E",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "docs",
+      "nodes": 3,
+      "edges": 2,
+      "arcs": 2,
+      "districts": 1,
+      "bytes": 1420,
+      "gzip_bytes": 430,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "REPORT.docx",
+          "code.txt"
+        ],
+        "summary": "3 nodes across 1 district(s) (docs, markdown, text); 2 arc(s)."
+      }
+    },
+    "React": {
+      "repo": "React",
+      "graph_file": "graphs/React.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 3,
+      "bytes": 2000,
+      "gzip_bytes": 530,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "package.json",
+          "src/module"
+        ],
+        "summary": "4 nodes across 3 district(s) (javascript, json, jsx); 3 arc(s)."
+      }
+    },
+    "Resturant-idea": {
+      "repo": "Resturant-idea",
+      "graph_file": "graphs/Resturant-idea.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 3,
+      "bytes": 2004,
+      "gzip_bytes": 521,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "frontend/module",
+          "README.md",
+          "plan.md",
+          "backend/module"
+        ],
+        "summary": "4 nodes across 3 district(s) (javascript, jsx, markdown); 3 arc(s)."
+      }
+    },
+    "Rover-": {
+      "repo": "Rover-",
+      "graph_file": "graphs/Rover-.json",
+      "group": "E",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "docs",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1081,
+      "gzip_bytes": 391,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "REPORT.docx"
+        ],
+        "summary": "2 nodes across 1 district(s) (docs, markdown); 1 arc(s)."
+      }
+    },
+    "S-Movies": {
+      "repo": "S-Movies",
+      "graph_file": "graphs/S-Movies.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "html",
+      "nodes": 3,
+      "edges": 2,
+      "arcs": 2,
+      "districts": 3,
+      "bytes": 1483,
+      "gzip_bytes": 447,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "bower_components/module",
+          "index.html",
+          "src/module"
+        ],
+        "summary": "3 nodes across 3 district(s) (html); 2 arc(s)."
+      }
+    },
+    "S-cart": {
+      "repo": "S-cart",
+      "graph_file": "graphs/S-cart.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "html",
+      "nodes": 5,
+      "edges": 4,
+      "arcs": 4,
+      "districts": 2,
+      "bytes": 2085,
+      "gzip_bytes": 512,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "s-cart/module",
+          "README.md",
+          "package.json",
+          "category.json"
+        ],
+        "summary": "5 nodes across 2 district(s) (html, json, markdown); 4 arc(s)."
+      }
+    },
+    "SecondBrain": {
+      "repo": "SecondBrain",
+      "graph_file": "graphs/SecondBrain.json",
+      "group": "A",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "local-ast",
+      "primary_language": "python",
+      "nodes": 35,
+      "edges": 55,
+      "arcs": 55,
+      "districts": 9,
+      "bytes": 16068,
+      "gzip_bytes": 2291,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "config",
+          "data",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "LEVELS.md",
+          "README.md",
+          "maps/README.md",
+          ".claude/agents/librarian.md"
+        ],
+        "summary": "35 nodes across 9 district(s) (config, markdown, python); 55 arc(s); flagship machine: The Librarian's Desk."
+      }
+    },
+    "Simple_AI_Chatbot": {
+      "repo": "Simple_AI_Chatbot",
+      "graph_file": "graphs/Simple_AI_Chatbot.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "css",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1132,
+      "gzip_bytes": 405,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "client/module",
+          "server/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (css, jsx); 1 arc(s)."
+      }
+    },
+    "Stencil_learnings": {
+      "repo": "Stencil_learnings",
+      "graph_file": "graphs/Stencil_learnings.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "typescript",
+      "nodes": 8,
+      "edges": 7,
+      "arcs": 7,
+      "districts": 4,
+      "bytes": 3518,
+      "gzip_bytes": 643,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "LICENSE",
+          "package.json",
+          "readme.md",
+          "src/module"
+        ],
+        "summary": "8 nodes across 4 district(s) (json, markdown, typescript); 7 arc(s)."
+      }
+    },
+    "Sudeep-DigitalTwin": {
+      "repo": "Sudeep-DigitalTwin",
+      "graph_file": "graphs/Sudeep-DigitalTwin.json",
+      "group": "A",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 17,
+      "edges": 12,
+      "arcs": 12,
+      "districts": 9,
+      "bytes": 6574,
+      "gzip_bytes": 853,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "AGENTS.md",
+          "BOARD.md",
+          "CLAUDE.md",
+          "_board/module"
+        ],
+        "summary": "17 nodes across 9 district(s) (json, markdown, python); 12 arc(s)."
+      }
+    },
+    "Sudeep-wiki": {
+      "repo": "Sudeep-wiki",
+      "graph_file": "graphs/Sudeep-wiki.json",
+      "group": "A",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 781,
+      "gzip_bytes": 344,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md"
+        ],
+        "summary": "1 nodes across 1 district(s) (markdown); 0 arc(s)."
+      }
+    },
+    "SudeepCart": {
+      "repo": "SudeepCart",
+      "graph_file": "graphs/SudeepCart.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 11,
+      "edges": 19,
+      "arcs": 19,
+      "districts": 5,
+      "bytes": 5309,
+      "gzip_bytes": 811,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "server.js",
+          "docker-compose.yml",
+          "kubernetes/module",
+          "prometheus/module"
+        ],
+        "summary": "11 nodes across 5 district(s) (docker, javascript, json); 19 arc(s)."
+      }
+    },
+    "Sudeep_Report": {
+      "repo": "Sudeep_Report",
+      "graph_file": "graphs/Sudeep_Report.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "tex",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 2,
+      "bytes": 1839,
+      "gzip_bytes": 529,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "Sudeep_Overleaf_Submission.zip",
+          "sudeep report (1).docx",
+          "Sudeep_Overleaf_Project/module"
+        ],
+        "summary": "4 nodes across 2 district(s) (docs, markdown, tex); 3 arc(s)."
+      }
+    },
+    "Sudeep_final_submission": {
+      "repo": "Sudeep_final_submission",
+      "graph_file": "graphs/Sudeep_final_submission.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 15,
+      "edges": 19,
+      "arcs": 19,
+      "districts": 7,
+      "bytes": 6146,
+      "gzip_bytes": 975,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "backend/app/main.py",
+          "frontend/src/pages/DocumentsPage.tsx",
+          "backend/app/services/rag_service.py",
+          "backend/app/config.py"
+        ],
+        "summary": "15 nodes across 7 district(s) (batch, markdown, python); 19 arc(s); flagship machine: The Converter Gate."
+      }
+    },
+    "Sustainify": {
+      "repo": "Sustainify",
+      "graph_file": "graphs/Sustainify.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 8,
+      "edges": 7,
+      "arcs": 7,
+      "districts": 3,
+      "bytes": 3389,
+      "gzip_bytes": 649,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "eslint.config.js",
+          "index.html"
+        ],
+        "summary": "8 nodes across 3 district(s) (html, javascript, json); 7 arc(s)."
+      }
+    },
+    "TRACE": {
+      "repo": "TRACE",
+      "graph_file": "graphs/TRACE.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 15,
+      "edges": 20,
+      "arcs": 20,
+      "districts": 4,
+      "bytes": 6044,
+      "gzip_bytes": 1005,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "config",
+          "data",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "AWS/aws-production/05-step-functions/self-healing-workflow.json",
+          "principal_agent/agent.py",
+          "AWS/aws-production/03-lambda-tools/health_monitor/handler.py",
+          "client/server/agent_integration.py"
+        ],
+        "summary": "15 nodes across 4 district(s) (batch, config, json); 20 arc(s); flagship machine: The Self-Healing Control Room."
+      }
+    },
+    "Template-ResumeBuilder": {
+      "repo": "Template-ResumeBuilder",
+      "graph_file": "graphs/Template-ResumeBuilder.json",
+      "group": "C",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 4,
+      "bytes": 2751,
+      "gzip_bytes": 570,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "CLAUDE.md",
+          "README.md",
+          "START_HERE.md",
+          "context/module"
+        ],
+        "summary": "6 nodes across 4 district(s) (markdown, python); 5 arc(s)."
+      }
+    },
+    "Transformer-Neural-Network": {
+      "repo": "Transformer-Neural-Network",
+      "graph_file": "graphs/Transformer-Neural-Network.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 14,
+      "edges": 24,
+      "arcs": 24,
+      "districts": 3,
+      "bytes": 6787,
+      "gzip_bytes": 881,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "data",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "Layer_Normalization.ipynb",
+          "Mutlihead_Attention.ipynb",
+          "Positional_Encoding_in_Transformer_neural_networks.ipynb",
+          "Self_Attention_for_Transformer_Neural_Networks.ipynb"
+        ],
+        "summary": "14 nodes across 3 district(s) (markdown, notebook, python); 24 arc(s)."
+      }
+    },
+    "UniFund": {
+      "repo": "UniFund",
+      "graph_file": "graphs/UniFund.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "typescript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 4,
+      "bytes": 1936,
+      "gzip_bytes": 524,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "frontend/module",
+          "PROJECT_REPORT.md",
+          "backend/module",
+          "test_receipts/module"
+        ],
+        "summary": "4 nodes across 4 district(s) (markdown, tsx, typescript); 3 arc(s)."
+      }
+    },
+    "UniFund-Cityupstart": {
+      "repo": "UniFund-Cityupstart",
+      "graph_file": "graphs/UniFund-Cityupstart.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "javascript",
+      "nodes": 12,
+      "edges": 16,
+      "arcs": 16,
+      "districts": 4,
+      "bytes": 5161,
+      "gzip_bytes": 923,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "data",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "backend-python/routers/chatbot_router.py",
+          "backend-python/routers/simulate_router.py",
+          "backend-python/services/eval_service.py",
+          "frontend-react/src/data/knowledgeBase.js"
+        ],
+        "summary": "12 nodes across 4 district(s) (javascript, jsx, markdown); 16 arc(s); flagship machine: The Agent Level-Up Lab."
+      }
+    },
+    "VisionIreland_DUB14": {
+      "repo": "VisionIreland_DUB14",
+      "graph_file": "graphs/VisionIreland_DUB14.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 14,
+      "edges": 20,
+      "arcs": 20,
+      "districts": 3,
+      "bytes": 6048,
+      "gzip_bytes": 933,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "service"
+        ],
+        "entrypoints": [
+          "Kiro_gen/backend/src/bedrock_analysis/narrative_generator.py",
+          "Kiro_gen/backend/src/pdf_processing/extractor.py",
+          "Kiro_gen/backend/src/processing/pipeline_orchestrator.py",
+          "Kiro_gen/backend/src/bedrock_analysis/character_identifier.py"
+        ],
+        "summary": "14 nodes across 3 district(s) (python); 20 arc(s); flagship machine: The Comic Narrator."
+      }
+    },
+    "WeatherApp": {
+      "repo": "WeatherApp",
+      "graph_file": "graphs/WeatherApp.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 763,
+      "gzip_bytes": 340,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md"
+        ],
+        "summary": "1 nodes across 1 district(s) (markdown); 0 arc(s)."
+      }
+    },
+    "WeatherApp.github.io": {
+      "repo": "WeatherApp.github.io",
+      "graph_file": "graphs/WeatherApp.github.io.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 14,
+      "edges": 22,
+      "arcs": 22,
+      "districts": 2,
+      "bytes": 5959,
+      "gzip_bytes": 785,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "server.js",
+          "reset.css",
+          "copy.js",
+          "export.js"
+        ],
+        "summary": "14 nodes across 2 district(s) (css, html, javascript); 22 arc(s)."
+      }
+    },
+    "Zomato": {
+      "repo": "Zomato",
+      "graph_file": "graphs/Zomato.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 5,
+      "edges": 4,
+      "arcs": 4,
+      "districts": 3,
+      "bytes": 2338,
+      "gzip_bytes": 577,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "desktop.ini",
+          "package.json"
+        ],
+        "summary": "5 nodes across 3 district(s) (javascript, json, jsx); 4 arc(s)."
+      }
+    },
+    "Zomatoapi": {
+      "repo": "Zomatoapi",
+      "graph_file": "graphs/Zomatoapi.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1056,
+      "gzip_bytes": 394,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "entrypoint"
+        ],
+        "entrypoints": [
+          "app.js",
+          "package.json"
+        ],
+        "summary": "2 nodes across 1 district(s) (javascript, json); 1 arc(s)."
+      }
+    },
+    "a-resume-builder": {
+      "repo": "a-resume-builder",
+      "graph_file": "graphs/a-resume-builder.json",
+      "group": "C",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 12,
+      "edges": 11,
+      "arcs": 11,
+      "districts": 4,
+      "bytes": 4899,
+      "gzip_bytes": 774,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "career-dashboard/module",
+          "AGENTS.md",
+          "Check Workspace.cmd",
+          "Check Workspace.command"
+        ],
+        "summary": "12 nodes across 4 district(s) (batch, markdown, python); 11 arc(s)."
+      }
+    },
+    "accessibility-auditor": {
+      "repo": "accessibility-auditor",
+      "graph_file": "graphs/accessibility-auditor.json",
+      "group": "B",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "javascript",
+      "nodes": 8,
+      "edges": 9,
+      "arcs": 9,
+      "districts": 3,
+      "bytes": 3499,
+      "gzip_bytes": 752,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "config",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "local/src/api/server.js",
+          "local/src/orchestrator/job-manager.js",
+          "local/dashboard/src/components/ScoreGauge.jsx",
+          "local/src/analyzer/combiner.js"
+        ],
+        "summary": "8 nodes across 3 district(s) (javascript, jsx, markdown); 9 arc(s); flagship machine: The Two-Auditor Audit."
+      }
+    },
+    "aimoney": {
+      "repo": "aimoney",
+      "graph_file": "graphs/aimoney.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 3,
+      "bytes": 2645,
+      "gzip_bytes": 588,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "client/module",
+          "GEMINI.md",
+          "README.md",
+          "devserver.sh"
+        ],
+        "summary": "6 nodes across 3 district(s) (jsx, markdown, python); 5 arc(s)."
+      }
+    },
+    "automation": {
+      "repo": "automation",
+      "graph_file": "graphs/automation.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1063,
+      "gzip_bytes": 386,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "number.txt",
+          "update_number.py"
+        ],
+        "summary": "2 nodes across 1 district(s) (python, text); 1 arc(s)."
+      }
+    },
+    "dileep": {
+      "repo": "dileep",
+      "graph_file": "graphs/dileep.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 755,
+      "gzip_bytes": 334,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md"
+        ],
+        "summary": "1 nodes across 1 district(s) (markdown); 0 arc(s)."
+      }
+    },
+    "durga": {
+      "repo": "durga",
+      "graph_file": "graphs/durga.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "typescript",
+      "nodes": 11,
+      "edges": 13,
+      "arcs": 13,
+      "districts": 2,
+      "bytes": 4477,
+      "gzip_bytes": 708,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "App.tsx",
+          "components/module",
+          "constants.ts",
+          "README.md"
+        ],
+        "summary": "11 nodes across 2 district(s) (html, json, markdown); 13 arc(s)."
+      }
+    },
+    "hardware": {
+      "repo": "hardware",
+      "graph_file": "graphs/hardware.json",
+      "group": "E",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 8,
+      "edges": 7,
+      "arcs": 7,
+      "districts": 1,
+      "bytes": 3036,
+      "gzip_bytes": 565,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "ColorPickerScript.py",
+          "LaneDetectionModule.py",
+          "MainRobotLane.py",
+          "MotorModule.py"
+        ],
+        "summary": "8 nodes across 1 district(s) (markdown, python); 7 arc(s)."
+      }
+    },
+    "js2": {
+      "repo": "js2",
+      "graph_file": "graphs/js2.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1263,
+      "gzip_bytes": 447,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "sudeep_webtips_assignments/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (javascript, markdown); 1 arc(s)."
+      }
+    },
+    "langgraph": {
+      "repo": "langgraph",
+      "graph_file": "graphs/langgraph.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 4,
+      "bytes": 2032,
+      "gzip_bytes": 511,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "human-loop/module",
+          "research-assistant/module",
+          "state-memory/module"
+        ],
+        "summary": "4 nodes across 4 district(s) (markdown, notebook); 3 arc(s)."
+      }
+    },
+    "loginapi": {
+      "repo": "loginapi",
+      "graph_file": "graphs/loginapi.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 3,
+      "bytes": 1999,
+      "gzip_bytes": 530,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "package.json",
+          "src/module"
+        ],
+        "summary": "4 nodes across 3 district(s) (javascript, json, jsx); 3 arc(s)."
+      }
+    },
+    "loginkey": {
+      "repo": "loginkey",
+      "graph_file": "graphs/loginkey.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 761,
+      "gzip_bytes": 333,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "loginapp/module"
+        ],
+        "summary": "1 nodes across 1 district(s) (javascript); 0 arc(s)."
+      }
+    },
+    "nodeapi": {
+      "repo": "nodeapi",
+      "graph_file": "graphs/nodeapi.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "mixed",
+      "nodes": 0,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 0,
+      "bytes": 428,
+      "gzip_bytes": 230,
+      "truncated": false,
+      "wall_map": {
+        "layers": [],
+        "entrypoints": [],
+        "summary": "Empty or anonymized seed repository (0 nodes, 0 arcs)."
+      }
+    },
+    "peer-collab-10": {
+      "repo": "peer-collab-10",
+      "graph_file": "graphs/peer-collab-10.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 1,
+      "bytes": 1756,
+      "gzip_bytes": 484,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/notebook",
+          "layers/batch",
+          "layers/javascript",
+          "layers/python"
+        ],
+        "summary": "4 nodes across 1 district(s) (batch, javascript, notebook); 3 arc(s)."
+      }
+    },
+    "peer-collab-11": {
+      "repo": "peer-collab-11",
+      "graph_file": "graphs/peer-collab-11.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 3,
+      "edges": 2,
+      "arcs": 2,
+      "districts": 1,
+      "bytes": 1407,
+      "gzip_bytes": 439,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python",
+          "layers/notebook",
+          "layers/tex"
+        ],
+        "summary": "3 nodes across 1 district(s) (notebook, python, tex); 2 arc(s)."
+      }
+    },
+    "peer-collab-12": {
+      "repo": "peer-collab-12",
+      "graph_file": "graphs/peer-collab-12.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1080,
+      "gzip_bytes": 394,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python",
+          "layers/html"
+        ],
+        "summary": "2 nodes across 1 district(s) (html, python); 1 arc(s)."
+      }
+    },
+    "peer-collab-13": {
+      "repo": "peer-collab-13",
+      "graph_file": "graphs/peer-collab-13.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "mixed",
+      "nodes": 0,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 0,
+      "bytes": 435,
+      "gzip_bytes": 233,
+      "truncated": false,
+      "wall_map": {
+        "layers": [],
+        "entrypoints": [],
+        "summary": "Empty or anonymized seed repository (0 nodes, 0 arcs)."
+      }
+    },
+    "peer-collab-14": {
+      "repo": "peer-collab-14",
+      "graph_file": "graphs/peer-collab-14.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "mixed",
+      "nodes": 0,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 0,
+      "bytes": 435,
+      "gzip_bytes": 233,
+      "truncated": false,
+      "wall_map": {
+        "layers": [],
+        "entrypoints": [],
+        "summary": "Empty or anonymized seed repository (0 nodes, 0 arcs)."
+      }
+    },
+    "peer-collab-3": {
+      "repo": "peer-collab-3",
+      "graph_file": "graphs/peer-collab-3.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "notebook",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 1,
+      "bytes": 1744,
+      "gzip_bytes": 474,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/notebook",
+          "layers/css",
+          "layers/python",
+          "layers/typescript"
+        ],
+        "summary": "4 nodes across 1 district(s) (css, notebook, python); 3 arc(s)."
+      }
+    },
+    "peer-collab-4": {
+      "repo": "peer-collab-4",
+      "graph_file": "graphs/peer-collab-4.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 760,
+      "gzip_bytes": 337,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python"
+        ],
+        "summary": "1 nodes across 1 district(s) (python); 0 arc(s)."
+      }
+    },
+    "peer-collab-5": {
+      "repo": "peer-collab-5",
+      "graph_file": "graphs/peer-collab-5.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 760,
+      "gzip_bytes": 338,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python"
+        ],
+        "summary": "1 nodes across 1 district(s) (python); 0 arc(s)."
+      }
+    },
+    "peer-collab-6": {
+      "repo": "peer-collab-6",
+      "graph_file": "graphs/peer-collab-6.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1071,
+      "gzip_bytes": 393,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python",
+          "layers/tex"
+        ],
+        "summary": "2 nodes across 1 district(s) (python, tex); 1 arc(s)."
+      }
+    },
+    "peer-collab-7": {
+      "repo": "peer-collab-7",
+      "graph_file": "graphs/peer-collab-7.json",
+      "group": "B",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 4,
+      "edges": 3,
+      "arcs": 3,
+      "districts": 1,
+      "bytes": 1745,
+      "gzip_bytes": 470,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/javascript",
+          "layers/css",
+          "layers/python",
+          "layers/typescript"
+        ],
+        "summary": "4 nodes across 1 district(s) (css, javascript, python); 3 arc(s)."
+      }
+    },
+    "peer-collab-8": {
+      "repo": "peer-collab-8",
+      "graph_file": "graphs/peer-collab-8.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1097,
+      "gzip_bytes": 400,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python",
+          "layers/notebook"
+        ],
+        "summary": "2 nodes across 1 district(s) (notebook, python); 1 arc(s)."
+      }
+    },
+    "peer-collab-9": {
+      "repo": "peer-collab-9",
+      "graph_file": "graphs/peer-collab-9.json",
+      "group": "D",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 3,
+      "edges": 2,
+      "arcs": 2,
+      "districts": 1,
+      "bytes": 1411,
+      "gzip_bytes": 438,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "service"
+        ],
+        "entrypoints": [
+          "layers/python",
+          "layers/batch",
+          "layers/notebook"
+        ],
+        "summary": "3 nodes across 1 district(s) (batch, notebook, python); 2 arc(s)."
+      }
+    },
+    "planner": {
+      "repo": "planner",
+      "graph_file": "graphs/planner.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "ejs",
+      "nodes": 7,
+      "edges": 8,
+      "arcs": 8,
+      "districts": 2,
+      "bytes": 2923,
+      "gzip_bytes": 608,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "data",
+          "docs",
+          "entrypoint",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "server.js",
+          "css.css",
+          "views/module",
+          "README.md"
+        ],
+        "summary": "7 nodes across 2 district(s) (css, ejs, javascript); 8 arc(s)."
+      }
+    },
+    "public-resume-builder": {
+      "repo": "public-resume-builder",
+      "graph_file": "graphs/public-resume-builder.json",
+      "group": "C",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "tex",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 4,
+      "bytes": 2829,
+      "gzip_bytes": 607,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "AGENTS_SKILLS_WORKFLOW.md",
+          "README.md",
+          "SYSTEM_DOCUMENTATION.md",
+          "context/module"
+        ],
+        "summary": "6 nodes across 4 district(s) (markdown, tex); 5 arc(s)."
+      }
+    },
+    "pytohnAssignments": {
+      "repo": "pytohnAssignments",
+      "graph_file": "graphs/pytohnAssignments.json",
+      "group": "G",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "python",
+      "nodes": 22,
+      "edges": 21,
+      "arcs": 21,
+      "districts": 22,
+      "bytes": 9079,
+      "gzip_bytes": 976,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "Assignment_1/module",
+          "Assignment_10/module",
+          "Assignment_11/module",
+          "Assignment_12/module"
+        ],
+        "summary": "22 nodes across 22 district(s) (python, text); 21 arc(s)."
+      }
+    },
+    "reactapp": {
+      "repo": "reactapp",
+      "graph_file": "graphs/reactapp.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1228,
+      "gzip_bytes": 435,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "reactapp/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (javascript, markdown); 1 arc(s)."
+      }
+    },
+    "resume-builder": {
+      "repo": "resume-builder",
+      "graph_file": "graphs/resume-builder.json",
+      "group": "C",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "tex",
+      "nodes": 12,
+      "edges": 18,
+      "arcs": 18,
+      "districts": 9,
+      "bytes": 5920,
+      "gzip_bytes": 824,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "data",
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "config/module",
+          "context/module",
+          "example/module",
+          "interview-prep/module"
+        ],
+        "summary": "12 nodes across 9 district(s) (markdown, python, tex); 18 arc(s)."
+      }
+    },
+    "sim": {
+      "repo": "sim",
+      "graph_file": "graphs/sim.json",
+      "group": "E",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "markdown",
+      "nodes": 1,
+      "edges": 0,
+      "arcs": 0,
+      "districts": 1,
+      "bytes": 734,
+      "gzip_bytes": 327,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs"
+        ],
+        "entrypoints": [
+          "README.md"
+        ],
+        "summary": "1 nodes across 1 district(s) (markdown); 0 arc(s)."
+      }
+    },
+    "smato": {
+      "repo": "smato",
+      "graph_file": "graphs/smato.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1173,
+      "gzip_bytes": 419,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "smatoapi/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (javascript, markdown); 1 arc(s)."
+      }
+    },
+    "smatonodeapi": {
+      "repo": "smatonodeapi",
+      "graph_file": "graphs/smatonodeapi.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 1,
+      "bytes": 1059,
+      "gzip_bytes": 393,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "entrypoint"
+        ],
+        "entrypoints": [
+          "app.js",
+          "package.json"
+        ],
+        "summary": "2 nodes across 1 district(s) (javascript, json); 1 arc(s)."
+      }
+    },
+    "sudeeparyan.github.io": {
+      "repo": "sudeeparyan.github.io",
+      "graph_file": "graphs/sudeeparyan.github.io.json",
+      "group": "A",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 6,
+      "edges": 5,
+      "arcs": 5,
+      "districts": 3,
+      "bytes": 2695,
+      "gzip_bytes": 616,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "index.html",
+          "package.json"
+        ],
+        "summary": "6 nodes across 3 district(s) (html, javascript, json); 5 arc(s)."
+      }
+    },
+    "template-resume-automation": {
+      "repo": "template-resume-automation",
+      "graph_file": "graphs/template-resume-automation.json",
+      "group": "C",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 27,
+      "edges": 30,
+      "arcs": 30,
+      "districts": 7,
+      "bytes": 9799,
+      "gzip_bytes": 1236,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "career-dashboard/backend/services/postings.py",
+          "career-dashboard/backend/services/resume_studio.py",
+          "career-dashboard/backend/pdf_compiler.py",
+          "career-dashboard/backend/scripts/verify_job_url.py"
+        ],
+        "summary": "27 nodes across 7 district(s) (batch, markdown, python); 30 arc(s); flagship machine: The Honest-CV Gate."
+      }
+    },
+    "thesis-project": {
+      "repo": "thesis-project",
+      "graph_file": "graphs/thesis-project.json",
+      "group": "D",
+      "flagship": true,
+      "lab": "flagship",
+      "source": "flagship-spec",
+      "primary_language": "python",
+      "nodes": 9,
+      "edges": 13,
+      "arcs": 13,
+      "districts": 2,
+      "bytes": 3945,
+      "gzip_bytes": 725,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "agent",
+          "entrypoint",
+          "service"
+        ],
+        "entrypoints": [
+          "multi_agent_llm/run_intersection.py",
+          "multi_agent_llm/agent.py",
+          "multi_agent_llm/config.py",
+          "multi_agent_llm/action.py"
+        ],
+        "summary": "9 nodes across 2 district(s) (python, text); 13 arc(s); flagship machine: Two Cars, One Crossing."
+      }
+    },
+    "weather_report": {
+      "repo": "weather_report",
+      "graph_file": "graphs/weather_report.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 2,
+      "edges": 1,
+      "arcs": 1,
+      "districts": 2,
+      "bytes": 1196,
+      "gzip_bytes": 422,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "docs",
+          "service"
+        ],
+        "entrypoints": [
+          "README.md",
+          "report/module"
+        ],
+        "summary": "2 nodes across 2 district(s) (javascript, markdown); 1 arc(s)."
+      }
+    },
+    "zomatoreactapp": {
+      "repo": "zomatoreactapp",
+      "graph_file": "graphs/zomatoreactapp.json",
+      "group": "F",
+      "flagship": false,
+      "lab": "lite",
+      "source": "tree-metadata",
+      "primary_language": "javascript",
+      "nodes": 5,
+      "edges": 4,
+      "arcs": 4,
+      "districts": 3,
+      "bytes": 2346,
+      "gzip_bytes": 581,
+      "truncated": false,
+      "wall_map": {
+        "layers": [
+          "config",
+          "docs",
+          "service",
+          "ui"
+        ],
+        "entrypoints": [
+          "public/module",
+          "README.md",
+          "desktop.ini",
+          "package.json"
+        ],
+        "summary": "5 nodes across 3 district(s) (javascript, json, jsx); 4 arc(s)."
+      }
+    }
+  },
+  "forks": {
+    "AI-Project-Gallery": {
+      "repo": "AI-Project-Gallery",
+      "upstream": "KalyanM45/AI-Project-Gallery",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": []
+    },
+    "Agent-Reach": {
+      "repo": "Agent-Reach",
+      "upstream": "Panniantong/Agent-Reach",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "top_dirs": [
+        "agent_reach",
+        "docs",
+        "scripts",
+        "tests"
+      ]
+    },
+    "AgentHarness": {
+      "repo": "AgentHarness",
+      "upstream": "ApodexAI/AgentHarness",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "top_dirs": [
+        "agent_harness",
+        "assets",
+        "benchmarks",
+        "plugins",
+        "scripts",
+        "workflows"
+      ]
+    },
+    "Agentic-LanggraphCrash-course": {
+      "repo": "Agentic-LanggraphCrash-course",
+      "upstream": "krishnaik06/Agentic-LanggraphCrash-course",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "python"
+      ],
+      "top_dirs": [
+        "1-BasicChatbot",
+        "2-HumanAssistance",
+        "3-Debugging",
+        "4-Multimodal",
+        "Agents"
+      ]
+    },
+    "Ai-Claude-skills": {
+      "repo": "Ai-Claude-skills",
+      "upstream": "anthropics/skills",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "html",
+        "shell",
+        "javascript"
+      ],
+      "top_dirs": [
+        "skills",
+        "spec",
+        "template"
+      ]
+    },
+    "Audio2Face-3D": {
+      "repo": "Audio2Face-3D",
+      "upstream": "NVIDIA/Audio2Face-3D",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "media"
+      ]
+    },
+    "Book-Agentic_Design_Patterns": {
+      "repo": "Book-Agentic_Design_Patterns",
+      "upstream": "AnkunHuang/Agentic_Design_Patterns",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook"
+      ],
+      "top_dirs": [
+        "notebooks"
+      ]
+    },
+    "CLI-Anything": {
+      "repo": "CLI-Anything",
+      "upstream": "HKUDS/CLI-Anything",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "c-",
+        "shell",
+        "javascript",
+        "powershell",
+        "typescript",
+        "swift"
+      ],
+      "top_dirs": [
+        "3MF",
+        "QGIS",
+        "adguardhome",
+        "anygen",
+        "assets",
+        "audacity",
+        "blender",
+        "browser",
+        "calibre",
+        "cc-switch",
+        "chromadb",
+        "cli-anything-plugin"
+      ]
+    },
+    "Chatbot-Using-Langchain": {
+      "repo": "Chatbot-Using-Langchain",
+      "upstream": "KalyanM45/Chatbot-Using-Langchain",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "python"
+      ],
+      "top_dirs": [
+        "Notebook_Experiments"
+      ]
+    },
+    "Claude-Code-Game-Studios": {
+      "repo": "Claude-Code-Game-Studios",
+      "upstream": "Donchitos/Claude-Code-Game-Studios",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "shell",
+      "languages": [
+        "shell",
+        "typescript",
+        "javascript",
+        "awk",
+        "go-template",
+        "gdscript",
+        "html"
+      ],
+      "top_dirs": [
+        "design",
+        "docs",
+        "production",
+        "src",
+        "studio-tests"
+      ]
+    },
+    "DataScienceResources": {
+      "repo": "DataScienceResources",
+      "upstream": "jonathan-bower/DataScienceResources",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": []
+    },
+    "FluidVoice": {
+      "repo": "FluidVoice",
+      "upstream": "altic-dev/FluidVoice",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "swift",
+      "languages": [
+        "swift",
+        "c",
+        "shell"
+      ],
+      "top_dirs": [
+        "Fluid.xcodeproj",
+        "Sources",
+        "Tests",
+        "assets",
+        "docs",
+        "scripts"
+      ]
+    },
+    "GameFactory-3A": {
+      "repo": "GameFactory-3A",
+      "upstream": "OpenDCAI/GameFactory-3A",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript",
+        "c-",
+        "cpp",
+        "gdscript",
+        "cuda",
+        "shell",
+        "html",
+        "css",
+        "c",
+        "batch",
+        "shaderlab"
+      ],
+      "top_dirs": [
+        "agent_skills",
+        "docs",
+        "engine_adapters",
+        "models",
+        "operators",
+        "pipeline",
+        "scripts",
+        "test",
+        "test_data",
+        "third_party"
+      ]
+    },
+    "GitNexus": {
+      "repo": "GitNexus",
+      "upstream": "abhigyanpatwari/GitNexus",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "python",
+        "shell",
+        "jinja",
+        "css",
+        "powershell",
+        "rust",
+        "docker",
+        "c-",
+        "go",
+        "ruby",
+        "java",
+        "vue",
+        "dart",
+        "kotlin",
+        "swift",
+        "php",
+        "c",
+        "cpp"
+      ],
+      "top_dirs": [
+        "Documentation",
+        "deploy",
+        "docs",
+        "eslint-rules",
+        "eval",
+        "gitnexus",
+        "gitnexus-claude-plugin",
+        "gitnexus-cursor-integration",
+        "gitnexus-shared",
+        "gitnexus-test-setup",
+        "gitnexus-web",
+        "pr-swarm-review"
+      ]
+    },
+    "Hands-On-Large-Language-Models": {
+      "repo": "Hands-On-Large-Language-Models",
+      "upstream": "HandsOnLLM/Hands-On-Large-Language-Models",
+      "group": "9",
+      "lab": "lite",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook"
+      ],
+      "top_dirs": [
+        "bonus",
+        "chapter01",
+        "chapter02",
+        "chapter03",
+        "chapter04",
+        "chapter05",
+        "chapter06",
+        "chapter07",
+        "chapter08",
+        "chapter09",
+        "chapter10",
+        "chapter11"
+      ]
+    },
+    "Langchain-V1-Crash-Course": {
+      "repo": "Langchain-V1-Crash-Course",
+      "upstream": "krishnaik06/Langchain-V1-Crash-Course",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook"
+      ],
+      "top_dirs": [
+        "updatedlangchain"
+      ]
+    },
+    "MCP-servers": {
+      "repo": "MCP-servers",
+      "upstream": "modelcontextprotocol/servers",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "python",
+        "javascript",
+        "docker"
+      ],
+      "top_dirs": [
+        "scripts",
+        "src"
+      ]
+    },
+    "MCPSERVERLangchain": {
+      "repo": "MCPSERVERLangchain",
+      "upstream": "krishnaik06/MCPSERVERLangchain",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": []
+    },
+    "ML-For-Beginners": {
+      "repo": "ML-For-Beginners",
+      "upstream": "microsoft/ML-For-Beginners",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "html",
+        "python",
+        "vue",
+        "javascript",
+        "docker",
+        "css"
+      ],
+      "top_dirs": [
+        "1-Introduction",
+        "2-Regression",
+        "3-Web-App",
+        "4-Classification",
+        "5-Clustering",
+        "6-NLP",
+        "7-TimeSeries",
+        "8-Reinforcement",
+        "9-Real-World",
+        "docs",
+        "images",
+        "pdf"
+      ]
+    },
+    "ML-From-Scratch": {
+      "repo": "ML-From-Scratch",
+      "upstream": "eriklindernoren/ML-From-Scratch",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "mlfromscratch"
+      ]
+    },
+    "ML-cs249r_book": {
+      "repo": "ML-cs249r_book",
+      "upstream": "harvard-edge/cs249r_book",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "python",
+        "tex",
+        "html",
+        "lua",
+        "shell",
+        "css",
+        "css",
+        "docker",
+        "typescript",
+        "makefile",
+        "r"
+      ],
+      "top_dirs": [
+        "README",
+        "_brand",
+        "binder",
+        "book",
+        "kits",
+        "labs",
+        "tinytorch"
+      ]
+    },
+    "Made-With-ML": {
+      "repo": "Made-With-ML",
+      "upstream": "GokuMohandas/Made-With-ML",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "python",
+        "shell",
+        "makefile"
+      ],
+      "top_dirs": [
+        "datasets",
+        "deploy",
+        "docs",
+        "madewithml",
+        "notebooks",
+        "tests"
+      ]
+    },
+    "Medical-Assisstant": {
+      "repo": "Medical-Assisstant",
+      "upstream": "KalyanM45/Medical-Assisstant",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "css",
+        "html"
+      ],
+      "top_dirs": [
+        "static",
+        "templates"
+      ]
+    },
+    "MetaGPT": {
+      "repo": "MetaGPT",
+      "upstream": "FoundationAgents/MetaGPT",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "docker",
+        "shell"
+      ],
+      "top_dirs": [
+        "config",
+        "docs",
+        "examples",
+        "metagpt",
+        "tests"
+      ]
+    },
+    "OpenJarvis": {
+      "repo": "OpenJarvis",
+      "upstream": "open-jarvis/OpenJarvis",
+      "group": "1",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "rust",
+        "typescript",
+        "shell",
+        "css",
+        "html",
+        "powershell",
+        "javascript",
+        "docker",
+        "makefile"
+      ],
+      "top_dirs": [
+        "assets",
+        "configs",
+        "deploy",
+        "desktop",
+        "docs",
+        "examples",
+        "frontend",
+        "rust",
+        "scripts",
+        "src",
+        "tests"
+      ]
+    },
+    "OpenMontage": {
+      "repo": "OpenMontage",
+      "upstream": "OpenMontageInc/OpenMontage",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "html",
+        "javascript",
+        "typescript",
+        "css",
+        "shell",
+        "makefile"
+      ],
+      "top_dirs": [
+        "assets",
+        "backlot",
+        "docs",
+        "ink-theater",
+        "lib",
+        "pipeline_defs",
+        "remotion-composer",
+        "schemas",
+        "scripts",
+        "skills",
+        "styles",
+        "tests"
+      ]
+    },
+    "OpenSpace": {
+      "repo": "OpenSpace",
+      "upstream": "HKUDS/AgentPilot",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "css",
+        "javascript",
+        "shell",
+        "html"
+      ],
+      "top_dirs": [
+        "assets",
+        "frontend",
+        "gdpval_bench",
+        "openspace",
+        "showcase",
+        "tests"
+      ]
+    },
+    "Python": {
+      "repo": "Python",
+      "upstream": "TheAlgorithms/Python",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "arithmetic_analysis",
+        "audio_filters",
+        "backtracking",
+        "bit_manipulation",
+        "blockchain",
+        "boolean_algebra",
+        "cellular_automata",
+        "ciphers",
+        "compression",
+        "computer_vision",
+        "conversions",
+        "data_structures"
+      ]
+    },
+    "RAG-Tutorials": {
+      "repo": "RAG-Tutorials",
+      "upstream": "krishnaik06/RAG-Tutorials",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "python"
+      ],
+      "top_dirs": [
+        "agenticrag",
+        "notebook",
+        "src"
+      ]
+    },
+    "SkillSpector": {
+      "repo": "SkillSpector",
+      "upstream": "NVIDIA/SkillSpector",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "javascript",
+        "yara",
+        "makefile",
+        "shell",
+        "docker"
+      ],
+      "top_dirs": [
+        "contrib",
+        "docs",
+        "extensions",
+        "scripts",
+        "skills",
+        "src",
+        "tests"
+      ]
+    },
+    "Soup": {
+      "repo": "Soup",
+      "upstream": "MakazhanAlpamys/Soup",
+      "group": "9",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript",
+        "notebook",
+        "css",
+        "html",
+        "docker"
+      ],
+      "top_dirs": [
+        "benchmarks",
+        "docs",
+        "examples",
+        "notebooks",
+        "src",
+        "templates",
+        "tests"
+      ]
+    },
+    "Strivers-A2Z-DSA-Sheet": {
+      "repo": "Strivers-A2Z-DSA-Sheet",
+      "upstream": "Codensity30/Strivers-A2Z-DSA-Sheet",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "cpp",
+      "languages": [
+        "cpp"
+      ],
+      "top_dirs": [
+        "01.Arrays",
+        "02.Binary Search",
+        "03.Strings",
+        "04.Linked List",
+        "05.Recursion",
+        "06.Bit Manipulation",
+        "07.Stack and Queues",
+        "08. Sliding Window",
+        "09. Heaps",
+        "10. Greedy Approach",
+        "11. Binary Trees",
+        "12. Binary Search Trees"
+      ]
+    },
+    "Strivers_A2Z_DSA-Python": {
+      "repo": "Strivers_A2Z_DSA-Python",
+      "upstream": "SatyamVyas04/Strivers_A2Z_DSA",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "cpp",
+        "java"
+      ],
+      "top_dirs": [
+        "01. LearnTheBasics",
+        "02. Sorting",
+        "03. Arrays",
+        "04. BinarySearch",
+        "05. Strings",
+        "06. LinkedList",
+        "07. Recursion",
+        "08. BitManipulation",
+        "09. Stack&Queue",
+        "10. SlidingWindow",
+        "11. Heaps",
+        "12. Greedy"
+      ]
+    },
+    "Unlimited-OCR": {
+      "repo": "Unlimited-OCR",
+      "upstream": "baidu/Unlimited-OCR",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "assets",
+        "wheel"
+      ]
+    },
+    "adk-mcp-tutorial": {
+      "repo": "adk-mcp-tutorial",
+      "upstream": "bhancockio/adk-mcp-tutorial",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "demo_comparison",
+        "local_mcp",
+        "remote_mcp_agent"
+      ]
+    },
+    "adk-samples": {
+      "repo": "adk-samples",
+      "upstream": "google/adk-recipes",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "html",
+        "java",
+        "css",
+        "shell",
+        "javascript",
+        "docker",
+        "makefile"
+      ],
+      "top_dirs": [
+        "java",
+        "python"
+      ]
+    },
+    "agency-agents": {
+      "repo": "agency-agents",
+      "upstream": "msitarzewski/agency-agents",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "shell",
+      "languages": [
+        "shell",
+        "python",
+        "powershell"
+      ],
+      "top_dirs": [
+        "academic",
+        "design",
+        "engineering",
+        "examples",
+        "finance",
+        "game-development",
+        "gis",
+        "healthcare",
+        "integrations",
+        "marketing",
+        "paid-media",
+        "product"
+      ]
+    },
+    "agent-development-kit-crash-course": {
+      "repo": "agent-development-kit-crash-course",
+      "upstream": "bhancockio/agent-development-kit-crash-course",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "1-basic-agent",
+        "10-sequential-agent",
+        "11-parallel-agent",
+        "12-loop-agent",
+        "2-tool-agent",
+        "3-litellm-agent",
+        "4-structured-outputs",
+        "5-sessions-and-state",
+        "6-persistent-storage",
+        "7-multi-agent",
+        "8-stateful-multi-agent",
+        "9-callbacks"
+      ]
+    },
+    "agent-lightning-reinforcement-": {
+      "repo": "agent-lightning-reinforcement-",
+      "upstream": "microsoft/agent-lightning",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "javascript",
+        "css",
+        "shell",
+        "html",
+        "docker"
+      ],
+      "top_dirs": [
+        "agentlightning",
+        "contrib",
+        "dashboard",
+        "docker",
+        "docs",
+        "examples",
+        "scripts",
+        "tests"
+      ]
+    },
+    "agent-rules-books": {
+      "repo": "agent-rules-books",
+      "upstream": "mattpocock/agent-rules-books",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "_rule-workbench",
+        "a-philosophy-of-software-design",
+        "clean-architecture",
+        "clean-code",
+        "code-complete",
+        "designing-data-intensive-applications",
+        "docs",
+        "domain-driven-design",
+        "domain-driven-design-distilled",
+        "implementing-domain-driven-design",
+        "patterns-of-enterprise-application-architecture",
+        "refactoring"
+      ]
+    },
+    "agent2agent": {
+      "repo": "agent2agent",
+      "upstream": "bhancockio/agent2agent",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "a2a_friend_scheduling",
+        "a2a_simple"
+      ]
+    },
+    "ai-engineering-from-scratch": {
+      "repo": "ai-engineering-from-scratch",
+      "upstream": "rohitg00/ai-engineering-from-scratch",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript",
+        "typescript",
+        "html",
+        "julia",
+        "rust",
+        "css",
+        "shell",
+        "docker"
+      ],
+      "top_dirs": [
+        "assets",
+        "glossary",
+        "outputs",
+        "phases",
+        "projects",
+        "scripts",
+        "site",
+        "web"
+      ]
+    },
+    "ai-engineering-hub": {
+      "repo": "ai-engineering-hub",
+      "upstream": "patchy631/ai-engineering-hub",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "python",
+        "typescript",
+        "css",
+        "html",
+        "javascript",
+        "docker",
+        "shell"
+      ],
+      "top_dirs": [
+        "Build-reasoning-model",
+        "Colivara-deepseek-website-RAG",
+        "DeepSeek-finetuning",
+        "LaTeX-OCR-with-Llama",
+        "Multi-Agent-deep-researcher-mcp-windows-linux",
+        "Website-to-API-with-FireCrawl",
+        "Youtube-trend-analysis",
+        "acp-code",
+        "agent-with-mcp-memory",
+        "agent2agent-demo",
+        "agentic_rag",
+        "agentic_rag_deepseek"
+      ]
+    },
+    "ai-job-search": {
+      "repo": "ai-job-search",
+      "upstream": "ai-job-search-dev/ai-job-search",
+      "group": "8",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "tex"
+      ],
+      "top_dirs": [
+        "assets",
+        "company_research",
+        "cover_letters",
+        "cv",
+        "documents",
+        "job_scraper",
+        "templates",
+        "tests",
+        "tools",
+        "upskill"
+      ]
+    },
+    "alpamayo": {
+      "repo": "alpamayo",
+      "upstream": "NVlabs/alpamayo",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "notebook"
+      ],
+      "top_dirs": [
+        "notebooks",
+        "src"
+      ]
+    },
+    "animate": {
+      "repo": "animate",
+      "upstream": "cth9191/animate",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "html",
+        "python"
+      ],
+      "top_dirs": [
+        "docs",
+        "plugins"
+      ]
+    },
+    "antigravity-awesome-skills": {
+      "repo": "antigravity-awesome-skills",
+      "upstream": "sickn33/agentic-awesome-skills",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript",
+        "shell",
+        "typescript",
+        "html",
+        "css",
+        "java",
+        "go",
+        "cpp",
+        "tape",
+        "batch",
+        "go-template",
+        "swift",
+        "plpgsql"
+      ],
+      "top_dirs": [
+        "apps",
+        "assets",
+        "data",
+        "docs",
+        "docs_zh-CN",
+        "plugins",
+        "schemas",
+        "scripts",
+        "skill_categorization",
+        "skills",
+        "supabase",
+        "tools"
+      ]
+    },
+    "app-ideas": {
+      "repo": "app-ideas",
+      "upstream": "florinpop17/app-ideas",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "Projects"
+      ]
+    },
+    "awesome-agent-skills": {
+      "repo": "awesome-agent-skills",
+      "upstream": "VoltAgent/awesome-agent-skills",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": []
+    },
+    "awesome-claude": {
+      "repo": "awesome-claude",
+      "upstream": "webfuse-com/awesome-claude",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "python",
+        "javascript"
+      ],
+      "top_dirs": [
+        "assets",
+        "claude-vscode-theme"
+      ]
+    },
+    "awesome-claude-code": {
+      "repo": "awesome-claude-code",
+      "upstream": "hesreallyhim/awesome-claude-code",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "makefile"
+      ],
+      "top_dirs": [
+        "README_ALTERNATIVES",
+        "assets",
+        "data",
+        "docs",
+        "resources",
+        "scripts",
+        "templates",
+        "tests",
+        "tools"
+      ]
+    },
+    "awesome-claude-skills": {
+      "repo": "awesome-claude-skills",
+      "upstream": "travisvn/awesome-claude-skills",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": []
+    },
+    "awesome-claude-video-skills": {
+      "repo": "awesome-claude-video-skills",
+      "upstream": "zhuyansen/awesome-claude-video-skills",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "assets",
+        "data"
+      ]
+    },
+    "awesome-datascience": {
+      "repo": "awesome-datascience",
+      "upstream": "academic/awesome-datascience",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "assets"
+      ]
+    },
+    "awesome-design-md": {
+      "repo": "awesome-design-md",
+      "upstream": "VoltAgent/awesome-design-md",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "design-md"
+      ]
+    },
+    "awesome-free-llm-apis": {
+      "repo": "awesome-free-llm-apis",
+      "upstream": "mnfst/awesome-free-llm-apis",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "shell"
+      ],
+      "top_dirs": [
+        "agents",
+        "free-llm-apis",
+        "media",
+        "scripts"
+      ]
+    },
+    "awesome-gamedev-agent-skills": {
+      "repo": "awesome-gamedev-agent-skills",
+      "upstream": "gamedev-skills/awesome-gamedev-agent-skills",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "go",
+        "luau",
+        "gdscript",
+        "html"
+      ],
+      "top_dirs": [
+        "docs",
+        "evals",
+        "router",
+        "scripts",
+        "skills",
+        "templates",
+        "tests"
+      ]
+    },
+    "awesome-generative-ai-guide": {
+      "repo": "awesome-generative-ai-guide",
+      "upstream": "aishwaryanr/awesome-generative-ai-guide",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "free_courses",
+        "interview_prep",
+        "research_updates",
+        "resources"
+      ]
+    },
+    "awesome-llm-apps": {
+      "repo": "awesome-llm-apps",
+      "upstream": "Shubhamsaboo/awesome-llm-apps",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript",
+        "typescript",
+        "css",
+        "html",
+        "plpgsql",
+        "docker",
+        "shell"
+      ],
+      "top_dirs": [
+        "advanced_ai_agents",
+        "advanced_llm_apps",
+        "ai_agent_framework_crash_course",
+        "awesome_agent_skills",
+        "docs",
+        "mcp_ai_agents",
+        "rag_tutorials",
+        "starter_ai_agents",
+        "voice_ai_agents"
+      ]
+    },
+    "awesome-machine-learning": {
+      "repo": "awesome-machine-learning",
+      "upstream": "josephmisiti/awesome-machine-learning",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "scripts"
+      ]
+    },
+    "awesome-n8n-templates": {
+      "repo": "awesome-n8n-templates",
+      "upstream": "enescingoz/awesome-n8n-templates",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "AI_Research_RAG_and_Data_Analysis",
+        "Airtable",
+        "Database_and_Storage",
+        "Discord",
+        "Forms_and_Surveys",
+        "Gmail_and_Email_Automation",
+        "Google_Drive_and_Google_Sheets",
+        "HR_and_Recruitment",
+        "Instagram_Twitter_Social_Media",
+        "Notion",
+        "OpenAI_and_LLMs",
+        "Other"
+      ]
+    },
+    "billion-context": {
+      "repo": "billion-context",
+      "upstream": "ranxianglei/billion-context",
+      "group": "1",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "python",
+        "html",
+        "smt",
+        "shell",
+        "css",
+        "powershell",
+        "docker"
+      ],
+      "top_dirs": [
+        "advisories",
+        "announcements",
+        "benchmarks",
+        "commands",
+        "devlog",
+        "docs",
+        "hermes-plugin",
+        "kernel",
+        "paper",
+        "pi-subagents",
+        "plugins",
+        "proof"
+      ]
+    },
+    "blender-skills": {
+      "repo": "blender-skills",
+      "upstream": "kevinbadi/blender-skills",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript"
+      ],
+      "top_dirs": [
+        "blender-toolkit",
+        "crane-shot",
+        "dolly-rotate",
+        "dynamic-full-loop",
+        "image-to-3d",
+        "multi-image-to-3d",
+        "perfect-loop",
+        "polyhaven-hdri-showcase",
+        "polyhaven-material-swap",
+        "polyhaven-scene-builder",
+        "polyhaven-studio-setup",
+        "polyhaven-texture-apply"
+      ]
+    },
+    "brag": {
+      "repo": "brag",
+      "upstream": "latent-spaces/brag",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript"
+      ],
+      "top_dirs": [
+        "docs",
+        "examples",
+        "scripts",
+        "skills"
+      ]
+    },
+    "build-your-own-x": {
+      "repo": "build-your-own-x",
+      "upstream": "codecrafters-io/build-your-own-x",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "markdown",
+      "languages": [
+        "markdown"
+      ],
+      "top_dirs": []
+    },
+    "career-ops": {
+      "repo": "career-ops",
+      "upstream": "career-ops-hq/career-ops",
+      "group": "8",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "typescript",
+        "go",
+        "html",
+        "shell",
+        "css",
+        "tex",
+        "docker",
+        "nix"
+      ],
+      "top_dirs": [
+        "batch",
+        "config",
+        "dashboard",
+        "data",
+        "docs",
+        "documents",
+        "evals",
+        "examples",
+        "fonts",
+        "interview-prep",
+        "jds",
+        "lib"
+      ]
+    },
+    "claude-code-best-practice": {
+      "repo": "claude-code-best-practice",
+      "upstream": "shanraisshan/claude-code-best-practice",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "html",
+      "languages": [
+        "html",
+        "python"
+      ],
+      "top_dirs": [
+        "!",
+        "agent-teams",
+        "best-practice",
+        "changelog",
+        "development-workflows",
+        "implementation",
+        "orchestration-workflow",
+        "presentation",
+        "reports",
+        "tips"
+      ]
+    },
+    "claude-code-settings": {
+      "repo": "claude-code-settings",
+      "upstream": "feiskyer/claude-code-settings",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell",
+        "html"
+      ],
+      "top_dirs": [
+        "agents",
+        "guidances",
+        "hooks",
+        "plugins",
+        "scripts",
+        "settings",
+        "skills"
+      ]
+    },
+    "claude-code-system-prompts": {
+      "repo": "claude-code-system-prompts",
+      "upstream": "Piebald-AI/claude-code-system-prompts",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript"
+      ],
+      "top_dirs": [
+        "system-prompts",
+        "tools"
+      ]
+    },
+    "claude-code-templates": {
+      "repo": "claude-code-templates",
+      "upstream": "davila7/claude-code-templates",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "html",
+        "javascript",
+        "tex",
+        "shell",
+        "css",
+        "astro",
+        "bibtex-style",
+        "rust",
+        "java",
+        "plpgsql",
+        "notebook",
+        "swift",
+        "powershell",
+        "makefile",
+        "tape",
+        "hcl",
+        "docker"
+      ],
+      "top_dirs": [
+        "cli-rust",
+        "cli-tool",
+        "cloudflare-workers",
+        "dashboard",
+        "database",
+        "docs",
+        "scripts"
+      ]
+    },
+    "claude-code-video-toolkit": {
+      "repo": "claude-code-video-toolkit",
+      "upstream": "digitalsamba/agent-video-toolkit",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "javascript",
+        "html",
+        "docker",
+        "css"
+      ],
+      "top_dirs": [
+        "_internal",
+        "assets",
+        "brands",
+        "codex",
+        "docker",
+        "docs",
+        "examples",
+        "kiro",
+        "kits",
+        "lib",
+        "playwright",
+        "scratch"
+      ]
+    },
+    "claude-watch": {
+      "repo": "claude-watch",
+      "upstream": "taoufik123-collab/claude-watch",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "top_dirs": [
+        "commands",
+        "hooks",
+        "scripts"
+      ]
+    },
+    "claw-code-parity": {
+      "repo": "claw-code-parity",
+      "upstream": "ultraworkers/claw-code-parity",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "rust",
+      "languages": [
+        "rust",
+        "python",
+        "shell"
+      ],
+      "top_dirs": [
+        "assets",
+        "rust",
+        "src",
+        "tests"
+      ]
+    },
+    "code-review-graph": {
+      "repo": "code-review-graph",
+      "upstream": "tirth8205/code-review-graph",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "shell",
+        "tape",
+        "javascript"
+      ],
+      "top_dirs": [
+        "code-review-graph-vscode",
+        "code_review_graph",
+        "diagrams",
+        "docs",
+        "evaluate",
+        "hooks",
+        "scripts",
+        "skills",
+        "tests"
+      ]
+    },
+    "commands": {
+      "repo": "commands",
+      "upstream": "wshobson/commands",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "examples",
+        "tools",
+        "workflows"
+      ]
+    },
+    "computer-science-end-to-end": {
+      "repo": "computer-science-end-to-end",
+      "upstream": "ossu/computer-science",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "html",
+      "languages": [
+        "html"
+      ],
+      "top_dirs": [
+        "_includes",
+        "_layouts",
+        "coursepages",
+        "extras",
+        "images"
+      ]
+    },
+    "day-trader-skill": {
+      "repo": "day-trader-skill",
+      "upstream": "Jakeschincariol/day-trader-skill",
+      "group": "8",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "tests",
+        "trader-alerts",
+        "trader-analyst",
+        "trader-broker",
+        "trader-budget",
+        "trader-entry",
+        "trader-exit",
+        "trader-news",
+        "trader-pelosi",
+        "trader-risk",
+        "trader-scanner",
+        "trader-timemachine"
+      ]
+    },
+    "developer-roadmap": {
+      "repo": "developer-roadmap",
+      "upstream": "nilbuild/developer-roadmap",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "astro",
+        "javascript",
+        "css",
+        "shell"
+      ],
+      "top_dirs": [
+        "packages",
+        "public",
+        "scripts",
+        "src",
+        "tests"
+      ]
+    },
+    "dossier": {
+      "repo": "dossier",
+      "upstream": "AienTech/dossier",
+      "group": "8",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "css",
+        "html",
+        "javascript",
+        "docker",
+        "shell",
+        "plpgsql"
+      ],
+      "top_dirs": [
+        "desktop",
+        "docker",
+        "e2e",
+        "prisma",
+        "public",
+        "scripts",
+        "site",
+        "src"
+      ]
+    },
+    "ds-cheatsheets": {
+      "repo": "ds-cheatsheets",
+      "upstream": "FavioVazquez/ds-cheatsheets",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "Big_Data",
+        "Business_Science",
+        "Data_Visualization",
+        "Deep_Learning",
+        "General",
+        "Machine_Learning",
+        "Math_Calculus",
+        "Python",
+        "R",
+        "SQL"
+      ]
+    },
+    "earshot": {
+      "repo": "earshot",
+      "upstream": "Leonxlnx/earshot",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript"
+      ],
+      "top_dirs": [
+        "commands",
+        "docs",
+        "earshot",
+        "eval",
+        "skills",
+        "tests"
+      ]
+    },
+    "everything-claude-code": {
+      "repo": "everything-claude-code",
+      "upstream": "affaan-m/ECC",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "rust",
+        "python",
+        "shell",
+        "typescript",
+        "swift",
+        "lua",
+        "css",
+        "docker",
+        "powershell"
+      ],
+      "top_dirs": [
+        "agents",
+        "assets",
+        "commands",
+        "config",
+        "contexts",
+        "docker",
+        "docs",
+        "ecc2",
+        "examples",
+        "hooks",
+        "integrations",
+        "legacy-command-shims"
+      ]
+    },
+    "firecrawl": {
+      "repo": "firecrawl",
+      "upstream": "firecrawl/firecrawl",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "python",
+        "rust",
+        "java",
+        "elixir",
+        "astro",
+        "go",
+        "javascript",
+        "notebook",
+        "shell",
+        "rich-text-format",
+        "css",
+        "docker",
+        "makefile",
+        "html",
+        "procfile"
+      ],
+      "top_dirs": [
+        "apps",
+        "examples",
+        "img"
+      ]
+    },
+    "founder-skill": {
+      "repo": "founder-skill",
+      "upstream": "Jakeschincariol/founder-skill",
+      "group": "8",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "skills",
+        "tests"
+      ]
+    },
+    "free-llm-api-resources": {
+      "repo": "free-llm-api-resources",
+      "upstream": "jtig37/free-llm-api-resources",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "src"
+      ]
+    },
+    "godot-mcp": {
+      "repo": "godot-mcp",
+      "upstream": "Coding-Solo/godot-mcp",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "gdscript"
+      ],
+      "top_dirs": [
+        "scripts",
+        "src"
+      ]
+    },
+    "google-styleguide-production": {
+      "repo": "google-styleguide-production",
+      "upstream": "google/styleguide",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "html",
+      "languages": [
+        "html",
+        "xslt",
+        "css",
+        "javascript",
+        "emacs-lisp",
+        "vim-script",
+        "css"
+      ],
+      "top_dirs": [
+        "_includes",
+        "assets",
+        "docguide",
+        "go",
+        "include"
+      ]
+    },
+    "gstack": {
+      "repo": "gstack",
+      "upstream": "garrytan/gstack",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "go-template",
+        "shell",
+        "javascript",
+        "c",
+        "css",
+        "swift",
+        "html",
+        "python",
+        "powershell",
+        "docker",
+        "jq"
+      ],
+      "top_dirs": [
+        "agents",
+        "agents-digest",
+        "autoplan",
+        "benchmark",
+        "benchmark-models",
+        "bin",
+        "browse",
+        "browser-skills",
+        "canary",
+        "careful",
+        "claude-code",
+        "codex"
+      ]
+    },
+    "hallmark": {
+      "repo": "hallmark",
+      "upstream": "Nutlope/hallmark",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "css",
+      "languages": [
+        "css",
+        "html",
+        "javascript",
+        "python",
+        "typescript",
+        "vue"
+      ],
+      "top_dirs": [
+        "docs",
+        "eval",
+        "site",
+        "skills"
+      ]
+    },
+    "harness2": {
+      "repo": "harness2",
+      "upstream": "google-research/harness2",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "top_dirs": [
+        "assets",
+        "dependencies",
+        "docs",
+        "harness2",
+        "scripts",
+        "tests",
+        "third_party"
+      ]
+    },
+    "hyperframes": {
+      "repo": "hyperframes",
+      "upstream": "heygen-com/hyperframes",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "shell",
+        "css",
+        "python",
+        "docker",
+        "hcl",
+        "powershell"
+      ],
+      "top_dirs": [
+        "assets",
+        "docs",
+        "examples",
+        "packages",
+        "plans",
+        "registry",
+        "releases",
+        "scripts",
+        "skills",
+        "test-utils",
+        "themes",
+        "updates"
+      ]
+    },
+    "i-have-adhd": {
+      "repo": "i-have-adhd",
+      "upstream": "ayghri/i-have-adhd",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "javascript",
+        "shell",
+        "powershell"
+      ],
+      "top_dirs": [
+        "evals",
+        "extensions",
+        "hooks",
+        "scripts",
+        "skills",
+        "tests"
+      ]
+    },
+    "impeccable": {
+      "repo": "impeccable",
+      "upstream": "pbakaus/impeccable",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "css",
+        "astro",
+        "html",
+        "typescript",
+        "svelte",
+        "vue"
+      ],
+      "top_dirs": [
+        "cli",
+        "demos",
+        "docs",
+        "extension",
+        "functions",
+        "plugin",
+        "scripts",
+        "site",
+        "skill",
+        "tests"
+      ]
+    },
+    "last30days-skill": {
+      "repo": "last30days-skill",
+      "upstream": "mvanhorn/last30days-skill",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "html",
+        "go",
+        "shell"
+      ],
+      "top_dirs": [
+        "changelog.d",
+        "docs",
+        "fixtures",
+        "mcp",
+        "media",
+        "skills",
+        "tests"
+      ]
+    },
+    "learnharness": {
+      "repo": "learnharness",
+      "upstream": "amosblomqvist/learnharness",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "python",
+        "css",
+        "shell"
+      ],
+      "top_dirs": [
+        "app",
+        "components",
+        "docs",
+        "electron",
+        "examples",
+        "lib",
+        "plugins",
+        "public",
+        "scripts",
+        "skills",
+        "src",
+        "tests"
+      ]
+    },
+    "lemo-opuscar": {
+      "repo": "lemo-opuscar",
+      "upstream": "lemomo-ai/lemo-opuscar",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "python",
+        "html",
+        "shell",
+        "css"
+      ],
+      "top_dirs": [
+        "LICENSES",
+        "core",
+        "docs",
+        "plugin",
+        "styleboard",
+        "styles",
+        "tools"
+      ]
+    },
+    "linkedin-agent-skill": {
+      "repo": "linkedin-agent-skill",
+      "upstream": "Jakeschincariol/linkedin-agent-skill",
+      "group": "8",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "skills",
+        "templates"
+      ]
+    },
+    "llm-council": {
+      "repo": "llm-council",
+      "upstream": "karpathy/llm-council",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "javascript",
+        "css",
+        "shell",
+        "html"
+      ],
+      "top_dirs": [
+        "backend",
+        "frontend"
+      ]
+    },
+    "markitdown": {
+      "repo": "markitdown",
+      "upstream": "microsoft/markitdown",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "docker"
+      ],
+      "top_dirs": [
+        "packages"
+      ]
+    },
+    "modern-web-guidance": {
+      "repo": "modern-web-guidance",
+      "upstream": "GoogleChrome/modern-web-guidance",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "assets",
+        "policies",
+        "skills"
+      ]
+    },
+    "nanoGPT": {
+      "repo": "nanoGPT",
+      "upstream": "karpathy/nanoGPT",
+      "group": "9",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "assets",
+        "config",
+        "data"
+      ]
+    },
+    "nanochat": {
+      "repo": "nanochat",
+      "upstream": "karpathy/nanochat",
+      "group": "9",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "notebook",
+        "html",
+        "shell"
+      ],
+      "top_dirs": [
+        "dev",
+        "nanochat",
+        "runs",
+        "scripts",
+        "tasks",
+        "tests"
+      ]
+    },
+    "open-design": {
+      "repo": "open-design",
+      "upstream": "nexu-io/open-design",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "html",
+        "css",
+        "python",
+        "javascript",
+        "shell",
+        "powershell",
+        "bicep",
+        "docker",
+        "go-template",
+        "batch"
+      ],
+      "top_dirs": [
+        "apps",
+        "assets",
+        "charts",
+        "clipper",
+        "craft",
+        "data",
+        "deploy",
+        "design-systems",
+        "design-templates",
+        "docs",
+        "e2e",
+        "figma-plugin"
+      ]
+    },
+    "openai-cookbook": {
+      "repo": "openai-cookbook",
+      "upstream": "openai/openai-cookbook",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mdx",
+      "languages": [
+        "mdx"
+      ],
+      "top_dirs": [
+        "articles",
+        "examples",
+        "images"
+      ]
+    },
+    "opencode": {
+      "repo": "opencode",
+      "upstream": "opencode-ai/opencode",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "go",
+      "languages": [
+        "go",
+        "shell"
+      ],
+      "top_dirs": [
+        "cmd",
+        "internal",
+        "scripts"
+      ]
+    },
+    "openmotion": {
+      "repo": "openmotion",
+      "upstream": "nexu-io/openmotion",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "html",
+        "css",
+        "javascript",
+        "python",
+        "docker",
+        "shell",
+        "plpgsql"
+      ],
+      "top_dirs": [
+        "deploy",
+        "desktop",
+        "docs",
+        "examples",
+        "gateway",
+        "integrations",
+        "library",
+        "mcp-ui",
+        "packages",
+        "scripts",
+        "shared",
+        "skills"
+      ]
+    },
+    "paperclip": {
+      "repo": "paperclip",
+      "upstream": "paperclipai/paperclip",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "shell",
+        "css",
+        "html",
+        "docker"
+      ],
+      "top_dirs": [
+        "cli",
+        "doc",
+        "docker",
+        "docs",
+        "evals",
+        "packages",
+        "patches",
+        "releases",
+        "report",
+        "scripts",
+        "server",
+        "skills"
+      ]
+    },
+    "peer-collab-1": {
+      "repo": "peer-collab-1",
+      "upstream": null,
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "css",
+        "html",
+        "javascript"
+      ],
+      "top_dirs": []
+    },
+    "peer-collab-2": {
+      "repo": "peer-collab-2",
+      "upstream": null,
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": []
+    },
+    "personaplex-voice-agent": {
+      "repo": "personaplex-voice-agent",
+      "upstream": "NVIDIA/personaplex",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "typescript",
+        "css",
+        "docker",
+        "html",
+        "javascript"
+      ],
+      "top_dirs": [
+        "assets",
+        "client",
+        "moshi"
+      ]
+    },
+    "pluginart": {
+      "repo": "pluginart",
+      "upstream": "dlahoza/pluginart",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "go",
+      "languages": [
+        "go",
+        "python",
+        "typescript"
+      ],
+      "top_dirs": [
+        "assets",
+        "bench",
+        "cmd",
+        "docs",
+        "examples",
+        "pkg",
+        "runtimes"
+      ]
+    },
+    "ponytail": {
+      "repo": "ponytail",
+      "upstream": "DietrichGebert/ponytail",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "javascript",
+      "languages": [
+        "javascript",
+        "python",
+        "typescript",
+        "powershell",
+        "shell"
+      ],
+      "top_dirs": [
+        "assets",
+        "benchmarks",
+        "commands",
+        "docs",
+        "examples",
+        "hooks",
+        "i18n",
+        "pi-extension",
+        "scripts",
+        "skills",
+        "tests"
+      ]
+    },
+    "pretext": {
+      "repo": "pretext",
+      "upstream": "chenglou/pretext",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "html"
+      ],
+      "top_dirs": [
+        "accuracy",
+        "benchmarks",
+        "corpora",
+        "pages",
+        "research-data",
+        "scripts",
+        "shared",
+        "src",
+        "status"
+      ]
+    },
+    "prompt-eng-interactive-tutorial": {
+      "repo": "prompt-eng-interactive-tutorial",
+      "upstream": "anthropics/prompt-eng-interactive-tutorial",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "notebook",
+      "languages": [
+        "notebook",
+        "python"
+      ],
+      "top_dirs": [
+        "AmazonBedrock",
+        "Anthropic 1P"
+      ]
+    },
+    "public-apis": {
+      "repo": "public-apis",
+      "upstream": "public-apis/public-apis",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "top_dirs": [
+        "scripts"
+      ]
+    },
+    "rea": {
+      "repo": "rea",
+      "upstream": "morluto/rea",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "html",
+        "python",
+        "java",
+        "cpp",
+        "swift",
+        "css",
+        "c",
+        "shell",
+        "assembly",
+        "go-template",
+        "linker-script",
+        "c-",
+        "objective-c",
+        "solidity",
+        "pascal",
+        "makefile"
+      ],
+      "top_dirs": [
+        "assets",
+        "bridge",
+        "docs",
+        "examples",
+        "licenses",
+        "native",
+        "patches",
+        "scripts",
+        "src",
+        "tests",
+        "third_party",
+        "website"
+      ]
+    },
+    "responsive-portfolio-website-chris": {
+      "repo": "responsive-portfolio-website-chris",
+      "upstream": "bedimcode/responsive-portfolio-website-chris",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "css",
+      "languages": [
+        "css",
+        "html",
+        "javascript"
+      ],
+      "top_dirs": [
+        "assets"
+      ]
+    },
+    "ruflo": {
+      "repo": "ruflo",
+      "upstream": "ruvnet/ruflo",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "shell",
+        "svelte",
+        "rust",
+        "plpgsql",
+        "html",
+        "docker",
+        "powershell",
+        "css",
+        "python",
+        "batch",
+        "makefile",
+        "go-template",
+        "standard-ml"
+      ],
+      "top_dirs": [
+        "bin",
+        "data",
+        "docs",
+        "plugin",
+        "plugins",
+        "ruflo",
+        "scripts",
+        "services",
+        "tests",
+        "v3",
+        "verification"
+      ]
+    },
+    "skill": {
+      "repo": "skill",
+      "upstream": "emilkowalski/skills",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "skills"
+      ]
+    },
+    "skills": {
+      "repo": "skills",
+      "upstream": "mattpocock/skills",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "shell",
+      "languages": [
+        "shell",
+        "javascript"
+      ],
+      "top_dirs": [
+        "docs",
+        "scripts",
+        "skills"
+      ]
+    },
+    "spec-kit": {
+      "repo": "spec-kit",
+      "upstream": "github/spec-kit",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell",
+        "powershell"
+      ],
+      "top_dirs": [
+        "docs",
+        "extensions",
+        "integrations",
+        "media",
+        "newsletters",
+        "presets",
+        "scripts",
+        "src",
+        "templates",
+        "tests",
+        "workflows"
+      ]
+    },
+    "stanford-cme-295-transformers-large-language-models": {
+      "repo": "stanford-cme-295-transformers-large-language-models",
+      "upstream": "afshinea/stanford-cme-295-transformers-large-language-models",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "ar",
+        "cs",
+        "en",
+        "es",
+        "fa",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "th",
+        "tr",
+        "zh"
+      ]
+    },
+    "stanford-cs-229-machine-learning": {
+      "repo": "stanford-cs-229-machine-learning",
+      "upstream": "afshinea/stanford-cs-229-machine-learning",
+      "group": "10",
+      "lab": "shelf",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "ar",
+        "en",
+        "es",
+        "fa",
+        "fr",
+        "pt",
+        "tr",
+        "vi",
+        "zh",
+        "zh-tw"
+      ]
+    },
+    "system-prompts-and-models-of-ai-tools": {
+      "repo": "system-prompts-and-models-of-ai-tools",
+      "upstream": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "group": "4",
+      "lab": "lite",
+      "primary_language": "mixed",
+      "languages": [],
+      "top_dirs": [
+        "Amp",
+        "Anthropic",
+        "Augment Code",
+        "Cluely",
+        "CodeBuddy Prompts",
+        "Comet Assistant",
+        "Cursor Prompts",
+        "Devin AI",
+        "Emergent",
+        "Google",
+        "Junie",
+        "Kiro"
+      ]
+    },
+    "taste-skill": {
+      "repo": "taste-skill",
+      "upstream": "Leonxlnx/taste-skill",
+      "group": "5",
+      "lab": "lite",
+      "primary_language": "shell",
+      "languages": [
+        "shell"
+      ],
+      "top_dirs": [
+        "assets",
+        "examples",
+        "research",
+        "skills"
+      ]
+    },
+    "the-delegation": {
+      "repo": "the-delegation",
+      "upstream": "arturitu/the-delegation",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "html",
+        "css"
+      ],
+      "top_dirs": [
+        "public",
+        "releases",
+        "src"
+      ]
+    },
+    "timon": {
+      "repo": "timon",
+      "upstream": "ai-timon/timon",
+      "group": "3",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "css",
+        "shell",
+        "powershell",
+        "nsis",
+        "docker",
+        "python"
+      ],
+      "top_dirs": [
+        "app",
+        "changes",
+        "desktop",
+        "examples",
+        "orchestrator",
+        "packages",
+        "plugins",
+        "public-docs",
+        "scripts",
+        "tools"
+      ]
+    },
+    "tinyfish-cookbook": {
+      "repo": "tinyfish-cookbook",
+      "upstream": "tinyfish-io/tinyfish-cookbook",
+      "group": "7",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "javascript",
+        "css",
+        "html",
+        "python",
+        "shell",
+        "plpgsql",
+        "makefile"
+      ],
+      "top_dirs": [
+        "Manga-Availability-Finder",
+        "N8N_WorkFlows",
+        "anime-watch-hub",
+        "bestbet",
+        "code-reference-finder",
+        "competitor-analysis",
+        "competitor-scout-cli",
+        "concept-discovery-system",
+        "district-rent-shark",
+        "fast-qa",
+        "game-buying-guide",
+        "lego-hunter"
+      ]
+    },
+    "train-llm-from-scratch": {
+      "repo": "train-llm-from-scratch",
+      "upstream": "FareedKhan-dev/train-llm-from-scratch",
+      "group": "9",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "notebook",
+        "shell"
+      ],
+      "top_dirs": [
+        "config",
+        "configs",
+        "data_loader",
+        "docs",
+        "scripts",
+        "src",
+        "tests",
+        "ui"
+      ]
+    },
+    "video-editing-skill": {
+      "repo": "video-editing-skill",
+      "upstream": "social-media-skills/video-editing-skill",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "skills"
+      ]
+    },
+    "video-use": {
+      "repo": "video-use",
+      "upstream": "browser-use/video-use",
+      "group": "unreviewed",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "html",
+        "shell"
+      ],
+      "top_dirs": [
+        "helpers",
+        "skills",
+        "static",
+        "tests"
+      ]
+    },
+    "voicebox": {
+      "repo": "voicebox",
+      "upstream": "jamiepine/voicebox",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "typescript",
+      "languages": [
+        "typescript",
+        "python",
+        "rust",
+        "shell",
+        "just",
+        "javascript",
+        "css",
+        "docker",
+        "html"
+      ],
+      "top_dirs": [
+        "app",
+        "backend",
+        "data",
+        "docs",
+        "landing",
+        "scripts",
+        "tauri",
+        "web"
+      ]
+    },
+    "watermarks-remover": {
+      "repo": "watermarks-remover",
+      "upstream": "guillaumemeyer/watermarks-remover",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "shell",
+        "powershell",
+        "makefile",
+        "javascript",
+        "docker"
+      ],
+      "top_dirs": [
+        "benchmarks",
+        "config",
+        "docs",
+        "hooks",
+        "integrations",
+        "service",
+        "skills",
+        "stealer",
+        "tests"
+      ]
+    },
+    "waymo-open-dataset": {
+      "repo": "waymo-open-dataset",
+      "upstream": "waymo-research/waymo-open-dataset",
+      "group": "2",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python",
+        "cpp",
+        "notebook",
+        "starlark",
+        "docker",
+        "shell"
+      ],
+      "top_dirs": [
+        "docs",
+        "src",
+        "tutorial"
+      ]
+    },
+    "youtube-agent-skill": {
+      "repo": "youtube-agent-skill",
+      "upstream": "Jakeschincariol/youtube-agent-skill",
+      "group": "6",
+      "lab": "lite",
+      "primary_language": "python",
+      "languages": [
+        "python"
+      ],
+      "top_dirs": [
+        "skills",
+        "templates"
+      ]
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Zomato",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "5c89ae68d0a0",
+  "stats": {
+    "files": 5,
+    "src_files": 5,
+    "files_shown": 5,
+    "arcs": 4,
+    "arcs_shown": 4,
+    "truncated": false,
+    "langs": {
+      "javascript": 2,
+      "json": 1,
+      "jsx": 1,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    },
+    {
+      "id": "d1",
+      "path": "public",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "src",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "desktop.ini",
+      "l": "javascript",
+      "loc": 336,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "desktop",
+        "service",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "public/module",
+      "l": "jsx",
+      "loc": 504,
+      "fn": 14,
+      "cls": 2,
+      "top": [
+        "public",
+        "ui",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "src/module",
+      "l": "javascript",
+      "loc": 504,
+      "fn": 14,
+      "cls": 2,
+      "top": [
+        "src",
+        "service",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 5
+  }
+}

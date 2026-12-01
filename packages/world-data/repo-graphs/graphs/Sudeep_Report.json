@@ -1,0 +1,117 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Sudeep_Report",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "160cd6e231d0",
+  "stats": {
+    "files": 4,
+    "src_files": 4,
+    "files_shown": 4,
+    "arcs": 3,
+    "arcs_shown": 3,
+    "truncated": false,
+    "langs": {
+      "docs": 1,
+      "markdown": 1,
+      "tex": 2
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    },
+    {
+      "id": "d1",
+      "path": "Sudeep_Overleaf_Project",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "Sudeep_Overleaf_Project/module",
+      "l": "tex",
+      "loc": 1360,
+      "fn": 38,
+      "cls": 7,
+      "top": [
+        "Sudeep_Overleaf_Project",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "Sudeep_Overleaf_Submission.zip",
+      "l": "tex",
+      "loc": 906,
+      "fn": 25,
+      "cls": 5,
+      "top": [
+        "Sudeep_Overleaf_Submission",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "sudeep report (1).docx",
+      "l": "docs",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "sudeep_report_1",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 4
+  }
+}

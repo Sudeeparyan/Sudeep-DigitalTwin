@@ -1,0 +1,271 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "AI_2027",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "d014999de1b2",
+  "stats": {
+    "files": 9,
+    "src_files": 9,
+    "files_shown": 9,
+    "arcs": 8,
+    "arcs_shown": 8,
+    "truncated": false,
+    "langs": {
+      "markdown": 2,
+      "notebook": 7
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    },
+    {
+      "id": "d1",
+      "path": "context",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "curriculum",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "deliverables",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "legacy",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "research",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "sources",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "tools",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "CODEBASE_GUIDE.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CODEBASE_GUIDE",
+        "docs",
+        "Generative",
+        "Artificial"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Generative",
+        "Artificial"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "context/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "context",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d2",
+      "p": "curriculum/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "curriculum",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d3",
+      "p": "deliverables/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "deliverables",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d4",
+      "p": "legacy/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "legacy",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d5",
+      "p": "research/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "research",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d6",
+      "p": "sources/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "sources",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d7",
+      "p": "tools/module",
+      "l": "notebook",
+      "loc": 63850,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "tools",
+        "service",
+        "Generative",
+        "Artificial",
+        "Intelligence"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 9
+  }
+}

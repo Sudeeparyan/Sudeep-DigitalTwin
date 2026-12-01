@@ -1,0 +1,137 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "API-design",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "bf8a59fb219e",
+  "stats": {
+    "files": 4,
+    "src_files": 4,
+    "files_shown": 4,
+    "arcs": 3,
+    "arcs_shown": 3,
+    "truncated": false,
+    "langs": {
+      "javascript": 3,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "aws",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "final",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "local",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "AccessibilityAI",
+        "Auditor"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "aws/module",
+      "l": "javascript",
+      "loc": 2478,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "aws",
+        "service",
+        "AccessibilityAI",
+        "Auditor",
+        "scalable"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d2",
+      "p": "final/module",
+      "l": "javascript",
+      "loc": 2478,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "final",
+        "service",
+        "AccessibilityAI",
+        "Auditor",
+        "scalable"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d3",
+      "p": "local/module",
+      "l": "javascript",
+      "loc": 2478,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "local",
+        "service",
+        "AccessibilityAI",
+        "Auditor",
+        "scalable"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 4
+  }
+}

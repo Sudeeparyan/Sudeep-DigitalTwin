@@ -1,0 +1,588 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Neetcode150",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "3fe228ceb83e",
+  "stats": {
+    "files": 21,
+    "src_files": 21,
+    "files_shown": 21,
+    "arcs": 20,
+    "arcs_shown": 20,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "python": 20
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    },
+    {
+      "id": "d1",
+      "path": "01_Arrays_&_Hashing",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "02_Two_Pointers",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "03_Sliding_Window",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "04_Stack",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "05_Binary_Search",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "06_Linked_List",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "07_Trees",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "08_Tries",
+      "files": 1
+    },
+    {
+      "id": "d9",
+      "path": "09_Heap_Priority_Queues",
+      "files": 1
+    },
+    {
+      "id": "d10",
+      "path": "10_Backtracking",
+      "files": 1
+    },
+    {
+      "id": "d11",
+      "path": "11_Graphs",
+      "files": 1
+    },
+    {
+      "id": "d12",
+      "path": "12_Advanced_Graphs",
+      "files": 1
+    },
+    {
+      "id": "d13",
+      "path": "13_1-D_Dynamic_Programming",
+      "files": 1
+    },
+    {
+      "id": "d14",
+      "path": "14_2-D_Dynamic_Programming",
+      "files": 1
+    },
+    {
+      "id": "d15",
+      "path": "15_Greedy",
+      "files": 1
+    },
+    {
+      "id": "d16",
+      "path": "16_Intervals",
+      "files": 1
+    },
+    {
+      "id": "d17",
+      "path": "17_Math_&_Geometry",
+      "files": 1
+    },
+    {
+      "id": "d18",
+      "path": "18_Bit_Manipulation",
+      "files": 1
+    },
+    {
+      "id": "d19",
+      "path": "misc",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "01_Arrays_&_Hashing/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "01_Arrays___Hashing",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d2",
+      "p": "02_Two_Pointers/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "02_Two_Pointers",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d3",
+      "p": "03_Sliding_Window/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "03_Sliding_Window",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d4",
+      "p": "04_Stack/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "04_Stack",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d5",
+      "p": "05_Binary_Search/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "05_Binary_Search",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d6",
+      "p": "06_Linked_List/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "06_Linked_List",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d7",
+      "p": "07_Trees/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "07_Trees",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d8",
+      "p": "08_Tries/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "08_Tries",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d9",
+      "p": "09_Heap_Priority_Queues/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "09_Heap_Priority_Queues",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d10",
+      "p": "10_Backtracking/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "10_Backtracking",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d11",
+      "p": "11_Graphs/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "11_Graphs",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d12",
+      "p": "12_Advanced_Graphs/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "12_Advanced_Graphs",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d13",
+      "p": "13_1-D_Dynamic_Programming/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "13_1-D_Dynamic_Programming",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d14",
+      "p": "14_2-D_Dynamic_Programming/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "14_2-D_Dynamic_Programming",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d15",
+      "p": "15_Greedy/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "15_Greedy",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d16",
+      "p": "16_Intervals/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "16_Intervals",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d17",
+      "p": "17_Math_&_Geometry/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "17_Math___Geometry",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n17",
+      "d": "d18",
+      "p": "18_Bit_Manipulation/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "18_Bit_Manipulation",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n18",
+      "d": "d0",
+      "p": "LICENSE",
+      "l": "python",
+      "loc": 246,
+      "fn": 7,
+      "cls": 1,
+      "top": [
+        "LICENSE",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n19",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n20",
+      "d": "d19",
+      "p": "misc/module",
+      "l": "python",
+      "loc": 370,
+      "fn": 10,
+      "cls": 2,
+      "top": [
+        "misc",
+        "service",
+        "What",
+        "NeetCode"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n16",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n16",
+      "t": "n17",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n17",
+      "t": "n20",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n18",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 21
+  }
+}

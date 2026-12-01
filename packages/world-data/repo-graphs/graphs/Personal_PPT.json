@@ -1,0 +1,200 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Personal_PPT",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "7165b67a8c26",
+  "stats": {
+    "files": 8,
+    "src_files": 8,
+    "files_shown": 8,
+    "arcs": 7,
+    "arcs_shown": 7,
+    "truncated": false,
+    "langs": {
+      "docs": 3,
+      "markdown": 1,
+      "mixed": 4
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 8
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Agents.zip",
+      "l": "mixed",
+      "loc": 60,
+      "fn": 3,
+      "cls": 0,
+      "top": [
+        "Agents",
+        "docs",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "DV_Catalyst'23 Finale.pptx",
+      "l": "mixed",
+      "loc": 60,
+      "fn": 3,
+      "cls": 0,
+      "top": [
+        "DV_Catalyst_23_Finale",
+        "service",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "Final_Personal_PPT.pptx",
+      "l": "mixed",
+      "loc": 60,
+      "fn": 3,
+      "cls": 0,
+      "top": [
+        "Final_Personal_PPT",
+        "service",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "HealthCard4070512268.pdf",
+      "l": "docs",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "HealthCard4070512268",
+        "service",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "MachineLearningan.pdf",
+      "l": "docs",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "MachineLearningan",
+        "service",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "Sudeep-Aryan-Gaddameedi (1).pptx",
+      "l": "mixed",
+      "loc": 60,
+      "fn": 3,
+      "cls": 0,
+      "top": [
+        "Sudeep-Aryan-Gaddameedi_1",
+        "service",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "UpdatesRegressionNotes1-230412-090958.pdf",
+      "l": "docs",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "UpdatesRegressionNotes1-230412-090958",
+        "service",
+        "Personal_PPT"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 8
+  }
+}
