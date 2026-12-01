@@ -139,28 +139,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-RES-003",
-   "app": "SDT",
-   "title": "Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra",
-   "brief": "docs/plans/briefs/SDT-RES-003.md",
-   "for": "gemini",
-   "state": "ready",
-   "needs": [],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-003-cli-bridges.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
    "id": "SDT-OWN-003",
    "app": "SDT",
    "title": "Repo hygiene (11 §5)",
@@ -1669,7 +1647,16 @@
    "added": "2026-11-29 01:47"
   }
  ],
- "done": [],
+ "done": [
+  {
+   "id": "SDT-RES-003",
+   "app": "SDT",
+   "title": "Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra",
+   "by": "gemini",
+   "finished": "2026-12-01 09:11",
+   "result": "merged: Ollama qwen2.5:1.5b + nomic-embed-text verified live; Claude 2.1.332 live 429/rate_limit_event captured; agy/SDK absence documented; 37 pytest + privacy-scan pass"
+  }
+ ],
  "waiting": [
   {
    "id": "Q1",
@@ -1832,7 +1819,7 @@
    "app": "SDT",
    "title": "Sprint 0: Board, CI, vendored repos, and de-risking spikes answered",
    "state": "open",
-   "done": 9
+   "done": 10
   },
   {
    "id": "SDT-M1",
@@ -1903,5 +1890,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "e4811b5bca7bd12eabec09995573cbfcd53fdd77b471ff05c5c303e06cecfef1"
+ "render_hash": "addef1b8cf46d3d2a53de45eb050e7095a6694ab2ad5359ad056ce3fb427e054"
 }

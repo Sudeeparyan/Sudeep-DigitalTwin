@@ -326,3 +326,5 @@
 {"t": "2026-12-01 08:59", "who": "claude", "what": "set SDT-JRV-012", "result": "SDT-JRV-012: brief=docs/plans/briefs/SDT-JRV-012.md"}
 {"t": "2026-12-01 08:59", "who": "claude", "what": "set SDT-UI-007", "result": "SDT-UI-007: brief=docs/plans/briefs/SDT-UI-007.md"}
 {"t": "2026-12-01 08:59", "who": "claude", "what": "set SDT-HUB-003", "result": "SDT-HUB-003: brief=docs/plans/briefs/SDT-HUB-003.md"}
+{"t": "2026-12-01 09:11", "who": "claude", "what": "set SDT-RES-003", "result": "SDT-RES-003: state=review"}
+{"t": "2026-12-01 09:11", "who": "claude", "what": "review SDT-RES-003 merged", "result": "SDT-RES-003 merged"}
