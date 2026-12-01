@@ -159,132 +159,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-OPS-007",
-   "app": "SDT",
-   "title": "Always-on builder runner (13 §4.1)",
-   "brief": "docs/plans/briefs/SDT-OPS-007.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-OPS-001",
-    "SDT-RES-003"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:3"
-   ],
-   "touches": [
-    "_board/runner",
-    "_board/lessons",
-    "docs/runbooks/always-on-workforce.md"
-   ],
-   "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-SIM-002",
-   "app": "SDT",
-   "title": "3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008)",
-   "brief": "docs/plans/briefs/SDT-SIM-002.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-SIM-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core/app/simulation"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-UI-001",
-   "app": "SDT",
-   "title": "Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D)",
-   "brief": "docs/plans/briefs/SDT-UI-001.md",
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-WLD-001",
-    "SDT-JRV-003"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "apps/world/src/hud/twin"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-UI-002",
-   "app": "SDT",
-   "title": "2D /portfolio route from the same bundles",
-   "brief": "docs/plans/briefs/SDT-UI-002.md",
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-WLD-001",
-    "SDT-DATA-002",
-    "SDT-REPO-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "apps/world/src/portfolio2d"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-IMG-001",
-   "app": "SDT",
-   "title": "Avatar turnaround + concept boards for the 12-robot roster (13 §3.1)",
-   "brief": "docs/plans/briefs/SDT-IMG-001.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-RES-005"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "apps/world/tools/art-direction"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-SIM-003",
    "app": "SDT",
    "title": "Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012)",
@@ -300,30 +174,6 @@
    ],
    "touches": [
     "services/jarvis-core/app/simulation/council"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-RES-009",
-   "app": "SDT",
-   "title": "Self-improvement stack spike (13 §5)",
-   "brief": "docs/plans/briefs/SDT-RES-009.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-GEN-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-009-self-improvement.md"
    ],
    "ms": "SDT-M2",
    "branch": null,
@@ -376,31 +226,6 @@
    "touches": [
     "apps/world/tools/blender/robots",
     "apps/world/public/avatars/robots"
-   ],
-   "ms": "SDT-M3",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-BLD-002",
-   "app": "SDT",
-   "title": "Modular zone kits with baked atlases",
-   "brief": "docs/plans/briefs/SDT-BLD-002.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-WLD-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "apps/world/tools/blender/kits",
-    "apps/world/public/models/kits"
    ],
    "ms": "SDT-M3",
    "branch": null,
@@ -475,32 +300,6 @@
    ],
    "touches": [
     "apps/world/src/world/agents/factory"
-   ],
-   "ms": "SDT-M3",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-REPO-002",
-   "app": "SDT",
-   "title": "Code graph + How this repo works wall map for every public original (F-14, F-42)",
-   "brief": "docs/plans/briefs/SDT-REPO-002.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-RES-007",
-    "SDT-REPO-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "scripts/repo-graphs",
-    "packages/world-data/repo-graphs"
    ],
    "ms": "SDT-M3",
    "branch": null,
@@ -703,31 +502,6 @@
    ],
    "touches": [
     "apps/world/src/world/machines"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-GEN-003",
-   "app": "SDT",
-   "title": "Sound pack made with earshot (F-33)",
-   "brief": "docs/plans/briefs/SDT-GEN-003.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-WLD-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "apps/world/public/audio",
-    "apps/world/tools/audio"
    ],
    "ms": "SDT-M4",
    "branch": null,
@@ -1206,33 +980,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-GEN-004",
-   "app": "SDT",
-   "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
-   "brief": "docs/plans/briefs/SDT-GEN-004.md",
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-OPS-008",
-    "SDT-RES-010",
-    "SDT-REPO-001",
-    "SDT-DATA-004"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "tools/brag-studio"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 17:47"
-  },
-  {
    "id": "SDT-QA-007",
    "app": "SDT",
    "title": "Video privacy guard tests (R25)",
@@ -1382,6 +1129,86 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-GEN-004",
+   "app": "SDT",
+   "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
+   "by": "sonnet",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/gemini/SDT-GEN-004: Brag Studio 4-gate pipeline + real ffmpeg 20s MP4/WebP; 12/12 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-UI-002",
+   "app": "SDT",
+   "title": "2D /portfolio route from the same bundles",
+   "by": "sonnet",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/sonnet/SDT-UI-002: 2D /portfolio parity route wired in App.tsx; 9 Vitest + 0 WCAG AA issues"
+  },
+  {
+   "id": "SDT-UI-001",
+   "app": "SDT",
+   "title": "Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D)",
+   "by": "sonnet",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/sonnet/SDT-UI-001: Twin Chat, 3-branch Sim & Quick-Capture HUD wired in Hud.tsx; 13 Vitest PASS"
+  },
+  {
+   "id": "SDT-REPO-002",
+   "app": "SDT",
+   "title": "Code graph + How this repo works wall map for every public original (F-14, F-42)",
+   "by": "gemini",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/gemini/SDT-REPO-002: 97 sdt.repo-graph/1 JSON graphs + determinism; 7/7 node tests, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-GEN-003",
+   "app": "SDT",
+   "title": "Sound pack made with earshot (F-33)",
+   "by": "gemini",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/gemini/SDT-GEN-003: 11 procedural Ogg audio tracks (283 KB <= 1.5 MB); 6/6 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-BLD-002",
+   "app": "SDT",
+   "title": "Modular zone kits with baked atlases",
+   "by": "gemini",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/gemini/SDT-BLD-002-w2: 6 modular glb zone kits (4284 tris, 322 KB); 11/11 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-IMG-001",
+   "app": "SDT",
+   "title": "Avatar turnaround + concept boards for the 12-robot roster (13 §3.1)",
+   "by": "gemini",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/gemini/SDT-IMG-001-w2: Q1 protagonist art bible + 13-robot SVG sheets; 7/7 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-RES-009",
+   "app": "SDT",
+   "title": "Self-improvement stack spike (13 §5)",
+   "by": "gemini",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged lane/gemini/SDT-RES-009-w2: Harness2 v1 eval & rollback design spec; 32/32 eval pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-SIM-002",
+   "app": "SDT",
+   "title": "3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008)",
+   "by": "claude",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged task/SDT-SIM-002-w2: 5-mode 3-branch simulation engine + Brier calibration; 17/17 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-OPS-007",
+   "app": "SDT",
+   "title": "Always-on builder runner (13 §4.1)",
+   "by": "claude",
+   "finished": "2026-12-01 23:13",
+   "result": "merged: Merged task/SDT-OPS-007-w2: workforce runner, leases, backoff, lessons; 15/15 pytest, privacy-scan PASS"
+  },
   {
    "id": "SDT-PRV-001",
    "app": "SDT",
@@ -1648,28 +1475,28 @@
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 13
+   "done": 14
   },
   {
    "id": "SDT-M2",
    "app": "SDT",
    "title": "Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat)",
    "state": "open",
-   "done": 6
+   "done": 11
   },
   {
    "id": "SDT-M3",
    "app": "SDT",
    "title": "Sprint 3: Your photo-based avatar + 5 robot agents",
    "state": "open",
-   "done": 0
+   "done": 2
   },
   {
    "id": "SDT-M4",
    "app": "SDT",
    "title": "Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy",
    "state": "open",
-   "done": 0
+   "done": 2
   },
   {
    "id": "SDT-M5",
@@ -1712,5 +1539,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "f060f068946bb36f6e94170a4e0e4c343bb085c150500166770bd9798d354e46"
+ "render_hash": "018fd9c2bb1c592d44d778537488dd72f158cd9786c5aafd775ec45b9d5870b9"
 }
