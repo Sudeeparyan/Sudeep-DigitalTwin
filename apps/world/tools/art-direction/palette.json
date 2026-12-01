@@ -1,0 +1,103 @@
+{
+  "schema": "sdt.art-palette/1",
+  "version": "1.0.0",
+  "source": "apps/world/tools/art-direction/art-bible.json",
+  "protagonist": {
+    "id": "sudeep",
+    "jacket_matte_shell": "#1B2028",
+    "jacket_inner_layer": "#2A3240",
+    "cyber_visor_and_piping": "#00E5FF",
+    "tailored_joggers": "#12151C",
+    "sneakers_upper": "#2C3442",
+    "sneakers_midsole": "#E5E9F0",
+    "head_stylized_skin_placeholder": "#C28E6B",
+    "hair_stylized_matte": "#18181D"
+  },
+  "telemetry_status": {
+    "in_progress": "#00E5FF",
+    "review": "#F59E0B",
+    "done": "#10B981",
+    "waiting": "#A78BFA",
+    "paused": "#D97706"
+  },
+  "robots": {
+    "opus-01": {
+      "primary": "#2A2D34",
+      "secondary": "#434956",
+      "accent": "#F59E0B",
+      "factory_palette": "gold"
+    },
+    "sonnet-unit": {
+      "primary": "#CBD5E1",
+      "secondary": "#334155",
+      "accent": "#10B981",
+      "factory_palette": "emerald"
+    },
+    "gemini-scout": {
+      "primary": "#F1F5F9",
+      "secondary": "#1E293B",
+      "accent": "#3B82F6",
+      "factory_palette": "blue"
+    },
+    "jarvis-prime": {
+      "primary": "#0F172A",
+      "secondary": "#1E293B",
+      "accent": "#00E5FF",
+      "factory_palette": "cyan"
+    },
+    "librarian-l5": {
+      "primary": "#78562A",
+      "secondary": "#292524",
+      "accent": "#FDE047",
+      "factory_palette": "gold"
+    },
+    "reel-scout": {
+      "primary": "#1F2937",
+      "secondary": "#4B5563",
+      "accent": "#FB7185",
+      "factory_palette": "coral"
+    },
+    "studio-cam": {
+      "primary": "#18181B",
+      "secondary": "#3F3F46",
+      "accent": "#EC4899",
+      "factory_palette": "magenta"
+    },
+    "radar-owl": {
+      "primary": "#1E293B",
+      "secondary": "#334155",
+      "accent": "#14B8A6",
+      "factory_palette": "teal"
+    },
+    "career-scout": {
+      "primary": "#27272A",
+      "secondary": "#52525B",
+      "accent": "#F97316",
+      "factory_palette": "amber"
+    },
+    "founder-board": {
+      "primary": "#F8FAFC",
+      "secondary": "#C8A24A",
+      "accent": "#FEF08A",
+      "factory_palette": "white-gold"
+    },
+    "repo-gardener": {
+      "primary": "#1F2D24",
+      "secondary": "#374151",
+      "accent": "#22C55E",
+      "factory_palette": "leaf"
+    },
+    "sentinel": {
+      "primary": "#111114",
+      "secondary": "#27272A",
+      "accent": "#EF4444",
+      "factory_palette": "crimson"
+    },
+    "chrono": {
+      "primary": "#1E1B2E",
+      "secondary": "#312E81",
+      "accent": "#A855F7",
+      "factory_palette": "violet"
+    }
+  }
+}

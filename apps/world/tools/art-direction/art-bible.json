@@ -1,0 +1,784 @@
+{
+  "schema": "sdt.art-bible/1",
+  "version": "1.0.0",
+  "task_id": "SDT-IMG-001",
+  "owner_gates": {
+    "Q1_style_default": "stylized-gta-realism",
+    "Q9_public_likeness_signoff_required": true,
+    "R15_sole_human_rule": "Sudeep is the only human avatar in the world; all 13 AI agents and future Robot Factory units are strictly stylized non-human robotic/cybernetic entities."
+  },
+  "world_lighting_and_pbr_baseline": {
+    "color_space": "sRGB",
+    "linear_workflow": true,
+    "tone_mapping": "ACESFilmic",
+    "key_light_temp_k": 5600,
+    "rim_light_hex": "#38BDF8",
+    "studio_backdrop_hex": "#0B1018",
+    "zone_draw_call_budget_max": 99
+  },
+  "telemetry_status_colors": {
+    "in_progress": {
+      "label": "Working / Active",
+      "hex": "#00E5FF",
+      "motion": "cyan-pulse",
+      "emissive_intensity": 1.8
+    },
+    "review": {
+      "label": "Reviewing / Synthesizing",
+      "hex": "#F59E0B",
+      "motion": "gold-spin",
+      "emissive_intensity": 1.6
+    },
+    "done": {
+      "label": "Task Merged / Check Passed",
+      "hex": "#10B981",
+      "motion": "emerald-flash",
+      "emissive_intensity": 2.0
+    },
+    "waiting": {
+      "label": "Idle / Standing By",
+      "hex": "#A78BFA",
+      "motion": "soft-violet-breathe",
+      "emissive_intensity": 0.9
+    },
+    "paused": {
+      "label": "Sleeping Until Quota Reset",
+      "hex": "#D97706",
+      "motion": "amber-dim",
+      "emissive_intensity": 0.45
+    }
+  },
+  "protagonist": {
+    "id": "sudeep",
+    "display_name": "Sudeep",
+    "is_human": true,
+    "style_direction": "Stylized GTA-Realism (Q1 Default)",
+    "likeness_pipeline": {
+      "primary": "Pipeline B (CC0 MPFB2 base fitted locally + de-lit photo projection + E-lite render-and-score loop)",
+      "fallback": "Pipeline C head-only commission on B topology if likeness is not approved after 3 owner rounds",
+      "photos_leave_machine": false,
+      "public_release_gate": "Q9 explicit owner sign-off required"
+    },
+    "proportions": {
+      "height_m": 1.78,
+      "build": "athletic",
+      "head_to_body_ratio": 7.5,
+      "head_height_m": 0.237,
+      "eye_level_m": 1.65,
+      "shoulder_height_m": 1.46,
+      "shoulder_width_m": 0.46,
+      "chest_depth_m": 0.24,
+      "waist_height_m": 1.10,
+      "waist_width_m": 0.33,
+      "hip_height_m": 0.94,
+      "hip_width_m": 0.36,
+      "knee_height_m": 0.50,
+      "arm_span_m": 1.79
+    },
+    "silhouette_rules": {
+      "posture": "Grounded athletic forward-deployed engineer stance with crisp shoulder taper and clean negative space between torso and arms in orthographic turnaround.",
+      "outerwear": "Fitted matte tech bomber jacket / structured hoodie with raised collar, clean raglan shoulder seams, subtle cyan telemetry piping, and integrated dorsal LightWings dock.",
+      "headwear_and_optic_accent": "Natural stylized short dark hair volume, realistic facial bone structure, optional slim cyber-visor / smart-glasses rim accent.",
+      "lower_body": "Dark tailored technical joggers tapering cleanly above minimalist high-contrast sneakers.",
+      "recognizability_anchors": [
+        "1.78m athletic human silhouette contrasting against every non-human robot",
+        "Matte obsidian bomber jacket with thin cyan collar and cuff telemetry piping",
+        "Subtle dorsal LightWings bay seam that unfolds holographic cyber-wings on double-jump",
+        "Slim translucent cyan cyber-visor rim accent"
+      ]
+    },
+    "vrm_contract": {
+      "format": "VRM 1.0",
+      "output_asset": "apps/world/public/avatars/sudeep.vrm",
+      "humanoid_bone_names_total": 55,
+      "humanoid_bones_required": 15,
+      "preset_expressions_total": 18,
+      "visemes": ["aa", "ih", "ou", "ee", "oh"],
+      "max_bone_influences_per_vertex": 4,
+      "animation_states": [
+        "Idle_Breathing",
+        "Walk",
+        "Run",
+        "Sprint",
+        "Jump",
+        "LightWings_Glide",
+        "Interact_Terminal",
+        "Biometric_Unlock",
+        "Talk_Visemes"
+      ]
+    },
+    "lod_budgets": {
+      "lod0_desktop": {
+        "max_triangles": 30000,
+        "max_materials": 2,
+        "max_draw_calls": 2,
+        "texture_resolution": "2048x2048",
+        "texture_format": "KTX2/WebP",
+        "material_slots": ["Body_Outfit_PBR", "Head_Hair_Eyes_PBR"]
+      },
+      "standard": {
+        "max_triangles": 15000,
+        "max_materials": 2,
+        "max_draw_calls": 2,
+        "texture_resolution": "2048x2048",
+        "texture_format": "KTX2/WebP"
+      },
+      "lod1_mobile": {
+        "max_triangles": 6500,
+        "max_materials": 1,
+        "max_draw_calls": 1,
+        "texture_resolution": "1024x1024",
+        "texture_format": "WebP",
+        "material_slots": ["Merged_Character_Atlas"]
+      }
+    },
+    "palette_and_materials": {
+      "jacket_matte_shell": {
+        "label": "Matte Tech Bomber / Hoodie Shell",
+        "hex": "#1B2028",
+        "roughness": 0.74,
+        "metalness": 0.08,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      },
+      "jacket_inner_layer": {
+        "label": "Inner Technical Knit Layer",
+        "hex": "#2A3240",
+        "roughness": 0.82,
+        "metalness": 0.02,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      },
+      "cyber_visor_and_piping": {
+        "label": "Cyber-Visor & Telemetry Piping Accent",
+        "hex": "#00E5FF",
+        "roughness": 0.16,
+        "metalness": 0.12,
+        "emissive": "#00E5FF",
+        "emissive_intensity": 1.5
+      },
+      "tailored_joggers": {
+        "label": "Dark Tailored Joggers",
+        "hex": "#12151C",
+        "roughness": 0.86,
+        "metalness": 0.02,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      },
+      "sneakers_upper": {
+        "label": "Sneaker Knit Upper",
+        "hex": "#2C3442",
+        "roughness": 0.68,
+        "metalness": 0.04,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      },
+      "sneakers_midsole": {
+        "label": "Sneaker Clean Midsole",
+        "hex": "#E5E9F0",
+        "roughness": 0.55,
+        "metalness": 0.02,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      },
+      "head_stylized_skin_placeholder": {
+        "label": "Stylized Neutral Portrait Base (De-lit Calibration Reference)",
+        "hex": "#C28E6B",
+        "roughness": 0.52,
+        "metalness": 0.0,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      },
+      "hair_stylized_matte": {
+        "label": "Stylized Dark Hair Volume",
+        "hex": "#18181D",
+        "roughness": 0.62,
+        "metalness": 0.04,
+        "emissive": "#000000",
+        "emissive_intensity": 0.0
+      }
+    }
+  },
+  "robot_factory_rules": {
+    "r15_enforcement": {
+      "non_human_mandatory": true,
+      "forbidden_organic_tokens": [
+        "skin",
+        "flesh",
+        "lips",
+        "nose",
+        "mouth",
+        "eyebrow",
+        "eyelash",
+        "cheek",
+        "chin",
+        "beard",
+        "stubble",
+        "hair",
+        "pores",
+        "human_face",
+        "humanoid_face"
+      ],
+      "silhouette_separation_rule": "Every robot must read as an unmistakable mechanical, drone, hover-sphere, pillar, hexapod, or armored mech silhouette even in pure black-on-white shadow."
+    },
+    "modular_kit_counts": {
+      "chassis": 6,
+      "head": 6,
+      "locomotion": 4,
+      "back": 4,
+      "palettes": 12,
+      "total_combinations": 6912
+    },
+    "per_robot_gpu_budget": {
+      "mobile_max_triangles": 4000,
+      "desktop_max_triangles": 9500,
+      "max_extra_draw_calls": 1,
+      "shared_atlas_resolution": "2048x2048",
+      "subagent_mini_drones_extra_draw_calls": 0
+    },
+    "pbr_material_ranges": {
+      "armored_chassis_roughness": [0.22, 0.58],
+      "armored_chassis_metalness": [0.55, 0.92],
+      "ceramic_shell_roughness": [0.18, 0.42],
+      "ceramic_shell_metalness": [0.10, 0.35],
+      "optic_visor_roughness": [0.06, 0.20],
+      "optic_visor_metalness": [0.10, 0.40],
+      "emissive_intensity_range": [1.1, 2.4]
+    }
+  },
+  "robots": [
+    {
+      "id": "opus-01",
+      "agent_id": "claude",
+      "display_name": "Opus-01",
+      "workforce": "builders",
+      "role": "Lead architect: plans, briefs, reviews, merges, high-tier tasks",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Heavy Precision Architect Mech",
+      "proportions": {
+        "standing_height_m": 2.15,
+        "body_height_m": 2.15,
+        "width_m": 1.28,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "mech",
+        "head": "visor",
+        "locomotion": "stride",
+        "back": "tool-arm",
+        "palette": "gold"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Broad chamfered trapezoidal heavy mech torso with armored hydraulic pauldrons and wide stance legs",
+        "optic_visor": "Recessed narrow horizontal gold scanner visor framed by an angular mechanical brow cowl",
+        "antenna_or_thruster": "Dual shoulder holographic blueprint projector pylons and dorsal heatsink fin array",
+        "locomotion_detail": "Grounded heavy mechanical biped stride with articulated piston knees"
+      },
+      "palette": {
+        "primary_hex": "#2A2D34",
+        "secondary_hex": "#434956",
+        "accent_hex": "#F59E0B",
+        "accent_name": "Architect Brushed Gold"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#2A2D34", "roughness": 0.42, "metalness": 0.84, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#434956", "roughness": 0.34, "metalness": 0.88, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#F59E0B", "roughness": 0.12, "metalness": 0.25, "emissive": "#F59E0B", "emissive_intensity": 1.85}
+      },
+      "zone_station": "Command Nexus Builder Deck & Construction Pads"
+    },
+    {
+      "id": "sonnet-unit",
+      "agent_id": "sonnet",
+      "display_name": "Sonnet-Unit",
+      "workforce": "builders",
+      "role": "Parallel mid and low tier workers in their own desks",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Agile Bipedal Striker Bot",
+      "proportions": {
+        "standing_height_m": 1.42,
+        "body_height_m": 1.42,
+        "width_m": 0.62,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "biped",
+        "head": "face-screen",
+        "locomotion": "stride",
+        "back": "thrusters",
+        "palette": "emerald"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Compact tapered silver alloy biped frame with agile reverse-joint mechanical runner legs",
+        "optic_visor": "Curved dark glass digital LED status screen displaying emerald PASS and QA pixel telemetry",
+        "antenna_or_thruster": "Twin swept-back telemetry antenna ears and dual compact sprint micro-thrusters",
+        "locomotion_detail": "Brisk sprint patrol with articulated mechanical ankle dampers"
+      },
+      "palette": {
+        "primary_hex": "#CBD5E1",
+        "secondary_hex": "#334155",
+        "accent_hex": "#10B981",
+        "accent_name": "QA Emerald"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#CBD5E1", "roughness": 0.30, "metalness": 0.78, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#334155", "roughness": 0.48, "metalness": 0.65, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#10B981", "roughness": 0.08, "metalness": 0.15, "emissive": "#10B981", "emissive_intensity": 1.90}
+      },
+      "zone_station": "Shrines, Portals & Vault Door Patrol"
+    },
+    {
+      "id": "gemini-scout",
+      "agent_id": "gemini",
+      "display_name": "Gemini-Scout",
+      "workforce": "builders",
+      "role": "Research, Blender 3D art, datasets (owner starts it)",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Dual-Gyro Levitating Reconnaissance Drone",
+      "proportions": {
+        "standing_height_m": 1.93,
+        "body_height_m": 0.98,
+        "width_m": 0.94,
+        "hover_clearance_m": 0.95
+      },
+      "factory_recipe": {
+        "chassis": "drone",
+        "head": "lens",
+        "locomotion": "hover",
+        "back": "thrusters",
+        "palette": "blue"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Two orthogonal counter-rotating gyroscopic rings surrounding a pearlescent spherical sensor core",
+        "optic_visor": "Central multi-element electric blue optical lens assembly with segmented mechanical shutter blades",
+        "antenna_or_thruster": "Downward vector ion-ring thruster plume and dorsal telemetry blade fin",
+        "locomotion_detail": "Fast aerial orbital hover with banked gyro tilt"
+      },
+      "palette": {
+        "primary_hex": "#F1F5F9",
+        "secondary_hex": "#1E293B",
+        "accent_hex": "#3B82F6",
+        "accent_name": "Electric Cobalt Blue"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#F1F5F9", "roughness": 0.24, "metalness": 0.22, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#1E293B", "roughness": 0.40, "metalness": 0.72, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#3B82F6", "roughness": 0.08, "metalness": 0.20, "emissive": "#3B82F6", "emissive_intensity": 2.00}
+      },
+      "zone_station": "Floating GitHub Archipelago & Research Desk"
+    },
+    {
+      "id": "jarvis-prime",
+      "agent_id": "jarvis-prime",
+      "display_name": "Jarvis Prime",
+      "workforce": "operators",
+      "role": "Principal: routes requests, answers the owner",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Obsidian Titanium Android Steward",
+      "proportions": {
+        "standing_height_m": 1.88,
+        "body_height_m": 1.76,
+        "width_m": 0.68,
+        "hover_clearance_m": 0.12
+      },
+      "factory_recipe": {
+        "chassis": "android",
+        "head": "visor",
+        "locomotion": "hover",
+        "back": "thrusters",
+        "palette": "cyan"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Sleek segmented obsidian titanium plates with detached floating shoulder guards and luminous chest arc-core",
+        "optic_visor": "Floating cyan halo-visor ring orbiting a smooth featureless obsidian cranial shell",
+        "antenna_or_thruster": "Twin angled dorsal repulsor thruster vanes with cyan hover wake",
+        "locomotion_detail": "Smooth magnetic hover-stride 12cm above ground plane"
+      },
+      "palette": {
+        "primary_hex": "#0F172A",
+        "secondary_hex": "#1E293B",
+        "accent_hex": "#00E5FF",
+        "accent_name": "Arc-Core Cyan"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#0F172A", "roughness": 0.32, "metalness": 0.82, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#1E293B", "roughness": 0.44, "metalness": 0.70, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#00E5FF", "roughness": 0.08, "metalness": 0.15, "emissive": "#00E5FF", "emissive_intensity": 2.10}
+      },
+      "zone_station": "Command Nexus Center & Companion Orbit"
+    },
+    {
+      "id": "librarian-l5",
+      "agent_id": "librarian",
+      "display_name": "Librarian-L5",
+      "workforce": "operators",
+      "role": "Memory: captures, files, links and recalls the Second Brain",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Brass & Glass Astrolabe Hover-Curator",
+      "proportions": {
+        "standing_height_m": 1.62,
+        "body_height_m": 0.94,
+        "width_m": 0.98,
+        "hover_clearance_m": 0.68
+      },
+      "factory_recipe": {
+        "chassis": "hover-sphere",
+        "head": "lens",
+        "locomotion": "hover",
+        "back": "antenna-mast",
+        "palette": "gold"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Burnished brass spherical astrolabe core orbited by four suspended crystalline memory prism shards",
+        "optic_visor": "Concentric brass-bezel mono-ocular aperture lens with warm gold reticle glow",
+        "antenna_or_thruster": "Equatorial grav-ring stabilizer thruster and top archive spire antenna",
+        "locomotion_detail": "Serene floating drift with slow orbital prism rotation"
+      },
+      "palette": {
+        "primary_hex": "#78562A",
+        "secondary_hex": "#292524",
+        "accent_hex": "#FDE047",
+        "accent_name": "Archive Memory Gold"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#78562A", "roughness": 0.34, "metalness": 0.86, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#292524", "roughness": 0.46, "metalness": 0.72, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#FDE047", "roughness": 0.10, "metalness": 0.18, "emissive": "#FDE047", "emissive_intensity": 1.75}
+      },
+      "zone_station": "Skill Forge, Knowledge Graph Chamber & Vault"
+    },
+    {
+      "id": "reel-scout",
+      "agent_id": "reel-scout",
+      "display_name": "Reel-Scout",
+      "workforce": "operators",
+      "role": "Video memory: watches queued videos into notes",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Video-Memory Lens & Mast Drone",
+      "proportions": {
+        "standing_height_m": 1.52,
+        "body_height_m": 0.67,
+        "width_m": 0.86,
+        "hover_clearance_m": 0.85
+      },
+      "factory_recipe": {
+        "chassis": "drone",
+        "head": "lens",
+        "locomotion": "hover",
+        "back": "antenna-mast",
+        "palette": "coral"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Compact twin-duct cinema drone body with symmetric shrouded rotor pods",
+        "optic_visor": "Protruding wide-angle optical cinema lens barrel ringed with a coral tally LED",
+        "antenna_or_thruster": "Tall segmented broadcast antenna mast rising from dorsal housing plus dual hover ducts",
+        "locomotion_detail": "Stabilized gimbal hover for video-frame scanning"
+      },
+      "palette": {
+        "primary_hex": "#1F2937",
+        "secondary_hex": "#4B5563",
+        "accent_hex": "#FB7185",
+        "accent_name": "Cinema Tally Coral"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#1F2937", "roughness": 0.44, "metalness": 0.64, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#4B5563", "roughness": 0.32, "metalness": 0.80, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#FB7185", "roughness": 0.10, "metalness": 0.22, "emissive": "#FB7185", "emissive_intensity": 1.80}
+      },
+      "zone_station": "Memory Cinema"
+    },
+    {
+      "id": "studio-cam",
+      "agent_id": "studio-cam",
+      "display_name": "Studio-Cam",
+      "workforce": "operators",
+      "role": "Content studio: launch videos and showcase drafts, owner approves",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Tripod-Legged Broadcast Camera Bot",
+      "proportions": {
+        "standing_height_m": 1.68,
+        "body_height_m": 1.68,
+        "width_m": 0.84,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "biped",
+        "head": "camera",
+        "locomotion": "stride",
+        "back": "tool-arm",
+        "palette": "magenta"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Mechanical tripod-strut articulated walker chassis supporting a gyro-stabilized camera yoke",
+        "optic_visor": "Boxed broadcast cinema camera head with trapezoidal matte-box hood and magenta REC tally bar",
+        "antenna_or_thruster": "Articulated folding boom-light tool arm and wireless video whip antenna",
+        "locomotion_detail": "Precision tripod-strut stepping that locks solidly when recording"
+      },
+      "palette": {
+        "primary_hex": "#18181B",
+        "secondary_hex": "#3F3F46",
+        "accent_hex": "#EC4899",
+        "accent_name": "Broadcast Magenta"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#18181B", "roughness": 0.46, "metalness": 0.62, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#3F3F46", "roughness": 0.36, "metalness": 0.78, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#EC4899", "roughness": 0.12, "metalness": 0.18, "emissive": "#EC4899", "emissive_intensity": 1.95}
+      },
+      "zone_station": "Content Studio Annex beside Nexus"
+    },
+    {
+      "id": "radar-owl",
+      "agent_id": "radar-owl",
+      "display_name": "Radar-Owl",
+      "workforce": "operators",
+      "role": "Research radar over new forks and trends",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Perched Parabolic Dish Sentinel",
+      "proportions": {
+        "standing_height_m": 1.58,
+        "body_height_m": 1.58,
+        "width_m": 0.78,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "biped",
+        "head": "dish",
+        "locomotion": "stride",
+        "back": "antenna-mast",
+        "palette": "teal"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Compact perched avian-mechanical torso with layered metallic wing-baffles and gripping taloned foot pads",
+        "optic_visor": "Rotating concave parabolic radar dish head featuring twin concentric teal rangefinder optics",
+        "antenna_or_thruster": "Dual swept directional telemetry crest antennae and dorsal phased-array mast",
+        "locomotion_detail": "Perching hydraulic stride with 360-degree head dish azimuth sweep"
+      },
+      "palette": {
+        "primary_hex": "#1E293B",
+        "secondary_hex": "#334155",
+        "accent_hex": "#14B8A6",
+        "accent_name": "Radar Sweep Teal"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#1E293B", "roughness": 0.38, "metalness": 0.76, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#334155", "roughness": 0.32, "metalness": 0.84, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#14B8A6", "roughness": 0.09, "metalness": 0.22, "emissive": "#14B8A6", "emissive_intensity": 1.85}
+      },
+      "zone_station": "Outer Research Radar Ring"
+    },
+    {
+      "id": "career-scout",
+      "agent_id": "career-scout",
+      "display_name": "Career-Scout",
+      "workforce": "operators",
+      "role": "Career agent: profile and post drafts; never sends",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Long-Stride Document Courier Bot",
+      "proportions": {
+        "standing_height_m": 1.74,
+        "body_height_m": 1.74,
+        "width_m": 0.66,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "biped",
+        "head": "visor",
+        "locomotion": "stride",
+        "back": "satchel",
+        "palette": "amber"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Lean aerodynamic mechanical courier frame with elongated carbon spring-blade legs and angled chest fairing",
+        "optic_visor": "Slanted forward-swept aerodynamic scanner visor with crisp amber horizon bar",
+        "antenna_or_thruster": "Armored side-slung hard-shell document satchel pack and short dorsal courier beacon antenna",
+        "locomotion_detail": "Long-stride mechanical courier cadence"
+      },
+      "palette": {
+        "primary_hex": "#27272A",
+        "secondary_hex": "#52525B",
+        "accent_hex": "#F97316",
+        "accent_name": "Courier Signal Amber"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#27272A", "roughness": 0.40, "metalness": 0.72, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#52525B", "roughness": 0.34, "metalness": 0.80, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#F97316", "roughness": 0.11, "metalness": 0.20, "emissive": "#F97316", "emissive_intensity": 1.80}
+      },
+      "zone_station": "Career Wing"
+    },
+    {
+      "id": "founder-board",
+      "agent_id": "founder-board",
+      "display_name": "Founder Board",
+      "workforce": "operators",
+      "role": "Stress-tests business ideas",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Tri-Pillar Council Monolith Ensemble",
+      "proportions": {
+        "standing_height_m": 1.36,
+        "body_height_m": 1.26,
+        "width_m": 1.32,
+        "hover_clearance_m": 0.10
+      },
+      "factory_recipe": {
+        "chassis": "hover-sphere",
+        "head": "antenna-crown",
+        "locomotion": "hover",
+        "back": "antenna-mast",
+        "palette": "white-gold"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Three coordinated short octagonal white-ceramic pillar-bots arranged in a crescent board triad",
+        "optic_visor": "Minimal vertical luminous council vote-slits recessed into porcelain upper collars",
+        "antenna_or_thruster": "Stepped concentric gold antenna crowns above each pillar and magnetic levitation base rings",
+        "locomotion_detail": "Synchronized low-altitude hover formation around boardroom plinth"
+      },
+      "palette": {
+        "primary_hex": "#F8FAFC",
+        "secondary_hex": "#C8A24A",
+        "accent_hex": "#FEF08A",
+        "accent_name": "Council Porcelain Gold"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#F8FAFC", "roughness": 0.22, "metalness": 0.16, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#C8A24A", "roughness": 0.28, "metalness": 0.90, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#FEF08A", "roughness": 0.10, "metalness": 0.20, "emissive": "#FEF08A", "emissive_intensity": 1.65}
+      },
+      "zone_station": "Future Horizon Boardroom"
+    },
+    {
+      "id": "repo-gardener",
+      "agent_id": "repo-gardener",
+      "display_name": "Repo-Gardener",
+      "workforce": "operators",
+      "role": "GitHub pulse, code graphs, Agent Hub update checks",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Six-Legged Maintenance Hexapod Crawler",
+      "proportions": {
+        "standing_height_m": 1.08,
+        "body_height_m": 1.08,
+        "width_m": 1.18,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "crawler",
+        "head": "antenna-crown",
+        "locomotion": "six-legs",
+        "back": "tool-arm",
+        "palette": "leaf"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Low-profile hexagonal maintenance carapace carried by six articulated spider-mech climbing legs",
+        "optic_visor": "Tri-cluster macro inspection optic pods set flush into front armored bevel",
+        "antenna_or_thruster": "Branching sensor antenna crown and articulated dorsal code-pruning tool arm",
+        "locomotion_detail": "Alternating tripod-gait six-legged surface climbing across floating repo islands"
+      },
+      "palette": {
+        "primary_hex": "#1F2D24",
+        "secondary_hex": "#374151",
+        "accent_hex": "#22C55E",
+        "accent_name": "Git-Pulse Leaf Green"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#1F2D24", "roughness": 0.44, "metalness": 0.68, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#374151", "roughness": 0.40, "metalness": 0.78, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#22C55E", "roughness": 0.10, "metalness": 0.18, "emissive": "#22C55E", "emissive_intensity": 1.85}
+      },
+      "zone_station": "Floating GitHub Archipelago"
+    },
+    {
+      "id": "sentinel",
+      "agent_id": "sentinel",
+      "display_name": "Sentinel",
+      "workforce": "operators",
+      "role": "Privacy and security guard at every vault door",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Shielded Vault Door-Guard Bastion",
+      "proportions": {
+        "standing_height_m": 2.04,
+        "body_height_m": 2.04,
+        "width_m": 1.16,
+        "hover_clearance_m": 0.0
+      },
+      "factory_recipe": {
+        "chassis": "mech",
+        "head": "visor",
+        "locomotion": "wheels",
+        "back": "antenna-mast",
+        "palette": "crimson"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Monolithic armored bastion torso flanked by twin integrated tower blast-shields over an armored omni-wheel base",
+        "optic_visor": "Single recessed crimson T-slit security scanner inside a featureless chamfered blast dome",
+        "antenna_or_thruster": "Armored encrypted vault-link jammer mast and rear thermal exhaust baffles",
+        "locomotion_detail": "Heavy armored omni-wheel glide that locks down with magnetic floor clamps"
+      },
+      "palette": {
+        "primary_hex": "#111114",
+        "secondary_hex": "#27272A",
+        "accent_hex": "#EF4444",
+        "accent_name": "Vault-Lock Crimson"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#111114", "roughness": 0.50, "metalness": 0.74, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#27272A", "roughness": 0.38, "metalness": 0.85, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#EF4444", "roughness": 0.08, "metalness": 0.25, "emissive": "#EF4444", "emissive_intensity": 2.20}
+      },
+      "zone_station": "Every Vault Door Perimeter"
+    },
+    {
+      "id": "chrono",
+      "agent_id": "chrono",
+      "display_name": "Chrono",
+      "workforce": "operators",
+      "role": "Chairs the self-simulation council",
+      "is_human": false,
+      "non_human_silhouette": true,
+      "silhouette_archetype": "Hourglass-Core Temporal Hover Unit",
+      "proportions": {
+        "standing_height_m": 1.82,
+        "body_height_m": 1.54,
+        "width_m": 0.88,
+        "hover_clearance_m": 0.28
+      },
+      "factory_recipe": {
+        "chassis": "hover-sphere",
+        "head": "antenna-crown",
+        "locomotion": "hover",
+        "back": "thrusters",
+        "palette": "violet"
+      },
+      "silhouette_constraints": {
+        "chassis_shape": "Floating twin-cone faceted hourglass chassis suspended inside tilted counter-rotating temporal gyro rings",
+        "optic_visor": "Luminous violet chronometer arc-slit beneath a geometric ring-crown sensor crest",
+        "antenna_or_thruster": "Forked tuning-fork chronometer antennae and concentric ring micro-thrusters",
+        "locomotion_detail": "Weightless vertical-axis hover with counter-rotating gyroscopic halo"
+      },
+      "palette": {
+        "primary_hex": "#1E1B2E",
+        "secondary_hex": "#312E81",
+        "accent_hex": "#A855F7",
+        "accent_name": "Chrono-Branch Violet"
+      },
+      "pbr_materials": {
+        "chassis": {"base_color": "#1E1B2E", "roughness": 0.30, "metalness": 0.78, "emissive": "#000000", "emissive_intensity": 0.0},
+        "trim": {"base_color": "#312E81", "roughness": 0.26, "metalness": 0.86, "emissive": "#000000", "emissive_intensity": 0.0},
+        "optic_emissive": {"base_color": "#A855F7", "roughness": 0.08, "metalness": 0.20, "emissive": "#A855F7", "emissive_intensity": 2.05}
+      },
+      "zone_station": "Chrono-Mirror Chamber"
+    }
+  ]
+}

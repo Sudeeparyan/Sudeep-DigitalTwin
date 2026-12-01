@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2720 1120" width="2720" height="1120" role="img" aria-label="13-Robot Crew Concept &amp; Palette Lineup Sheet (AGENTS.md R15)">
+  <title>13-Robot Crew Concept &amp; Palette Lineup Sheet (AGENTS.md R15)</title>
+  <desc>Orthographic scale lineup of all 13 non-human AI agent robots against the 1.78m Sudeep protagonist reference bar.</desc>
+  <defs>
+    <linearGradient id="lineupBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090E16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="2720" height="1120" fill="url(#lineupBg)"/>
+  <rect x="0" y="0" width="2720" height="86" fill="#060A11"/>
+  <line x1="0" y1="86" x2="2720" y2="86" stroke="#38BDF8" stroke-width="2" opacity="0.65"/>
+  <text x="44" y="38" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" font-weight="700">SUDEEP-DIGITALTWIN — 13-ROBOT CREW SILHOUETTE &amp; PALETTE BIBLE</text>
+  <text x="44" y="65" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">SDT-IMG-001 · AGENTS.md R15 ENFORCED: SUDEEP IS THE SOLE HUMAN AVATAR · ALL 13 AGENTS ARE DISTINCT NON-HUMAN ROBOTS / DRONES / MECHS</text>
+  <rect x="2230" y="20" width="446" height="46" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="1.3"/>
+  <text x="2453" y="48" text-anchor="middle" fill="#10B981" font-family="Consolas, monospace" font-size="13" font-weight="700">ROBOT FACTORY: 6,912 COMBOS · &lt;= 4,000 TRIS · &lt;= 1 DRAW CALL</text>
+  <g id="scale-grid">
+    <line x1="88" y1="770.0" x2="2684" y2="770.0" stroke="#1E293B" stroke-width="1.8"/>
+    <text x="78" y="774.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">0.00m</text>
+    <line x1="88" y1="708.0" x2="2684" y2="708.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="712.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">0.25m</text>
+    <line x1="88" y1="646.0" x2="2684" y2="646.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="650.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">0.50m</text>
+    <line x1="88" y1="584.0" x2="2684" y2="584.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="588.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">0.75m</text>
+    <line x1="88" y1="522.0" x2="2684" y2="522.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="526.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">1.00m</text>
+    <line x1="88" y1="460.0" x2="2684" y2="460.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="464.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">1.25m</text>
+    <line x1="88" y1="398.0" x2="2684" y2="398.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="402.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">1.50m</text>
+    <line x1="88" y1="336.0" x2="2684" y2="336.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="340.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">1.75m</text>
+    <line x1="88" y1="274.0" x2="2684" y2="274.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="278.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">2.00m</text>
+    <line x1="88" y1="212.0" x2="2684" y2="212.0" stroke="#1E293B" stroke-width="1.0" stroke-dasharray="5 7"/>
+    <text x="78" y="216.0" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11.5">2.25m</text>
+    <line x1="88" y1="328.6" x2="2684" y2="328.6" stroke="#00E5FF" stroke-width="1.6" stroke-dasharray="10 6" opacity="0.72"/>
+    <rect x="94" y="306.6" width="268" height="18" rx="3" fill="#091524" stroke="#00E5FF" stroke-width="0.9"/>
+    <text x="228" y="319.6" text-anchor="middle" fill="#00E5FF" font-family="Consolas, monospace" font-size="10.5" font-weight="700">SUDEEP PROTAGONIST REF (1.78m)</text>
+  </g>
+  <g id="reference-sudeep-scale" opacity="0.62">
+    <ellipse cx="165.0" cy="774.0" rx="34" ry="6" fill="#00E5FF" opacity="0.18"/>
+    <circle cx="165.0" cy="357.1" r="28.5" fill="#1E293B" stroke="#00E5FF" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M 141.0,407.9 L 189.0,407.9 L 199.0,556.7 L 189.0,556.7 L 183.0,447.6 L 182.0,536.9 L 184.0,765.0 L 171.0,765.0 L 167.0,566.6 L 163.0,566.6 L 159.0,765.0 L 146.0,765.0 L 148.0,536.9 L 147.0,447.6 L 141.0,556.7 L 131.0,556.7 Z" fill="#162234" stroke="#00E5FF" stroke-width="1.4" stroke-dasharray="4 3"/>
+  </g>
+  <rect x="101.0" y="792.0" width="128" height="148" rx="7" fill="#0A1320" stroke="#00E5FF" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="101.0" y="792.0" width="128" height="8" rx="3" fill="#00E5FF"/>
+  <text x="165.0" y="822.0" text-anchor="middle" fill="#00E5FF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700">SUDEEP (REF)</text>
+  <text x="165.0" y="840.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">1.78m Scale Bar</text>
+  <text x="165.0" y="862.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10.5">SOLE HUMAN</text>
+  <text x="165.0" y="880.0" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="10">AGENTS.md R15</text>
+  <text x="165.0" y="902.0" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="9.5">Q1 GTA-Realism</text>
+  <line x1="252" y1="112" x2="252" y2="942.0" stroke="#334155" stroke-width="1.5"/>
+  <rect x="261.5" y="106" width="543.0" height="28" rx="5" fill="#172033" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="533.0" y="125" text-anchor="middle" fill="#FBBF24" font-family="Consolas, monospace" font-size="12" font-weight="700">BUILDER WORKFORCE (3)</text>
+  <rect x="816.5" y="106" width="1838.0" height="28" rx="5" fill="#111C2D" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="1735.5" y="125" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">OPERATOR WORKFORCE (10)</text>
+  <line x1="348.0" y1="146" x2="348.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-opus-01" data-robot-id="opus-01">
+    <ellipse cx="348.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <polygon points="338.0,534.4 314.0,534.4 308.0,755.1 334.0,755.1" fill="#434956" stroke="#64748B" stroke-width="1.3"/>
+    <rect x="306.0" y="750.2" width="32" height="19.8" rx="3" fill="#2A2D34"/>
+    <polygon points="358.0,534.4 382.0,534.4 388.0,755.1 362.0,755.1" fill="#434956" stroke="#64748B" stroke-width="1.3"/>
+    <rect x="358.0" y="750.2" width="32" height="19.8" rx="3" fill="#2A2D34"/>
+    <polygon points="298.0,308.7 398.0,308.7 384.0,536.9 312.0,536.9" fill="#2A2D34" stroke="#94A3B8" stroke-width="1.5"/>
+    <polygon points="310.0,236.8 296.0,236.8 292.0,308.7 314.0,308.7" fill="#434956" stroke="#F59E0B" stroke-width="1.3"/>
+    <circle cx="303.0" cy="264.1" r="5" fill="#F59E0B" filter="url(#softGlow)"/>
+    <polygon points="302.0,323.6 282.0,358.3 286.0,531.9 304.0,531.9" fill="#434956" stroke="#64748B" stroke-width="1.3"/>
+    <polygon points="386.0,236.8 400.0,236.8 404.0,308.7 382.0,308.7" fill="#434956" stroke="#F59E0B" stroke-width="1.3"/>
+    <circle cx="393.0" cy="264.1" r="5" fill="#F59E0B" filter="url(#softGlow)"/>
+    <polygon points="394.0,323.6 414.0,358.3 410.0,531.9 392.0,531.9" fill="#434956" stroke="#64748B" stroke-width="1.3"/>
+    <polygon points="326.0,264.1 370.0,264.1 366.0,313.7 330.0,313.7" fill="#2A2D34" stroke="#94A3B8" stroke-width="1.4"/>
+    <rect x="333.0" y="283.9" width="30" height="7" rx="2" fill="#F59E0B" filter="url(#softGlow)"/>
+    <polygon points="348.0,353.4 362.0,390.6 348.0,427.8 334.0,390.6" fill="#F59E0B" opacity="0.9"/>
+  </g>
+  <text x="348.0" y="226.8" text-anchor="middle" fill="#F59E0B" font-family="Consolas, monospace" font-size="11" font-weight="700">2.15m</text>
+  <rect x="263.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="263.0" y="792.0" width="170.0" height="8" rx="3" fill="#F59E0B"/>
+  <text x="348.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Opus-01</text>
+  <text x="348.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">opus-01 · claude</text>
+  <rect x="302.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#F59E0B" stroke-width="1"/>
+  <circle cx="315.0" cy="857.0" r="4.5" fill="#F59E0B"/>
+  <text x="356.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#F59E0B</text>
+  <text x="348.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">mech · visor</text>
+  <text x="348.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">stride · tool-arm</text>
+  <text x="348.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Lead architect</text>
+  <line x1="533.0" y1="146" x2="533.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-sonnet-unit" data-robot-id="sonnet-unit">
+    <ellipse cx="533.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <polyline points="521.0,596.4 511.0,665.8 521.0,725.4 515.0,765.0" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="515.0" y1="765.0" x2="507.0" y2="765.0" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+    <polyline points="545.0,596.4 555.0,665.8 545.0,725.4 551.0,765.0" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="551.0" y1="765.0" x2="559.0" y2="765.0" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="509.0,507.1 557.0,507.1 548.0,601.4 518.0,601.4" fill="#CBD5E1" stroke="#64748B" stroke-width="1.4"/>
+    <line x1="508.0" y1="517.0" x2="499.0" y2="606.3" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="558.0" y1="517.0" x2="567.0" y2="606.3" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="519.0" y1="447.6" x2="507.0" y2="417.8" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+    <line x1="547.0" y1="447.6" x2="559.0" y2="417.8" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+    <rect x="511.0" y="437.7" width="44" height="64.5" rx="10" fill="#CBD5E1" stroke="#64748B" stroke-width="1.4"/>
+    <rect x="516.0" y="447.6" width="34" height="44.6" rx="5" fill="#09111A"/>
+    <text x="533.0" y="474.9" text-anchor="middle" fill="#10B981" font-family="Consolas, monospace" font-size="11" font-weight="700" filter="url(#softGlow)">PASS</text>
+  </g>
+  <text x="533.0" y="407.8" text-anchor="middle" fill="#10B981" font-family="Consolas, monospace" font-size="11" font-weight="700">1.42m</text>
+  <rect x="448.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="448.0" y="792.0" width="170.0" height="8" rx="3" fill="#10B981"/>
+  <text x="533.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Sonnet-Unit</text>
+  <text x="533.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">sonnet-unit · sonnet</text>
+  <rect x="487.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#10B981" stroke-width="1"/>
+  <circle cx="500.0" cy="857.0" r="4.5" fill="#10B981"/>
+  <text x="541.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#10B981</text>
+  <text x="533.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">biped · face-screen</text>
+  <text x="533.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">stride · thrusters</text>
+  <text x="533.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Parallel mid and low tie…</text>
+  <line x1="718.0" y1="146" x2="718.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-gemini-scout" data-robot-id="gemini-scout">
+    <ellipse cx="718.0" cy="774.0" rx="34" ry="7" fill="#3B82F6" opacity="0.22"/>
+    <ellipse cx="718.0" cy="774.0" rx="20" ry="4" fill="#3B82F6" opacity="0.45"/>
+    <polygon points="706.0,507.1 730.0,507.1 718.0,633.6" fill="#3B82F6" opacity="0.28" filter="url(#softGlow)"/>
+    <polygon points="714.0,291.4 726.0,323.6 714.0,333.5" fill="#3B82F6"/>
+    <ellipse cx="718.0" cy="417.8" rx="52" ry="18" transform="rotate(-24 718.0 417.8)" fill="none" stroke="#F1F5F9" stroke-width="6"/>
+    <ellipse cx="718.0" cy="417.8" rx="52" ry="18" transform="rotate(24 718.0 417.8)" fill="none" stroke="#3B82F6" stroke-width="3.5" filter="url(#softGlow)"/>
+    <circle cx="718.0" cy="417.8" r="28" fill="#F1F5F9" stroke="#1E293B" stroke-width="2"/>
+    <circle cx="718.0" cy="417.8" r="16" fill="#1E293B"/>
+    <circle cx="718.0" cy="417.8" r="10" fill="#3B82F6" filter="url(#softGlow)"/>
+    <circle cx="715.0" cy="414.8" r="3" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+  <text x="718.0" y="281.4" text-anchor="middle" fill="#3B82F6" font-family="Consolas, monospace" font-size="11" font-weight="700">1.93m</text>
+  <rect x="633.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="633.0" y="792.0" width="170.0" height="8" rx="3" fill="#3B82F6"/>
+  <text x="718.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Gemini-Scout</text>
+  <text x="718.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">gemini-scout · gemini</text>
+  <rect x="672.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#3B82F6" stroke-width="1"/>
+  <circle cx="685.0" cy="857.0" r="4.5" fill="#3B82F6"/>
+  <text x="726.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#3B82F6</text>
+  <text x="718.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">drone · lens</text>
+  <text x="718.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">hover · thrusters</text>
+  <text x="718.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Research, Blender 3D art…</text>
+  <line x1="903.0" y1="146" x2="903.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-jarvis-prime" data-robot-id="jarvis-prime">
+    <ellipse cx="903.0" cy="774.0" rx="34" ry="7" fill="#00E5FF" opacity="0.22"/>
+    <ellipse cx="903.0" cy="774.0" rx="20" ry="4" fill="#00E5FF" opacity="0.45"/>
+    <polygon points="881.0,383.1 857.0,343.4 863.0,447.6 881.0,437.7" fill="#1E293B" stroke="#00E5FF" stroke-width="1.2"/>
+    <polygon points="925.0,383.1 949.0,343.4 943.0,447.6 925.0,437.7" fill="#1E293B" stroke="#00E5FF" stroke-width="1.2"/>
+    <polygon points="897.0,534.4 882.0,534.4 887.0,740.2 897.0,740.2" fill="#0F172A" stroke="#334155" stroke-width="1.3"/>
+    <polygon points="909.0,534.4 924.0,534.4 919.0,740.2 909.0,740.2" fill="#0F172A" stroke="#334155" stroke-width="1.3"/>
+    <polygon points="873.0,393.0 933.0,393.0 923.0,536.9 883.0,536.9" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+    <line x1="869.0" y1="403.0" x2="863.0" y2="551.8" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+    <line x1="937.0" y1="403.0" x2="943.0" y2="551.8" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="903.0" cy="442.6" r="11" fill="#082F49" stroke="#00E5FF" stroke-width="2.5" filter="url(#softGlow)"/>
+    <circle cx="903.0" cy="442.6" r="4.5" fill="#00E5FF"/>
+    <ellipse cx="903.0" cy="343.4" rx="17" ry="22" fill="#0F172A" stroke="#475569" stroke-width="1.4"/>
+    <ellipse cx="903.0" cy="341.0" rx="27" ry="7" fill="none" stroke="#00E5FF" stroke-width="3" filter="url(#softGlow)"/>
+    <line x1="890.0" y1="341.0" x2="916.0" y2="341.0" stroke="#00E5FF" stroke-width="3.5"/>
+  </g>
+  <text x="903.0" y="293.8" text-anchor="middle" fill="#00E5FF" font-family="Consolas, monospace" font-size="11" font-weight="700">1.88m</text>
+  <rect x="818.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="818.0" y="792.0" width="170.0" height="8" rx="3" fill="#00E5FF"/>
+  <text x="903.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Jarvis Prime</text>
+  <text x="903.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">jarvis-prime · jarvis-prime</text>
+  <rect x="857.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#00E5FF" stroke-width="1"/>
+  <circle cx="870.0" cy="857.0" r="4.5" fill="#00E5FF"/>
+  <text x="911.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#00E5FF</text>
+  <text x="903.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">android · visor</text>
+  <text x="903.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">hover · thrusters</text>
+  <text x="903.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Principal</text>
+  <line x1="1088.0" y1="146" x2="1088.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-librarian-l5" data-robot-id="librarian-l5">
+    <ellipse cx="1088.0" cy="774.0" rx="34" ry="7" fill="#FDE047" opacity="0.22"/>
+    <ellipse cx="1088.0" cy="774.0" rx="20" ry="4" fill="#FDE047" opacity="0.45"/>
+    <line x1="1088.0" y1="417.8" x2="1088.0" y2="368.2" stroke="#78562A" stroke-width="3.5"/>
+    <circle cx="1088.0" cy="368.2" r="4.5" fill="#FDE047" filter="url(#softGlow)"/>
+    <ellipse cx="1088.0" cy="492.2" rx="50" ry="13" fill="none" stroke="#78562A" stroke-width="4.5"/>
+    <circle cx="1088.0" cy="492.2" r="31" fill="#78562A" stroke="#A16207" stroke-width="2"/>
+    <circle cx="1088.0" cy="492.2" r="16" fill="#292524" stroke="#FDE047" stroke-width="1.8"/>
+    <circle cx="1088.0" cy="492.2" r="8" fill="#FDE047" filter="url(#softGlow)"/>
+    <polygon points="1040.0,447.2 1048.0,460.2 1040.0,473.2 1032.0,460.2" fill="#FDE047" opacity="0.88" stroke="#FEF9C3" stroke-width="1" filter="url(#softGlow)"/>
+    <polygon points="1136.0,451.2 1144.0,464.2 1136.0,477.2 1128.0,464.2" fill="#FDE047" opacity="0.88" stroke="#FEF9C3" stroke-width="1" filter="url(#softGlow)"/>
+    <polygon points="1046.0,513.2 1054.0,526.2 1046.0,539.2 1038.0,526.2" fill="#FDE047" opacity="0.88" stroke="#FEF9C3" stroke-width="1" filter="url(#softGlow)"/>
+    <polygon points="1132.0,509.2 1140.0,522.2 1132.0,535.2 1124.0,522.2" fill="#FDE047" opacity="0.88" stroke="#FEF9C3" stroke-width="1" filter="url(#softGlow)"/>
+  </g>
+  <text x="1088.0" y="358.2" text-anchor="middle" fill="#FDE047" font-family="Consolas, monospace" font-size="11" font-weight="700">1.62m</text>
+  <rect x="1003.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1003.0" y="792.0" width="170.0" height="8" rx="3" fill="#FDE047"/>
+  <text x="1088.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Librarian-L5</text>
+  <text x="1088.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">librarian-l5 · librarian</text>
+  <rect x="1042.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#FDE047" stroke-width="1"/>
+  <circle cx="1055.0" cy="857.0" r="4.5" fill="#FDE047"/>
+  <text x="1096.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#FDE047</text>
+  <text x="1088.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">hover-sphere · lens</text>
+  <text x="1088.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">hover · antenna-mast</text>
+  <text x="1088.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Memory</text>
+  <line x1="1273.0" y1="146" x2="1273.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-reel-scout" data-robot-id="reel-scout">
+    <ellipse cx="1273.0" cy="774.0" rx="34" ry="7" fill="#FB7185" opacity="0.22"/>
+    <ellipse cx="1273.0" cy="774.0" rx="20" ry="4" fill="#FB7185" opacity="0.45"/>
+    <line x1="1287.0" y1="477.4" x2="1287.0" y2="393.0" stroke="#94A3B8" stroke-width="3"/>
+    <circle cx="1287.0" cy="393.0" r="5" fill="#FB7185" filter="url(#softGlow)"/>
+    <ellipse cx="1235.0" cy="511.1" rx="18" ry="8" fill="#4B5563" stroke="#94A3B8" stroke-width="1.5"/>
+    <ellipse cx="1235.0" cy="519.1" rx="12" ry="3.5" fill="#FB7185" opacity="0.45"/>
+    <ellipse cx="1311.0" cy="511.1" rx="18" ry="8" fill="#4B5563" stroke="#94A3B8" stroke-width="1.5"/>
+    <ellipse cx="1311.0" cy="519.1" rx="12" ry="3.5" fill="#FB7185" opacity="0.45"/>
+    <rect x="1243.0" y="487.1" width="60" height="38" rx="10" fill="#1F2937" stroke="#64748B" stroke-width="1.5"/>
+    <circle cx="1273.0" cy="507.1" r="18" fill="#4B5563" stroke="#FB7185" stroke-width="3" filter="url(#softGlow)"/>
+    <circle cx="1273.0" cy="507.1" r="10" fill="#0B1018"/>
+    <circle cx="1270.0" cy="504.1" r="3" fill="#FB7185"/>
+  </g>
+  <text x="1273.0" y="383.0" text-anchor="middle" fill="#FB7185" font-family="Consolas, monospace" font-size="11" font-weight="700">1.52m</text>
+  <rect x="1188.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1188.0" y="792.0" width="170.0" height="8" rx="3" fill="#FB7185"/>
+  <text x="1273.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Reel-Scout</text>
+  <text x="1273.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">reel-scout · reel-scout</text>
+  <rect x="1227.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#FB7185" stroke-width="1"/>
+  <circle cx="1240.0" cy="857.0" r="4.5" fill="#FB7185"/>
+  <text x="1281.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#FB7185</text>
+  <text x="1273.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">drone · lens</text>
+  <text x="1273.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">hover · antenna-mast</text>
+  <text x="1273.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Video memory</text>
+  <line x1="1458.0" y1="146" x2="1458.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-studio-cam" data-robot-id="studio-cam">
+    <ellipse cx="1458.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <line x1="1458.0" y1="492.2" x2="1416.0" y2="765.0" stroke="#3F3F46" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1458.0" y1="492.2" x2="1500.0" y2="765.0" stroke="#3F3F46" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1458.0" y1="492.2" x2="1458.0" y2="750.2" stroke="#18181B" stroke-width="7" stroke-linecap="round"/>
+    <rect x="1442.0" y="467.4" width="32" height="22" rx="4" fill="#18181B" stroke="#64748B" stroke-width="1.3"/>
+    <polyline points="1474.0,457.5 1504.0,403.0 1494.0,353.4" fill="none" stroke="#3F3F46" stroke-width="4"/>
+    <circle cx="1494.0" cy="353.4" r="6" fill="#EC4899" filter="url(#softGlow)"/>
+    <rect x="1428.0" y="378.2" width="60" height="44" rx="5" fill="#18181B" stroke="#94A3B8" stroke-width="1.5"/>
+    <polygon points="1440.0,393.0 1476.0,393.0 1480.0,447.6 1436.0,447.6" fill="#3F3F46" stroke="#64748B" stroke-width="1.2"/>
+    <circle cx="1458.0" cy="420.3" r="13" fill="#090D16" stroke="#EC4899" stroke-width="2.5"/>
+    <rect x="1436.0" y="368.2" width="44" height="6" rx="2" fill="#EC4899" filter="url(#softGlow)"/>
+  </g>
+  <text x="1458.0" y="343.4" text-anchor="middle" fill="#EC4899" font-family="Consolas, monospace" font-size="11" font-weight="700">1.68m</text>
+  <rect x="1373.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1373.0" y="792.0" width="170.0" height="8" rx="3" fill="#EC4899"/>
+  <text x="1458.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Studio-Cam</text>
+  <text x="1458.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">studio-cam · studio-cam</text>
+  <rect x="1412.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#EC4899" stroke-width="1"/>
+  <circle cx="1425.0" cy="857.0" r="4.5" fill="#EC4899"/>
+  <text x="1466.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#EC4899</text>
+  <text x="1458.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">biped · camera</text>
+  <text x="1458.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">stride · tool-arm</text>
+  <text x="1458.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Content studio</text>
+  <line x1="1643.0" y1="146" x2="1643.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-radar-owl" data-robot-id="radar-owl">
+    <ellipse cx="1643.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <line x1="1629.0" y1="631.1" x2="1625.0" y2="760.1" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1635.0" y1="762.6" x2="1615.0" y2="762.6" stroke="#14B8A6" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1657.0" y1="631.1" x2="1661.0" y2="760.1" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1651.0" y1="762.6" x2="1671.0" y2="762.6" stroke="#14B8A6" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="1643.0" cy="561.7" rx="34" ry="48" fill="#1E293B" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M 1619.0,507.1 Q 1597.0,561.7 1621.0,641.0" fill="#334155" stroke="#94A3B8" stroke-width="1.3"/>
+    <path d="M 1667.0,507.1 Q 1689.0,561.7 1665.0,641.0" fill="#334155" stroke="#94A3B8" stroke-width="1.3"/>
+    <line x1="1627.0" y1="422.8" x2="1611.0" y2="378.2" stroke="#14B8A6" stroke-width="3"/>
+    <line x1="1659.0" y1="422.8" x2="1675.0" y2="378.2" stroke="#14B8A6" stroke-width="3"/>
+    <circle cx="1643.0" cy="447.6" r="34" fill="#334155" stroke="#14B8A6" stroke-width="2.5"/>
+    <circle cx="1643.0" cy="447.6" r="24" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+    <circle cx="1632.0" cy="447.6" r="7.5" fill="#0B131E" stroke="#14B8A6" stroke-width="2" filter="url(#softGlow)"/>
+    <circle cx="1632.0" cy="447.6" r="3" fill="#14B8A6"/>
+    <circle cx="1654.0" cy="447.6" r="7.5" fill="#0B131E" stroke="#14B8A6" stroke-width="2" filter="url(#softGlow)"/>
+    <circle cx="1654.0" cy="447.6" r="3" fill="#14B8A6"/>
+  </g>
+  <text x="1643.0" y="368.2" text-anchor="middle" fill="#14B8A6" font-family="Consolas, monospace" font-size="11" font-weight="700">1.58m</text>
+  <rect x="1558.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1558.0" y="792.0" width="170.0" height="8" rx="3" fill="#14B8A6"/>
+  <text x="1643.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Radar-Owl</text>
+  <text x="1643.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">radar-owl · radar-owl</text>
+  <rect x="1597.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#14B8A6" stroke-width="1"/>
+  <circle cx="1610.0" cy="857.0" r="4.5" fill="#14B8A6"/>
+  <text x="1651.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#14B8A6</text>
+  <text x="1643.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">biped · dish</text>
+  <text x="1643.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">stride · antenna-mast</text>
+  <text x="1643.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Research radar over new…</text>
+  <line x1="1828.0" y1="146" x2="1828.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-career-scout" data-robot-id="career-scout">
+    <ellipse cx="1828.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <path d="M 1816.0,541.8 Q 1806.0,651.0 1812.0,765.0" fill="none" stroke="#52525B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1816.0" y1="765.0" x2="1802.0" y2="765.0" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 1840.0,541.8 Q 1850.0,651.0 1844.0,765.0" fill="none" stroke="#52525B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1840.0" y1="765.0" x2="1854.0" y2="765.0" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+    <rect x="1844.0" y="482.3" width="26" height="44" rx="5" fill="#52525B" stroke="#F97316" stroke-width="1.8"/>
+    <line x1="1848.0" y1="507.1" x2="1866.0" y2="507.1" stroke="#F97316" stroke-width="2"/>
+    <polygon points="1804.0,417.8 1852.0,417.8 1842.0,546.8 1814.0,546.8" fill="#27272A" stroke="#71717A" stroke-width="1.4"/>
+    <line x1="1812.0" y1="417.8" x2="1806.0" y2="338.5" stroke="#A1A1AA" stroke-width="2.5"/>
+    <circle cx="1806.0" cy="338.5" r="4.5" fill="#F97316" filter="url(#softGlow)"/>
+    <polygon points="1810.0,358.3 1850.0,368.2 1846.0,412.9 1812.0,412.9" fill="#27272A" stroke="#71717A" stroke-width="1.4"/>
+    <line x1="1816.0" y1="383.1" x2="1846.0" y2="388.1" stroke="#F97316" stroke-width="5" stroke-linecap="round" filter="url(#softGlow)"/>
+  </g>
+  <text x="1828.0" y="328.5" text-anchor="middle" fill="#F97316" font-family="Consolas, monospace" font-size="11" font-weight="700">1.74m</text>
+  <rect x="1743.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1743.0" y="792.0" width="170.0" height="8" rx="3" fill="#F97316"/>
+  <text x="1828.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Career-Scout</text>
+  <text x="1828.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">career-scout · career-scout</text>
+  <rect x="1782.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#F97316" stroke-width="1"/>
+  <circle cx="1795.0" cy="857.0" r="4.5" fill="#F97316"/>
+  <text x="1836.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#F97316</text>
+  <text x="1828.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">biped · visor</text>
+  <text x="1828.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">stride · satchel</text>
+  <text x="1828.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Career agent</text>
+  <line x1="2013.0" y1="146" x2="2013.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-founder-board" data-robot-id="founder-board">
+    <ellipse cx="2013.0" cy="774.0" rx="34" ry="7" fill="#FEF08A" opacity="0.22"/>
+    <ellipse cx="2013.0" cy="774.0" rx="20" ry="4" fill="#FEF08A" opacity="0.45"/>
+    <ellipse cx="1975.0" cy="744.2" rx="13.6" ry="4" fill="#C8A24A" opacity="0.8"/>
+    <rect x="1964.0" y="487.4" width="22" height="252.8" rx="6" fill="#F8FAFC" stroke="#C8A24A" stroke-width="2"/>
+    <rect x="1967.1" y="476.4" width="15.8" height="8" rx="2" fill="#C8A24A"/>
+    <line x1="1975.0" y1="476.4" x2="1975.0" y2="467.4" stroke="#C8A24A" stroke-width="2.5"/>
+    <circle cx="1975.0" cy="467.4" r="3.5" fill="#FEF08A" filter="url(#softGlow)"/>
+    <rect x="1972.5" y="501.4" width="5" height="36" rx="2" fill="#FEF08A" filter="url(#softGlow)"/>
+    <ellipse cx="2013.0" cy="744.2" rx="16.1" ry="4" fill="#C8A24A" opacity="0.8"/>
+    <rect x="2000.0" y="452.7" width="26" height="287.5" rx="6" fill="#F8FAFC" stroke="#C8A24A" stroke-width="2"/>
+    <rect x="2003.6" y="441.7" width="18.7" height="8" rx="2" fill="#C8A24A"/>
+    <line x1="2013.0" y1="441.7" x2="2013.0" y2="432.7" stroke="#C8A24A" stroke-width="2.5"/>
+    <circle cx="2013.0" cy="432.7" r="3.5" fill="#FEF08A" filter="url(#softGlow)"/>
+    <rect x="2010.5" y="466.7" width="5" height="36" rx="2" fill="#FEF08A" filter="url(#softGlow)"/>
+    <ellipse cx="2051.0" cy="744.2" rx="13.6" ry="4" fill="#C8A24A" opacity="0.8"/>
+    <rect x="2040.0" y="487.4" width="22" height="252.8" rx="6" fill="#F8FAFC" stroke="#C8A24A" stroke-width="2"/>
+    <rect x="2043.1" y="476.4" width="15.8" height="8" rx="2" fill="#C8A24A"/>
+    <line x1="2051.0" y1="476.4" x2="2051.0" y2="467.4" stroke="#C8A24A" stroke-width="2.5"/>
+    <circle cx="2051.0" cy="467.4" r="3.5" fill="#FEF08A" filter="url(#softGlow)"/>
+    <rect x="2048.5" y="501.4" width="5" height="36" rx="2" fill="#FEF08A" filter="url(#softGlow)"/>
+  </g>
+  <text x="2013.0" y="422.7" text-anchor="middle" fill="#FEF08A" font-family="Consolas, monospace" font-size="11" font-weight="700">1.36m</text>
+  <rect x="1928.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1928.0" y="792.0" width="170.0" height="8" rx="3" fill="#FEF08A"/>
+  <text x="2013.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Founder Board</text>
+  <text x="2013.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">founder-board · founder-board</text>
+  <rect x="1967.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#FEF08A" stroke-width="1"/>
+  <circle cx="1980.0" cy="857.0" r="4.5" fill="#FEF08A"/>
+  <text x="2021.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#FEF08A</text>
+  <text x="2013.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">hover-sphere · antenna-crown</text>
+  <text x="2013.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">hover · antenna-mast</text>
+  <text x="2013.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Stress-tests business id…</text>
+  <line x1="2198.0" y1="146" x2="2198.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-repo-gardener" data-robot-id="repo-gardener">
+    <ellipse cx="2198.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <polyline points="2176.0,636.1 2160.0,591.4 2144.0,765.0" fill="none" stroke="#374151" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="2176.0,636.1 2150.0,631.1 2136.0,765.0" fill="none" stroke="#374151" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="2176.0,636.1 2166.0,665.8 2156.0,765.0" fill="none" stroke="#374151" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="2220.0,636.1 2236.0,591.4 2252.0,765.0" fill="none" stroke="#374151" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="2220.0,636.1 2246.0,631.1 2260.0,765.0" fill="none" stroke="#374151" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="2220.0,636.1 2230.0,665.8 2240.0,765.0" fill="none" stroke="#374151" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="2190.0,601.4 2174.0,531.9 2204.0,502.2" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="2204.0" cy="502.2" r="5.5" fill="#22C55E" filter="url(#softGlow)"/>
+    <line x1="2210.0" y1="601.4" x2="2224.0" y2="536.9" stroke="#22C55E" stroke-width="2.5"/>
+    <polygon points="2172.0,596.4 2224.0,596.4 2236.0,636.1 2224.0,675.8 2172.0,675.8 2160.0,636.1" fill="#1F2D24" stroke="#22C55E" stroke-width="1.8"/>
+    <circle cx="2185.0" cy="636.1" r="5" fill="#22C55E" filter="url(#softGlow)"/>
+    <circle cx="2198.0" cy="636.1" r="5" fill="#22C55E" filter="url(#softGlow)"/>
+    <circle cx="2211.0" cy="636.1" r="5" fill="#22C55E" filter="url(#softGlow)"/>
+  </g>
+  <text x="2198.0" y="492.2" text-anchor="middle" fill="#22C55E" font-family="Consolas, monospace" font-size="11" font-weight="700">1.08m</text>
+  <rect x="2113.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="2113.0" y="792.0" width="170.0" height="8" rx="3" fill="#22C55E"/>
+  <text x="2198.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Repo-Gardener</text>
+  <text x="2198.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">repo-gardener · repo-gardener</text>
+  <rect x="2152.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#22C55E" stroke-width="1"/>
+  <circle cx="2165.0" cy="857.0" r="4.5" fill="#22C55E"/>
+  <text x="2206.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#22C55E</text>
+  <text x="2198.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">crawler · antenna-crown</text>
+  <text x="2198.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">six-legs · tool-arm</text>
+  <text x="2198.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">GitHub pulse, code graph…</text>
+  <line x1="2383.0" y1="146" x2="2383.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-sentinel" data-robot-id="sentinel">
+    <ellipse cx="2383.0" cy="774.0" rx="42" ry="7" fill="#000000" opacity="0.48"/>
+    <rect x="2339.0" y="710.5" width="88" height="54.6" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+    <circle cx="2355.0" cy="742.7" r="11" fill="#09090B" stroke="#71717A" stroke-width="2"/>
+    <circle cx="2383.0" cy="742.7" r="11" fill="#09090B" stroke="#71717A" stroke-width="2"/>
+    <circle cx="2411.0" cy="742.7" r="11" fill="#09090B" stroke="#71717A" stroke-width="2"/>
+    <line x1="2409.0" y1="333.5" x2="2409.0" y2="264.1" stroke="#71717A" stroke-width="3.5"/>
+    <circle cx="2409.0" cy="264.1" r="5" fill="#EF4444" filter="url(#softGlow)"/>
+    <rect x="2347.0" y="353.4" width="72" height="357.1" rx="8" fill="#111114" stroke="#52525B" stroke-width="1.6"/>
+    <polygon points="2349.0,373.2 2325.0,403.0 2329.0,690.6 2349.0,705.5" fill="#27272A" stroke="#EF4444" stroke-width="1.6"/>
+    <line x1="2338.0" y1="427.8" x2="2338.0" y2="641.0" stroke="#EF4444" stroke-width="2.5" opacity="0.75"/>
+    <polygon points="2417.0,373.2 2441.0,403.0 2437.0,690.6 2417.0,705.5" fill="#27272A" stroke="#EF4444" stroke-width="1.6"/>
+    <line x1="2428.0" y1="427.8" x2="2428.0" y2="641.0" stroke="#EF4444" stroke-width="2.5" opacity="0.75"/>
+    <polygon points="2361.0,288.9 2405.0,288.9 2409.0,358.3 2357.0,358.3" fill="#111114" stroke="#71717A" stroke-width="1.5"/>
+    <rect x="2367.0" y="311.2" width="32" height="6" rx="1.5" fill="#EF4444" filter="url(#softGlow)"/>
+    <rect x="2380.0" y="311.2" width="6" height="20" rx="1.5" fill="#EF4444" filter="url(#softGlow)"/>
+  </g>
+  <text x="2383.0" y="254.1" text-anchor="middle" fill="#EF4444" font-family="Consolas, monospace" font-size="11" font-weight="700">2.04m</text>
+  <rect x="2298.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="2298.0" y="792.0" width="170.0" height="8" rx="3" fill="#EF4444"/>
+  <text x="2383.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Sentinel</text>
+  <text x="2383.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">sentinel · sentinel</text>
+  <rect x="2337.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#EF4444" stroke-width="1"/>
+  <circle cx="2350.0" cy="857.0" r="4.5" fill="#EF4444"/>
+  <text x="2391.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#EF4444</text>
+  <text x="2383.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">mech · visor</text>
+  <text x="2383.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">wheels · antenna-mast</text>
+  <text x="2383.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Privacy and security gua…</text>
+  <line x1="2568.0" y1="146" x2="2568.0" y2="780.0" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 6"/>
+  <g id="robot-chrono" data-robot-id="chrono">
+    <ellipse cx="2568.0" cy="774.0" rx="34" ry="7" fill="#A855F7" opacity="0.22"/>
+    <ellipse cx="2568.0" cy="774.0" rx="20" ry="4" fill="#A855F7" opacity="0.45"/>
+    <ellipse cx="2568.0" cy="522.0" rx="48" ry="16" transform="rotate(-22 2568.0 522.0)" fill="none" stroke="#A855F7" stroke-width="2.8" filter="url(#softGlow)"/>
+    <ellipse cx="2568.0" cy="522.0" rx="44" ry="14" transform="rotate(22 2568.0 522.0)" fill="none" stroke="#818CF8" stroke-width="2"/>
+    <polygon points="2540.0,403.0 2596.0,403.0 2575.0,522.0 2561.0,522.0" fill="#1E1B2E" stroke="#312E81" stroke-width="1.6"/>
+    <polygon points="2561.0,522.0 2575.0,522.0 2596.0,675.8 2540.0,675.8" fill="#1E1B2E" stroke="#312E81" stroke-width="1.6"/>
+    <circle cx="2568.0" cy="522.0" r="9" fill="#A855F7" filter="url(#softGlow)"/>
+    <ellipse cx="2568.0" cy="368.2" rx="20" ry="7" fill="none" stroke="#A855F7" stroke-width="3" filter="url(#softGlow)"/>
+    <line x1="2558.0" y1="363.3" x2="2554.0" y2="318.6" stroke="#C084FC" stroke-width="3" stroke-linecap="round"/>
+    <line x1="2578.0" y1="363.3" x2="2582.0" y2="318.6" stroke="#C084FC" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="2568.0" y="308.6" text-anchor="middle" fill="#A855F7" font-family="Consolas, monospace" font-size="11" font-weight="700">1.82m</text>
+  <rect x="2483.0" y="792.0" width="170.0" height="148" rx="7" fill="#0D1420" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="2483.0" y="792.0" width="170.0" height="8" rx="3" fill="#A855F7"/>
+  <text x="2568.0" y="822.0" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Chrono</text>
+  <text x="2568.0" y="839.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">chrono · chrono</text>
+  <rect x="2522.0" y="848.0" width="92" height="18" rx="4" fill="#111C2D" stroke="#A855F7" stroke-width="1"/>
+  <circle cx="2535.0" cy="857.0" r="4.5" fill="#A855F7"/>
+  <text x="2576.0" y="861.0" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="10">#A855F7</text>
+  <text x="2568.0" y="886.0" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">hover-sphere · antenna-crown</text>
+  <text x="2568.0" y="901.0" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="9.5">hover · thrusters</text>
+  <text x="2568.0" y="924.0" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Chairs the self-simulati…</text>
+  <rect x="44" y="972" width="2632" height="74" rx="8" fill="#0A101B" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="68" y="1000" fill="#E2E8F0" font-family="Consolas, monospace" font-size="12.5" font-weight="700">UNIVERSAL EMISSIVE TELEMETRY STATUS CODE (ALL 13 ROBOTS + ROBOT FACTORY):</text>
+  <circle cx="76" cy="1024" r="6.5" fill="#00E5FF" filter="url(#softGlow)"/>
+  <text x="90" y="1028" fill="#CBD5E1" font-family="Consolas, monospace" font-size="11.5">in_progress: Working / Active (#00E5FF)</text>
+  <circle cx="571" cy="1024" r="6.5" fill="#F59E0B" filter="url(#softGlow)"/>
+  <text x="585" y="1028" fill="#CBD5E1" font-family="Consolas, monospace" font-size="11.5">review: Reviewing / Synthesizing (#F59E0B)</text>
+  <circle cx="1066" cy="1024" r="6.5" fill="#10B981" filter="url(#softGlow)"/>
+  <text x="1080" y="1028" fill="#CBD5E1" font-family="Consolas, monospace" font-size="11.5">done: Task Merged / Check Passed (#10B981)</text>
+  <circle cx="1561" cy="1024" r="6.5" fill="#A78BFA" filter="url(#softGlow)"/>
+  <text x="1575" y="1028" fill="#CBD5E1" font-family="Consolas, monospace" font-size="11.5">waiting: Idle / Standing By (#A78BFA)</text>
+  <circle cx="2056" cy="1024" r="6.5" fill="#D97706" filter="url(#softGlow)"/>
+  <text x="2070" y="1028" fill="#CBD5E1" font-family="Consolas, monospace" font-size="11.5">paused: Sleeping Until Quota Reset (#D97706)</text>
+  <rect x="0" y="1066" width="2720" height="54" fill="#060A11"/>
+  <line x1="0" y1="1066" x2="2720" y2="1066" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="44" y="1098" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Sudeep-DigitalTwin · Art Direction Sheet 02/02 · 13 Distinct Non-Human Robot Archetypes · Source: apps/world/tools/art-direction/art-bible.json</text>
+  <text x="2676" y="1098" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="12">AGENTS.md R15 (Zero Human Features on Robots) · R19 (Owner-Authored / CC0) · R20 (agent-recipe.schema.json Aligned)</text>
+</svg>
