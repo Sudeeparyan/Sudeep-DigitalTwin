@@ -43,7 +43,7 @@
    "tool": "Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier)",
    "desk": "_desks/sonnet/SDT-RES-001",
    "ports": "8137",
-   "state": "idle",
+   "state": "off",
    "task": null,
    "since": null,
    "seen": null,
@@ -58,7 +58,7 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-004",
    "ports": "8139",
-   "state": "idle",
+   "state": "off",
    "task": null,
    "since": null,
    "seen": "2026-11-29 01:48",
@@ -73,7 +73,7 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-005",
    "ports": "8140",
-   "state": "idle",
+   "state": "off",
    "task": null,
    "since": null,
    "seen": "2026-11-29 02:01",
@@ -88,7 +88,7 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-006",
    "ports": "8141",
-   "state": "idle",
+   "state": "off",
    "task": null,
    "since": null,
    "seen": "2026-11-29 00:19",
@@ -103,7 +103,7 @@
    "tool": "Claude Code subagent (Sonnet 5.5, mid tier)",
    "desk": "_desks/sonnet/SDT-RES-007",
    "ports": "8142",
-   "state": "idle",
+   "state": "off",
    "task": null,
    "since": null,
    "seen": "2026-11-29 01:48",
@@ -145,9 +145,7 @@
    "brief": "docs/plans/briefs/SDT-RES-003.md",
    "for": "gemini",
    "state": "ready",
-   "needs": [
-    "SDT-OWN-001"
-   ],
+   "needs": [],
    "tags": [
     "tier:mid",
     "pts:2"
@@ -188,7 +186,7 @@
    "title": "Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re",
    "brief": "docs/plans/briefs/SDT-QA-005.md",
    "for": "sonnet",
-   "state": "blocked",
+   "state": "ready",
    "needs": [
     "SDT-OPS-001"
    ],
@@ -235,7 +233,7 @@
    "id": "SDT-OPS-004",
    "app": "SDT",
    "title": "Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-OPS-004.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -287,12 +285,10 @@
    "id": "SDT-RES-008",
    "app": "SDT",
    "title": "Voice and face spike (F-23–F-25)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-RES-008.md",
    "for": "gemini",
    "state": "todo",
-   "needs": [
-    "SDT-OWN-001"
-   ],
+   "needs": [],
    "tags": [
     "tier:mid",
     "pts:2"
@@ -311,7 +307,7 @@
    "id": "SDT-SIM-001",
    "app": "SDT",
    "title": "Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-SIM-001.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -335,7 +331,7 @@
    "id": "SDT-SIM-002",
    "app": "SDT",
    "title": "3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-SIM-002.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -359,7 +355,7 @@
    "id": "SDT-JRV-003",
    "app": "SDT",
    "title": "Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-003.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -383,7 +379,7 @@
    "id": "SDT-GEN-001",
    "app": "SDT",
    "title": "Golden sets",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-GEN-001.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -407,7 +403,7 @@
    "id": "SDT-UI-001",
    "app": "SDT",
    "title": "Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-001.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -432,7 +428,7 @@
    "id": "SDT-UI-002",
    "app": "SDT",
    "title": "2D /portfolio route from the same bundles",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-002.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -458,11 +454,10 @@
    "id": "SDT-IMG-001",
    "app": "SDT",
    "title": "Avatar turnaround + concept boards for the 12-robot roster (13 §3.1)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-IMG-001.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
-    "SDT-OWN-001",
     "SDT-RES-005"
    ],
    "tags": [
@@ -483,7 +478,7 @@
    "id": "SDT-JRV-006",
    "app": "SDT",
    "title": "Converters",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-006.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -508,7 +503,7 @@
    "id": "SDT-SIM-003",
    "app": "SDT",
    "title": "Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-SIM-003.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -532,7 +527,7 @@
    "id": "SDT-RES-009",
    "app": "SDT",
    "title": "Self-improvement stack spike (13 §5)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-RES-009.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -556,7 +551,7 @@
    "id": "SDT-AVT-001",
    "app": "SDT",
    "title": "Build the chosen likeness pipeline",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-AVT-001.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -583,7 +578,7 @@
    "id": "SDT-BLD-001",
    "app": "SDT",
    "title": "5 robot rigs with state animations",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-BLD-001.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -608,7 +603,7 @@
    "id": "SDT-BLD-002",
    "app": "SDT",
    "title": "Modular zone kits with baked atlases",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-BLD-002.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -633,7 +628,7 @@
    "id": "SDT-AVT-002",
    "app": "SDT",
    "title": "Robot crew runtime driven by board + OpenJarvis telemetry",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-AVT-002.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -657,7 +652,7 @@
    "id": "SDT-BLD-003",
    "app": "SDT",
    "title": "Robot Factory parts kit (13 §3.2, ADR-013)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-BLD-003.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -682,7 +677,7 @@
    "id": "SDT-AVT-003",
    "app": "SDT",
    "title": "Robot Factory runtime",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-AVT-003.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -707,7 +702,7 @@
    "id": "SDT-REPO-002",
    "app": "SDT",
    "title": "Code graph + How this repo works wall map for every public original (F-14, F-42)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-REPO-002.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -733,7 +728,7 @@
    "id": "SDT-WLD-002",
    "app": "SDT",
    "title": "Command Nexus with live dashboards and robot desks",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-002.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -758,7 +753,7 @@
    "id": "SDT-WLD-003",
    "app": "SDT",
    "title": "School → Amrita → NCI → Industry/FDE districts",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-003.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -783,7 +778,7 @@
    "id": "SDT-WLD-004",
    "app": "SDT",
    "title": "All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-004.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -810,7 +805,7 @@
    "id": "SDT-WLD-005",
    "app": "SDT",
    "title": "Skill Forge constellation + Future Horizon goals",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-005.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -835,7 +830,7 @@
    "id": "SDT-WLD-006",
    "app": "SDT",
    "title": "3D Chrono-Mirror (public demo sandbox)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-006.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -860,7 +855,7 @@
    "id": "SDT-UI-003",
    "app": "SDT",
    "title": "Repo search, cluster filter, inspector",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-003.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -884,7 +879,7 @@
    "id": "SDT-WLD-007",
    "app": "SDT",
    "title": "Agent Office floor (F-05, F-32)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-007.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -909,7 +904,7 @@
    "id": "SDT-WLD-008",
    "app": "SDT",
    "title": "Generic machine room that replays machine.events.json (ADR-012) + Code Realm portal from your DSA repo (F-08,",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-008.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -935,7 +930,7 @@
    "id": "SDT-GEN-003",
    "app": "SDT",
    "title": "Sound pack made with earshot (F-33)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-GEN-003.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -960,7 +955,7 @@
    "id": "SDT-OPS-005",
    "app": "SDT",
    "title": "Preview deploy per ADR-003 (Q8/Q9 gated)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-OPS-005.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -985,7 +980,7 @@
    "id": "SDT-MOB-001",
    "app": "SDT",
    "title": "PUBG / Free Fire free-roam controls (03 §2)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-MOB-001.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1010,7 +1005,7 @@
    "id": "SDT-MOB-002",
    "app": "SDT",
    "title": "Temple Run pathway mode",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-MOB-002.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1036,7 +1031,7 @@
    "id": "SDT-UI-004",
    "app": "SDT",
    "title": "Minimap + fast-travel map",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-004.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1061,7 +1056,7 @@
    "id": "SDT-QA-002",
    "app": "SDT",
    "title": "Multi-touch and swipe regression suite",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-QA-002.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1085,7 +1080,7 @@
    "id": "SDT-UI-006",
    "app": "SDT",
    "title": "UI quality gate (F-13, F-34, F-35, F-38)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-006.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1133,7 +1128,7 @@
    "id": "SDT-JRV-004",
    "app": "SDT",
    "title": "24/7 Goal-GPS daemon",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-004.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1157,7 +1152,7 @@
    "id": "SDT-JRV-005",
    "app": "SDT",
    "title": "Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-005.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1184,7 +1179,7 @@
    "id": "SDT-PRV-001",
    "app": "SDT",
    "title": "WebAuthn passkeys + AES-256-GCM vault service",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-PRV-001.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1208,7 +1203,7 @@
    "id": "SDT-PRV-002",
    "app": "SDT",
    "title": "Vault doors, hidden rooms, private simulation chamber, streamed only after unlock",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-PRV-002.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1234,7 +1229,7 @@
    "id": "SDT-JRV-007",
    "app": "SDT",
    "title": "Operator agents (F-50–F-53)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-007.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1258,7 +1253,7 @@
    "id": "SDT-UI-005",
    "app": "SDT",
    "title": "Workforce HUD (F-16, F-80)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-005.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1282,7 +1277,7 @@
    "id": "SDT-JRV-008",
    "app": "SDT",
    "title": "Improvement loop v1 (13 §5, ADR-011)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-008.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1307,7 +1302,7 @@
    "id": "SDT-QA-003",
    "app": "SDT",
    "title": "Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-QA-003.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1332,7 +1327,7 @@
    "id": "SDT-MOB-003",
    "app": "SDT",
    "title": "Capacitor 7 iOS/Android",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-MOB-003.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1357,7 +1352,7 @@
    "id": "SDT-QA-004",
    "app": "SDT",
    "title": "Full regression",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-QA-004.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1381,7 +1376,7 @@
    "id": "SDT-GEN-002",
    "app": "SDT",
    "title": "YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-GEN-002.md",
    "for": "gemini",
    "state": "todo",
    "needs": [
@@ -1405,7 +1400,7 @@
    "id": "SDT-OPS-006",
    "app": "SDT",
    "title": "Production deploy after owner sign-off (Q9)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-OPS-006.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1429,7 +1424,7 @@
    "id": "SDT-QA-006",
    "app": "SDT",
    "title": "Guardrail tests for the improvement loop",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-QA-006.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1453,7 +1448,7 @@
    "id": "SDT-JRV-011",
    "app": "SDT",
    "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-011.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1479,7 +1474,7 @@
    "id": "SDT-GEN-004",
    "app": "SDT",
    "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-GEN-004.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1506,7 +1501,7 @@
    "id": "SDT-QA-007",
    "app": "SDT",
    "title": "Video privacy guard tests (R25)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-QA-007.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1532,7 +1527,7 @@
    "id": "SDT-GEN-005",
    "app": "SDT",
    "title": "First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-GEN-005.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1556,7 +1551,7 @@
    "id": "SDT-WLD-010",
    "app": "SDT",
    "title": "Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-WLD-010.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1581,7 +1576,7 @@
    "id": "SDT-JRV-012",
    "app": "SDT",
    "title": "Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-JRV-012.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1608,7 +1603,7 @@
    "id": "SDT-UI-007",
    "app": "SDT",
    "title": "Memory Cinema (owner) + Learning Log (public) panels (14 §4.5)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-UI-007.md",
    "for": "sonnet",
    "state": "todo",
    "needs": [
@@ -1654,7 +1649,7 @@
    "id": "SDT-HUB-003",
    "app": "SDT",
    "title": "Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7)",
-   "brief": null,
+   "brief": "docs/plans/briefs/SDT-HUB-003.md",
    "for": "claude",
    "state": "todo",
    "needs": [
@@ -1666,7 +1661,7 @@
     ".claude/agents",
     "services/jarvis-core/app/agents/loadouts"
    ],
-   "ms": "",
+   "ms": "SDT-M2",
    "branch": null,
    "note": null,
    "claim": 0,
@@ -1674,200 +1669,7 @@
    "added": "2026-11-29 01:47"
   }
  ],
- "done": [
-  {
-   "id": "SDT-JRV-002",
-   "app": "SDT",
-   "title": "Knowledge Vault",
-   "by": "claude",
-   "finished": "2026-11-29 10:23",
-   "result": "merged: CI green (run 46251892850); 123 tests; recall 28/30 first run; 10/10 mutants caught; live capture 0.18 s, watcher 13.8 s, local voice transcript, cited answer"
-  },
-  {
-   "id": "SDT-JRV-001",
-   "app": "SDT",
-   "title": "jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap",
-   "by": "claude",
-   "finished": "2026-11-29 09:26",
-   "result": "merged: jarvis-core: router (4 tiers, policies, breaker with reset time, owner reserve), owner gate (token+loopback; no caller = visitor), daily cap (reserve before call). 69 tests, 6/6 mutants caught, CI 5/5. Live: Claude answered via real server in 3.0 s; Tiers 1/3/4 refuse with real reasons (no Ollama, no agy, cap 0)"
-  },
-  {
-   "id": "SDT-OPS-010",
-   "app": "SDT",
-   "title": "Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges",
-   "by": "claude",
-   "finished": "2026-11-29 08:53",
-   "result": "merged: 158b4d8: load_state retries on Windows PermissionError; real-process test fails on old code, passes now; CI 5/5 green; stale Q/R ranges fixed"
-  },
-  {
-   "id": "SDT-HUB-002",
-   "app": "SDT",
-   "title": "Agent Hub intake gate for new skills + weekly update check (15 §5)",
-   "by": "claude",
-   "finished": "2026-11-29 02:56",
-   "result": "merged: intake gate (rejects find-skills' -g -y line; console-only owner approval), search-only find-skills, weekly update check; last30days upstream moved"
-  },
-  {
-   "id": "SDT-HUB-004",
-   "app": "SDT",
-   "title": "2D /hub page + Agent Office skill wall data layer (15 §8)",
-   "by": "claude",
-   "finished": "2026-11-29 02:50",
-   "result": "merged: /hub page: 93 skills + 13 robots, search/filters, no 3D engine on the hub; capture determinism fixed (10/10)"
-  },
-  {
-   "id": "SDT-WLD-001",
-   "app": "SDT",
-   "title": "Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking",
-   "by": "claude",
-   "finished": "2026-11-29 02:26",
-   "result": "merged: walkable Nexus with 223 repo islands, 36 draw calls, two-thumb touch, deterministic capture; privacy gate on dist green"
-  },
-  {
-   "id": "SDT-OPS-009",
-   "app": "SDT",
-   "title": "/watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget",
-   "by": "claude",
-   "finished": "2026-11-29 02:13",
-   "result": "merged: frame labels exact, full-video coverage (tutorial max gap 41s), captions 1.00x, short-video self-review; 39 watch tests; CI green"
-  },
-  {
-   "id": "SDT-HUB-001",
-   "app": "SDT",
-   "title": "Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15)",
-   "by": "claude",
-   "finished": "2026-11-29 02:04",
-   "result": "merged: Agent Hub: 93 skills + 13 robot loadouts, audit, catalog contract, hub.py; fixed 2 unloadable skills; CI incl. live skills@1.9.1 conformance"
-  },
-  {
-   "id": "SDT-RES-010",
-   "app": "SDT",
-   "title": "Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14)",
-   "by": "sonnet3",
-   "finished": "2026-11-29 02:03",
-   "result": "merged: defaults and go/no-go measured; 3 /watch defects -> SDT-OPS-009; CUDA recipe for local Whisper"
-  },
-  {
-   "id": "SDT-DATA-002",
-   "app": "SDT",
-   "title": "Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy",
-   "by": "sonnet5",
-   "finished": "2026-11-29 01:59",
-   "result": "merged: biography bundle (4 education, 3 experience, 11 projects, 10 certs, 39 skills, 5 reviewed images); extractor reads a local pinned clone; found personal data in the vendored portfolio, now removed (74e4c6f)"
-  },
-  {
-   "id": "SDT-QA-001",
-   "app": "SDT",
-   "title": "Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes",
-   "by": "sonnet2",
-   "finished": "2026-11-29 01:56",
-   "result": "merged: privacy scan v0, 58 tests; wired test:scan into world-data tests; lead sweep of own tracked files found no further personal data"
-  },
-  {
-   "id": "SDT-DATA-004",
-   "app": "SDT",
-   "title": "WatchNote, HookPattern, TrailerManifest contracts (14, R20)",
-   "by": "claude",
-   "finished": "2026-11-29 00:21",
-   "result": "merged: watch-note/hook-pattern/trailer-manifest + live watch-note contract test (found and fixed YAML base-60 duration bug)"
-  },
-  {
-   "id": "SDT-DATA-003",
-   "app": "SDT",
-   "title": "Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test",
-   "by": "sonnet4",
-   "finished": "2026-11-29 00:20",
-   "result": "merged: 221 entries (97 originals + 124 forks; 2 forks post-snapshot), 12 flagships, 14 anonymous; test parses doc 11 so they cannot drift"
-  },
-  {
-   "id": "SDT-DATA-001",
-   "app": "SDT",
-   "title": "JSON Schema single source + generated Zod & Pydantic for biography, repos, skills, goals, decision-ledger, pre",
-   "by": "claude",
-   "finished": "2026-11-29 00:14",
-   "result": "merged: 15 schemas / 14 contracts, Zod + Pydantic codegen with --check, 3-validator round-trip tests; CI green on Linux"
-  },
-  {
-   "id": "SDT-OPS-008",
-   "app": "SDT",
-   "title": "Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25)",
-   "by": "claude",
-   "finished": "2026-11-29 00:02",
-   "result": "merged: /watch (skim|watch|deep, local Whisper, R25 cloud gate, vault capture) + /brag-slim (gate refuses forks/private); 27+8 tests, CI green"
-  },
-  {
-   "id": "SDT-RES-007",
-   "app": "SDT",
-   "title": "Code-graph spike (F-42, F-43)",
-   "by": "sonnet5",
-   "finished": "2026-11-28 23:59",
-   "result": "merged: code-review-graph 2.4.0 confirmed (ADR-010); export sdt.repo-graph/1 with caps; GitNexus rejected (licence, speed, size)"
-  },
-  {
-   "id": "SDT-RES-004",
-   "app": "SDT",
-   "title": "Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F-",
-   "by": "sonnet2",
-   "finished": "2026-11-28 23:59",
-   "result": "merged: 8 packs / 91 skills under .agents/, router, credits incl. claude-watch + brag; audit clean (no hooks, no network scripts, no secrets)"
-  },
-  {
-   "id": "SDT-OPS-003",
-   "app": "SDT",
-   "title": "npm workspaces (apps/, packages/), uv workspace (services/), CI jobs",
-   "by": "claude",
-   "finished": "2026-11-28 17:40",
-   "result": "merged: CI green on all 4 jobs (run after f1f5722); merged d1b2b6a"
-  },
-  {
-   "id": "SDT-RES-006",
-   "app": "SDT",
-   "title": "Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce",
-   "by": "sonnet4",
-   "finished": "2026-11-28 17:13",
-   "result": "merged"
-  },
-  {
-   "id": "SDT-RES-005",
-   "app": "SDT",
-   "title": "Compare 5 photo-likeness pipelines (02 §3)",
-   "by": "sonnet3",
-   "finished": "2026-11-28 17:13",
-   "result": "merged"
-  },
-  {
-   "id": "SDT-RES-002",
-   "app": "SDT",
-   "title": "Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca",
-   "by": "sonnet2",
-   "finished": "2026-11-28 17:13",
-   "result": "merged"
-  },
-  {
-   "id": "SDT-RES-001",
-   "app": "SDT",
-   "title": "Map OpenJarvis's 32 modules to our needs",
-   "by": "sonnet",
-   "finished": "2026-11-28 17:13",
-   "result": "merged"
-  },
-  {
-   "id": "SDT-OPS-002",
-   "app": "SDT",
-   "title": "Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl",
-   "by": "claude",
-   "finished": "2026-11-28 17:13",
-   "result": "merged"
-  },
-  {
-   "id": "SDT-OPS-001",
-   "app": "SDT",
-   "title": "Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de",
-   "by": "claude",
-   "finished": "2026-11-28 17:00",
-   "result": "merged"
-  }
- ],
+ "done": [],
  "waiting": [
   {
    "id": "Q1",
@@ -2087,6 +1889,10 @@
  },
  "notices": [
   {
+   "t": "2026-12-01 08:59",
+   "text": "Owner authorized full-board execution (A1-A4): Q1-Q23 defaults active, SDT-QA-005 approved, SDT-OWN-001..004 kept for owner sign-off"
+  },
+  {
    "t": "2026-11-28 17:14",
    "text": "Research merged: RES-001 OpenJarvis map, RES-002 billion-context, RES-005 avatar (recommend pipeline B), RES-006 machines (AI_Academy too thin; VisionIreland_DUB14 suggested for Q3)"
   },
@@ -2097,5 +1903,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "4723e01c64a670d6befef0ca7489d142ce075a41a2c0487338440206b34030d0"
+ "render_hash": "e4811b5bca7bd12eabec09995573cbfcd53fdd77b471ff05c5c303e06cecfef1"
 }

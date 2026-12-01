@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-11-29 10:23 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-01 08:59 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -24,6 +24,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 ## 2. Notices
 
+- 08:59: Owner authorized full-board execution (A1-A4): Q1-Q23 defaults active, SDT-QA-005 approved, SDT-OWN-001..004 kept for owner sign-off
 - 28 Nov 17:14: Research merged: RES-001 OpenJarvis map, RES-002 billion-context, RES-005 avatar (recommend pipeline B), RES-006 machines (AI_Academy too thin; VisionIreland_DUB14 suggested for Q3)
 - 28 Nov 16:57: Q7 answered: Standalone board in this repo (lead, 2026-11-28): the ai_world board resolves app desks under its own root, so a project outside it would need board.py changes on a live shared board. Can move later.
 
@@ -31,13 +32,13 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 09:58 | — |
-| **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
-| **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | idle | — | — | — | — |
-| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
-| **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 02:01 | — |
-| **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 00:19 | — |
-| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | idle | — | — | 01:48 | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 29 Nov 09:58 | — |
+| **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | SDT-RES-003 |
+| **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | off | — | — | — | SDT-QA-005 |
+| **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | 29 Nov 01:48 | — |
+| **sonnet3** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | 29 Nov 02:01 | — |
+| **sonnet4** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | 29 Nov 00:19 | — |
+| **sonnet5** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | 29 Nov 01:48 | — |
 
 ## 4. Waiting on you
 
@@ -73,68 +74,68 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | ID | App | Task | For | State | Needs | Branch · resume here |
 |---|---|---|---|---|---|---|
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
-| [SDT-RES-003](./docs/plans/briefs/SDT-RES-003.md) | SDT | Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra | gemini | ready | SDT-OWN-001 | — |
+| [SDT-RES-003](./docs/plans/briefs/SDT-RES-003.md) | SDT | Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra | gemini | ready | — | — |
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
-| [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | blocked | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
+| [SDT-QA-005](./docs/plans/briefs/SDT-QA-005.md) | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | ready | SDT-OPS-001 | Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve |
 | [SDT-REPO-001](./docs/plans/briefs/SDT-REPO-001.md) | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | todo | SDT-DATA-001 | — |
-| SDT-OPS-004 | SDT | Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a) | claude | todo | SDT-JRV-002 | — |
+| [SDT-OPS-004](./docs/plans/briefs/SDT-OPS-004.md) | SDT | Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a) | claude | todo | SDT-JRV-002 | — |
 | [SDT-OPS-007](./docs/plans/briefs/SDT-OPS-007.md) | SDT | Always-on builder runner (13 §4.1) | claude | todo | SDT-OPS-001, SDT-RES-003 | — |
-| SDT-RES-008 | SDT | Voice and face spike (F-23–F-25) | gemini | todo | SDT-OWN-001 | — |
-| SDT-SIM-001 | SDT | Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo | claude | todo | SDT-JRV-002 | — |
-| SDT-SIM-002 | SDT | 3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008) | claude | todo | SDT-SIM-001 | — |
-| SDT-JRV-003 | SDT | Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4) | claude | todo | SDT-JRV-002 | — |
-| SDT-GEN-001 | SDT | Golden sets | gemini | todo | SDT-JRV-002 | — |
-| SDT-UI-001 | SDT | Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D) | sonnet | todo | SDT-WLD-001, SDT-JRV-003 | — |
-| SDT-UI-002 | SDT | 2D /portfolio route from the same bundles | sonnet | todo | SDT-WLD-001, SDT-DATA-002, SDT-REPO-001 | — |
-| SDT-IMG-001 | SDT | Avatar turnaround + concept boards for the 12-robot roster (13 §3.1) | gemini | todo | SDT-OWN-001, SDT-RES-005 | — |
-| SDT-JRV-006 | SDT | Converters | claude | todo | SDT-JRV-002 | — |
-| SDT-SIM-003 | SDT | Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012) | claude | todo | SDT-SIM-002 | — |
-| SDT-RES-009 | SDT | Self-improvement stack spike (13 §5) | gemini | todo | SDT-GEN-001 | — |
-| SDT-AVT-001 | SDT | Build the chosen likeness pipeline | claude | todo | SDT-IMG-001, SDT-WLD-001 | — |
-| SDT-BLD-001 | SDT | 5 robot rigs with state animations | gemini | todo | SDT-IMG-001 | — |
-| SDT-BLD-002 | SDT | Modular zone kits with baked atlases | gemini | todo | SDT-WLD-001 | — |
-| SDT-AVT-002 | SDT | Robot crew runtime driven by board + OpenJarvis telemetry | claude | todo | SDT-BLD-001 | — |
-| SDT-BLD-003 | SDT | Robot Factory parts kit (13 §3.2, ADR-013) | gemini | todo | SDT-IMG-001 | — |
-| SDT-AVT-003 | SDT | Robot Factory runtime | claude | todo | SDT-BLD-003, SDT-AVT-002 | — |
-| SDT-REPO-002 | SDT | Code graph + How this repo works wall map for every public original (F-14, F-42) | gemini | todo | SDT-RES-007, SDT-REPO-001 | — |
-| SDT-WLD-002 | SDT | Command Nexus with live dashboards and robot desks | claude | todo | SDT-AVT-002, SDT-BLD-002 | — |
-| SDT-WLD-003 | SDT | School → Amrita → NCI → Industry/FDE districts | claude | todo | SDT-DATA-002, SDT-BLD-002 | — |
-| SDT-WLD-004 | SDT | All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro | claude | todo | SDT-REPO-001, SDT-REPO-002, SDT-WLD-008 | — |
-| SDT-WLD-005 | SDT | Skill Forge constellation + Future Horizon goals | claude | todo | SDT-DATA-002 | — |
-| SDT-WLD-006 | SDT | 3D Chrono-Mirror (public demo sandbox) | claude | todo | SDT-SIM-002, SDT-WLD-002 | — |
-| SDT-UI-003 | SDT | Repo search, cluster filter, inspector | sonnet | todo | SDT-WLD-004 | — |
-| SDT-WLD-007 | SDT | Agent Office floor (F-05, F-32) | claude | todo | SDT-AVT-003, SDT-WLD-002 | — |
-| SDT-WLD-008 | SDT | Generic machine room that replays machine.events.json (ADR-012) + Code Realm portal from your DSA repo (F-08, | claude | todo | SDT-RES-006, SDT-REPO-002, SDT-WLD-001 | — |
-| SDT-GEN-003 | SDT | Sound pack made with earshot (F-33) | gemini | todo | SDT-WLD-001 | — |
-| SDT-OPS-005 | SDT | Preview deploy per ADR-003 (Q8/Q9 gated) | claude | todo | SDT-WLD-002 | — |
-| SDT-MOB-001 | SDT | PUBG / Free Fire free-roam controls (03 §2) | claude | todo | SDT-WLD-002 | — |
-| SDT-MOB-002 | SDT | Temple Run pathway mode | claude | todo | SDT-MOB-001, SDT-WLD-003 | — |
-| SDT-UI-004 | SDT | Minimap + fast-travel map | sonnet | todo | SDT-MOB-001 | — |
-| SDT-QA-002 | SDT | Multi-touch and swipe regression suite | sonnet | todo | SDT-MOB-002 | — |
-| SDT-UI-006 | SDT | UI quality gate (F-13, F-34, F-35, F-38) | sonnet | todo | SDT-UI-002 | — |
+| [SDT-RES-008](./docs/plans/briefs/SDT-RES-008.md) | SDT | Voice and face spike (F-23–F-25) | gemini | todo | — | — |
+| [SDT-SIM-001](./docs/plans/briefs/SDT-SIM-001.md) | SDT | Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo | claude | todo | SDT-JRV-002 | — |
+| [SDT-SIM-002](./docs/plans/briefs/SDT-SIM-002.md) | SDT | 3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008) | claude | todo | SDT-SIM-001 | — |
+| [SDT-JRV-003](./docs/plans/briefs/SDT-JRV-003.md) | SDT | Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4) | claude | todo | SDT-JRV-002 | — |
+| [SDT-GEN-001](./docs/plans/briefs/SDT-GEN-001.md) | SDT | Golden sets | gemini | todo | SDT-JRV-002 | — |
+| [SDT-UI-001](./docs/plans/briefs/SDT-UI-001.md) | SDT | Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D) | sonnet | todo | SDT-WLD-001, SDT-JRV-003 | — |
+| [SDT-UI-002](./docs/plans/briefs/SDT-UI-002.md) | SDT | 2D /portfolio route from the same bundles | sonnet | todo | SDT-WLD-001, SDT-DATA-002, SDT-REPO-001 | — |
+| [SDT-IMG-001](./docs/plans/briefs/SDT-IMG-001.md) | SDT | Avatar turnaround + concept boards for the 12-robot roster (13 §3.1) | gemini | todo | SDT-RES-005 | — |
+| [SDT-JRV-006](./docs/plans/briefs/SDT-JRV-006.md) | SDT | Converters | claude | todo | SDT-JRV-002 | — |
+| [SDT-SIM-003](./docs/plans/briefs/SDT-SIM-003.md) | SDT | Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012) | claude | todo | SDT-SIM-002 | — |
+| [SDT-RES-009](./docs/plans/briefs/SDT-RES-009.md) | SDT | Self-improvement stack spike (13 §5) | gemini | todo | SDT-GEN-001 | — |
+| [SDT-AVT-001](./docs/plans/briefs/SDT-AVT-001.md) | SDT | Build the chosen likeness pipeline | claude | todo | SDT-IMG-001, SDT-WLD-001 | — |
+| [SDT-BLD-001](./docs/plans/briefs/SDT-BLD-001.md) | SDT | 5 robot rigs with state animations | gemini | todo | SDT-IMG-001 | — |
+| [SDT-BLD-002](./docs/plans/briefs/SDT-BLD-002.md) | SDT | Modular zone kits with baked atlases | gemini | todo | SDT-WLD-001 | — |
+| [SDT-AVT-002](./docs/plans/briefs/SDT-AVT-002.md) | SDT | Robot crew runtime driven by board + OpenJarvis telemetry | claude | todo | SDT-BLD-001 | — |
+| [SDT-BLD-003](./docs/plans/briefs/SDT-BLD-003.md) | SDT | Robot Factory parts kit (13 §3.2, ADR-013) | gemini | todo | SDT-IMG-001 | — |
+| [SDT-AVT-003](./docs/plans/briefs/SDT-AVT-003.md) | SDT | Robot Factory runtime | claude | todo | SDT-BLD-003, SDT-AVT-002 | — |
+| [SDT-REPO-002](./docs/plans/briefs/SDT-REPO-002.md) | SDT | Code graph + How this repo works wall map for every public original (F-14, F-42) | gemini | todo | SDT-RES-007, SDT-REPO-001 | — |
+| [SDT-WLD-002](./docs/plans/briefs/SDT-WLD-002.md) | SDT | Command Nexus with live dashboards and robot desks | claude | todo | SDT-AVT-002, SDT-BLD-002 | — |
+| [SDT-WLD-003](./docs/plans/briefs/SDT-WLD-003.md) | SDT | School → Amrita → NCI → Industry/FDE districts | claude | todo | SDT-DATA-002, SDT-BLD-002 | — |
+| [SDT-WLD-004](./docs/plans/briefs/SDT-WLD-004.md) | SDT | All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro | claude | todo | SDT-REPO-001, SDT-REPO-002, SDT-WLD-008 | — |
+| [SDT-WLD-005](./docs/plans/briefs/SDT-WLD-005.md) | SDT | Skill Forge constellation + Future Horizon goals | claude | todo | SDT-DATA-002 | — |
+| [SDT-WLD-006](./docs/plans/briefs/SDT-WLD-006.md) | SDT | 3D Chrono-Mirror (public demo sandbox) | claude | todo | SDT-SIM-002, SDT-WLD-002 | — |
+| [SDT-UI-003](./docs/plans/briefs/SDT-UI-003.md) | SDT | Repo search, cluster filter, inspector | sonnet | todo | SDT-WLD-004 | — |
+| [SDT-WLD-007](./docs/plans/briefs/SDT-WLD-007.md) | SDT | Agent Office floor (F-05, F-32) | claude | todo | SDT-AVT-003, SDT-WLD-002 | — |
+| [SDT-WLD-008](./docs/plans/briefs/SDT-WLD-008.md) | SDT | Generic machine room that replays machine.events.json (ADR-012) + Code Realm portal from your DSA repo (F-08, | claude | todo | SDT-RES-006, SDT-REPO-002, SDT-WLD-001 | — |
+| [SDT-GEN-003](./docs/plans/briefs/SDT-GEN-003.md) | SDT | Sound pack made with earshot (F-33) | gemini | todo | SDT-WLD-001 | — |
+| [SDT-OPS-005](./docs/plans/briefs/SDT-OPS-005.md) | SDT | Preview deploy per ADR-003 (Q8/Q9 gated) | claude | todo | SDT-WLD-002 | — |
+| [SDT-MOB-001](./docs/plans/briefs/SDT-MOB-001.md) | SDT | PUBG / Free Fire free-roam controls (03 §2) | claude | todo | SDT-WLD-002 | — |
+| [SDT-MOB-002](./docs/plans/briefs/SDT-MOB-002.md) | SDT | Temple Run pathway mode | claude | todo | SDT-MOB-001, SDT-WLD-003 | — |
+| [SDT-UI-004](./docs/plans/briefs/SDT-UI-004.md) | SDT | Minimap + fast-travel map | sonnet | todo | SDT-MOB-001 | — |
+| [SDT-QA-002](./docs/plans/briefs/SDT-QA-002.md) | SDT | Multi-touch and swipe regression suite | sonnet | todo | SDT-MOB-002 | — |
+| [SDT-UI-006](./docs/plans/briefs/SDT-UI-006.md) | SDT | UI quality gate (F-13, F-34, F-35, F-38) | sonnet | todo | SDT-UI-002 | — |
 | SDT-OWN-002 | SDT | Real-phone playtest (mid-range Android + iPhone) | owner | todo | SDT-QA-002 | — |
-| SDT-JRV-004 | SDT | 24/7 Goal-GPS daemon | claude | todo | SDT-SIM-002 | — |
-| SDT-JRV-005 | SDT | Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15 | claude | todo | SDT-JRV-003, SDT-MOB-001, SDT-RES-008 | — |
-| SDT-PRV-001 | SDT | WebAuthn passkeys + AES-256-GCM vault service | claude | todo | SDT-JRV-002 | — |
-| SDT-PRV-002 | SDT | Vault doors, hidden rooms, private simulation chamber, streamed only after unlock | claude | todo | SDT-PRV-001, SDT-WLD-002, SDT-WLD-006 | — |
-| SDT-JRV-007 | SDT | Operator agents (F-50–F-53) | claude | todo | SDT-JRV-004 | — |
-| SDT-UI-005 | SDT | Workforce HUD (F-16, F-80) | sonnet | todo | SDT-JRV-007 | — |
-| SDT-JRV-008 | SDT | Improvement loop v1 (13 §5, ADR-011) | claude | todo | SDT-JRV-007, SDT-RES-009 | — |
-| SDT-QA-003 | SDT | Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review | sonnet | todo | SDT-PRV-002 | — |
-| SDT-MOB-003 | SDT | Capacitor 7 iOS/Android | claude | todo | SDT-MOB-002, SDT-PRV-002 | — |
-| SDT-QA-004 | SDT | Full regression | sonnet | todo | SDT-MOB-003 | — |
-| SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
-| SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
-| SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
-| SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
-| SDT-GEN-004 | SDT | Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5) | sonnet | todo | SDT-OPS-008, SDT-RES-010, SDT-REPO-001, SDT-DATA-004 | — |
-| SDT-QA-007 | SDT | Video privacy guard tests (R25) | sonnet | todo | SDT-JRV-011, SDT-GEN-004 | — |
-| SDT-GEN-005 | SDT | First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3) | sonnet | todo | SDT-GEN-004 | — |
-| SDT-WLD-010 | SDT | Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6) | claude | todo | SDT-WLD-004, SDT-DATA-004 | — |
-| SDT-JRV-012 | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | todo | SDT-JRV-007, SDT-JRV-011, SDT-GEN-004 | — |
-| SDT-UI-007 | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | todo | SDT-JRV-011, SDT-UI-001 | — |
+| [SDT-JRV-004](./docs/plans/briefs/SDT-JRV-004.md) | SDT | 24/7 Goal-GPS daemon | claude | todo | SDT-SIM-002 | — |
+| [SDT-JRV-005](./docs/plans/briefs/SDT-JRV-005.md) | SDT | Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15 | claude | todo | SDT-JRV-003, SDT-MOB-001, SDT-RES-008 | — |
+| [SDT-PRV-001](./docs/plans/briefs/SDT-PRV-001.md) | SDT | WebAuthn passkeys + AES-256-GCM vault service | claude | todo | SDT-JRV-002 | — |
+| [SDT-PRV-002](./docs/plans/briefs/SDT-PRV-002.md) | SDT | Vault doors, hidden rooms, private simulation chamber, streamed only after unlock | claude | todo | SDT-PRV-001, SDT-WLD-002, SDT-WLD-006 | — |
+| [SDT-JRV-007](./docs/plans/briefs/SDT-JRV-007.md) | SDT | Operator agents (F-50–F-53) | claude | todo | SDT-JRV-004 | — |
+| [SDT-UI-005](./docs/plans/briefs/SDT-UI-005.md) | SDT | Workforce HUD (F-16, F-80) | sonnet | todo | SDT-JRV-007 | — |
+| [SDT-JRV-008](./docs/plans/briefs/SDT-JRV-008.md) | SDT | Improvement loop v1 (13 §5, ADR-011) | claude | todo | SDT-JRV-007, SDT-RES-009 | — |
+| [SDT-QA-003](./docs/plans/briefs/SDT-QA-003.md) | SDT | Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review | sonnet | todo | SDT-PRV-002 | — |
+| [SDT-MOB-003](./docs/plans/briefs/SDT-MOB-003.md) | SDT | Capacitor 7 iOS/Android | claude | todo | SDT-MOB-002, SDT-PRV-002 | — |
+| [SDT-QA-004](./docs/plans/briefs/SDT-QA-004.md) | SDT | Full regression | sonnet | todo | SDT-MOB-003 | — |
+| [SDT-GEN-002](./docs/plans/briefs/SDT-GEN-002.md) | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
+| [SDT-OPS-006](./docs/plans/briefs/SDT-OPS-006.md) | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
+| [SDT-QA-006](./docs/plans/briefs/SDT-QA-006.md) | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
+| [SDT-JRV-011](./docs/plans/briefs/SDT-JRV-011.md) | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | todo | SDT-JRV-002, SDT-DATA-004, SDT-RES-010 | — |
+| [SDT-GEN-004](./docs/plans/briefs/SDT-GEN-004.md) | SDT | Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5) | sonnet | todo | SDT-OPS-008, SDT-RES-010, SDT-REPO-001, SDT-DATA-004 | — |
+| [SDT-QA-007](./docs/plans/briefs/SDT-QA-007.md) | SDT | Video privacy guard tests (R25) | sonnet | todo | SDT-JRV-011, SDT-GEN-004 | — |
+| [SDT-GEN-005](./docs/plans/briefs/SDT-GEN-005.md) | SDT | First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3) | sonnet | todo | SDT-GEN-004 | — |
+| [SDT-WLD-010](./docs/plans/briefs/SDT-WLD-010.md) | SDT | Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6) | claude | todo | SDT-WLD-004, SDT-DATA-004 | — |
+| [SDT-JRV-012](./docs/plans/briefs/SDT-JRV-012.md) | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | todo | SDT-JRV-007, SDT-JRV-011, SDT-GEN-004 | — |
+| [SDT-UI-007](./docs/plans/briefs/SDT-UI-007.md) | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | todo | SDT-JRV-011, SDT-UI-001 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
-| SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
+| [SDT-HUB-003](./docs/plans/briefs/SDT-HUB-003.md) | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | todo | SDT-HUB-001, SDT-JRV-001 | — |
 
 ## 6. Goals and milestones
 
@@ -142,7 +143,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 |---|---|---|---|---|---|
 | SDT-M0 | SDT | Sprint 0: Board, CI, vendored repos, and de-risking spikes answered | 5 | 9 | open |
 | SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 4 | 10 | open |
-| SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 11 | 0 | open |
+| SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 12 | 0 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 7 | 0 | open |
 | SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 14 | 0 | open |
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 6 | 0 | open |
@@ -155,27 +156,3 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
-| SDT-JRV-002 | SDT | Knowledge Vault | claude | 10:23 | merged: CI green (run 46251892850); 123 tests; recall 28/30 first run; 10/10 mutants caught; live capture 0.18 s, watcher 13.8 s, local voice transcript, cited answer |
-| SDT-JRV-001 | SDT | jarvis-core extending OpenJarvis + 4-tier router (ADR-006), owner-only gate for Tiers 2–3, daily API cap | claude | 09:26 | merged: jarvis-core: router (4 tiers, policies, breaker with reset time, owner reserve), owner gate (token+loopback; no caller = visitor), daily cap (reserve before call). 69 tests, 6/6 mutants caught, CI 5/5. Live: Claude answered via real server in 3.0 s; Tiers 1/3/4 refuse with real reasons (no Ollama, no agy, cap 0) |
-| SDT-OPS-010 | SDT | Board reads survive a concurrent write on Windows (CI race in test_eight_ais) + stale doc ranges | claude | 08:53 | merged: 158b4d8: load_state retries on Windows PermissionError; real-process test fails on old code, passes now; CI 5/5 green; stale Q/R ranges fixed |
-| SDT-HUB-002 | SDT | Agent Hub intake gate for new skills + weekly update check (15 §5) | claude | 02:56 | merged: intake gate (rejects find-skills' -g -y line; console-only owner approval), search-only find-skills, weekly update check; last30days upstream moved |
-| SDT-HUB-004 | SDT | 2D /hub page + Agent Office skill wall data layer (15 §8) | claude | 02:50 | merged: /hub page: 93 skills + 13 robots, search/filters, no 3D engine on the hub; capture determinism fixed (10/10) |
-| SDT-WLD-001 | SDT | Port AI_World engine (input, physics, Player, avatar loader, shots.mjs, perf breakdown, capture.mjs) + walking | claude | 02:26 | merged: walkable Nexus with 223 repo islands, 36 draw calls, two-thumb touch, deterministic capture; privacy gate on dist green |
-| SDT-OPS-009 | SDT | /watch fixes from RES-010: frame timestamps, long-video frame coverage, doubled auto-captions, short-video self-review, Deep frame budget | claude | 02:13 | merged: frame labels exact, full-video coverage (tutorial max gap 41s), captions 1.00x, short-video self-review; 39 watch tests; CI green |
-| SDT-HUB-001 | SDT | Agent Hub v1: skill fixes, licences, audit, catalog contract, hub.py, loadouts, CI (15) | claude | 02:04 | merged: Agent Hub: 93 skills + 13 robot loadouts, audit, catalog contract, hub.py; fixed 2 unloadable skills; CI incl. live skills@1.9.1 conformance |
-| SDT-RES-010 | SDT | Measure video in/out on this PC: Skim/Watch/Deep, local Whisper, one brag-slim run (14) | sonnet3 | 02:03 | merged: defaults and go/no-go measured; 3 /watch defects -> SDT-OPS-009; CUDA recipe for local Whisper |
-| SDT-DATA-002 | SDT | Extract Education, Experience, Projects, Skills, Certifications + profile summary from vendor/portfolio-legacy | sonnet5 | 01:59 | merged: biography bundle (4 education, 3 experience, 11 projects, 10 certs, 39 skills, 5 reviewed images); extractor reads a local pinned clone; found personal data in the vendored portfolio, now removed (74e4c6f) |
-| SDT-QA-001 | SDT | Privacy scan v0 (canary tokens, private paths, emails, phones, keys) wired into CI from day one + contract tes | sonnet2 | 01:56 | merged: privacy scan v0, 58 tests; wired test:scan into world-data tests; lead sweep of own tracked files found no further personal data |
-| SDT-DATA-004 | SDT | WatchNote, HookPattern, TrailerManifest contracts (14, R20) | claude | 00:21 | merged: watch-note/hook-pattern/trailer-manifest + live watch-note contract test (found and fixed YAML base-60 duration bug) |
-| SDT-DATA-003 | SDT | Repo curation file from 11 (group, era, top feature, place, flagship, fork verdict) + schema + test | sonnet4 | 00:20 | merged: 221 entries (97 originals + 124 forks; 2 forks post-snapshot), 12 flagships, 14 anonymous; test parses doc 11 so they cannot drift |
-| SDT-DATA-001 | SDT | JSON Schema single source + generated Zod & Pydantic for biography, repos, skills, goals, decision-ledger, pre | claude | 00:14 | merged: 15 schemas / 14 contracts, Zod + Pydantic codegen with --check, 3-validator round-trip tests; CI green on Linux |
-| SDT-OPS-008 | SDT | Project-scoped /watch + /brag-slim, adapted to SDT rules (14 §3, ADR-015, R25) | claude | 00:02 | merged: /watch (skim/watch/deep, local Whisper, R25 cloud gate, vault capture) + /brag-slim (gate refuses forks/private); 27+8 tests, CI green |
-| SDT-RES-007 | SDT | Code-graph spike (F-42, F-43) | sonnet5 | 28 Nov 23:59 | merged: code-review-graph 2.4.0 confirmed (ADR-010); export sdt.repo-graph/1 with caps; GitNexus rejected (licence, speed, size) |
-| SDT-RES-004 | SDT | Curated skill pack + SKILL_ROUTER.md (06), including the skills picked in 12 (F-21 arjun988/blender-skills, F- | sonnet2 | 28 Nov 23:59 | merged: 8 packs / 91 skills under .agents/, router, credits incl. claude-watch + brag; audit clean (no hooks, no network scripts, no secrets) |
-| SDT-OPS-003 | SDT | npm workspaces (apps/, packages/), uv workspace (services/), CI jobs | claude | 28 Nov 17:40 | merged: CI green on all 4 jobs (run after f1f5722); merged d1b2b6a |
-| SDT-RES-006 | SDT | Machine designs for the 12 flagship labs (11 §6) in the AI_World machine format (request, parts, switches, sce | sonnet4 | 28 Nov 17:13 | merged |
-| SDT-RES-005 | SDT | Compare 5 photo-likeness pipelines (02 §3) | sonnet3 | 28 Nov 17:13 | merged |
-| SDT-RES-002 | SDT | Verify bili / bili-proxy and exports (./client, ./server, ./dsh) for (a) CLI dev desks and (b) a Jarvis sideca | sonnet2 | 28 Nov 17:13 | merged |
-| SDT-RES-001 | SDT | Map OpenJarvis's 32 modules to our needs | sonnet | 28 Nov 17:13 | merged |
-| SDT-OPS-002 | SDT | Vendor the 4 must-have repos with git subtree --squash + vendor/MANIFEST.json incl | claude | 28 Nov 17:13 | merged |
-| SDT-OPS-001 | SDT | Board per ADR-007 (Q7), .gitignore for private/secret paths, pre-commit secret & private-path guard, worker de | claude | 28 Nov 17:00 | merged |
