@@ -1,0 +1,68 @@
+[
+  {
+    "path": "models/kits/nexus-terminal.glb",
+    "title": "Command Nexus Holographic Console & Base Plinth",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/kits/build_kits.py",
+    "licence_evidence": "Owner-authored procedural 3D architectural kit generated deterministically from apps/world/tools/blender/kits/build_kits.py (SDT-BLD-002); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 21940,
+    "sha256": "a388eb195fdfd2c3aa21f54158c1de72279fd9a6fd9091d764df071e6eef87ac"
+  },
+  {
+    "path": "models/kits/career-arch.glb",
+    "title": "Career Odyssey Milestone Portal Arch + Plaque",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/kits/build_kits.py",
+    "licence_evidence": "Owner-authored procedural 3D architectural kit generated deterministically from apps/world/tools/blender/kits/build_kits.py (SDT-BLD-002); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 45328,
+    "sha256": "deb595fab505f97a3ed7ce0dcfa902fe95a65e34dde1ddea746f6690de149aae"
+  },
+  {
+    "path": "models/kits/repo-island-pad.glb",
+    "title": "Repo Archipelago Hexagonal Landing Pad + Beacon Pylon",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/kits/build_kits.py",
+    "licence_evidence": "Owner-authored procedural 3D architectural kit generated deterministically from apps/world/tools/blender/kits/build_kits.py (SDT-BLD-002); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 33768,
+    "sha256": "dd6481a10ba5d8da8080c82ee0cd116e42363eaeae488403d72e26b9c7d8ca11"
+  },
+  {
+    "path": "models/kits/skill-monolith.glb",
+    "title": "Skill Forge Crystal Monolith + Pedestal",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/kits/build_kits.py",
+    "licence_evidence": "Owner-authored procedural 3D architectural kit generated deterministically from apps/world/tools/blender/kits/build_kits.py (SDT-BLD-002); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 32856,
+    "sha256": "37b228d84afe3d414030a1963839851bfb18a90b59638ba37dbcfc53a69a775e"
+  },
+  {
+    "path": "models/kits/vault-airlock-door.glb",
+    "title": "Privacy Vault Heavy Circular Biometric Blast Door Frame",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/kits/build_kits.py",
+    "licence_evidence": "Owner-authored procedural 3D architectural kit generated deterministically from apps/world/tools/blender/kits/build_kits.py (SDT-BLD-002); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 79168,
+    "sha256": "8bea6d69407231bf8c681774d93ab0298825ba0c8e175ec8f9174dd907a08d89"
+  },
+  {
+    "path": "models/kits/chrono-mirror-frame.glb",
+    "title": "Chrono Mirror Chamber Twin-Timeline Portal Ring",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/kits/build_kits.py",
+    "licence_evidence": "Owner-authored procedural 3D architectural kit generated deterministically from apps/world/tools/blender/kits/build_kits.py (SDT-BLD-002); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 99600,
+    "sha256": "bf69d3320161fb2821f9930128a2300beb5f22362bc0208a3dec7743279d64e0"
+  }
+]
