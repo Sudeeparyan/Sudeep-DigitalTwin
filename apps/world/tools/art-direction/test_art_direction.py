@@ -265,7 +265,8 @@ def test_licences_manifest_covers_artifacts_with_valid_sha256() -> None:
         assert entry["licence"] in approved_licences
         abs_path = REPO_ROOT / rel_path
         assert abs_path.is_file(), f"Missing file listed in licences.json: {rel_path}"
-        raw = abs_path.read_bytes()
+        # Normalize CRLF -> LF so hashes stay deterministic across Windows autocrlf and POSIX checkouts
+        raw = abs_path.read_bytes().replace(b"\r\n", b"\n")
         assert entry["bytes"] == len(raw), f"Byte count mismatch for {rel_path}"
         assert entry["sha256"] == hashlib.sha256(raw).hexdigest(), f"SHA-256 mismatch for {rel_path}"
         indexed_paths.add(rel_path)
