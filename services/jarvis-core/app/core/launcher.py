@@ -105,6 +105,19 @@ def build_app(settings: Settings | None = None, *, tiers: TierFactory | None = N
     app.include_router(jarvis_routes)
     app.include_router(memory_routes)
 
+    import importlib
+    import importlib.util
+
+    for pkg in ("ledger", "persona", "simulation", "video", "privacy", "daemon", "ws", "agents", "improve"):
+        pkg_name = f"app.{pkg}"
+        mod_name = f"{pkg_name}.routes"
+        if importlib.util.find_spec(pkg_name) is not None and importlib.util.find_spec(mod_name) is not None:
+            mod = importlib.import_module(mod_name)
+            if hasattr(mod, "register"):
+                mod.register(app)
+            elif hasattr(mod, "router"):
+                app.include_router(mod.router)
+
     from fastapi.responses import JSONResponse
 
     from ..providers.errors import NoTierAvailable
