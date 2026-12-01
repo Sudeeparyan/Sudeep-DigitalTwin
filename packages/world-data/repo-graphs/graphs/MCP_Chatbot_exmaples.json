@@ -1,0 +1,50 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "MCP_Chatbot_exmaples",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "f1aa0a7e881e",
+  "stats": {
+    "files": 1,
+    "src_files": 1,
+    "files_shown": 1,
+    "arcs": 0,
+    "arcs_shown": 0,
+    "truncated": false,
+    "langs": {
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "MCP_Chatbot_exmaples"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 1
+  }
+}

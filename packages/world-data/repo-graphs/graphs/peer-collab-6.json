@@ -1,0 +1,71 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "peer-collab-6",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "d169e57e47d9",
+  "stats": {
+    "files": 2,
+    "src_files": 2,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "python": 1,
+      "tex": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "layers",
+      "files": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "layers/python",
+      "l": "python",
+      "loc": 680,
+      "fn": 17,
+      "cls": 3,
+      "top": [
+        "python_layer",
+        "group_D"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "layers/tex",
+      "l": "tex",
+      "loc": 408,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "tex_layer",
+        "group_D"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 2
+  }
+}

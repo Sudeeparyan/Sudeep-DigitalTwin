@@ -1,0 +1,73 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "HackStartPrototype",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "21a473c16a0f",
+  "stats": {
+    "files": 2,
+    "src_files": 2,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "mixed": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Prototype submission.pptx",
+      "l": "mixed",
+      "loc": 60,
+      "fn": 3,
+      "cls": 0,
+      "top": [
+        "Prototype_submission",
+        "service",
+        "HackStartPrototype"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "HackStartPrototype"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 2
+  }
+}

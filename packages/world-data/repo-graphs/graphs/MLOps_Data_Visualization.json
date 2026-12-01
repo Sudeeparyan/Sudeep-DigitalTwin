@@ -1,0 +1,185 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "MLOps_Data_Visualization",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "4f239f2c9a1d",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "javascript": 3,
+      "markdown": 1,
+      "tsx": 1,
+      "yaml": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    },
+    {
+      "id": "d1",
+      "path": "Client",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "ML",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "kubernetes",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "server",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "Client/module",
+      "l": "tsx",
+      "loc": 1024,
+      "fn": 29,
+      "cls": 5,
+      "top": [
+        "Client",
+        "ui",
+        "DevOps_DV",
+        "test"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d2",
+      "p": "ML/module",
+      "l": "javascript",
+      "loc": 1024,
+      "fn": 29,
+      "cls": 5,
+      "top": [
+        "ML",
+        "service",
+        "DevOps_DV",
+        "test"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "DevOps_DV",
+        "test"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "docker-compose.yml",
+      "l": "yaml",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "docker-compose",
+        "service",
+        "DevOps_DV",
+        "test"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d3",
+      "p": "kubernetes/module",
+      "l": "javascript",
+      "loc": 1024,
+      "fn": 29,
+      "cls": 5,
+      "top": [
+        "kubernetes",
+        "service",
+        "DevOps_DV",
+        "test"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d4",
+      "p": "server/module",
+      "l": "javascript",
+      "loc": 1024,
+      "fn": 29,
+      "cls": 5,
+      "top": [
+        "server",
+        "service",
+        "DevOps_DV",
+        "test"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

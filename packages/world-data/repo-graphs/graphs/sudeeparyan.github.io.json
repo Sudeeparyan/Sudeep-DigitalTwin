@@ -1,0 +1,178 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "sudeeparyan.github.io",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "8e1169f32d12",
+  "stats": {
+    "files": 6,
+    "src_files": 6,
+    "files_shown": 6,
+    "arcs": 5,
+    "arcs_shown": 5,
+    "truncated": false,
+    "langs": {
+      "html": 1,
+      "javascript": 2,
+      "json": 1,
+      "jsx": 1,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 4
+    },
+    {
+      "id": "d1",
+      "path": "public",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "src",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Sudeep",
+        "Aryan"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "index.html",
+      "l": "html",
+      "loc": 1336,
+      "fn": 38,
+      "cls": 7,
+      "top": [
+        "index",
+        "docs",
+        "Sudeep",
+        "Aryan"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Sudeep",
+        "Aryan"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "public/module",
+      "l": "jsx",
+      "loc": 2004,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "public",
+        "ui",
+        "Sudeep",
+        "Aryan",
+        "Portfolio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d2",
+      "p": "src/module",
+      "l": "javascript",
+      "loc": 2004,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "src",
+        "service",
+        "Sudeep",
+        "Aryan",
+        "Portfolio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "vite.config.js",
+      "l": "javascript",
+      "loc": 1336,
+      "fn": 38,
+      "cls": 7,
+      "top": [
+        "vite.config",
+        "config",
+        "Sudeep",
+        "Aryan"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 6
+  }
+}

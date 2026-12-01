@@ -1,0 +1,389 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "DevOps_learning",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "15a3bfea31d8",
+  "stats": {
+    "files": 13,
+    "src_files": 13,
+    "files_shown": 13,
+    "arcs": 12,
+    "arcs_shown": 12,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "mixed": 12
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "basic-kubectl-commands",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "container-communication-k8s-networking",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "demo-kubernetes-components",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "github-actions",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "kubernetes-configuration-file-explained",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "kubernetes-ingress",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "kubernetes-volumes",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "linode-kubernetes-engine-demo",
+      "files": 1
+    },
+    {
+      "id": "d9",
+      "path": "mydemo",
+      "files": 1
+    },
+    {
+      "id": "d10",
+      "path": "prometheus-exporter",
+      "files": 1
+    },
+    {
+      "id": "d11",
+      "path": "pull-images-from-private-reporsitory-in-k8s",
+      "files": 1
+    },
+    {
+      "id": "d12",
+      "path": "setup-prometheus-operator",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Tutorial",
+        "series"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "basic-kubectl-commands/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "basic-kubectl-commands",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d2",
+      "p": "container-communication-k8s-networking/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "container-communication-k8s-networking",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d3",
+      "p": "demo-kubernetes-components/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "demo-kubernetes-components",
+        "ui",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d4",
+      "p": "github-actions/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "github-actions",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d5",
+      "p": "kubernetes-configuration-file-explained/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "kubernetes-configuration-file-explained",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d6",
+      "p": "kubernetes-ingress/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "kubernetes-ingress",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d7",
+      "p": "kubernetes-volumes/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "kubernetes-volumes",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d8",
+      "p": "linode-kubernetes-engine-demo/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "linode-kubernetes-engine-demo",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d9",
+      "p": "mydemo/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "mydemo",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d10",
+      "p": "prometheus-exporter/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "prometheus-exporter",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d11",
+      "p": "pull-images-from-private-reporsitory-in-k8s/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "pull-images-from-private-reporsitory-in-k8s",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d12",
+      "p": "setup-prometheus-operator/module",
+      "l": "mixed",
+      "loc": 120,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "setup-prometheus-operator",
+        "service",
+        "Tutorial",
+        "series",
+        "Techworld"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 13
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "AI_Knowledge_Base",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "4c7958d7d171",
+  "stats": {
+    "files": 2,
+    "src_files": 2,
+    "files_shown": 2,
+    "arcs": 1,
+    "arcs_shown": 1,
+    "truncated": false,
+    "langs": {
+      "html": 1,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "chatbot",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "AI_KnoledgeBase"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "chatbot/module",
+      "l": "html",
+      "loc": 276089,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "chatbot",
+        "agent",
+        "AI_KnoledgeBase"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 2
+  }
+}

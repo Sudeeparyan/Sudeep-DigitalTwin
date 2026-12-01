@@ -1,0 +1,387 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "TRACE",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "d2792023bfdf",
+  "stats": {
+    "files": 15,
+    "src_files": 15,
+    "files_shown": 15,
+    "arcs": 20,
+    "arcs_shown": 20,
+    "truncated": false,
+    "langs": {
+      "batch": 3,
+      "config": 1,
+      "json": 1,
+      "markdown": 3,
+      "python": 7
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 7
+    },
+    {
+      "id": "d1",
+      "path": "AWS",
+      "files": 2
+    },
+    {
+      "id": "d2",
+      "path": "client",
+      "files": 3
+    },
+    {
+      "id": "d3",
+      "path": "principal_agent",
+      "files": 3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "AWS/aws-production/03-lambda-tools/health_monitor/handler.py",
+      "l": "python",
+      "loc": 2182,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "validator",
+        "Alert",
+        "handler"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "AWS/aws-production/05-step-functions/self-healing-workflow.json",
+      "l": "json",
+      "loc": 7092,
+      "fn": 167,
+      "cls": 3,
+      "top": [
+        "severity",
+        "oncall",
+        "settle",
+        "evaluate",
+        "humans",
+        "On-call"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "AWS_INTEGRATION_COMPLETE.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "AWS_INTEGRATION_COMPLETE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "QUICKSTART.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "QUICKSTART"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "client/server/agent_integration.py",
+      "l": "python",
+      "loc": 2182,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "provider",
+        "AI",
+        "agent_integration"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d2",
+      "p": "client/server/dashboard_server.py",
+      "l": "python",
+      "loc": 2182,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "dashboard",
+        "Operator",
+        "dashboard_server"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d2",
+      "p": "client/server/principal_agent_bridge.py",
+      "l": "python",
+      "loc": 2837,
+      "fn": 67,
+      "cls": 2,
+      "top": [
+        "alert",
+        "register",
+        "Issue",
+        "principal_agent_bridge"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d3",
+      "p": "principal_agent/agent.py",
+      "l": "python",
+      "loc": 2182,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "principal",
+        "agent"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d3",
+      "p": "principal_agent/tools/health_monitor.py",
+      "l": "python",
+      "loc": 2182,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "health",
+        "health_monitor"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d3",
+      "p": "principal_agent/tools/remediation.py",
+      "l": "python",
+      "loc": 2182,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "fixer",
+        "Remediation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d0",
+      "p": "requirements.txt",
+      "l": "config",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "requirements"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d0",
+      "p": "setup.bat",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "setup"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d0",
+      "p": "start_all.bat",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "start_all"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d0",
+      "p": "start_full_system.bat",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "start_full_system"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n8",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n1",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n10",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n11",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n0",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n10",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n5",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 15
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "loginkey",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "d3f30cd51a0a",
+  "stats": {
+    "files": 1,
+    "src_files": 1,
+    "files_shown": 1,
+    "arcs": 0,
+    "arcs_shown": 0,
+    "truncated": false,
+    "langs": {
+      "javascript": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "loginapp",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "loginapp/module",
+      "l": "javascript",
+      "loc": 85,
+      "fn": 2,
+      "cls": 0,
+      "top": [
+        "loginapp",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 1
+  }
+}

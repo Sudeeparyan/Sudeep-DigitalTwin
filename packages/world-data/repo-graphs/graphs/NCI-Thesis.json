@@ -1,0 +1,92 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "NCI-Thesis",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "5994cab75057",
+  "stats": {
+    "files": 3,
+    "src_files": 3,
+    "files_shown": 3,
+    "arcs": 2,
+    "arcs_shown": 2,
+    "truncated": false,
+    "langs": {
+      "notebook": 1,
+      "python": 1,
+      "tex": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "layers",
+      "files": 3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "layers/notebook",
+      "l": "notebook",
+      "loc": 163674,
+      "fn": 4091,
+      "cls": 818,
+      "top": [
+        "notebook_layer",
+        "group_D"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "layers/python",
+      "l": "python",
+      "loc": 20752,
+      "fn": 518,
+      "cls": 103,
+      "top": [
+        "python_layer",
+        "group_D"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "layers/tex",
+      "l": "tex",
+      "loc": 10237,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "tex_layer",
+        "group_D"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 3
+  }
+}

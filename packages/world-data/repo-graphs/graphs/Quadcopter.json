@@ -1,0 +1,95 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Quadcopter",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "fe45785d4a43",
+  "stats": {
+    "files": 3,
+    "src_files": 3,
+    "files_shown": 3,
+    "arcs": 2,
+    "arcs_shown": 2,
+    "truncated": false,
+    "langs": {
+      "docs": 1,
+      "markdown": 1,
+      "text": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Quadcopter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "REPORT.docx",
+      "l": "docs",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "REPORT",
+        "service",
+        "Quadcopter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "code.txt",
+      "l": "text",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "code",
+        "service",
+        "Quadcopter"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 3
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Stencil_learnings",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "def68ddd5f38",
+  "stats": {
+    "files": 8,
+    "src_files": 8,
+    "files_shown": 8,
+    "arcs": 7,
+    "arcs_shown": 7,
+    "truncated": false,
+    "langs": {
+      "json": 2,
+      "markdown": 1,
+      "typescript": 5
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 5
+    },
+    {
+      "id": "d1",
+      "path": "src",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "stencil_demo",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "stencil_tranning",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "LICENSE",
+      "l": "typescript",
+      "loc": 295,
+      "fn": 8,
+      "cls": 1,
+      "top": [
+        "LICENSE",
+        "service",
+        "Stencil",
+        "Component"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Stencil",
+        "Component"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "readme.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "readme",
+        "docs",
+        "Stencil",
+        "Component"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "src/module",
+      "l": "typescript",
+      "loc": 443,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "src",
+        "service",
+        "Stencil",
+        "Component",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "stencil.config.ts",
+      "l": "typescript",
+      "loc": 295,
+      "fn": 8,
+      "cls": 1,
+      "top": [
+        "stencil.config",
+        "service",
+        "Stencil",
+        "Component"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "stencil_demo/module",
+      "l": "typescript",
+      "loc": 443,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "stencil_demo",
+        "service",
+        "Stencil",
+        "Component",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d3",
+      "p": "stencil_tranning/module",
+      "l": "typescript",
+      "loc": 443,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "stencil_tranning",
+        "service",
+        "Stencil",
+        "Component",
+        "Starter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "tsconfig.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "tsconfig",
+        "config",
+        "Stencil",
+        "Component"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 8
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "3d-car",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "ccf392f5bc5f",
+  "stats": {
+    "files": 19,
+    "src_files": 19,
+    "files_shown": 19,
+    "arcs": 23,
+    "arcs_shown": 23,
+    "truncated": false,
+    "langs": {
+      "config": 1,
+      "html": 2,
+      "json": 1,
+      "markdown": 1,
+      "python": 13,
+      "text": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 8
+    },
+    {
+      "id": "d1",
+      "path": "archive",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "docs",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "images",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "model",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "multicolor",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "previews",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "print",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "reference_assets",
+      "files": 1
+    },
+    {
+      "id": "d9",
+      "path": "scripts",
+      "files": 1
+    },
+    {
+      "id": "d10",
+      "path": "tools",
+      "files": 1
+    },
+    {
+      "id": "d11",
+      "path": "validation",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Mustang_Gift_Package.zip",
+      "l": "python",
+      "loc": 284,
+      "fn": 8,
+      "cls": 1,
+      "top": [
+        "Mustang_Gift_Package",
+        "service",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "PACKAGE_SHA256SUMS.txt",
+      "l": "text",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "PACKAGE_SHA256SUMS",
+        "service",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "START_HERE.html",
+      "l": "html",
+      "loc": 284,
+      "fn": 8,
+      "cls": 1,
+      "top": [
+        "START_HERE",
+        "config",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "archive/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "archive",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "docs/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "docs",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d3",
+      "p": "images/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "images",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d4",
+      "p": "model/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "model",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d5",
+      "p": "multicolor/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "multicolor",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d6",
+      "p": "previews/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "previews",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d7",
+      "p": "print/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "print",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d8",
+      "p": "reference_assets/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "reference_assets",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d0",
+      "p": "requirements.txt",
+      "l": "config",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "requirements",
+        "config",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d0",
+      "p": "run.py",
+      "l": "python",
+      "loc": 284,
+      "fn": 8,
+      "cls": 1,
+      "top": [
+        "run",
+        "entrypoint",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d9",
+      "p": "scripts/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "scripts",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d10",
+      "p": "tools/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "tools",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n17",
+      "d": "d11",
+      "p": "validation/module",
+      "l": "python",
+      "loc": 426,
+      "fn": 12,
+      "cls": 2,
+      "top": [
+        "validation",
+        "service",
+        "White",
+        "Mustang",
+        "birthday"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n18",
+      "d": "d0",
+      "p": "viewer.html",
+      "l": "html",
+      "loc": 284,
+      "fn": 8,
+      "cls": 1,
+      "top": [
+        "viewer",
+        "ui",
+        "White",
+        "Mustang"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n5",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n15",
+      "t": "n16",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n16",
+      "t": "n17",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n14",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 19
+  }
+}

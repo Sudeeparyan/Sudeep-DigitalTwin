@@ -1,0 +1,537 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "ICARE",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "f11f331338ed",
+  "stats": {
+    "files": 23,
+    "src_files": 17,
+    "files_shown": 17,
+    "arcs": 40,
+    "arcs_shown": 40,
+    "truncated": false,
+    "langs": {
+      "python": 17
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "icare_principal",
+      "files": 13
+    },
+    {
+      "id": "d2",
+      "path": "logs",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "prompts",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "simulation",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "demo_icare_principal_full.py",
+      "l": "python",
+      "loc": 154,
+      "fn": 3,
+      "cls": 1,
+      "top": [
+        "demo_icare_principal_full"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d1",
+      "p": "icare_principal/agent.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "principal",
+        "agent"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "icare_principal/child_agents/control_child.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "control",
+        "control_child"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "icare_principal/child_agents/planning_child.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "planning",
+        "planning_child"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "icare_principal/child_agents/safety_child.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "safety",
+        "safety_child"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": "icare_principal/child_agents/tracking_child.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "tracking",
+        "tracking_child"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n6",
+      "d": "d1",
+      "p": "icare_principal/libs/a2a/bus.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "bus",
+        "A2A"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n7",
+      "d": "d1",
+      "p": "icare_principal/libs/a2a/qos.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "qos",
+        "Link"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n8",
+      "d": "d1",
+      "p": "icare_principal/parent_agents/emergency_parent.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "emergency_parent",
+        "Emergency"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n9",
+      "d": "d1",
+      "p": "icare_principal/parent_agents/highway_parent_a2a.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "highway_parent",
+        "Highway",
+        "highway_parent_a2a"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n10",
+      "d": "d1",
+      "p": "icare_principal/parent_agents/urban_parent.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "urban_parent",
+        "Urban"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n11",
+      "d": "d1",
+      "p": "icare_principal/schemas.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "results",
+        "Task",
+        "schemas"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n12",
+      "d": "d1",
+      "p": "icare_principal/tools/coordination.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "switcher",
+        "Scenario",
+        "coordination"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n13",
+      "d": "d1",
+      "p": "icare_principal/tools/health_monitor.py",
+      "l": "python",
+      "loc": 342,
+      "fn": 9,
+      "cls": 1,
+      "top": [
+        "registry",
+        "Agent",
+        "health_monitor"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n14",
+      "d": "d2",
+      "p": "logs/module",
+      "l": "python",
+      "loc": 154,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "logs",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d3",
+      "p": "prompts/module",
+      "l": "python",
+      "loc": 154,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "prompts",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d4",
+      "p": "simulation/module",
+      "l": "python",
+      "loc": 154,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "simulation",
+        "module"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n13",
+      "k": "ic",
+      "w": 3
+    },
+    {
+      "s": "n1",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n16",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n8",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n12",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n13",
+      "t": "n12",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n11",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n5",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n6",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n13",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 6,
+    "covered": 13,
+    "uncovered": 4
+  }
+}

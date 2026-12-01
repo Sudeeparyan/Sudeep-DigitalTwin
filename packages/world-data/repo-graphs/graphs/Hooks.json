@@ -1,0 +1,133 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Hooks",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "a8af7d24d6c2",
+  "stats": {
+    "files": 4,
+    "src_files": 4,
+    "files_shown": 4,
+    "arcs": 3,
+    "arcs_shown": 3,
+    "truncated": false,
+    "langs": {
+      "javascript": 1,
+      "json": 1,
+      "jsx": 1,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    },
+    {
+      "id": "d1",
+      "path": "public",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "src",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "Getting",
+        "Started"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "public/module",
+      "l": "jsx",
+      "loc": 409,
+      "fn": 11,
+      "cls": 2,
+      "top": [
+        "public",
+        "ui",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d2",
+      "p": "src/module",
+      "l": "javascript",
+      "loc": 409,
+      "fn": 11,
+      "cls": 2,
+      "top": [
+        "src",
+        "service",
+        "Getting",
+        "Started",
+        "Create"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 4
+  }
+}

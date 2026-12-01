@@ -1,0 +1,326 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "UniFund-Cityupstart",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "2bc7695d1eb6",
+  "stats": {
+    "files": 14,
+    "src_files": 12,
+    "files_shown": 12,
+    "arcs": 16,
+    "arcs_shown": 16,
+    "truncated": false,
+    "langs": {
+      "javascript": 2,
+      "jsx": 2,
+      "markdown": 2,
+      "python": 6
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 2
+    },
+    {
+      "id": "d1",
+      "path": "backend-python",
+      "files": 6
+    },
+    {
+      "id": "d2",
+      "path": "docs",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "frontend-react",
+      "files": 3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "CLAUDE.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CLAUDE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "Script.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Script"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "backend-python/db.py",
+      "l": "python",
+      "loc": 2717,
+      "fn": 62,
+      "cls": 1,
+      "top": [
+        "chunks",
+        "Knowledge",
+        "db"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n3",
+      "d": "d1",
+      "p": "backend-python/routers/chatbot_router.py",
+      "l": "python",
+      "loc": 2717,
+      "fn": 62,
+      "cls": 1,
+      "top": [
+        "interview",
+        "Knowledge",
+        "chatbot_router"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "backend-python/routers/simulate_router.py",
+      "l": "python",
+      "loc": 3532,
+      "fn": 82,
+      "cls": 2,
+      "top": [
+        "simulate",
+        "fallback",
+        "Simulation",
+        "simulate_router"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": "backend-python/services/agent_seed.py",
+      "l": "python",
+      "loc": 2717,
+      "fn": 62,
+      "cls": 1,
+      "top": [
+        "network",
+        "Agent",
+        "agent_seed"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n6",
+      "d": "d1",
+      "p": "backend-python/services/azure_openai.py",
+      "l": "python",
+      "loc": 2717,
+      "fn": 62,
+      "cls": 1,
+      "top": [
+        "model",
+        "Life-path",
+        "azure_openai"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n7",
+      "d": "d1",
+      "p": "backend-python/services/eval_service.py",
+      "l": "python",
+      "loc": 3532,
+      "fn": 82,
+      "cls": 2,
+      "top": [
+        "chunk_judge",
+        "sim_judge",
+        "Chunk",
+        "Simulation",
+        "eval_service"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n8",
+      "d": "d2",
+      "p": "docs/module",
+      "l": "javascript",
+      "loc": 1223,
+      "fn": 29,
+      "cls": 1,
+      "top": [
+        "docs",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d3",
+      "p": "frontend-react/src/data/knowledgeBase.js",
+      "l": "javascript",
+      "loc": 3532,
+      "fn": 82,
+      "cls": 2,
+      "top": [
+        "connectors",
+        "level",
+        "knowledgeBase"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n10",
+      "d": "d3",
+      "p": "frontend-react/src/pages/OnboardingPage.jsx",
+      "l": "jsx",
+      "loc": 2717,
+      "fn": 62,
+      "cls": 1,
+      "top": [
+        "onboarding",
+        "OnboardingPage"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n11",
+      "d": "d3",
+      "p": "frontend-react/src/pages/TimelinePage.jsx",
+      "l": "jsx",
+      "loc": 2717,
+      "fn": 62,
+      "cls": 1,
+      "top": [
+        "timeline",
+        "TimelinePage"
+      ],
+      "sh": 2
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n11",
+      "t": "n5",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n2",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n9",
+      "k": "ic",
+      "w": 4
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n11",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n2",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 2,
+    "covered": 9,
+    "uncovered": 3
+  }
+}

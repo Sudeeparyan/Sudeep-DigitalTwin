@@ -1,0 +1,113 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "peer-collab-7",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "210ea853268b",
+  "stats": {
+    "files": 4,
+    "src_files": 4,
+    "files_shown": 4,
+    "arcs": 3,
+    "arcs_shown": 3,
+    "truncated": false,
+    "langs": {
+      "css": 1,
+      "javascript": 1,
+      "python": 1,
+      "typescript": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "layers",
+      "files": 4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "layers/css",
+      "l": "css",
+      "loc": 58,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "css_layer",
+        "group_B"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "layers/javascript",
+      "l": "javascript",
+      "loc": 944,
+      "fn": 23,
+      "cls": 4,
+      "top": [
+        "javascript_layer",
+        "group_B"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "layers/python",
+      "l": "python",
+      "loc": 659,
+      "fn": 16,
+      "cls": 3,
+      "top": [
+        "python_layer",
+        "group_B"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "layers/typescript",
+      "l": "typescript",
+      "loc": 247,
+      "fn": 6,
+      "cls": 1,
+      "top": [
+        "typescript_layer",
+        "group_B"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n1",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 4
+  }
+}

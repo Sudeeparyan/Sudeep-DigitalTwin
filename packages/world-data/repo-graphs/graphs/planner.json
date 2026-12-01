@@ -1,0 +1,198 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "planner",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "7cc1ac24363e",
+  "stats": {
+    "files": 7,
+    "src_files": 7,
+    "files_shown": 7,
+    "arcs": 8,
+    "arcs_shown": 8,
+    "truncated": false,
+    "langs": {
+      "css": 1,
+      "ejs": 1,
+      "javascript": 1,
+      "json": 3,
+      "markdown": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 6
+    },
+    {
+      "id": "d1",
+      "path": "views",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "planner"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "css.css",
+      "l": "css",
+      "loc": 175,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "css",
+        "ui",
+        "planner"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "database.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "database",
+        "data",
+        "planner"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "package",
+        "config",
+        "planner"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "server.js",
+      "l": "javascript",
+      "loc": 175,
+      "fn": 5,
+      "cls": 1,
+      "top": [
+        "server",
+        "entrypoint",
+        "planner"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "userdetails.json",
+      "l": "json",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "userdetails",
+        "data",
+        "planner"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d1",
+      "p": "views/module",
+      "l": "ejs",
+      "loc": 263,
+      "fn": 7,
+      "cls": 1,
+      "top": [
+        "views",
+        "service",
+        "planner"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n4",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 7
+  }
+}

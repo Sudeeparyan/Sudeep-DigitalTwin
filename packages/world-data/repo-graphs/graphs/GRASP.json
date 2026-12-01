@@ -1,0 +1,227 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "GRASP",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "5fb5091a5201",
+  "stats": {
+    "files": 10,
+    "src_files": 8,
+    "files_shown": 8,
+    "arcs": 8,
+    "arcs_shown": 8,
+    "truncated": false,
+    "langs": {
+      "json": 1,
+      "python": 7
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "Final_submission",
+      "files": 4
+    },
+    {
+      "id": "d1",
+      "path": "autodrive-ai-sim",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "current_Porject_research_paper",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "research_demo",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "reserach_papers",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "Final_submission/python/environments.py",
+      "l": "python",
+      "loc": 9651,
+      "fn": 216,
+      "cls": 1,
+      "top": [
+        "scene",
+        "Driving",
+        "environments"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "Final_submission/python/grasp_agent.py",
+      "l": "python",
+      "loc": 31366,
+      "fn": 707,
+      "cls": 3,
+      "top": [
+        "perception",
+        "mcp",
+        "decision",
+        "a2a",
+        "safety",
+        "1."
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "Final_submission/python/knowledge_base.py",
+      "l": "python",
+      "loc": 12546,
+      "fn": 282,
+      "cls": 2,
+      "top": [
+        "kb",
+        "rag",
+        "Knowledge",
+        "2.",
+        "knowledge_base"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "Final_submission/python/metrics.py",
+      "l": "python",
+      "loc": 9651,
+      "fn": 216,
+      "cls": 1,
+      "top": [
+        "optimise",
+        "7.",
+        "metrics"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "autodrive-ai-sim/module",
+      "l": "python",
+      "loc": 4343,
+      "fn": 98,
+      "cls": 1,
+      "top": [
+        "autodrive-ai-sim",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d2",
+      "p": "current_Porject_research_paper/module",
+      "l": "python",
+      "loc": 4343,
+      "fn": 98,
+      "cls": 1,
+      "top": [
+        "current_Porject_research_paper",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d3",
+      "p": "research_demo/final_code/demo1_highway_simulation/scenarios/intersection_with_ai.json",
+      "l": "json",
+      "loc": 9651,
+      "fn": 216,
+      "cls": 1,
+      "top": [
+        "recordings",
+        "Recorded",
+        "intersection_with_ai"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n7",
+      "d": "d4",
+      "p": "reserach_papers/module",
+      "l": "python",
+      "loc": 4343,
+      "fn": 98,
+      "cls": 1,
+      "top": [
+        "reserach_papers",
+        "module"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n0",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n0",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "ic",
+      "w": 4
+    },
+    {
+      "s": "n1",
+      "t": "n3",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n3",
+      "t": "n6",
+      "k": "i",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 2,
+    "covered": 5,
+    "uncovered": 3
+  }
+}

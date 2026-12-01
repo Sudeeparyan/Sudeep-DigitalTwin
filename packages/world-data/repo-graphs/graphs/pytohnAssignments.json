@@ -1,0 +1,576 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "pytohnAssignments",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "ee5a5694be4c",
+  "stats": {
+    "files": 22,
+    "src_files": 22,
+    "files_shown": 22,
+    "arcs": 21,
+    "arcs_shown": 21,
+    "truncated": false,
+    "langs": {
+      "python": 21,
+      "text": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "Assignment_1",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "Assignment_10",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "Assignment_11",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "Assignment_12",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "Assignment_13",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "Assignment_15",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "Assignment_16",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "Assignment_17",
+      "files": 1
+    },
+    {
+      "id": "d9",
+      "path": "Assignment_19",
+      "files": 1
+    },
+    {
+      "id": "d10",
+      "path": "Assignment_2",
+      "files": 1
+    },
+    {
+      "id": "d11",
+      "path": "Assignment_21",
+      "files": 1
+    },
+    {
+      "id": "d12",
+      "path": "Assignment_22",
+      "files": 1
+    },
+    {
+      "id": "d13",
+      "path": "Assignment_3",
+      "files": 1
+    },
+    {
+      "id": "d14",
+      "path": "Assignment_4",
+      "files": 1
+    },
+    {
+      "id": "d15",
+      "path": "Assignment_6",
+      "files": 1
+    },
+    {
+      "id": "d16",
+      "path": "Assignment_7",
+      "files": 1
+    },
+    {
+      "id": "d17",
+      "path": "Assignment_8",
+      "files": 1
+    },
+    {
+      "id": "d18",
+      "path": "BEST_CODES",
+      "files": 1
+    },
+    {
+      "id": "d19",
+      "path": "MilestoneProject_1",
+      "files": 1
+    },
+    {
+      "id": "d20",
+      "path": "MilestoneProject_2",
+      "files": 1
+    },
+    {
+      "id": "d21",
+      "path": "fast_api",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "Assignment_1/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_1",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d2",
+      "p": "Assignment_10/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_10",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d3",
+      "p": "Assignment_11/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_11",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d4",
+      "p": "Assignment_12/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_12",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d5",
+      "p": "Assignment_13/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_13",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d6",
+      "p": "Assignment_15/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_15",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d7",
+      "p": "Assignment_16/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_16",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d8",
+      "p": "Assignment_17/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_17",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d9",
+      "p": "Assignment_19/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_19",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d10",
+      "p": "Assignment_2/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_2",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d11",
+      "p": "Assignment_21/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_21",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d12",
+      "p": "Assignment_22/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_22",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d13",
+      "p": "Assignment_3/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_3",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d14",
+      "p": "Assignment_4/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_4",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d15",
+      "p": "Assignment_6/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_6",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d16",
+      "p": "Assignment_7/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_7",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d17",
+      "p": "Assignment_8/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "Assignment_8",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n17",
+      "d": "d18",
+      "p": "BEST_CODES/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "BEST_CODES",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n18",
+      "d": "d19",
+      "p": "MilestoneProject_1/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "MilestoneProject_1",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n19",
+      "d": "d20",
+      "p": "MilestoneProject_2/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "MilestoneProject_2",
+        "service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n20",
+      "d": "d0",
+      "p": "README - Assignment Folder Details.txt",
+      "l": "text",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README_-_Assignment_Folder_Details",
+        "docs"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n21",
+      "d": "d21",
+      "p": "fast_api/module",
+      "l": "python",
+      "loc": 2880,
+      "fn": 40,
+      "cls": 8,
+      "top": [
+        "fast_api",
+        "service"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n12",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n14",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n16",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n16",
+      "t": "n17",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n17",
+      "t": "n18",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n19",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n21",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n20",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n5",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n8",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 22
+  }
+}

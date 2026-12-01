@@ -1,0 +1,397 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "Sudeep_final_submission",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "387a909f26dc",
+  "stats": {
+    "files": 15,
+    "src_files": 15,
+    "files_shown": 15,
+    "arcs": 19,
+    "arcs_shown": 19,
+    "truncated": false,
+    "langs": {
+      "batch": 1,
+      "markdown": 1,
+      "python": 11,
+      "text": 1,
+      "tsx": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 3
+    },
+    {
+      "id": "d1",
+      "path": "Submission",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "Sudeep_final_clean",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "backend",
+      "files": 7
+    },
+    {
+      "id": "d4",
+      "path": "data",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "docs",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "frontend",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "HOW_TO_RUN.txt",
+      "l": "text",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "HOW_TO_RUN"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "Readme.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Readme"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d1",
+      "p": "Submission/module",
+      "l": "python",
+      "loc": 1017,
+      "fn": 24,
+      "cls": 1,
+      "top": [
+        "Submission",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d2",
+      "p": "Sudeep_final_clean/module",
+      "l": "python",
+      "loc": 1017,
+      "fn": 24,
+      "cls": 1,
+      "top": [
+        "Sudeep_final_clean",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d3",
+      "p": "backend/app/config.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "store",
+        "Local",
+        "config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d3",
+      "p": "backend/app/main.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "class_gate",
+        "Classification",
+        "main"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d3",
+      "p": "backend/app/services/ai_plugin.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "ai_plugin",
+        "AI"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d3",
+      "p": "backend/app/services/confidence_scorer.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "confidence",
+        "confidence_scorer"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d3",
+      "p": "backend/app/services/file_analyzer.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "analyzer",
+        "File",
+        "file_analyzer"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d3",
+      "p": "backend/app/services/markdown_converter.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "converter",
+        "markdown_converter"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d3",
+      "p": "backend/app/services/rag_service.py",
+      "l": "python",
+      "loc": 2260,
+      "fn": 52,
+      "cls": 1,
+      "top": [
+        "assistant",
+        "Knowledge",
+        "rag_service"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d4",
+      "p": "data/module",
+      "l": "python",
+      "loc": 1017,
+      "fn": 24,
+      "cls": 1,
+      "top": [
+        "data",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d5",
+      "p": "docs/module",
+      "l": "python",
+      "loc": 1017,
+      "fn": 24,
+      "cls": 1,
+      "top": [
+        "docs",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d6",
+      "p": "frontend/src/pages/DocumentsPage.tsx",
+      "l": "tsx",
+      "loc": 2938,
+      "fn": 69,
+      "cls": 2,
+      "top": [
+        "upload",
+        "review_gate",
+        "Review",
+        "DocumentsPage"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d0",
+      "p": "start.bat",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "start"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n5",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n7",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n8",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n9",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n12",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n11",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n13",
+      "t": "n4",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n13",
+      "t": "n8",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n13",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n7",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n13",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n5",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n6",
+      "k": "c",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 15
+  }
+}

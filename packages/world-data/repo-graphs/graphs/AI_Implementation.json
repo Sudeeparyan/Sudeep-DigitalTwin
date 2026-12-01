@@ -1,0 +1,408 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "AI_Implementation",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "4a992b91c06c",
+  "stats": {
+    "files": 11,
+    "src_files": 11,
+    "files_shown": 11,
+    "arcs": 26,
+    "arcs_shown": 26,
+    "truncated": false,
+    "langs": {
+      "markdown": 1,
+      "python": 10
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 1
+    },
+    {
+      "id": "d1",
+      "path": "A2A",
+      "files": 1
+    },
+    {
+      "id": "d2",
+      "path": "ADK-End-to-End",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "ADK-MCP",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "AITemplate",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "adk-deploy-agents-samples-master",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "adk-mcp-a2a",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "adk-rag-agent",
+      "files": 1
+    },
+    {
+      "id": "d8",
+      "path": "adk-voice-agent",
+      "files": 1
+    },
+    {
+      "id": "d9",
+      "path": "deploy-adk-agent-engine",
+      "files": 1
+    },
+    {
+      "id": "d10",
+      "path": "mytrail",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d1",
+      "p": "A2A/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "A2A",
+        "service",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d2",
+      "p": "ADK-End-to-End/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "ADK-End-to-End",
+        "service",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d3",
+      "p": "ADK-MCP/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "ADK-MCP",
+        "service",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d4",
+      "p": "AITemplate/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "AITemplate",
+        "service",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 25,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README",
+        "docs",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d5",
+      "p": "adk-deploy-agents-samples-master/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "adk-deploy-agents-samples-master",
+        "agent",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d6",
+      "p": "adk-mcp-a2a/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "adk-mcp-a2a",
+        "service",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d7",
+      "p": "adk-rag-agent/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "adk-rag-agent",
+        "agent",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d8",
+      "p": "adk-voice-agent/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "adk-voice-agent",
+        "agent",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d9",
+      "p": "deploy-adk-agent-engine/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "deploy-adk-agent-engine",
+        "agent",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d10",
+      "p": "mytrail/module",
+      "l": "python",
+      "loc": 1292,
+      "fn": 36,
+      "cls": 7,
+      "top": [
+        "mytrail",
+        "service",
+        "AI_Implementation"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n2",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n3",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n6",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n7",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n8",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n0",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n1",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n2",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n3",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n6",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 11
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "peer-collab-9",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "8c17045c8c3e",
+  "stats": {
+    "files": 3,
+    "src_files": 3,
+    "files_shown": 3,
+    "arcs": 2,
+    "arcs_shown": 2,
+    "truncated": false,
+    "langs": {
+      "batch": 1,
+      "notebook": 1,
+      "python": 1
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": "layers",
+      "files": 3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "layers/batch",
+      "l": "batch",
+      "loc": 10,
+      "fn": 1,
+      "cls": 0,
+      "top": [
+        "batch_layer",
+        "group_D"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "layers/notebook",
+      "l": "notebook",
+      "loc": 1766,
+      "fn": 44,
+      "cls": 8,
+      "top": [
+        "notebook_layer",
+        "group_D"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "layers/python",
+      "l": "python",
+      "loc": 2005,
+      "fn": 50,
+      "cls": 10,
+      "top": [
+        "python_layer",
+        "group_D"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n2",
+      "t": "n0",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n2",
+      "t": "n1",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 3
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "template-resume-automation",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "2aeba311e214",
+  "stats": {
+    "files": 27,
+    "src_files": 27,
+    "files_shown": 27,
+    "arcs": 30,
+    "arcs_shown": 30,
+    "truncated": false,
+    "langs": {
+      "batch": 4,
+      "markdown": 4,
+      "python": 16,
+      "shell": 3
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 12
+    },
+    {
+      "id": "d1",
+      "path": "career-dashboard",
+      "files": 10
+    },
+    {
+      "id": "d2",
+      "path": "daily-job-search",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "docs",
+      "files": 1
+    },
+    {
+      "id": "d4",
+      "path": "me",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "my-jobs",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "scripts",
+      "files": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "AGENTS.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "AGENTS"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "CLAUDE.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CLAUDE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "Check Workspace.cmd",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Check_Workspace"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "Check Workspace.command",
+      "l": "shell",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Check_Workspace"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n5",
+      "d": "d0",
+      "p": "START-HERE.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "START-HERE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n6",
+      "d": "d0",
+      "p": "Start Dashboard.cmd",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Start_Dashboard"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "Start Dashboard.command",
+      "l": "shell",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Start_Dashboard"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d0",
+      "p": "Start Demo.cmd",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Start_Demo"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n9",
+      "d": "d0",
+      "p": "Start Demo.command",
+      "l": "shell",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "Start_Demo"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n10",
+      "d": "d0",
+      "p": "career",
+      "l": "python",
+      "loc": 2174,
+      "fn": 48,
+      "cls": 1,
+      "top": [
+        "career"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n11",
+      "d": "d1",
+      "p": "career-dashboard/backend/pdf_compiler.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "pdf",
+        "pdf_compiler"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n12",
+      "d": "d1",
+      "p": "career-dashboard/backend/scripts/verify_job_url.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "live_check",
+        "Posting",
+        "verify_job_url"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n13",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/assurance.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "owner",
+        "Your",
+        "assurance"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/fit.py",
+      "l": "python",
+      "loc": 6279,
+      "fn": 143,
+      "cls": 2,
+      "top": [
+        "registry",
+        "fit",
+        "Evidence"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/postings.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "posting",
+        "Saved",
+        "postings"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/readiness.py",
+      "l": "python",
+      "loc": 6279,
+      "fn": 143,
+      "cls": 2,
+      "top": [
+        "review",
+        "verdict",
+        "Independent",
+        "Readiness"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n17",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/resume_match.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "assess",
+        "Coverage",
+        "resume_match"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n18",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/resume_studio.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "tailor",
+        "Resume",
+        "resume_studio"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n19",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/rewrite_guard.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "guard",
+        "Rewrite",
+        "rewrite_guard"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n20",
+      "d": "d1",
+      "p": "career-dashboard/backend/services/sponsorship.py",
+      "l": "python",
+      "loc": 4830,
+      "fn": 109,
+      "cls": 1,
+      "top": [
+        "permit_gate",
+        "Work-permit",
+        "sponsorship"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n21",
+      "d": "d0",
+      "p": "career.cmd",
+      "l": "batch",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "career"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n22",
+      "d": "d2",
+      "p": "daily-job-search/module",
+      "l": "python",
+      "loc": 2174,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "daily-job-search",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n23",
+      "d": "d3",
+      "p": "docs/module",
+      "l": "python",
+      "loc": 2174,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "docs",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n24",
+      "d": "d4",
+      "p": "me/module",
+      "l": "python",
+      "loc": 2174,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "me",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n25",
+      "d": "d5",
+      "p": "my-jobs/module",
+      "l": "python",
+      "loc": 2174,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "my-jobs",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n26",
+      "d": "d6",
+      "p": "scripts/module",
+      "l": "python",
+      "loc": 2174,
+      "fn": 50,
+      "cls": 1,
+      "top": [
+        "scripts",
+        "module"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n11",
+      "t": "n17",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n12",
+      "t": "n20",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n13",
+      "t": "n16",
+      "k": "c",
+      "w": 2
+    },
+    {
+      "s": "n14",
+      "t": "n18",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n15",
+      "t": "n10",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n12",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n15",
+      "t": "n22",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n24",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n25",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n26",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n16",
+      "t": "n13",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n17",
+      "t": "n16",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n18",
+      "t": "n12",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n14",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n18",
+      "t": "n19",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n18",
+      "t": "n20",
+      "k": "ic",
+      "w": 1
+    },
+    {
+      "s": "n19",
+      "t": "n11",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n20",
+      "t": "n14",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n21",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n23",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n5",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n6",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n9",
+      "t": "n15",
+      "k": "i",
+      "w": 1
+    }
+  ],
+  "tests": {
+    "files": 0,
+    "covered": 0,
+    "uncovered": 27
+  }
+}

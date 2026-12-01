@@ -1,0 +1,546 @@
+{
+  "schema": "sdt.repo-graph/1",
+  "repo": "DSA",
+  "engine": {
+    "name": "tree-sitter",
+    "version": "sdt-0.2.0"
+  },
+  "commit": "e3f911bcf99f",
+  "stats": {
+    "files": 28,
+    "src_files": 24,
+    "files_shown": 24,
+    "arcs": 23,
+    "arcs_shown": 23,
+    "truncated": false,
+    "langs": {
+      "javascript": 2,
+      "json": 4,
+      "markdown": 4,
+      "python": 9,
+      "tsx": 1,
+      "typescript": 4
+    }
+  },
+  "districts": [
+    {
+      "id": "d0",
+      "path": ".",
+      "files": 9
+    },
+    {
+      "id": "d1",
+      "path": "content",
+      "files": 2
+    },
+    {
+      "id": "d2",
+      "path": "docs",
+      "files": 1
+    },
+    {
+      "id": "d3",
+      "path": "lessons",
+      "files": 5
+    },
+    {
+      "id": "d4",
+      "path": "public",
+      "files": 1
+    },
+    {
+      "id": "d5",
+      "path": "scripts",
+      "files": 1
+    },
+    {
+      "id": "d6",
+      "path": "solutions",
+      "files": 1
+    },
+    {
+      "id": "d7",
+      "path": "src",
+      "files": 4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0",
+      "d": "d0",
+      "p": "AGENTS.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "AGENTS"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n1",
+      "d": "d0",
+      "p": "CLAUDE.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "CLAUDE"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n2",
+      "d": "d0",
+      "p": "HOW_TO_RUN.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "HOW_TO_RUN"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n3",
+      "d": "d0",
+      "p": "README.md",
+      "l": "markdown",
+      "loc": 20,
+      "fn": 0,
+      "cls": 0,
+      "top": [
+        "README"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n4",
+      "d": "d1",
+      "p": "content/catalog.json",
+      "l": "json",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "catalog",
+        "Problem"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n5",
+      "d": "d1",
+      "p": "content/lessons/two-sum.json",
+      "l": "json",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "lesson_file",
+        "Lesson",
+        "two-sum"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n6",
+      "d": "d2",
+      "p": "docs/module",
+      "l": "python",
+      "loc": 826,
+      "fn": 20,
+      "cls": 1,
+      "top": [
+        "docs",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n7",
+      "d": "d0",
+      "p": "eslint.config.mjs",
+      "l": "javascript",
+      "loc": 826,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "eslint.config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n8",
+      "d": "d3",
+      "p": "lessons/build.py",
+      "l": "python",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "proof",
+        "build"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n9",
+      "d": "d3",
+      "p": "lessons/engine/core.py",
+      "l": "python",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "tracer",
+        "Line",
+        "core"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n10",
+      "d": "d3",
+      "p": "lessons/engine/views.py",
+      "l": "python",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "views",
+        "Structure"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n11",
+      "d": "d3",
+      "p": "lessons/specs/c01_arrays_hashing.py",
+      "l": "python",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "spec",
+        "Lesson",
+        "c01_arrays_hashing"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n12",
+      "d": "d3",
+      "p": "lessons/verify.py",
+      "l": "python",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "verifier",
+        "Brute-force",
+        "verify"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n13",
+      "d": "d0",
+      "p": "next.config.ts",
+      "l": "typescript",
+      "loc": 826,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "next.config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n14",
+      "d": "d0",
+      "p": "package.json",
+      "l": "json",
+      "loc": 826,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "package"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n15",
+      "d": "d0",
+      "p": "postcss.config.mjs",
+      "l": "javascript",
+      "loc": 826,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "postcss.config"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n16",
+      "d": "d4",
+      "p": "public/module",
+      "l": "python",
+      "loc": 826,
+      "fn": 20,
+      "cls": 1,
+      "top": [
+        "public",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n17",
+      "d": "d5",
+      "p": "scripts/module",
+      "l": "python",
+      "loc": 826,
+      "fn": 20,
+      "cls": 1,
+      "top": [
+        "scripts",
+        "module"
+      ],
+      "sh": 0
+    },
+    {
+      "id": "n18",
+      "d": "d6",
+      "p": "solutions/01_Arrays_&_Hashing/03_Two_Sum/0001-two-sum.py",
+      "l": "python",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "solution",
+        "Real",
+        "0001-two-sum"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n19",
+      "d": "d7",
+      "p": "src/components/lesson/Walkthrough.tsx",
+      "l": "tsx",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "controls",
+        "Walkthrough"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n20",
+      "d": "d7",
+      "p": "src/components/stage3d/layout.ts",
+      "l": "typescript",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "stage",
+        "3D",
+        "layout"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n21",
+      "d": "d7",
+      "p": "src/lib/lesson.ts",
+      "l": "typescript",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "schema",
+        "Lesson"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n22",
+      "d": "d7",
+      "p": "src/lib/progress.ts",
+      "l": "typescript",
+      "loc": 1835,
+      "fn": 42,
+      "cls": 1,
+      "top": [
+        "progress"
+      ],
+      "sh": 2
+    },
+    {
+      "id": "n23",
+      "d": "d0",
+      "p": "tsconfig.json",
+      "l": "json",
+      "loc": 826,
+      "fn": 18,
+      "cls": 1,
+      "top": [
+        "tsconfig"
+      ],
+      "sh": 0
+    }
+  ],
+  "arcs": [
+    {
+      "s": "n0",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n1",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n10",
+      "t": "n12",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n11",
+      "t": "n8",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n12",
+      "t": "n5",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n13",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n14",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n15",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n18",
+      "t": "n11",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n19",
+      "t": "n22",
+      "k": "i",
+      "w": 2
+    },
+    {
+      "s": "n2",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n20",
+      "t": "n19",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n21",
+      "t": "n20",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n23",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n3",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n16",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n17",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n4",
+      "t": "n18",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n5",
+      "t": "n21",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n6",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n7",
+      "t": "n4",
+      "k": "i",
+      "w": 1
+    },
+    {
+      "s": "n8",
+      "t": "n9",
+      "k": "ic",
+      "w": 2
+    },
+    {
+      "s": "n9",
+      "t": "n10",
+      "k": "ic",
+      "w": 2
+    }
+  ],
+  "tests": {
+    "files": 4,
+    "covered": 12,
+    "uncovered": 12
+  }
+}
