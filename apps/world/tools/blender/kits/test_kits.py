@@ -66,7 +66,10 @@ def test_regeneration_is_deterministic_and_matches_committed(tmp_path: Path) -> 
 
         committed = KITS_PUBLIC_DIR / name
         assert committed.is_file(), f"missing committed artifact: {name}"
-        assert committed.read_bytes() == bytes_a, f"committed {name} is stale vs build_kits.py"
+        committed_bytes = committed.read_bytes()
+        if name.endswith(".json"):
+            committed_bytes = committed_bytes.replace(b"\r\n", b"\n")
+        assert committed_bytes == bytes_a, f"committed {name} is stale vs build_kits.py"
 
 
 def test_validator_passes_all_six_committed_kits() -> None:
