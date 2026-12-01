@@ -1,0 +1,239 @@
+{
+  "schema": "sdt.zone-kits-manifest/1",
+  "task": "SDT-BLD-002",
+  "generator": "apps/world/tools/blender/kits/build_kits.py",
+  "budgets": {
+    "max_materials_per_kit": 2,
+    "max_triangles_per_kit": 4000,
+    "max_folder_bytes": 2097152,
+    "target_draw_calls_per_kit": 1
+  },
+  "summary": {
+    "kit_count": 6,
+    "total_triangles": 4284,
+    "total_vertices": 8332,
+    "total_glb_bytes": 312660
+  },
+  "kits": [
+    {
+      "id": "nexus-terminal",
+      "file": "nexus-terminal.glb",
+      "path": "models/kits/nexus-terminal.glb",
+      "zone": "command-nexus",
+      "zone_label": "Zone 1: The Command Nexus",
+      "title": "Command Nexus Holographic Console & Base Plinth",
+      "description": "Modular octagonal plinth and backlit holographic mission console for robot and owner desks.",
+      "triangles": 280,
+      "vertices": 528,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "bounds": {
+        "min": [
+          -0.9701,
+          0.0,
+          -0.9701
+        ],
+        "max": [
+          0.9701,
+          2.27,
+          0.9701
+        ]
+      },
+      "metrics": {
+        "console_height_m": 1.15
+      },
+      "bytes": 21940,
+      "sha256": "a388eb195fdfd2c3aa21f54158c1de72279fd9a6fd9091d764df071e6eef87ac"
+    },
+    {
+      "id": "career-arch",
+      "file": "career-arch.glb",
+      "path": "models/kits/career-arch.glb",
+      "zone": "career-odyssey",
+      "zone_label": "Zone 2: Life & Career Odyssey",
+      "title": "Career Odyssey Milestone Portal Arch + Plaque",
+      "description": "Walk-through architectural milestone arch with stepped piers, keystone crown, and bronze-lit plaque podium.",
+      "triangles": 612,
+      "vertices": 1196,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "bounds": {
+        "min": [
+          -2.21,
+          0.0,
+          -0.46
+        ],
+        "max": [
+          2.21,
+          4.71,
+          1.147
+        ]
+      },
+      "metrics": {
+        "clearance_width_m": 2.74,
+        "clearance_height_m": 4.1
+      },
+      "bytes": 45328,
+      "sha256": "deb595fab505f97a3ed7ce0dcfa902fe95a65e34dde1ddea746f6690de149aae"
+    },
+    {
+      "id": "repo-island-pad",
+      "file": "repo-island-pad.glb",
+      "path": "models/kits/repo-island-pad.glb",
+      "zone": "repo-archipelago",
+      "zone_label": "Zone 3: Floating GitHub Sky-Archipelago",
+      "title": "Repo Archipelago Hexagonal Landing Pad + Beacon Pylon",
+      "description": "Anti-gravity hexagonal docking pad with faceted thruster keel, six perimeter bollards, and telemetry crystal beacon.",
+      "triangles": 458,
+      "vertices": 864,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "bounds": {
+        "min": [
+          -2.25,
+          0.0,
+          -1.9486
+        ],
+        "max": [
+          2.25,
+          3.5,
+          1.9486
+        ]
+      },
+      "metrics": {
+        "deck_height_m": 1.1,
+        "pad_radius_m": 2.12
+      },
+      "bytes": 33768,
+      "sha256": "dd6481a10ba5d8da8080c82ee0cd116e42363eaeae488403d72e26b9c7d8ca11"
+    },
+    {
+      "id": "skill-monolith",
+      "file": "skill-monolith.glb",
+      "path": "models/kits/skill-monolith.glb",
+      "zone": "skill-forge",
+      "zone_label": "Zone 4: The Skill Forge",
+      "title": "Skill Forge Crystal Monolith + Pedestal",
+      "description": "Two-tier octagonal forged pedestal with containment claws, hexagonal XP crystal obelisk, satellite shards, and halo ring.",
+      "triangles": 434,
+      "vertices": 840,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "bounds": {
+        "min": [
+          -1.275,
+          0.0,
+          -1.275
+        ],
+        "max": [
+          1.275,
+          3.86,
+          1.275
+        ]
+      },
+      "metrics": {
+        "pedestal_height_m": 0.56
+      },
+      "bytes": 32856,
+      "sha256": "37b228d84afe3d414030a1963839851bfb18a90b59638ba37dbcfc53a69a775e"
+    },
+    {
+      "id": "vault-airlock-door",
+      "file": "vault-airlock-door.glb",
+      "path": "models/kits/vault-airlock-door.glb",
+      "zone": "privacy-vault",
+      "zone_label": "Zone 6: Privacy World",
+      "title": "Privacy Vault Heavy Circular Biometric Blast Door Frame",
+      "description": "Armored bulkhead surround, heavy circular airlock ring, eight hydraulic clamps, sealed blast door wheel, and passkey scanner pedestal.",
+      "triangles": 1108,
+      "vertices": 2160,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "bounds": {
+        "min": [
+          -2.32,
+          0.0,
+          -0.56
+        ],
+        "max": [
+          2.42,
+          4.3,
+          0.9629
+        ]
+      },
+      "metrics": {
+        "aperture_radius_m": 1.44,
+        "sealed_by_default": true
+      },
+      "bytes": 79168,
+      "sha256": "8bea6d69407231bf8c681774d93ab0298825ba0c8e175ec8f9174dd907a08d89"
+    },
+    {
+      "id": "chrono-mirror-frame",
+      "file": "chrono-mirror-frame.glb",
+      "path": "models/kits/chrono-mirror-frame.glb",
+      "zone": "chrono-mirror",
+      "zone_label": "Zone 5: Chrono-Mirror Chamber",
+      "title": "Chrono Mirror Chamber Twin-Timeline Portal Ring",
+      "description": "Sculpted dodecagonal dais supporting a primary portal ring with offset twin-timeline indigo/teal inner arcs and cardinal calibrator nodes.",
+      "triangles": 1392,
+      "vertices": 2744,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "bounds": {
+        "min": [
+          -2.48,
+          0.0,
+          -1.4384
+        ],
+        "max": [
+          2.48,
+          4.645,
+          1.58
+        ]
+      },
+      "metrics": {
+        "ring_center_y_m": 2.36,
+        "ring_radius_m": 2.04
+      },
+      "bytes": 99600,
+      "sha256": "bf69d3320161fb2821f9930128a2300beb5f22362bc0208a3dec7743279d64e0"
+    }
+  ]
+}
