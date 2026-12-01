@@ -1,0 +1,47 @@
+[
+  {
+    "path": "apps/world/tools/art-direction/art-bible.json",
+    "title": "Sudeep Protagonist & 13-Robot Concept and Palette Bible",
+    "author": "G. Sudeep Aryan (owner-authored via Sudeep-DigitalTwin SDT-IMG-001)",
+    "licence": "CC0-1.0",
+    "provenance": "Project-original specification authored from docs/plans/02-AVATAR-AND-AI-ROBOT-CREW.md, docs/plans/13-ALWAYS-ON-SELF-IMPROVING-AGENT-WORKFORCE.md, docs/research/RES-005-avatar-likeness.md, and tools/agent-hub/agents.json; zero third-party assets or reference photos embedded.",
+    "bytes": 31816,
+    "sha256": "44e1db6e1fe2e23393dfebd2231c1cc8262981bb6ee06fd2ca827eb452d52688"
+  },
+  {
+    "path": "apps/world/tools/art-direction/palette.json",
+    "title": "Compact Protagonist, Telemetry & 13-Robot Palette Export",
+    "author": "G. Sudeep Aryan (owner-authored via Sudeep-DigitalTwin SDT-IMG-001)",
+    "licence": "CC0-1.0",
+    "provenance": "Project-original machine-readable palette synchronized with apps/world/tools/art-direction/art-bible.json.",
+    "bytes": 2538,
+    "sha256": "7bdb2994ac739440de3957b95623adad0d95d10aabf54750206a595044248dd2"
+  },
+  {
+    "path": "apps/world/tools/art-direction/render_sheets.py",
+    "title": "Deterministic Pure-Python SVG Concept Sheet Generator",
+    "author": "G. Sudeep Aryan (owner-authored via Sudeep-DigitalTwin SDT-IMG-001)",
+    "licence": "CC0-1.0",
+    "provenance": "Project-original Python standard-library generator; zero external media or third-party templates.",
+    "bytes": 73199,
+    "sha256": "34761ea7af8d368fe5fbc487eff28eb715ebc60d47bc6ff48cd1abdbd87a5347"
+  },
+  {
+    "path": "apps/world/tools/art-direction/sheets/sudeep-turnaround.svg",
+    "title": "Sudeep Protagonist Orthographic Turnaround Reference Sheet (Q1 Stylized GTA-Realism)",
+    "author": "G. Sudeep Aryan (owner-authored via Sudeep-DigitalTwin SDT-IMG-001)",
+    "licence": "CC0-1.0",
+    "provenance": "Procedurally generated vector reference sheet by render_sheets.py from art-bible.json; stylized placeholder silhouette containing zero personal reference photos.",
+    "bytes": 26019,
+    "sha256": "e5d15a6aa4ac6f612c5875b236c12c855e43b2240808e4c42b164b1aff02ec66"
+  },
+  {
+    "path": "apps/world/tools/art-direction/sheets/robot-crew-lineup.svg",
+    "title": "13-Robot Crew Non-Human Silhouette & Palette Lineup Sheet (AGENTS.md R15)",
+    "author": "G. Sudeep Aryan (owner-authored via Sudeep-DigitalTwin SDT-IMG-001)",
+    "licence": "CC0-1.0",
+    "provenance": "Procedurally generated vector reference sheet by render_sheets.py from art-bible.json covering all 13 AI agent robots.",
+    "bytes": 47485,
+    "sha256": "0feefae93d019bea5426622bce19de2f8857cc6dff13ca52821ecf21a3557bdb"
+  }
+]
