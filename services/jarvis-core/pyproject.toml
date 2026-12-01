@@ -8,6 +8,8 @@ dependencies = [
     "openjarvis[server]",
     # The daily spend ledger counts days in Europe/Dublin; Windows has no system time-zone database.
     "tzdata>=2025.3",
+    # Envelope encryption, WebAuthn ES256 passkey verification, and encrypted vault backups.
+    "cryptography>=44.0",
 ]
 
 [project.scripts]
