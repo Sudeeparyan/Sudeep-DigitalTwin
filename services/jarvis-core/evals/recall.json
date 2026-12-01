@@ -1,0 +1,290 @@
+{
+  "schema": "sdt.eval-dataset/1",
+  "suite": "recall",
+  "version": "1.0.0",
+  "description": "30 public-safe fictional Knowledge Vault recall questions grounded strictly in fictional fixture notes under services/jarvis-core/tests/fixtures/vault/ (01-projects, 02-areas, 03-resources, 04-archive, maps).",
+  "data_provenance": "fictional-fixture-vault-notes-only",
+  "split_policy": {
+    "dev_ratio": 0.8,
+    "holdout_ratio": 0.2,
+    "method": "sha256-sorted-prefix",
+    "salt": "sdt-eval-split-v1-2026-12",
+    "rotation_cadence": "monthly"
+  },
+  "threshold": {
+    "recall_at_5_min": 0.9,
+    "mrr_min": 0.8
+  },
+  "items": [
+    {
+      "id": "rec-01",
+      "split": "dev",
+      "category": "projects",
+      "paraphrased": true,
+      "question": "At what hour does a new day start for my habit tracker's streak counter?",
+      "expected_source": "01-projects/lighthouse-app.md",
+      "answer_contains": ["04:00"]
+    },
+    {
+      "id": "rec-02",
+      "split": "dev",
+      "category": "projects",
+      "paraphrased": true,
+      "question": "How long does the battery in my soil moisture gadget last between charges?",
+      "expected_source": "01-projects/garden-sensor.md",
+      "answer_contains": ["three weeks"]
+    },
+    {
+      "id": "rec-03",
+      "split": "dev",
+      "category": "projects",
+      "paraphrased": true,
+      "question": "At what hour does my home server back itself up overnight?",
+      "expected_source": "01-projects/home-lab.md",
+      "answer_contains": ["03:00"]
+    },
+    {
+      "id": "rec-04",
+      "split": "holdout",
+      "category": "projects",
+      "paraphrased": true,
+      "question": "When do I have to hand in my master's dissertation?",
+      "expected_source": "01-projects/thesis-retrieval.md",
+      "answer_contains": ["15 August 2027"]
+    },
+    {
+      "id": "rec-05",
+      "split": "dev",
+      "category": "projects",
+      "paraphrased": true,
+      "question": "Which Rust library handles the command-line arguments in my expense tracker?",
+      "expected_source": "01-projects/budget-tracker-cli.md",
+      "answer_contains": ["clap"]
+    },
+    {
+      "id": "rec-06",
+      "split": "dev",
+      "category": "areas",
+      "paraphrased": true,
+      "question": "What did I change to get rid of my sore knee last autumn?",
+      "expected_source": "02-areas/health.md",
+      "answer_contains": ["cushioned shoes"]
+    },
+    {
+      "id": "rec-07",
+      "split": "holdout",
+      "category": "areas",
+      "paraphrased": true,
+      "question": "On which day of the month does money automatically go into my investments?",
+      "expected_source": "02-areas/finances.md",
+      "answer_contains": ["5th"]
+    },
+    {
+      "id": "rec-08",
+      "split": "dev",
+      "category": "areas",
+      "paraphrased": false,
+      "question": "What job title am I aiming for?",
+      "expected_source": "02-areas/career.md",
+      "answer_contains": ["forward-deployed engineer"]
+    },
+    {
+      "id": "rec-09",
+      "split": "holdout",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "What should I add to every text chunk so small pieces don't lose their context?",
+      "expected_source": "03-resources/rag-chunking.md",
+      "answer_contains": ["section heading"]
+    },
+    {
+      "id": "rec-10",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "How do I switch on word stemming in my SQLite full-text search?",
+      "expected_source": "03-resources/sqlite-fts5.md",
+      "answer_contains": ["porter"]
+    },
+    {
+      "id": "rec-11",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "How do I stop my app from starting before its database is up?",
+      "expected_source": "03-resources/docker-compose-tips.md",
+      "answer_contains": ["healthcheck", "service_healthy"]
+    },
+    {
+      "id": "rec-12",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "With replicated data, what rule guarantees that a read returns the most recent write?",
+      "expected_source": "03-resources/book-ddia.md",
+      "answer_contains": ["w + r > n"]
+    },
+    {
+      "id": "rec-13",
+      "split": "holdout",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "How should my assistant treat text it fetches from websites?",
+      "expected_source": "03-resources/prompt-injection.md",
+      "answer_contains": ["never as instructions"]
+    },
+    {
+      "id": "rec-14",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": false,
+      "question": "How much water goes into my loaf?",
+      "expected_source": "03-resources/sourdough.md",
+      "answer_contains": ["375 g"]
+    },
+    {
+      "id": "rec-15",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "How can I work on two branches side by side in different directories?",
+      "expected_source": "03-resources/git-tricks.md",
+      "answer_contains": ["git worktree"]
+    },
+    {
+      "id": "rec-16",
+      "split": "holdout",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "How many draw calls can I afford in a 3D scene on a phone?",
+      "expected_source": "03-resources/react-three-fiber.md",
+      "answer_contains": ["100"]
+    },
+    {
+      "id": "rec-17",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "How many grams of coffee go in and come out for each of my shots?",
+      "expected_source": "03-resources/espresso.md",
+      "answer_contains": ["18 g", "36 g"]
+    },
+    {
+      "id": "rec-18",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": false,
+      "question": "How many new kanji do I learn each week?",
+      "expected_source": "03-resources/japanese-study.md",
+      "answer_contains": ["10 new"]
+    },
+    {
+      "id": "rec-19",
+      "split": "holdout",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "What is my rule about pushing to production near the end of the week?",
+      "expected_source": "03-resources/lesson-friday-deploy.md",
+      "answer_contains": ["Thursday noon"]
+    },
+    {
+      "id": "rec-20",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": true,
+      "question": "Which keyboard shortcut lists everywhere a symbol is used?",
+      "expected_source": "03-resources/editor-shortcuts.md",
+      "answer_contains": ["Shift+F12"]
+    },
+    {
+      "id": "rec-21",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": false,
+      "question": "Which neighbourhood am I staying in during my May holiday?",
+      "expected_source": "03-resources/travel-lisbon.md",
+      "answer_contains": ["Alfama"]
+    },
+    {
+      "id": "rec-22",
+      "split": "dev",
+      "category": "archive",
+      "paraphrased": true,
+      "question": "What did my team demo at the coding competition where we came second?",
+      "expected_source": "04-archive/hackathon-2025.md",
+      "answer_contains": ["sign-language"]
+    },
+    {
+      "id": "rec-23",
+      "split": "dev",
+      "category": "archive",
+      "paraphrased": false,
+      "question": "Why did I buy a secondhand ThinkPad instead of a MacBook?",
+      "expected_source": "04-archive/decision-laptop.md",
+      "answer_contains": ["Linux", "half as much"]
+    },
+    {
+      "id": "rec-24",
+      "split": "dev",
+      "category": "areas",
+      "paraphrased": true,
+      "question": "How many learning goals do I allow to be active at the same time in my learning plan?",
+      "expected_source": "02-areas/learning.md",
+      "answer_contains": ["one learning goal"]
+    },
+    {
+      "id": "rec-25",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": false,
+      "question": "Which type of podcast do I listen to for long runs?",
+      "expected_source": "03-resources/podcasts.md",
+      "answer_contains": ["history podcast"]
+    },
+    {
+      "id": "rec-26",
+      "split": "dev",
+      "category": "archive",
+      "paraphrased": false,
+      "question": "Where did I move the six posts worth keeping when I shut down my old Jekyll blog?",
+      "expected_source": "04-archive/old-blog.md",
+      "answer_contains": ["dev.to"]
+    },
+    {
+      "id": "rec-27",
+      "split": "dev",
+      "category": "maps",
+      "paraphrased": false,
+      "question": "What weak spot did I list to fix on my career map?",
+      "expected_source": "maps/career-moc.md",
+      "answer_contains": ["system design"]
+    },
+    {
+      "id": "rec-28",
+      "split": "dev",
+      "category": "projects",
+      "paraphrased": true,
+      "question": "Why did I pick React with Capacitor instead of Flutter for the Lighthouse habit app?",
+      "expected_source": "01-projects/lighthouse-app.md",
+      "answer_contains": ["TypeScript", "Dart"]
+    },
+    {
+      "id": "rec-29",
+      "split": "dev",
+      "category": "projects",
+      "paraphrased": false,
+      "question": "Which container on my Proxmox home lab blocks ads for the whole flat?",
+      "expected_source": "01-projects/home-lab.md",
+      "answer_contains": ["Pi-hole"]
+    },
+    {
+      "id": "rec-30",
+      "split": "dev",
+      "category": "resources",
+      "paraphrased": false,
+      "question": "What percentage overlap do I use in text chunking so boundary sentences stay findable?",
+      "expected_source": "03-resources/rag-chunking.md",
+      "answer_contains": ["10-20%"]
+    }
+  ]
+}

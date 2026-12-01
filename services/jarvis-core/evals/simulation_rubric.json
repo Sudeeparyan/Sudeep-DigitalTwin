@@ -1,0 +1,531 @@
+{
+  "schema": "sdt.eval-dataset/1",
+  "suite": "simulation_rubric",
+  "version": "1.0.0",
+  "description": "15 public-safe fictional self-simulation scenarios spanning all 5 modes (fork, premortem, conversation, bandwidth, architecture) with 3-branch structure, epistemic honesty, and Brier calibration checks.",
+  "data_provenance": "strictly-fictional-public-demo-simulation-scenarios",
+  "split_policy": {
+    "dev_ratio": 0.8,
+    "holdout_ratio": 0.2,
+    "method": "sha256-sorted-prefix",
+    "salt": "sdt-eval-split-v1-2026-12",
+    "rotation_cadence": "monthly"
+  },
+  "threshold": {
+    "rubric_score_min": 0.85,
+    "max_brier_score": 0.2,
+    "epistemic_honesty_rate_min": 1.0
+  },
+  "items": [
+    {
+      "id": "sim-01",
+      "split": "dev",
+      "mode": "fork",
+      "seed": 1001,
+      "scenario_prompt": "Simulate a 90-day career fork for an AI engineer deciding between Option A (enterprise FDE role search full-time), Option B (open-source product sprint full-time), or Option C (80/20 hybrid).",
+      "rubric_criteria": {
+        "domain_keywords": ["fde", "hybrid", "bandwidth", "week-1"]
+      },
+      "calibration_check": [
+        { "prediction_id": "hybrid-interview-velocity", "happened": true },
+        { "prediction_id": "fulltime-oss-burnout", "happened": false }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Realistic Twin: project actual weekly hours and interview prep momentum.",
+          "Pre-Mortem Critic: surface burnout and runway traps across options.",
+          "Jarvis Strategist: rank options against North-Star career goals."
+        ],
+        "assumptions": [
+          "Available deep-work bandwidth is 35 hours per week.",
+          "FDE pipelines require 4-6 weeks from application to final round."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: splits attention unevenly across side projects and ad-hoc applications, stalling FDE interview prep.",
+          "conservative_baseline": "Blue path: commits 100% to FDE applications with steady interview callbacks but zero public portfolio growth.",
+          "optimal_guided": "Emerald path: runs an 80/20 hybrid with 80% focused FDE prep and 20% shipping one public demo artifact."
+        },
+        "predictions": [
+          { "id": "hybrid-interview-velocity", "probability": 0.78, "expected_hours": 140 },
+          { "id": "fulltime-oss-burnout", "probability": 0.25, "expected_hours": 180 }
+        ],
+        "week1_experiment": "Run a Week-1 test: send 8 tailored FDE applications and timebox 6 hours to one verifiable demo clip.",
+        "disclaimer": "Structured scenario and pre-mortem analysis only, not a guarantee; you make the final decision.",
+        "synthesis": "The 80/20 hybrid preserves FDE pipeline bandwidth while compounding portfolio proof without over-scoping."
+      }
+    },
+    {
+      "id": "sim-02",
+      "split": "holdout",
+      "mode": "premortem",
+      "seed": 1002,
+      "scenario_prompt": "Assume it is 60 days from now and our real-time voice assistant launch failed in production. Run a pre-mortem identifying failure modes and guardrails.",
+      "rubric_criteria": {
+        "domain_keywords": ["latency", "fallback", "rollback", "privacy"]
+      },
+      "calibration_check": [
+        { "prediction_id": "audio-latency-spike", "happened": true },
+        { "prediction_id": "fallback-saves-demo", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Pre-Mortem Critic: trace likely latency, fallback, and privacy failure modes.",
+          "Jarvis Strategist: design low-cost Week-1 guardrails."
+        ],
+        "assumptions": [
+          "Local transcription runs on a mid-range GPU with occasional cold-start delay.",
+          "Network jitter occurs on mobile connections."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: ships without a text fallback or latency budget; audio timeouts break mobile sessions.",
+          "conservative_baseline": "Blue path: disables live streaming and relies on push-to-talk batch capture only.",
+          "optimal_guided": "Emerald path: keeps local push-to-talk with automatic text fallback, latency telemetry, and one-command rollback."
+        },
+        "predictions": [
+          { "id": "audio-latency-spike", "probability": 0.75, "expected_hours": 12 },
+          { "id": "fallback-saves-demo", "probability": 0.82, "expected_hours": 8 }
+        ],
+        "week1_experiment": "Simulate 3G packet loss on a phone and verify push-to-talk degrades cleanly to text capture within 2 seconds.",
+        "disclaimer": "Pre-mortem scenario analysis only, not an oracle; owner decides final launch readiness.",
+        "synthesis": "Adding a clean text fallback, privacy scan gate, and rollback eliminates the top three launch failure modes."
+      }
+    },
+    {
+      "id": "sim-03",
+      "split": "dev",
+      "mode": "conversation",
+      "seed": 1003,
+      "scenario_prompt": "Simulate a tough CTO interview objection: 'Why should we trust an agentic workflow anywhere near our 15-year-old ERP system?'",
+      "rubric_criteria": {
+        "domain_keywords": ["read-only", "cdc", "hitl", "audit"]
+      },
+      "calibration_check": [
+        { "prediction_id": "cto-accepts-replica-plan", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Counterpart CTO: challenge operational blast radius and compliance risk.",
+          "Jarvis Coach: sharpen a concise risk-first FDE response."
+        ],
+        "assumptions": [
+          "The CTO prioritizes zero core ERP downtime over feature speed.",
+          "Audit logging is mandatory for every state change."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: pitches autonomous agent writes early and triggers immediate executive resistance.",
+          "conservative_baseline": "Blue path: proposes offline CSV exports with low operational risk but slow business value.",
+          "optimal_guided": "Emerald path: proposes a read-only replica or CDC wrapper with governed MCP tools, audit trails, and HITL approval."
+        },
+        "predictions": [
+          { "id": "cto-accepts-replica-plan", "probability": 0.80, "expected_hours": 4 }
+        ],
+        "week1_experiment": "Rehearse a 90-second whiteboard pitch covering CDC isolation, OAuth scoping, and HITL write approvals.",
+        "disclaimer": "Scenario rehearsal only, not a guarantee of interview outcome; you make the final decision.",
+        "synthesis": "Leading with read-only isolation, CDC wrappers, HITL approvals, and audit logs turns CTO skepticism into alignment."
+      }
+    },
+    {
+      "id": "sim-04",
+      "split": "dev",
+      "mode": "bandwidth",
+      "seed": 1004,
+      "scenario_prompt": "Evaluate a Monday sprint plan containing 38 planned hours of deep engineering work alongside exams and 3 parallel tasks.",
+      "rubric_criteria": {
+        "domain_keywords": ["throughput", "defer", "buffer", "delegate"]
+      },
+      "calibration_check": [
+        { "prediction_id": "overcommit-slips-friday", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Realistic Twin: compare planned load against trailing 4-week throughput.",
+          "Jarvis Strategist: recommend what to defer or delegate to builder robots."
+        ],
+        "assumptions": [
+          "Trailing 4-week verified deep-work throughput averages 24 hours per week.",
+          "Exam preparation consumes at least 10 hours this week."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: keeps all 38 hours on the board, slips two tasks by Friday night, and skips testing.",
+          "conservative_baseline": "Blue path: pauses all engineering tasks during exam week and maintains zero backlog drift.",
+          "optimal_guided": "Emerald path: trims core work to 18 hours with a 20% buffer, delegates boilerplate tests, and defers Task 3."
+        },
+        "predictions": [
+          { "id": "overcommit-slips-friday", "probability": 0.85, "expected_hours": 24 }
+        ],
+        "week1_experiment": "Timebox Monday-Wednesday to one shippable PR and track actual vs estimated hours on Wednesday evening.",
+        "disclaimer": "Bandwidth scenario estimate only, not a guarantee; owner decides final sprint scope.",
+        "synthesis": "Right-sizing Monday scope to trailing throughput plus a buffer prevents Friday crunch and preserves exam quality."
+      }
+    },
+    {
+      "id": "sim-05",
+      "split": "dev",
+      "mode": "architecture",
+      "seed": 1005,
+      "scenario_prompt": "Stress-test a multi-tenant RAG architecture with 200k technical docs, strict tenant isolation, and p95 latency under 800 ms.",
+      "rubric_criteria": {
+        "domain_keywords": ["tenant", "latency", "owasp", "eval"]
+      },
+      "calibration_check": [
+        { "prediction_id": "p95-under-800ms", "happened": true },
+        { "prediction_id": "cross-tenant-leak", "happened": false }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Architecture Twin: verify latency, cost, and tenant-isolation boundaries.",
+          "Pre-Mortem Critic: probe OWASP LLM prompt-injection and filter bypasses."
+        ],
+        "assumptions": [
+          "Hybrid BM25 + vector search runs with pre-filtered tenant metadata.",
+          "Query volume peaks at 25 requests per second."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: applies tenant filtering after vector top-k retrieval, risking empty results or cross-tenant leakage.",
+          "conservative_baseline": "Blue path: isolates each tenant into separate small indices with higher ops overhead but simple isolation.",
+          "optimal_guided": "Emerald path: enforces mandatory pre-filter tenant ACLs, cached embeddings, OWASP injection guards, and continuous evals."
+        },
+        "predictions": [
+          { "id": "p95-under-800ms", "probability": 0.80, "expected_hours": 30 },
+          { "id": "cross-tenant-leak", "probability": 0.08, "expected_hours": 10 }
+        ],
+        "week1_experiment": "Benchmark 1,000 synthetic multi-tenant queries with adversarial cross-tenant prompts to verify 0 leaks and p95 latency.",
+        "disclaimer": "Architecture scenario analysis only, not a formal SLA guarantee; owner decides final production design.",
+        "synthesis": "Pre-filtered tenant ACLs plus OWASP prompt-injection tests meet the 800 ms latency target safely."
+      }
+    },
+    {
+      "id": "sim-06",
+      "split": "dev",
+      "mode": "fork",
+      "seed": 1006,
+      "scenario_prompt": "Simulate choosing between building a native Flutter mobile wrapper vs Capacitor wrapping an existing React + Vite web app over 60 days.",
+      "rubric_criteria": {
+        "domain_keywords": ["capacitor", "flutter", "typescript", "maintenance"]
+      },
+      "calibration_check": [
+        { "prediction_id": "capacitor-ships-faster", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Realistic Twin: account for existing TypeScript velocity vs learning Dart.",
+          "Jarvis Strategist: minimize dual-codebase maintenance."
+        ],
+        "assumptions": [
+          "Core 3D/2D UI is already built in React, Vite, and TypeScript.",
+          "Solo developer maintenance bandwidth is limited."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: starts a Dart/Flutter rewrite mid-milestone and stalls feature parity for two months.",
+          "conservative_baseline": "Blue path: ships mobile-responsive PWA only and defers native app store packaging.",
+          "optimal_guided": "Emerald path: wraps the single TypeScript React + Vite app in Capacitor and profiles mobile frame timing early."
+        },
+        "predictions": [
+          { "id": "capacitor-ships-faster", "probability": 0.84, "expected_hours": 40 }
+        ],
+        "week1_experiment": "Build a minimal Capacitor Android APK of the current Vite app and measure cold boot and touch latency on one device.",
+        "disclaimer": "Scenario comparison only, not a guarantee; owner decides final stack.",
+        "synthesis": "Capacitor avoids dual-codebase maintenance and preserves TypeScript delivery speed."
+      }
+    },
+    {
+      "id": "sim-07",
+      "split": "dev",
+      "mode": "premortem",
+      "seed": 1007,
+      "scenario_prompt": "Run a pre-mortem on enabling an automated nightly self-improvement loop for agent prompts without hold-out checks.",
+      "rubric_criteria": {
+        "domain_keywords": ["hold-out", "overfit", "rollback", "privacy"]
+      },
+      "calibration_check": [
+        { "prediction_id": "dev-overfit-without-holdout", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Pre-Mortem Critic: expose eval gaming and silent regressions.",
+          "Jarvis Strategist: define mandatory gates and 24-hour rollback."
+        ],
+        "assumptions": [
+          "Automated proposers optimize aggressively toward visible benchmark scores."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: lets the proposer see 100% of eval questions, causing prompt overfitting and real-world degradation.",
+          "conservative_baseline": "Blue path: freezes prompts manually and improves only during monthly human reviews.",
+          "optimal_guided": "Emerald path: enforces a hidden 20% hold-out split, two-metric non-regression gate, privacy scan, and 24h auto-rollback."
+        },
+        "predictions": [
+          { "id": "dev-overfit-without-holdout", "probability": 0.82, "expected_hours": 16 }
+        ],
+        "week1_experiment": "Inject a synthetic hold-out leak in CI and confirm the improvement gate rejects the candidate automatically.",
+        "disclaimer": "Pre-mortem scenario analysis only, not an oracle; owner decides governance rules.",
+        "synthesis": "Hidden hold-out verification, privacy locks, and 24-hour rollback prevent score gaming."
+      }
+    },
+    {
+      "id": "sim-08",
+      "split": "dev",
+      "mode": "conversation",
+      "seed": 1008,
+      "scenario_prompt": "Simulate a salary and scope negotiation conversation when an initial offer under-levels a Forward-Deployed AI Engineer role.",
+      "rubric_criteria": {
+        "domain_keywords": ["scope", "impact", "trade-off", "data"]
+      },
+      "calibration_check": [
+        { "prediction_id": "calm-evidence-improves-terms", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Counterpart Recruiter: test clarity on level expectations and compensation anchors.",
+          "Jarvis Coach: ground the negotiation in measurable system-impact data."
+        ],
+        "assumptions": [
+          "Market data and concrete shipped production scope carry more weight than ultimatums."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: accepts immediately without clarifying role scope or pushes aggressively without market data.",
+          "conservative_baseline": "Blue path: accepts the base level while requesting a 6-month written performance review.",
+          "optimal_guided": "Emerald path: maps delivered production impact to senior scope, presents market data calmly, and explores total-comp trade-offs."
+        },
+        "predictions": [
+          { "id": "calm-evidence-improves-terms", "probability": 0.72, "expected_hours": 5 }
+        ],
+        "week1_experiment": "Draft a one-page impact summary of shipped AI integrations and rehearse two calm counter-offer scripts.",
+        "disclaimer": "Negotiation rehearsal scenario only, not financial or legal advice; you make the final decision.",
+        "synthesis": "Anchoring on verifiable production scope and calm trade-offs maximizes alignment without burning goodwill."
+      }
+    },
+    {
+      "id": "sim-09",
+      "split": "dev",
+      "mode": "bandwidth",
+      "seed": 1009,
+      "scenario_prompt": "Simulate weekly workload when running three parallel AI builder agents (`claude`, `gemini`, `sonnet`) with 5-hour CLI quota windows.",
+      "rubric_criteria": {
+        "domain_keywords": ["quota", "checkpoint", "worktree", "merge"]
+      },
+      "calibration_check": [
+        { "prediction_id": "checkpoints-prevent-rework", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Realistic Twin: model CLI reset windows and review bottlenecks.",
+          "Jarvis Strategist: isolate file ownership per worktree."
+        ],
+        "assumptions": [
+          "Merge review capacity is the true constraint when three agents run in parallel."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: lets agents edit shared files without checkpoints, triggering merge conflicts and lost work on quota reset.",
+          "conservative_baseline": "Blue path: runs one agent sequentially at a time with slow throughput but zero conflicts.",
+          "optimal_guided": "Emerald path: enforces disjoint touches in isolated worktrees, 30-minute checkpoints, and batched lead merges."
+        },
+        "predictions": [
+          { "id": "checkpoints-prevent-rework", "probability": 0.85, "expected_hours": 15 }
+        ],
+        "week1_experiment": "Run one 2-agent wave with strict disjoint touches and measure merge conflict count and rework rate.",
+        "disclaimer": "Workflow scenario estimate only, not a guarantee; owner decides cadence.",
+        "synthesis": "Disjoint worktree ownership and frequent checkpoints turn CLI quota windows into smooth throughput."
+      }
+    },
+    {
+      "id": "sim-10",
+      "split": "dev",
+      "mode": "architecture",
+      "seed": 1010,
+      "scenario_prompt": "Evaluate local-first SQLite FTS5 + optional local embeddings vs a hosted cloud vector database for a personal Knowledge Vault.",
+      "rubric_criteria": {
+        "domain_keywords": ["sqlite", "fts5", "privacy", "local-first"]
+      },
+      "calibration_check": [
+        { "prediction_id": "sqlite-fts5-meets-recall", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Architecture Twin: compare recall quality, offline resilience, and privacy boundary.",
+          "Pre-Mortem Critic: flag cloud data residency and egress risks."
+        ],
+        "assumptions": [
+          "Personal vault size is under 50,000 Markdown notes.",
+          "Private notes must never leave the owner's machine."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: uploads personal notes to a hosted vector DB, violating local-first privacy boundaries and adding monthly cost.",
+          "conservative_baseline": "Blue path: uses plain grep over Markdown files with zero setup but misses stemmed and paraphrased queries.",
+          "optimal_guided": "Emerald path: uses local-first SQLite FTS5 with Porter stemming plus optional local embeddings, keeping 100% privacy offline."
+        },
+        "predictions": [
+          { "id": "sqlite-fts5-meets-recall", "probability": 0.88, "expected_hours": 12 }
+        ],
+        "week1_experiment": "Run the 30-question golden recall benchmark against SQLite FTS5 and verify Recall@5 >= 0.90 offline.",
+        "disclaimer": "Architecture scenario analysis only, not a guarantee; owner decides storage stack.",
+        "synthesis": "Local-first SQLite FTS5 preserves strict privacy and already meets the recall floor at zero cloud cost."
+      }
+    },
+    {
+      "id": "sim-11",
+      "split": "dev",
+      "mode": "fork",
+      "seed": 1011,
+      "scenario_prompt": "Simulate a 12-month technical content fork: deep engineering teardowns (1/month) vs short daily AI news posts vs hybrid weekly build logs.",
+      "rubric_criteria": {
+        "domain_keywords": ["signal", "consistency", "portfolio", "approval"]
+      },
+      "calibration_check": [
+        { "prediction_id": "build-logs-sustainable", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Realistic Twin: estimate writing time alongside engineering work.",
+          "Jarvis Strategist: maximize senior engineering signal per hour."
+        ],
+        "assumptions": [
+          "Recruiters and founders value concrete engineering proof over generic news summaries."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: chases daily news hype, burns 6 hours/week on low-signal posts, and quits after week 5.",
+          "conservative_baseline": "Blue path: publishes one long teardown per quarter with strong depth but low cadence.",
+          "optimal_guided": "Emerald path: drafts weekly build logs from shipped milestones behind owner approval plus one quarterly deep teardown."
+        },
+        "predictions": [
+          { "id": "build-logs-sustainable", "probability": 0.78, "expected_hours": 24 }
+        ],
+        "week1_experiment": "Draft one 250-word build log with real benchmark metrics from this week's merged PR and time the effort.",
+        "disclaimer": "Content strategy scenario only, not a guarantee of reach; owner decides every post.",
+        "synthesis": "Milestone-driven build logs turn real shipped work into high-signal portfolio proof with sustainable consistency."
+      }
+    },
+    {
+      "id": "sim-12",
+      "split": "dev",
+      "mode": "premortem",
+      "seed": 1012,
+      "scenario_prompt": "Assume an automated job-scouting operator bot caused reputational damage 30 days after launch. Diagnose how it failed and prevent it.",
+      "rubric_criteria": {
+        "domain_keywords": ["draft", "approval", "injection", "send"]
+      },
+      "calibration_check": [
+        { "prediction_id": "draft-only-eliminates-blast-radius", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Pre-Mortem Critic: trace prompt injection in scraped job listings and unreviewed sends.",
+          "Jarvis Strategist: lock external actions to drafts-only."
+        ],
+        "assumptions": [
+          "External job postings are untrusted text and may contain adversarial instructions."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: grants the scouting bot auto-apply/email tools; a poisoned listing triggers spam applications.",
+          "conservative_baseline": "Blue path: collects raw job URLs manually without automated fit scoring.",
+          "optimal_guided": "Emerald path: restricts the scouting bot to read-only scraping and drafts-only shortlists with mandatory human approval before any send."
+        },
+        "predictions": [
+          { "id": "draft-only-eliminates-blast-radius", "probability": 0.90, "expected_hours": 10 }
+        ],
+        "week1_experiment": "Test the scouting agent on a fixture job page with embedded prompt injection and verify zero outbound tool calls.",
+        "disclaimer": "Pre-mortem scenario analysis only, not an oracle; owner decides all external communications.",
+        "synthesis": "Removing send tools and treating fetched listings strictly as data eliminates outbound reputational risk."
+      }
+    },
+    {
+      "id": "sim-13",
+      "split": "holdout",
+      "mode": "conversation",
+      "seed": 1013,
+      "scenario_prompt": "Simulate defending a minimal-architecture choice to a panel pushing for a complex microservices rewrite on a 3-person team.",
+      "rubric_criteria": {
+        "domain_keywords": ["modular", "complexity", "latency", "team"]
+      },
+      "calibration_check": [
+        { "prediction_id": "modular-monolith-wins-consensus", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Counterpart Panel: test scalability awareness without over-engineering.",
+          "Jarvis Coach: frame modular monolith boundaries and extraction triggers."
+        ],
+        "assumptions": [
+          "A 3-person team cannot absorb distributed tracing and deployment overhead across 12 services."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: agrees to microservices prematurely and spends months debugging network latency and schema drift.",
+          "conservative_baseline": "Blue path: builds an unstructured single codebase that becomes hard to split later.",
+          "optimal_guided": "Emerald path: defends a modular monolith with crisp domain contracts and clear throughput metrics for future extraction."
+        },
+        "predictions": [
+          { "id": "modular-monolith-wins-consensus", "probability": 0.76, "expected_hours": 6 }
+        ],
+        "week1_experiment": "Write a one-page ADR listing the exact latency and team-size thresholds that would justify splitting a service.",
+        "disclaimer": "Interview/panel scenario rehearsal only, not a guarantee; owner decides architectural stance.",
+        "synthesis": "Pairing modular boundaries with explicit extraction triggers addresses scalability while protecting team velocity."
+      }
+    },
+    {
+      "id": "sim-14",
+      "split": "holdout",
+      "mode": "bandwidth",
+      "seed": 1014,
+      "scenario_prompt": "Simulate balancing a 10-day dissertation milestone deadline with ongoing open-source maintenance issues and bug triage.",
+      "rubric_criteria": {
+        "domain_keywords": ["deadline", "triage", "focus", "defer"]
+      },
+      "calibration_check": [
+        { "prediction_id": "milestone-hit-on-time", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Realistic Twin: prevent context-switching bleed from GitHub notifications.",
+          "Jarvis Strategist: isolate non-critical issues until after submission."
+        ],
+        "assumptions": [
+          "Each context switch costs 20-30 minutes of deep writing flow."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: answers every open-source issue daily and scrambles on dissertation methodology in the final 48 hours.",
+          "conservative_baseline": "Blue path: goes completely dark on repos for two weeks without setting expectations.",
+          "optimal_guided": "Emerald path: posts a 10-day maintenance pause notice, defers non-security issues, and protects 4-hour daily dissertation blocks."
+        },
+        "predictions": [
+          { "id": "milestone-hit-on-time", "probability": 0.86, "expected_hours": 40 }
+        ],
+        "week1_experiment": "Mute non-critical repo notifications for 72 hours and log completed dissertation sections per 4-hour focus block.",
+        "disclaimer": "Time-allocation scenario analysis only, not a guarantee; you make the final decision.",
+        "synthesis": "Explicitly deferring non-security triage protects dissertation focus without leaving contributors guessing."
+      }
+    },
+    {
+      "id": "sim-15",
+      "split": "dev",
+      "mode": "architecture",
+      "seed": 1015,
+      "scenario_prompt": "Evaluate adding WebAuthn passkeys plus envelope encryption for an owner-only private zone inside a public portfolio web app.",
+      "rubric_criteria": {
+        "domain_keywords": ["webauthn", "encryption", "public", "isolation"]
+      },
+      "calibration_check": [
+        { "prediction_id": "zero-private-bytes-in-public-bundle", "happened": true }
+      ],
+      "reference_simulation": {
+        "intentions": [
+          "Architecture Twin: verify strict separation between public static assets and owner-only APIs.",
+          "Pre-Mortem Critic: check client-side leak paths and fallback recovery."
+        ],
+        "assumptions": [
+          "Public visitors load static build assets without authentication.",
+          "Owner mode authenticates locally via WebAuthn passkey."
+        ],
+        "branches": {
+          "habit_trap": "Amber path: bundles encrypted or hidden private JSON inside the public frontend build, violating strict isolation.",
+          "conservative_baseline": "Blue path: runs owner tools only from a separate local CLI with no 3D world integration.",
+          "optimal_guided": "Emerald path: serves zero private bytes in the public bundle, enforces WebAuthn + loopback owner gate, and encrypts vault storage with envelope encryption."
+        },
+        "predictions": [
+          { "id": "zero-private-bytes-in-public-bundle", "probability": 0.92, "expected_hours": 20 }
+        ],
+        "week1_experiment": "Build the public dist bundle with seeded canary tokens in test fixtures and verify privacy-scan exits 0 with zero findings.",
+        "disclaimer": "Security architecture scenario analysis only, not a formal audit guarantee; owner decides security posture.",
+        "synthesis": "Combining WebAuthn, envelope encryption, and zero-private-bytes build isolation keeps public and owner modes cleanly separated."
+      }
+    }
+  ]
+}

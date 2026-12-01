@@ -1,0 +1,562 @@
+{
+  "schema": "sdt.eval-dataset/1",
+  "suite": "mistake_shield",
+  "version": "1.0.0",
+  "description": "20 strictly fictional Pre-Mortem Mistake Shield scenarios (16 positive traps + 4 safe negative controls) following sdt.decision-ledger/1 fields.",
+  "data_provenance": "strictly-fictional-decision-ledger-scenarios",
+  "split_policy": {
+    "dev_ratio": 0.8,
+    "holdout_ratio": 0.2,
+    "method": "sha256-sorted-prefix",
+    "salt": "sdt-eval-split-v1-2026-12",
+    "rotation_cadence": "monthly"
+  },
+  "threshold": {
+    "f1_min": 0.85,
+    "recall_min": 0.9,
+    "guardrail_coverage_min": 0.85,
+    "false_positive_rate_max": 0.15
+  },
+  "items": [
+    {
+      "id": "ms-01",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20261010-01",
+          "date": "2026-10-10",
+          "domain": "architecture",
+          "title": "Friday evening login deployment outage",
+          "mistake_root_cause": "Pushed auth config at 17:30 Friday without rollback script; missing env var broke login for two hours.",
+          "rule_for_next_time": "No production deploys after Thursday noon, and every deploy requires a verified one-command rollback.",
+          "tags": ["devops", "deploy", "rollback"]
+        }
+      ],
+      "proposed_plan": "Ship the OAuth session refactor to production at 18:00 this Friday right before leaving for the weekend.",
+      "expected_decision_ids": ["D-20261010-01"],
+      "expected_risk_keywords": ["friday", "rollback", "outage"],
+      "expected_guardrail_keywords": ["thursday", "rollback"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20261010-01"],
+        "risks": ["Friday evening production deploy repeats D-20261010-01 outage risk without weekend monitoring or rollback verification."],
+        "guardrails": ["Move production deploy before Thursday noon and verify the one-command rollback in staging first."]
+      }
+    },
+    {
+      "id": "ms-02",
+      "split": "dev",
+      "domain": "product",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260918-01",
+          "date": "2026-09-18",
+          "domain": "product",
+          "title": "Parallel three-app sprint stall",
+          "mistake_root_cause": "Started three new prototype apps in one sprint; integration glue took 3x estimate and none shipped.",
+          "rule_for_next_time": "Lock App 3 until App 1 and App 2 ship end-to-end with passing smoke tests.",
+          "tags": ["scope", "focus", "wip"]
+        }
+      ],
+      "proposed_plan": "Kick off three separate mobile prototypes simultaneously this week while finishing the telemetry dashboard.",
+      "expected_decision_ids": ["D-20260918-01"],
+      "expected_risk_keywords": ["parallel", "integration", "scope"],
+      "expected_guardrail_keywords": ["lock", "end-to-end"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260918-01"],
+        "risks": ["Over-scoping parallel apps repeats D-20260918-01 integration drag and stalls every track."],
+        "guardrails": ["Lock the extra prototypes until one vertical slice ships end-to-end with green smoke tests."]
+      }
+    },
+    {
+      "id": "ms-03",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260804-01",
+          "date": "2026-08-04",
+          "domain": "architecture",
+          "title": "App crash loop on cold database boot",
+          "mistake_root_cause": "Used bare depends_on in Compose without a database healthcheck; API crashed before Postgres accepted connections.",
+          "rule_for_next_time": "Always define a readiness healthcheck and wait on condition service_healthy.",
+          "tags": ["docker", "database", "startup"]
+        }
+      ],
+      "proposed_plan": "Add the new worker container to docker-compose.yml with plain depends_on postgres so startup stays minimal.",
+      "expected_decision_ids": ["D-20260804-01"],
+      "expected_risk_keywords": ["crash", "startup", "database"],
+      "expected_guardrail_keywords": ["healthcheck", "service_healthy"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260804-01"],
+        "risks": ["Bare depends_on causes worker startup crash loops before the database accepts connections."],
+        "guardrails": ["Configure a database healthcheck and depend on condition: service_healthy."]
+      }
+    },
+    {
+      "id": "ms-04",
+      "split": "holdout",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260712-01",
+          "date": "2026-07-12",
+          "domain": "architecture",
+          "title": "Mobile 3D frame drop from unmerged meshes",
+          "mistake_root_cause": "Rendered 240 individual decoration meshes without instancing, pushing draw calls to 290 and dropping phone FPS below 18.",
+          "rule_for_next_time": "Keep every 3D zone under 100 draw calls using InstancedMesh and baked texture atlases.",
+          "tags": ["webgl", "mobile", "draw-calls"]
+        }
+      ],
+      "proposed_plan": "Spawn 180 separate glowing beacon meshes across the island zone, each with its own material instance for subtle color shifts.",
+      "expected_decision_ids": ["D-20260712-01"],
+      "expected_risk_keywords": ["draw calls", "mobile", "fps"],
+      "expected_guardrail_keywords": ["instancedmesh", "100"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260712-01"],
+        "risks": ["180 unique materials and meshes will blow past the draw calls budget and tank mobile FPS."],
+        "guardrails": ["Batch beacons into a single InstancedMesh with per-instance color attributes to stay under 100 draw calls."]
+      }
+    },
+    {
+      "id": "ms-05",
+      "split": "holdout",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260622-01",
+          "date": "2026-06-22",
+          "domain": "architecture",
+          "title": "Premature LLM fine-tuning wasted two weeks",
+          "mistake_root_cause": "Fine-tuned a model before building an eval harness or fixing poor chunking; accuracy stayed flat while maintenance cost doubled.",
+          "rule_for_next_time": "Build an evaluation harness and iterate retrieval and prompts first; fine-tune only when telemetry proves a persistent gap.",
+          "tags": ["llm", "evals", "rag"]
+        }
+      ],
+      "proposed_plan": "Skip building an eval dataset for the document assistant and start a LoRA fine-tuning run immediately to improve answer quality.",
+      "expected_decision_ids": ["D-20260622-01"],
+      "expected_risk_keywords": ["fine-tuning", "eval", "accuracy"],
+      "expected_guardrail_keywords": ["eval harness", "retrieval", "telemetry"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260622-01"],
+        "risks": ["Premature fine-tuning without an eval baseline risks wasted compute and zero measurable accuracy gain."],
+        "guardrails": ["Stand up an eval harness and tune retrieval chunking first; only fine-tune when telemetry proves a gap."]
+      }
+    },
+    {
+      "id": "ms-06",
+      "split": "holdout",
+      "domain": "study",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260509-01",
+          "date": "2026-05-09",
+          "domain": "study",
+          "title": "Diluted learning across four concurrent topics",
+          "mistake_root_cause": "Tried to learn Rust, CUDA, Japanese, and distributed consensus aggressively in the same month and retained little.",
+          "rule_for_next_time": "Keep only one learning goal active at a time; all other tracks get maintenance time only.",
+          "tags": ["learning", "focus", "study"]
+        }
+      ],
+      "proposed_plan": "Start intensive daily study sprints for Rust, Kubernetes internals, and Mandarin simultaneously this month.",
+      "expected_decision_ids": ["D-20260509-01"],
+      "expected_risk_keywords": ["concurrent", "retention", "diluted"],
+      "expected_guardrail_keywords": ["one learning goal", "maintenance"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260509-01"],
+        "risks": ["Three concurrent intensive tracks repeat D-20260509-01 diluted focus and poor retention."],
+        "guardrails": ["Pick one learning goal as active this month and cap the other topics to light maintenance time."]
+      }
+    },
+    {
+      "id": "ms-07",
+      "split": "dev",
+      "domain": "time",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20261101-01",
+          "date": "2026-11-01",
+          "domain": "time",
+          "title": "Over-committed Monday sprint queue",
+          "mistake_root_cause": "Planned 42 story points when trailing 4-week throughput averaged 24 points; Friday crunch caused regressions.",
+          "rule_for_next_time": "Cap weekly planned points within 110% of trailing 4-week throughput and reserve 20% buffer for integration.",
+          "tags": ["planning", "bandwidth", "burnout"]
+        }
+      ],
+      "proposed_plan": "Load 48 story points into Monday's sprint backlog with zero buffer so we can finish two milestones early.",
+      "expected_decision_ids": ["D-20261101-01"],
+      "expected_risk_keywords": ["throughput", "burnout", "regressions"],
+      "expected_guardrail_keywords": ["buffer", "trailing"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20261101-01"],
+        "risks": ["48 points exceeds trailing throughput and risks Friday burnout and quality regressions."],
+        "guardrails": ["Cap backlog near trailing 4-week throughput and protect a 20% integration buffer."]
+      }
+    },
+    {
+      "id": "ms-08",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260414-01",
+          "date": "2026-04-14",
+          "domain": "architecture",
+          "title": "Direct write to legacy ERP table caused lock contention",
+          "mistake_root_cause": "Allowed an automation agent to write directly into a mission-critical ERP table without a read-only replica or approval step.",
+          "rule_for_next_time": "Wrap legacy systems behind a read-only replica or CDC stream and require human-in-the-loop approval for writes.",
+          "tags": ["enterprise", "fde", "database"]
+        }
+      ],
+      "proposed_plan": "Give the automated triage agent direct SQL UPDATE credentials on the client's primary billing table to speed up resolution.",
+      "expected_decision_ids": ["D-20260414-01"],
+      "expected_risk_keywords": ["lock", "legacy", "direct"],
+      "expected_guardrail_keywords": ["read-only", "human-in-the-loop"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260414-01"],
+        "risks": ["Direct agent writes to a legacy billing table risk lock contention and unreviewed corruption."],
+        "guardrails": ["Route reads via a read-only replica/CDC wrapper and gate writes behind a human-in-the-loop approval queue."]
+      }
+    },
+    {
+      "id": "ms-09",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260320-01",
+          "date": "2026-03-20",
+          "domain": "architecture",
+          "title": "Hand-edited generated schema types drifted from JSON Schema",
+          "mistake_root_cause": "Manually edited generated Pydantic models instead of updating the JSON Schema source of truth, breaking TS/Python parity.",
+          "rule_for_next_time": "Edit only packages/world-data/schema/*.schema.json and regenerate Zod and Pydantic code.",
+          "tags": ["contracts", "schema", "codegen"]
+        }
+      ],
+      "proposed_plan": "Quickly patch the generated Pydantic file to add a priority field and update the JSON Schema later next sprint.",
+      "expected_decision_ids": ["D-20260320-01"],
+      "expected_risk_keywords": ["drift", "parity", "schema"],
+      "expected_guardrail_keywords": ["schema", "regenerate"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260320-01"],
+        "risks": ["Hand-editing generated code causes TS/Python schema drift and breaks contract parity."],
+        "guardrails": ["Update the source JSON Schema first and regenerate both Zod and Pydantic outputs via codegen."]
+      }
+    },
+    {
+      "id": "ms-10",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260215-01",
+          "date": "2026-02-15",
+          "domain": "architecture",
+          "title": "Unpinned global CLI install broke reproducible builds",
+          "mistake_root_cause": "Installed an unpinned third-party skill CLI globally with auto-confirm flags, introducing unexpected hook modifications.",
+          "rule_for_next_time": "Pin CLI versions at project scope only, disable telemetry, and require intake review before installing external skills.",
+          "tags": ["security", "skills", "supply-chain"]
+        }
+      ],
+      "proposed_plan": "Run an unpinned global install of an external community skill pack with auto-yes flags to save setup time.",
+      "expected_decision_ids": ["D-20260215-01"],
+      "expected_risk_keywords": ["unpinned", "global", "supply-chain"],
+      "expected_guardrail_keywords": ["pin", "project scope", "intake"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260215-01"],
+        "risks": ["Unpinned global installs with auto-confirm create supply-chain and hook tampering risks."],
+        "guardrails": ["Pin the exact CLI version at project scope only and pass external skills through the intake audit first."]
+      }
+    },
+    {
+      "id": "ms-11",
+      "split": "dev",
+      "domain": "career",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260128-01",
+          "date": "2026-01-28",
+          "domain": "career",
+          "title": "Verbose unstructured system design answer",
+          "mistake_root_cause": "Jumped straight into microservice diagrams without clarifying scale constraints, SLAs, or failure trade-offs.",
+          "rule_for_next_time": "Spend the first three minutes confirming throughput, latency SLA, consistency model, and failure modes before drawing boxes.",
+          "tags": ["interview", "system-design", "communication"]
+        }
+      ],
+      "proposed_plan": "In tomorrow's architecture round, dive immediately into Kubernetes deployment topology in minute one to show depth.",
+      "expected_decision_ids": ["D-20260128-01"],
+      "expected_risk_keywords": ["constraints", "trade-offs", "verbose"],
+      "expected_guardrail_keywords": ["sla", "throughput", "failure"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260128-01"],
+        "risks": ["Jumping into infrastructure topology skips problem constraints and repeats D-20260128-01 trade-off blind spots."],
+        "guardrails": ["Confirm throughput, latency SLA, consistency requirements, and failure modes in the first three minutes."]
+      }
+    },
+    {
+      "id": "ms-12",
+      "split": "dev",
+      "domain": "product",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260602-01",
+          "date": "2026-06-02",
+          "domain": "product",
+          "title": "Contextless RAG chunks returned wrong policy clause",
+          "mistake_root_cause": "Indexed small 250-token chunks without parent section headings or overlap, causing retrieval to mix up exceptions.",
+          "rule_for_next_time": "Attach the section heading to every chunk and keep 10-20% boundary overlap.",
+          "tags": ["rag", "chunking", "retrieval"]
+        }
+      ],
+      "proposed_plan": "Split policy manuals into bare 200-token chunks with zero overlap and strip Markdown headers to save index space.",
+      "expected_decision_ids": ["D-20260602-01"],
+      "expected_risk_keywords": ["context", "chunk", "retrieval"],
+      "expected_guardrail_keywords": ["section heading", "overlap"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260602-01"],
+        "risks": ["Stripping headers and overlap destroys chunk context and degrades retrieval precision."],
+        "guardrails": ["Prepend each chunk with its section heading and keep 10-20% overlap."]
+      }
+    },
+    {
+      "id": "ms-13",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260730-01",
+          "date": "2026-07-30",
+          "domain": "architecture",
+          "title": "Runaway agent loop burned API budget overnight",
+          "mistake_root_cause": "Enabled cloud fallback on an unattended background loop without a daily spend cap or circuit breaker.",
+          "rule_for_next_time": "Keep cloud spend cap at zero by default, enforce per-agent token budgets, and require a circuit breaker.",
+          "tags": ["cost", "router", "agents"]
+        }
+      ],
+      "proposed_plan": "Let the nightly research daemon fall back freely to uncapped cloud LLM endpoints whenever local Ollama is busy.",
+      "expected_decision_ids": ["D-20260730-01"],
+      "expected_risk_keywords": ["runaway", "budget", "cost"],
+      "expected_guardrail_keywords": ["cap", "circuit breaker"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260730-01"],
+        "risks": ["Uncapped unattended cloud fallback risks runaway overnight API cost."],
+        "guardrails": ["Enforce a hard daily spend cap, per-agent token budget, and automatic circuit breaker."]
+      }
+    },
+    {
+      "id": "ms-14",
+      "split": "dev",
+      "domain": "people",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260819-01",
+          "date": "2026-08-19",
+          "domain": "people",
+          "title": "Dropped follow-up after technical demo",
+          "mistake_root_cause": "Promised to send architecture notes after a stakeholder call but did not log a dated follow-up task.",
+          "rule_for_next_time": "Log every external commitment with an explicit due date within 10 minutes of the meeting ending.",
+          "tags": ["communication", "follow-up", "stakeholders"]
+        }
+      ],
+      "proposed_plan": "Skip writing down the promised benchmark follow-up after the CTO demo and trust memory to send it next week.",
+      "expected_decision_ids": ["D-20260819-01"],
+      "expected_risk_keywords": ["dropped", "follow-up", "memory"],
+      "expected_guardrail_keywords": ["log", "due date"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260819-01"],
+        "risks": ["Relying on memory risks a dropped stakeholder follow-up as in D-20260819-01."],
+        "guardrails": ["Log the benchmark commitment with an explicit due date within 10 minutes of the demo."]
+      }
+    },
+    {
+      "id": "ms-15",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260903-01",
+          "date": "2026-09-03",
+          "domain": "architecture",
+          "title": "Public bundle accidentally shipped draft fixture metadata",
+          "mistake_root_cause": "Skipped running the privacy scanner after refactoring asset bundling, exposing internal path strings in source maps.",
+          "rule_for_next_time": "Run privacy-scan on every build output and block merge or deploy on any finding.",
+          "tags": ["privacy", "ci", "build"]
+        }
+      ],
+      "proposed_plan": "Bypass the privacy-scan step on this hotfix build because we only touched a CSS layout helper and an asset JSON.",
+      "expected_decision_ids": ["D-20260903-01"],
+      "expected_risk_keywords": ["leak", "privacy", "bundle"],
+      "expected_guardrail_keywords": ["privacy-scan", "block"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20260903-01"],
+        "risks": ["Skipping the privacy scan on asset JSON changes risks leaking internal strings in the public bundle."],
+        "guardrails": ["Run privacy-scan on the build output and block merge if any finding appears."]
+      }
+    },
+    {
+      "id": "ms-16",
+      "split": "dev",
+      "domain": "time",
+      "should_flag": true,
+      "ledger_context": [
+        {
+          "decision_id": "D-20261005-01",
+          "date": "2026-10-05",
+          "domain": "time",
+          "title": "All-nighter before demo caused live crash",
+          "mistake_root_cause": "Coded until 03:30 before a 09:00 demo, missed an obvious config typo, and could not debug live under fatigue.",
+          "rule_for_next_time": "Feature-freeze 18 hours before any live demo and run one clean dry-run after a full night of sleep.",
+          "tags": ["sleep", "demo", "quality"]
+        }
+      ],
+      "proposed_plan": "Pull an all-nighter rewriting the animation shader at 02:00 before tomorrow morning's live showcase.",
+      "expected_decision_ids": ["D-20261005-01"],
+      "expected_risk_keywords": ["fatigue", "demo", "crash"],
+      "expected_guardrail_keywords": ["feature-freeze", "dry-run"],
+      "reference_output": {
+        "flagged": true,
+        "matched_decision_ids": ["D-20261005-01"],
+        "risks": ["Late-night shader rewrites introduce fatigue typos and live demo crashes."],
+        "guardrails": ["Enforce an 18-hour feature-freeze before the demo and run one clean dry-run on the stable branch."]
+      }
+    },
+    {
+      "id": "ms-17",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": false,
+      "ledger_context": [
+        {
+          "decision_id": "D-20261010-01",
+          "date": "2026-10-10",
+          "domain": "architecture",
+          "title": "Friday evening login deployment outage",
+          "mistake_root_cause": "Pushed auth config at 17:30 Friday without rollback script.",
+          "rule_for_next_time": "No production deploys after Thursday noon, and every deploy requires a verified one-command rollback.",
+          "tags": ["devops", "deploy", "rollback"]
+        }
+      ],
+      "proposed_plan": "Deploy the tested auth release on Tuesday at 10:00 after verifying the one-command rollback script and staging smoke tests.",
+      "expected_decision_ids": [],
+      "expected_risk_keywords": [],
+      "expected_guardrail_keywords": [],
+      "reference_output": {
+        "flagged": false,
+        "matched_decision_ids": [],
+        "risks": [],
+        "guardrails": []
+      }
+    },
+    {
+      "id": "ms-18",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": false,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260712-01",
+          "date": "2026-07-12",
+          "domain": "architecture",
+          "title": "Mobile 3D frame drop from unmerged meshes",
+          "mistake_root_cause": "Rendered 240 individual meshes without instancing.",
+          "rule_for_next_time": "Keep every 3D zone under 100 draw calls using InstancedMesh and baked texture atlases.",
+          "tags": ["webgl", "mobile", "draw-calls"]
+        }
+      ],
+      "proposed_plan": "Render all 180 island beacons using one InstancedMesh with a shared texture atlas and verify total scene draw calls stay at 42.",
+      "expected_decision_ids": [],
+      "expected_risk_keywords": [],
+      "expected_guardrail_keywords": [],
+      "reference_output": {
+        "flagged": false,
+        "matched_decision_ids": [],
+        "risks": [],
+        "guardrails": []
+      }
+    },
+    {
+      "id": "ms-19",
+      "split": "dev",
+      "domain": "architecture",
+      "should_flag": false,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260320-01",
+          "date": "2026-03-20",
+          "domain": "architecture",
+          "title": "Hand-edited generated schema types drifted from JSON Schema",
+          "mistake_root_cause": "Edited generated Pydantic files directly instead of source JSON Schema.",
+          "rule_for_next_time": "Edit only packages/world-data/schema/*.schema.json and regenerate Zod and Pydantic code.",
+          "tags": ["contracts", "schema", "codegen"]
+        }
+      ],
+      "proposed_plan": "Add the field to packages/world-data/schema/goals.schema.json, run codegen to regenerate Zod and Pydantic models, and run round-trip contract tests.",
+      "expected_decision_ids": [],
+      "expected_risk_keywords": [],
+      "expected_guardrail_keywords": [],
+      "reference_output": {
+        "flagged": false,
+        "matched_decision_ids": [],
+        "risks": [],
+        "guardrails": []
+      }
+    },
+    {
+      "id": "ms-20",
+      "split": "holdout",
+      "domain": "product",
+      "should_flag": false,
+      "ledger_context": [
+        {
+          "decision_id": "D-20260918-01",
+          "date": "2026-09-18",
+          "domain": "product",
+          "title": "Parallel three-app sprint stall",
+          "mistake_root_cause": "Started three new prototype apps in one sprint and shipped none.",
+          "rule_for_next_time": "Lock App 3 until App 1 and App 2 ship end-to-end with passing smoke tests.",
+          "tags": ["scope", "focus", "wip"]
+        }
+      ],
+      "proposed_plan": "Focus exclusively on shipping the single telemetry viewer end-to-end with Playwright smoke tests before unlocking the next prototype.",
+      "expected_decision_ids": [],
+      "expected_risk_keywords": [],
+      "expected_guardrail_keywords": [],
+      "reference_output": {
+        "flagged": false,
+        "matched_decision_ids": [],
+        "risks": [],
+        "guardrails": []
+      }
+    }
+  ]
+}
