@@ -1750,7 +1750,7 @@
       "built_by": [
         "SDT-HUB-003"
       ],
-      "definition": null
+      "definition": ".claude/agents/sonnet-worker.md"
     },
     {
       "id": "gemini",

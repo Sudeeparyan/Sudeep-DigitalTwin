@@ -159,80 +159,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-QA-005",
-   "app": "SDT",
-   "title": "Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re",
-   "brief": "docs/plans/briefs/SDT-QA-005.md",
-   "for": "sonnet",
-   "state": "ready",
-   "needs": [
-    "SDT-OPS-001"
-   ],
-   "tags": [
-    "tier:low",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/security/owner-repo-secret-audit.md"
-   ],
-   "ms": "SDT-M0",
-   "branch": null,
-   "note": "Haiku launch refused by Claude Code's safety classifier (scanning all repos for secrets); owner decides: run it yourself or approve",
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-REPO-001",
-   "app": "SDT",
-   "title": "All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped)",
-   "brief": "docs/plans/briefs/SDT-REPO-001.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-DATA-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "scripts/sync-github-repos.mjs",
-    "packages/world-data/repos"
-   ],
-   "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-OPS-004",
-   "app": "SDT",
-   "title": "Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a)",
-   "brief": "docs/plans/briefs/SDT-OPS-004.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:2"
-   ],
-   "touches": [
-    "scripts/vault-backup",
-    "docs/runbooks/vault-backup.md"
-   ],
-   "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
    "id": "SDT-OPS-007",
    "app": "SDT",
    "title": "Always-on builder runner (13 §4.1)",
@@ -253,52 +179,6 @@
     "docs/runbooks/always-on-workforce.md"
    ],
    "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-RES-008",
-   "app": "SDT",
-   "title": "Voice and face spike (F-23–F-25)",
-   "brief": "docs/plans/briefs/SDT-RES-008.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/research/RES-008-voice-face.md"
-   ],
-   "ms": "SDT-M1",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-SIM-001",
-   "app": "SDT",
-   "title": "Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo",
-   "brief": "docs/plans/briefs/SDT-SIM-001.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core/app/ledger"
-   ],
-   "ms": "SDT-M2",
    "branch": null,
    "note": null,
    "claim": 0,
@@ -328,54 +208,6 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-JRV-003",
-   "app": "SDT",
-   "title": "Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4)",
-   "brief": "docs/plans/briefs/SDT-JRV-003.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:4"
-   ],
-   "touches": [
-    "services/jarvis-core/app/persona"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:56"
-  },
-  {
-   "id": "SDT-GEN-001",
-   "app": "SDT",
-   "title": "Golden sets",
-   "brief": "docs/plans/briefs/SDT-GEN-001.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "services/jarvis-core/evals"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
   },
   {
    "id": "SDT-UI-001",
@@ -444,31 +276,6 @@
    ],
    "touches": [
     "apps/world/tools/art-direction"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-JRV-006",
-   "app": "SDT",
-   "title": "Converters",
-   "brief": "docs/plans/briefs/SDT-JRV-006.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:4"
-   ],
-   "touches": [
-    "services/jarvis-core/app/ingest/converters",
-    "services/jarvis-core/app/ingest/wiki"
    ],
    "ms": "SDT-M2",
    "branch": null,
@@ -1154,30 +961,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-PRV-001",
-   "app": "SDT",
-   "title": "WebAuthn passkeys + AES-256-GCM vault service",
-   "brief": "docs/plans/briefs/SDT-PRV-001.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core/app/privacy"
-   ],
-   "ms": "SDT-M6",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-PRV-002",
    "app": "SDT",
    "title": "Vault doors, hidden rooms, private simulation chamber, streamed only after unlock",
@@ -1423,32 +1206,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-JRV-011",
-   "app": "SDT",
-   "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
-   "brief": "docs/plans/briefs/SDT-JRV-011.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-002",
-    "SDT-DATA-004",
-    "SDT-RES-010"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core/app/video"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 17:47"
-  },
-  {
    "id": "SDT-GEN-004",
    "app": "SDT",
    "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
@@ -1622,32 +1379,97 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-28 17:47"
+  }
+ ],
+ "done": [
+  {
+   "id": "SDT-PRV-001",
+   "app": "SDT",
+   "title": "WebAuthn passkeys + AES-256-GCM vault service",
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: WebAuthn ES256 replay-protected + AES-256-GCM Privacy Vault; 16/16 pytest PASS"
+  },
+  {
+   "id": "SDT-JRV-011",
+   "app": "SDT",
+   "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: Video Memory Service (captions-first, ffmpeg frames, 10/10 ?t= recall, R25 cloud gate); 12/12 pytest PASS"
+  },
+  {
+   "id": "SDT-JRV-006",
+   "app": "SDT",
+   "title": "Converters",
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: 10-format local converters + review tray + Wiki compiler; 10/10 pytest PASS"
+  },
+  {
+   "id": "SDT-JRV-003",
+   "app": "SDT",
+   "title": "Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4)",
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: Dual Persona Engine (twin + copilot, 20/20 distinction, 5.0/5.0 accuracy); 32/32 pytest PASS"
+  },
+  {
+   "id": "SDT-SIM-001",
+   "app": "SDT",
+   "title": "Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo",
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: Decision ledger SQLite + Pre-Mortem Mistake Shield (10/10 rank-1); 12/12 pytest PASS"
   },
   {
    "id": "SDT-HUB-003",
    "app": "SDT",
    "title": "Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7)",
-   "brief": "docs/plans/briefs/SDT-HUB-003.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-HUB-001",
-    "SDT-JRV-001"
-   ],
-   "tags": [],
-   "touches": [
-    ".claude/agents",
-    "services/jarvis-core/app/agents/loadouts"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-29 01:47"
-  }
- ],
- "done": [
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: sonnet-worker & haiku-worker defs + Jarvis loadouts with R26/R22 guards; 32/32 pytest & hub audit PASS"
+  },
+  {
+   "id": "SDT-GEN-001",
+   "app": "SDT",
+   "title": "Golden sets",
+   "by": "gemini",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: 5 golden eval sets (105 items, 84/21 holdout split, SHA-256 manifest) + runner; 32/32 pytest PASS"
+  },
+  {
+   "id": "SDT-OPS-004",
+   "app": "SDT",
+   "title": "Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a)",
+   "by": "claude",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: AES-256-GCM backup/restore + R12a crypto-erase under scripts/vault-backup; 13/13 pytest PASS"
+  },
+  {
+   "id": "SDT-RES-008",
+   "app": "SDT",
+   "title": "Voice and face spike (F-23–F-25)",
+   "by": "gemini",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: Measured GTX 1650 Whisper CUDA + Ollama 2459 MiB concurrent, 3.0us VRM visemes, Q14 boundaries"
+  },
+  {
+   "id": "SDT-REPO-001",
+   "app": "SDT",
+   "title": "All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped)",
+   "by": "gemini",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: 232 public repos synced deterministically (97 orig, 135 forks, 14 anon peer moons); 9/9 tests & privacy-scan PASS"
+  },
+  {
+   "id": "SDT-QA-005",
+   "app": "SDT",
+   "title": "Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re",
+   "by": "sonnet",
+   "finished": "2026-12-01 19:19",
+   "result": "merged: 97 original repos audited across 702 commits & 37163 blobs; 0 secret values logged; privacy-scan PASS"
+  },
   {
    "id": "SDT-RES-003",
    "app": "SDT",
@@ -1819,21 +1641,21 @@
    "app": "SDT",
    "title": "Sprint 0: Board, CI, vendored repos, and de-risking spikes answered",
    "state": "open",
-   "done": 10
+   "done": 11
   },
   {
    "id": "SDT-M1",
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
    "state": "open",
-   "done": 10
+   "done": 13
   },
   {
    "id": "SDT-M2",
    "app": "SDT",
    "title": "Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat)",
    "state": "open",
-   "done": 0
+   "done": 6
   },
   {
    "id": "SDT-M3",
@@ -1861,7 +1683,7 @@
    "app": "SDT",
    "title": "Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World",
    "state": "open",
-   "done": 0
+   "done": 1
   },
   {
    "id": "SDT-M7",
@@ -1890,5 +1712,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "addef1b8cf46d3d2a53de45eb050e7095a6694ab2ad5359ad056ce3fb427e054"
+ "render_hash": "f060f068946bb36f6e94170a4e0e4c343bb085c150500166770bd9798d354e46"
 }
