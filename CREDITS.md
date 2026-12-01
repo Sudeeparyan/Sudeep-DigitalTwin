@@ -26,6 +26,9 @@ The 5 images in `packages/world-data/biography/assets/` come from that portfolio
 |---|---|---|
 | Placeholder avatars `public/avatars/look-a.vrm`, `look-b.vrm` | pixiv VRoid beta sample models (via madjin/vrm-samples) | CC0-1.0 |
 | Motion set `public/avatars/motion.json` | Quaternius Universal Animation Library, retargeted in the owner's AI_World | CC0-1.0 |
+| Art Direction & 13-Robot Concept Sheets `tools/art-direction/` (`SDT-IMG-001`) | Owner-authored deterministic art bible & SVG reference sheets (`licences.json`) | CC0-1.0 |
+| Modular 3D Zone Architectural Kits `public/models/kits/*.glb` (`SDT-BLD-002`) | Owner-authored procedural glTF 2.0 architectural kits & baked PBR atlases (`licences.json`) | MIT OR CC0-1.0 |
+| Ambient & SFX Audio Pack `public/audio/*.ogg` (`SDT-GEN-003`) | Owner-authored procedural Ogg Vorbis zone soundscapes & SFX (`licences.json`) | CC0-1.0 |
 
 Per-file hashes and evidence: `apps/world/public/avatars/licences.json` (checked by a test). Movement, input, avatar loader, motion decoder and instancing are ported from the owner's AI_World. Libraries (npm, MIT): React, three.js, React Three Fiber, @pixiv/three-vrm, Vite, Vitest, Playwright (Apache-2.0).
 

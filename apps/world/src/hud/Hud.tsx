@@ -5,6 +5,7 @@ import { input, queueJump, router, stickListeners } from "../core/input";
 import { JOYSTICK_RADIUS } from "../domain/controls";
 import { labelStore, type Label } from "../world/Probe";
 import { worldState } from "../world/worldState";
+import { TwinPanel } from "./twin";
 
 function useStick() {
   const [stick, setStick] = useState(router.stick);
@@ -30,6 +31,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
   const labels = useLabels();
   const [ready, setReady] = useState(false);
   const [sprint, setSprint] = useState(input.touchSprint);
+  const [twinOpen, setTwinOpen] = useState(false);
   const touch = isTouch();
 
   useEffect(() => {
@@ -45,11 +47,22 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <span>Command Nexus · {repoCount} public repos in the sky</span>
       </header>
       <div className="hud-top-right">
+        <button
+          type="button"
+          className="hud-look"
+          onClick={() => setTwinOpen((v) => !v)}
+          aria-expanded={twinOpen}
+          aria-label="Open Jarvis Twin and Simulation panel"
+        >
+          Jarvis Twin
+        </button>
+        <a className="hud-hub" href={`${import.meta.env.BASE_URL}#portfolio`}>2D Portfolio</a>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
         <button type="button" className="hud-look" onClick={onToggleLook} aria-label="Switch placeholder avatar look">
           Look {look.toUpperCase()}
         </button>
       </div>
+      <TwinPanel open={twinOpen} onOpenChange={setTwinOpen} variant="drawer" showLauncher={false} />
       <p className="hud-hint">
         {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
       </p>

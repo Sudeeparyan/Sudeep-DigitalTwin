@@ -7,7 +7,11 @@ export function Fallback2D({ repos }: { repos: readonly WorldRepo[] }) {
   return (
     <main className="fallback">
       <h1>Sudeep&rsquo;s Digital World</h1>
-      <p>This device cannot draw the 3D world (it needs WebGL 2). Here are the {repos.length} public repositories.</p>
+      <p>
+        This device cannot draw the 3D world (it needs WebGL 2). Open the{" "}
+        <a href={`${import.meta.env.BASE_URL}#portfolio`}>full 2D Portfolio</a> or{" "}
+        <a href={`${import.meta.env.BASE_URL}#hub`}>Agent Hub</a>, or browse all {repos.length} public repositories below.
+      </p>
       <ul>
         {sorted.map((r) => (
           <li key={r.name}>

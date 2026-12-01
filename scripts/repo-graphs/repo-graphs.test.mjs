@@ -67,7 +67,7 @@ describe("SDT-REPO-002 committed repo graphs", () => {
       const absFile = path.join(GRAPHS_ROOT, ...entry.graph_file.split("/"));
       assert.ok(fs.existsSync(absFile), `missing graph file for ${repo.name}`);
 
-      const rawText = fs.readFileSync(absFile, "utf8");
+      const rawText = fs.readFileSync(absFile, "utf8").replace(/\r\n/g, "\n");
       assert.equal(isoTimestampRe.test(rawText), false, `${repo.name}.json must contain zero timestamps`);
 
       const rawBuf = Buffer.from(rawText, "utf8");
@@ -139,7 +139,7 @@ describe("SDT-REPO-002 determinism, local AST inspector, and privacy gate", () =
       for (const [rel, expected] of run1.generatedFiles.entries()) {
         const bufA = fs.readFileSync(path.join(tmpA, ...rel.split("/")), "utf8");
         const bufB = fs.readFileSync(path.join(tmpB, ...rel.split("/")), "utf8");
-        const committed = fs.readFileSync(path.join(GRAPHS_ROOT, ...rel.split("/")), "utf8");
+        const committed = fs.readFileSync(path.join(GRAPHS_ROOT, ...rel.split("/")), "utf8").replace(/\r\n/g, "\n");
         assert.equal(bufA, bufB, `run 1 vs run 2 mismatch on ${rel}`);
         assert.equal(bufA, expected, `in-memory vs written mismatch on ${rel}`);
         assert.equal(bufA, committed, `generated vs committed mismatch on ${rel}`);

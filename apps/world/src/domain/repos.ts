@@ -1,11 +1,10 @@
-// The repo data the world draws. Today a fixture in the sdt.repo-list/1 shape (scripts/build-fixture.mjs);
-// SDT-REPO-001 replaces it with packages/world-data/repos/.
+// The repo data the world draws: deterministic public GitHub repo catalog from SDT-REPO-001.
 import type { RepoList } from "../../../../packages/world-data/generated/ts/repo-list";
-import fixture from "../data/repos.fixture.json";
+import syncedRepos from "../../../../packages/world-data/repos/repos.json";
 
 export type WorldRepo = RepoList["repos"][number];
 
-export const repoList = fixture as unknown as RepoList;
+export const repoList = syncedRepos as unknown as RepoList;
 
 const COLOURS: Record<string, string> = {
   Python: "#3b82f6", TypeScript: "#22d3ee", JavaScript: "#facc15", "Jupyter Notebook": "#f97316",
