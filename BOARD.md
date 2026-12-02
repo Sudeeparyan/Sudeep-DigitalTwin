@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-02 08:02 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-02 08:24 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -76,7 +76,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | [SDT-UI-003](./docs/plans/briefs/SDT-UI-003.md) | SDT | Repo search, cluster filter, inspector | sonnet | todo | SDT-WLD-004 | — |
-| [SDT-WLD-007](./docs/plans/briefs/SDT-WLD-007.md) | SDT | Agent Office floor (F-05, F-32) | claude | todo | SDT-AVT-003, SDT-WLD-002 | — |
 | [SDT-OPS-005](./docs/plans/briefs/SDT-OPS-005.md) | SDT | Preview deploy per ADR-003 (Q8/Q9 gated) | claude | todo | SDT-WLD-002 | — |
 | [SDT-MOB-001](./docs/plans/briefs/SDT-MOB-001.md) | SDT | PUBG / Free Fire free-roam controls (03 §2) | claude | todo | SDT-WLD-002 | — |
 | [SDT-MOB-002](./docs/plans/briefs/SDT-MOB-002.md) | SDT | Temple Run pathway mode | claude | todo | SDT-MOB-001, SDT-WLD-003 | — |
@@ -85,8 +84,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-002 | SDT | Real-phone playtest (mid-range Android + iPhone) | owner | todo | SDT-QA-002 | — |
 | [SDT-JRV-005](./docs/plans/briefs/SDT-JRV-005.md) | SDT | Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15 | claude | todo | SDT-JRV-003, SDT-MOB-001, SDT-RES-008 | — |
 | [SDT-PRV-002](./docs/plans/briefs/SDT-PRV-002.md) | SDT | Vault doors, hidden rooms, private simulation chamber, streamed only after unlock | claude | todo | SDT-PRV-001, SDT-WLD-002, SDT-WLD-006 | — |
-| [SDT-UI-005](./docs/plans/briefs/SDT-UI-005.md) | SDT | Workforce HUD (F-16, F-80) | sonnet | todo | SDT-JRV-007 | — |
-| [SDT-JRV-008](./docs/plans/briefs/SDT-JRV-008.md) | SDT | Improvement loop v1 (13 §5, ADR-011) | claude | todo | SDT-JRV-007, SDT-RES-009 | — |
 | [SDT-QA-003](./docs/plans/briefs/SDT-QA-003.md) | SDT | Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review | sonnet | todo | SDT-PRV-002 | — |
 | [SDT-MOB-003](./docs/plans/briefs/SDT-MOB-003.md) | SDT | Capacitor 7 iOS/Android | claude | todo | SDT-MOB-002, SDT-PRV-002 | — |
 | [SDT-QA-004](./docs/plans/briefs/SDT-QA-004.md) | SDT | Full regression | sonnet | todo | SDT-MOB-003 | — |
@@ -94,7 +91,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | [SDT-OPS-006](./docs/plans/briefs/SDT-OPS-006.md) | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
 | [SDT-QA-006](./docs/plans/briefs/SDT-QA-006.md) | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
 | [SDT-WLD-010](./docs/plans/briefs/SDT-WLD-010.md) | SDT | Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6) | claude | todo | SDT-WLD-004, SDT-DATA-004 | — |
-| [SDT-JRV-012](./docs/plans/briefs/SDT-JRV-012.md) | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | todo | SDT-JRV-007, SDT-JRV-011, SDT-GEN-004 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
 
 ## 6. Goals and milestones
@@ -105,9 +101,9 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 0 | 14 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 0 | 12 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 0 | 7 | open |
-| SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 4 | 10 | open |
+| SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 3 | 11 | open |
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 5 | 1 | open |
-| SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 6 | 4 | open |
+| SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 3 | 7 | open |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 5 | 0 | open |
 
 (Claude keeps `_board\goals.md`.)
@@ -116,6 +112,10 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-UI-005 | SDT | Workforce HUD (F-16, F-80) | sonnet | 08:24 | merged: Workforce & Approval Tray HUD merged and wired: 10 Vitest PASS, 0 axe violations |
+| SDT-JRV-012 | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | 08:24 | merged: Reel-Scout & Studio-Cam agents merged: Hook Library, self-watch loop, hard publish gate, 12 pytest PASS |
+| SDT-JRV-008 | SDT | Improvement loop v1 (13 §5, ADR-011) | claude | 08:24 | merged: Safe Self-Improvement Loop v1 merged: immutable fence, 80/20 gate, 24h canary rollback, 28 pytest PASS |
+| SDT-WLD-007 | SDT | Agent Office floor (F-05, F-32) | claude | 08:24 | merged: Agent Office Z7 merged: Builder/Operator decks, Skill Wall, 6 draw calls, 8 Vitest PASS |
 | SDT-WLD-006 | SDT | 3D Chrono-Mirror (public demo sandbox) | claude | 08:02 | merged: Chrono Mirror Chamber Z6 merged: 3-branch prisms & Pre-Mortem Shield, 4 draw calls, 7 Vitest PASS |
 | SDT-WLD-005 | SDT | Skill Forge constellation + Future Horizon goals | claude | 08:02 | merged: Skill Forge Z4 & Future Horizon Z5 merged: 6 monoliths, pure XP engine, 3 beacons, 8 Vitest PASS |
 | SDT-WLD-004 | SDT | All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro | claude | 08:02 | merged: Repo Archipelago & Lite Lab 3D diorama merged: 232 repos + 97 graphs validated, 7 Vitest PASS |
