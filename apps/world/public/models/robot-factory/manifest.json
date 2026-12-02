@@ -1,0 +1,1571 @@
+{
+  "schema": "sdt.robot-factory-manifest/1",
+  "recipe_schema": "sdt.agent-recipe/1",
+  "task": "SDT-BLD-003",
+  "generator": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+  "r15_non_human_verified": true,
+  "shared_material": {
+    "name": "robot-factory-pbr-atlas",
+    "atlas_resolution": [
+      128,
+      128
+    ],
+    "textures": [
+      "albedo",
+      "metallicRoughness",
+      "emissive"
+    ],
+    "tiles": {
+      "chassis": [
+        0,
+        0
+      ],
+      "trim": [
+        1,
+        0
+      ],
+      "optic": [
+        0,
+        1
+      ],
+      "accent": [
+        1,
+        1
+      ]
+    }
+  },
+  "budgets": {
+    "max_triangles_per_part": 4000,
+    "max_triangles_per_assembled_mobile_robot": 4000,
+    "max_materials_per_part": 1,
+    "max_draw_calls_per_instanced_slot": 1,
+    "max_folder_bytes": 2097152
+  },
+  "combinations": {
+    "chassis": 6,
+    "head": 6,
+    "locomotion": 4,
+    "back": 4,
+    "palettes": 12,
+    "total": 6912
+  },
+  "summary": {
+    "part_count": 15,
+    "glb_file_count": 16,
+    "total_part_triangles": 2940,
+    "total_part_vertices": 5596,
+    "max_assembled_robot_triangles": 1134,
+    "roster_robot_count": 13,
+    "total_glb_bytes": 481356
+  },
+  "combined_kit": {
+    "id": "robot-factory-kit",
+    "file": "robot-factory-kit.glb",
+    "path": "models/robot-factory/robot-factory-kit.glb",
+    "sub_meshes": [
+      "chassis-orb",
+      "chassis-hex",
+      "chassis-monolith",
+      "chassis-biped",
+      "head-visor",
+      "head-lens",
+      "head-radar",
+      "head-crown",
+      "loco-hover",
+      "loco-treads",
+      "loco-biped",
+      "acc-antenna",
+      "acc-wings",
+      "acc-camera",
+      "acc-shield"
+    ],
+    "triangles": 2940,
+    "vertices": 5596,
+    "materials": 1,
+    "shared_material": "robot-factory-pbr-atlas",
+    "non_human": true,
+    "bytes": 214512,
+    "sha256": "26597bea85fc0212aabefcd8712cd0627be781fef819d8baa09a218cfff77d8d"
+  },
+  "parts": [
+    {
+      "id": "chassis-orb",
+      "file": "chassis-orb.glb",
+      "path": "models/robot-factory/chassis-orb.glb",
+      "mesh_name": "chassis-orb",
+      "category": "chassis",
+      "schema_enums": [
+        "hover-sphere",
+        "drone"
+      ],
+      "title": "Orbital Astrolabe & Dual-Gyro Drone Chassis",
+      "description": "Faceted spherical mechanical core with counter-tilted gyroscopic rings and luminous equatorial arc-band.",
+      "non_human": true,
+      "triangles": 412,
+      "vertices": 816,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.66,
+          0.0
+        ],
+        "back": [
+          0.0,
+          0.36,
+          -0.28
+        ],
+        "trim": [
+          0.0,
+          0.34,
+          0.29
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.396,
+          -0.102,
+          -0.3618
+        ],
+        "max": [
+          0.396,
+          0.782,
+          0.3618
+        ]
+      },
+      "bytes": 33360,
+      "sha256": "be4389bbb1cdb75ea9755c6615fa2a54b032fe0281e2ca96cf23bd7f6b0923c4"
+    },
+    {
+      "id": "chassis-hex",
+      "file": "chassis-hex.glb",
+      "path": "models/robot-factory/chassis-hex.glb",
+      "mesh_name": "chassis-hex",
+      "category": "chassis",
+      "schema_enums": [
+        "crawler"
+      ],
+      "title": "Hexagonal Armored Crawler Carapace Chassis",
+      "description": "Low-profile hexagonal maintenance carapace with six radial leg-knuckle pods and recessed front optic bar.",
+      "non_human": true,
+      "triangles": 200,
+      "vertices": 384,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.48,
+          0.0
+        ],
+        "back": [
+          0.0,
+          0.26,
+          -0.36
+        ],
+        "trim": [
+          0.0,
+          0.22,
+          0.4
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.44,
+          0.0,
+          -0.47
+        ],
+        "max": [
+          0.44,
+          0.48,
+          0.47
+        ]
+      },
+      "bytes": 18220,
+      "sha256": "3266e6a45c97e1c4c9a201ce2bbfd62ddfd8cf0e35811f5ac01952041e40391a"
+    },
+    {
+      "id": "chassis-monolith",
+      "file": "chassis-monolith.glb",
+      "path": "models/robot-factory/chassis-monolith.glb",
+      "mesh_name": "chassis-monolith",
+      "category": "chassis",
+      "schema_enums": [
+        "mech",
+        "android"
+      ],
+      "title": "Heavy Chamfered Bastion & Titanium Mech Chassis",
+      "description": "Armored trapezoidal heavy torso with hexagonal chest arc-core, angular shoulder pauldrons, and mechanical piston pods.",
+      "non_human": true,
+      "triangles": 232,
+      "vertices": 432,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.78,
+          0.0
+        ],
+        "back": [
+          0.0,
+          0.48,
+          -0.22
+        ],
+        "trim": [
+          0.0,
+          0.44,
+          0.24
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.513,
+          0.0,
+          -0.22
+        ],
+        "max": [
+          0.513,
+          0.78,
+          0.23
+        ]
+      },
+      "bytes": 19992,
+      "sha256": "856950161fcf78aa6ff17db3ee8cd36e133555dffb6fcc3a7bbedb5de9517067"
+    },
+    {
+      "id": "chassis-biped",
+      "file": "chassis-biped.glb",
+      "path": "models/robot-factory/chassis-biped.glb",
+      "mesh_name": "chassis-biped",
+      "category": "chassis",
+      "schema_enums": [
+        "biped"
+      ],
+      "title": "Agile Tapered Alloy Biped Chassis",
+      "description": "Aerodynamic V-tapered mechanical frame with forward chest fairing, compact shoulder baffles, and telemetry bar.",
+      "non_human": true,
+      "triangles": 180,
+      "vertices": 336,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.68,
+          0.02
+        ],
+        "back": [
+          0.0,
+          0.42,
+          -0.18
+        ],
+        "trim": [
+          0.0,
+          0.44,
+          0.19
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.3593,
+          0.0,
+          -0.18
+        ],
+        "max": [
+          0.3593,
+          0.68,
+          0.1907
+        ]
+      },
+      "bytes": 16584,
+      "sha256": "db13d86bcee52f687ca0640ea3249e8de901cf1cab1bea8929831b63dcdafc3a"
+    },
+    {
+      "id": "head-visor",
+      "file": "head-visor.glb",
+      "path": "models/robot-factory/head-visor.glb",
+      "mesh_name": "head-visor",
+      "category": "head",
+      "schema_enums": [
+        "visor",
+        "face-screen"
+      ],
+      "title": "Angular Mechanical Scanner Visor Head",
+      "description": "Featureless industrial armor cowl with recessed luminous scanner visor bar and swept lateral telemetry fins.",
+      "non_human": true,
+      "triangles": 88,
+      "vertices": 168,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "optic_center": [
+          0.0,
+          0.22,
+          0.17
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.17,
+          0.0,
+          -0.12
+        ],
+        "max": [
+          0.17,
+          0.3485,
+          0.1819
+        ]
+      },
+      "bytes": 10568,
+      "sha256": "29355d9a939a49a77eae808c4c5fbdf7a3c59fe8119595ce9d0c058135c1ce62"
+    },
+    {
+      "id": "head-lens",
+      "file": "head-lens.glb",
+      "path": "models/robot-factory/head-lens.glb",
+      "mesh_name": "head-lens",
+      "category": "head",
+      "schema_enums": [
+        "lens"
+      ],
+      "title": "Concentric Optical Aperture Lens Head",
+      "description": "Cylindrical armored sensor turret with protruding stepped lens barrel, glowing optical aperture, and top rangefinder.",
+      "non_human": true,
+      "triangles": 160,
+      "vertices": 276,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "optic_center": [
+          0.0,
+          0.2,
+          0.2
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.14,
+          0.0,
+          -0.1531
+        ],
+        "max": [
+          0.14,
+          0.405,
+          0.2
+        ]
+      },
+      "bytes": 14416,
+      "sha256": "d88cc686d40448ac8b5dace807487e787cb9bafe0d2c92d398d99a6c3d36043c"
+    },
+    {
+      "id": "head-radar",
+      "file": "head-radar.glb",
+      "path": "models/robot-factory/head-radar.glb",
+      "mesh_name": "head-radar",
+      "category": "head",
+      "schema_enums": [
+        "dish"
+      ],
+      "title": "Parabolic Radar Dish Turret Head",
+      "description": "Azimuth-mounted faceted parabolic reflector dish with focal feedhorn emitter and twin directional crest antennae.",
+      "non_human": true,
+      "triangles": 160,
+      "vertices": 288,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "optic_center": [
+          0.0,
+          0.24,
+          0.23
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.25,
+          0.0,
+          -0.12
+        ],
+        "max": [
+          0.25,
+          0.515,
+          0.23
+        ]
+      },
+      "bytes": 14804,
+      "sha256": "725e9deeaf483c5802d8351ed0657246fbb49fc6fcb2a6a0651416cf596a16ef"
+    },
+    {
+      "id": "head-crown",
+      "file": "head-crown.glb",
+      "path": "models/robot-factory/head-crown.glb",
+      "mesh_name": "head-crown",
+      "category": "head",
+      "schema_enums": [
+        "antenna-crown"
+      ],
+      "title": "Geometric Sensor Antenna-Crown Head",
+      "description": "Octagonal armored sensor plinth with vertical council status slit, floating crown halo, and triple sensor spires.",
+      "non_human": true,
+      "triangles": 238,
+      "vertices": 460,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "optic_center": [
+          0.0,
+          0.17,
+          0.15
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.182,
+          0.0,
+          -0.1731
+        ],
+        "max": [
+          0.182,
+          0.45,
+          0.1731
+        ]
+      },
+      "bytes": 20808,
+      "sha256": "f8415ed3031fb81f8ac488f8a63b8b2f1aaad23c033127d09bf69b9a72d514c7"
+    },
+    {
+      "id": "loco-hover",
+      "file": "loco-hover.glb",
+      "path": "models/robot-factory/loco-hover.glb",
+      "mesh_name": "loco-hover",
+      "category": "locomotion",
+      "schema_enums": [
+        "hover"
+      ],
+      "title": "Magnetic Levitation Ion-Repulsor Base",
+      "description": "Concentric armored hover shroud torus, glowing magnetic repulsor ring, downward ion plume cone, and stabilizer vanes.",
+      "non_human": true,
+      "triangles": 344,
+      "vertices": 672,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "ground": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "chassis": [
+          0.0,
+          0.48,
+          0.0
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.375,
+          0.12,
+          -0.375
+        ],
+        "max": [
+          0.375,
+          0.48,
+          0.375
+        ]
+      },
+      "bytes": 28208,
+      "sha256": "1199abdb2f87ba3ff5badb923197396b9c666d51ca01da1ffb4130736e255fe8"
+    },
+    {
+      "id": "loco-treads",
+      "file": "loco-treads.glb",
+      "path": "models/robot-factory/loco-treads.glb",
+      "mesh_name": "loco-treads",
+      "category": "locomotion",
+      "schema_enums": [
+        "wheels",
+        "six-legs"
+      ],
+      "title": "Armored Omni-Wheel & Crawler Tread Base",
+      "description": "Twin heavy track sponsons with omni-drive hubs, magnetic floor clamps, and four crawler stabilizer outriggers.",
+      "non_human": true,
+      "triangles": 272,
+      "vertices": 504,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "ground": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "chassis": [
+          0.0,
+          0.42,
+          0.0
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.5094,
+          0.0,
+          -0.29
+        ],
+        "max": [
+          0.5094,
+          0.42,
+          0.29
+        ]
+      },
+      "bytes": 22432,
+      "sha256": "f12f911061930e1e10a2e2ded465a860965a589aea2eac8decdc47feb292c3c0"
+    },
+    {
+      "id": "loco-biped",
+      "file": "loco-biped.glb",
+      "path": "models/robot-factory/loco-biped.glb",
+      "mesh_name": "loco-biped",
+      "category": "locomotion",
+      "schema_enums": [
+        "stride"
+      ],
+      "title": "Reverse-Joint Mechanical Biped Legs",
+      "description": "Articulated reverse-joint robotic legs with hydraulic knee drums, glowing ankle dampers, and wide stabilizer feet.",
+      "non_human": true,
+      "triangles": 164,
+      "vertices": 312,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "ground": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "chassis": [
+          0.0,
+          0.62,
+          0.0
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.25,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          0.25,
+          0.62,
+          0.18
+        ]
+      },
+      "bytes": 15600,
+      "sha256": "fd653df44b49d217510293b2278d20cb4e097725d4ca4c8801086ed1a375c0c0"
+    },
+    {
+      "id": "acc-antenna",
+      "file": "acc-antenna.glb",
+      "path": "models/robot-factory/acc-antenna.glb",
+      "mesh_name": "acc-antenna",
+      "category": "accessory",
+      "schema_enums": [
+        "antenna-mast"
+      ],
+      "title": "Segmented Dorsal Broadcast Antenna Mast",
+      "description": "Armored transceiver pack with stepped telescopic spire, dual phased-array crossbars, and luminous beacon crystal.",
+      "non_human": true,
+      "triangles": 98,
+      "vertices": 192,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "beacon_tip": [
+          0.0,
+          0.85,
+          -0.1
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.14,
+          -0.08,
+          -0.19
+        ],
+        "max": [
+          0.14,
+          0.85,
+          -0.02
+        ]
+      },
+      "bytes": 11384,
+      "sha256": "79c75a210307074644e43cfe37021a93333f32b967b2e36fe790a969d4bcb7b9"
+    },
+    {
+      "id": "acc-wings",
+      "file": "acc-wings.glb",
+      "path": "models/robot-factory/acc-wings.glb",
+      "mesh_name": "acc-wings",
+      "category": "accessory",
+      "schema_enums": [
+        "thrusters"
+      ],
+      "title": "Twin Swept Dorsal Repulsor Thruster Wings",
+      "description": "Central dorsal repulsor manifold with symmetric swept metallic pylons, glowing plasma vanes, and exhaust nozzles.",
+      "non_human": true,
+      "triangles": 140,
+      "vertices": 264,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.5655,
+          -0.2085,
+          -0.2822
+        ],
+        "max": [
+          0.5655,
+          0.2898,
+          -0.01
+        ]
+      },
+      "bytes": 13892,
+      "sha256": "07aa482a96b6fffe681270ea03a092e2f7ddc3dce80ef4271d2641989910f777"
+    },
+    {
+      "id": "acc-camera",
+      "file": "acc-camera.glb",
+      "path": "models/robot-factory/acc-camera.glb",
+      "mesh_name": "acc-camera",
+      "category": "accessory",
+      "schema_enums": [
+        "camera",
+        "satchel"
+      ],
+      "title": "Broadcast Cinema Camera Yoke & Courier Pack",
+      "description": "Hard-shell modular courier satchel pack with articulated boom-mounted broadcast cinema camera and matte-box hood.",
+      "non_human": true,
+      "triangles": 124,
+      "vertices": 240,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lens_tip": [
+          0.24,
+          0.32,
+          0.14
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.14,
+          -0.14,
+          -0.225
+        ],
+        "max": [
+          0.31,
+          0.415,
+          0.155
+        ]
+      },
+      "bytes": 13084,
+      "sha256": "4519c061da8db731e343acc7591a70e33a224dc18264e54e811e3198b985b78d"
+    },
+    {
+      "id": "acc-shield",
+      "file": "acc-shield.glb",
+      "path": "models/robot-factory/acc-shield.glb",
+      "mesh_name": "acc-shield",
+      "category": "accessory",
+      "schema_enums": [
+        "tool-arm"
+      ],
+      "title": "Twin Bastion Blast-Shields & Manipulator Tool-Arm",
+      "description": "Heavy dorsal servo pack flanked by angled tower blast-shields and an overhead precision manipulator tool-arm.",
+      "non_human": true,
+      "triangles": 128,
+      "vertices": 252,
+      "materials": 1,
+      "draw_calls": 1,
+      "instancing_ready": true,
+      "watertight": true,
+      "shared_material": "robot-factory-pbr-atlas",
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "sockets": {
+        "mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emitter_tip": [
+          0.0,
+          0.39,
+          0.13
+        ]
+      },
+      "bounds": {
+        "min": [
+          -0.4147,
+          -0.15,
+          -0.2167
+        ],
+        "max": [
+          0.4147,
+          0.4714,
+          0.125
+        ]
+      },
+      "bytes": 13492,
+      "sha256": "4343dfcf0df17e7a80ff9c4ab24575563473f8dc7e0e15dff648de2c5ee40820"
+    }
+  ],
+  "schema_slots": {
+    "chassis": {
+      "android": {
+        "part_id": "chassis-monolith",
+        "scale": [
+          0.84,
+          1.0,
+          0.86
+        ],
+        "skeleton": "skel-chassis-monolith"
+      },
+      "mech": {
+        "part_id": "chassis-monolith",
+        "scale": [
+          1.14,
+          1.08,
+          1.12
+        ],
+        "skeleton": "skel-chassis-monolith"
+      },
+      "drone": {
+        "part_id": "chassis-orb",
+        "scale": [
+          0.96,
+          0.86,
+          0.96
+        ],
+        "skeleton": "skel-chassis-orb"
+      },
+      "biped": {
+        "part_id": "chassis-biped",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "skeleton": "skel-chassis-biped"
+      },
+      "hover-sphere": {
+        "part_id": "chassis-orb",
+        "scale": [
+          1.04,
+          1.04,
+          1.04
+        ],
+        "skeleton": "skel-chassis-orb"
+      },
+      "crawler": {
+        "part_id": "chassis-hex",
+        "scale": [
+          1.06,
+          1.0,
+          1.06
+        ],
+        "skeleton": "skel-chassis-hex"
+      }
+    },
+    "head": {
+      "visor": {
+        "part_id": "head-visor",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "lens": {
+        "part_id": "head-lens",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "dish": {
+        "part_id": "head-radar",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "face-screen": {
+        "part_id": "head-visor",
+        "scale": [
+          0.94,
+          1.14,
+          0.94
+        ]
+      },
+      "antenna-crown": {
+        "part_id": "head-crown",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "camera": {
+        "part_id": "head-lens",
+        "scale": [
+          1.08,
+          0.96,
+          1.18
+        ]
+      }
+    },
+    "locomotion": {
+      "stride": {
+        "part_id": "loco-biped",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hover_clearance_m": 0.0
+      },
+      "hover": {
+        "part_id": "loco-hover",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hover_clearance_m": 0.12
+      },
+      "wheels": {
+        "part_id": "loco-treads",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hover_clearance_m": 0.0
+      },
+      "six-legs": {
+        "part_id": "loco-treads",
+        "scale": [
+          1.14,
+          0.92,
+          1.08
+        ],
+        "hover_clearance_m": 0.0
+      }
+    },
+    "back": {
+      "satchel": {
+        "part_id": "acc-camera",
+        "scale": [
+          0.94,
+          0.96,
+          0.94
+        ]
+      },
+      "thrusters": {
+        "part_id": "acc-wings",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "antenna-mast": {
+        "part_id": "acc-antenna",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "tool-arm": {
+        "part_id": "acc-shield",
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "palettes": {
+    "cyan": {
+      "primary": "#0F172A",
+      "secondary": "#1E293B",
+      "accent": "#00E5FF",
+      "emissive_intensity": 2.1
+    },
+    "gold": {
+      "primary": "#2A2D34",
+      "secondary": "#434956",
+      "accent": "#F59E0B",
+      "emissive_intensity": 1.85
+    },
+    "blue": {
+      "primary": "#F1F5F9",
+      "secondary": "#1E293B",
+      "accent": "#3B82F6",
+      "emissive_intensity": 2.0
+    },
+    "emerald": {
+      "primary": "#CBD5E1",
+      "secondary": "#334155",
+      "accent": "#10B981",
+      "emissive_intensity": 1.9
+    },
+    "amber": {
+      "primary": "#27272A",
+      "secondary": "#52525B",
+      "accent": "#F97316",
+      "emissive_intensity": 1.8
+    },
+    "teal": {
+      "primary": "#1E293B",
+      "secondary": "#334155",
+      "accent": "#14B8A6",
+      "emissive_intensity": 1.85
+    },
+    "magenta": {
+      "primary": "#18181B",
+      "secondary": "#3F3F46",
+      "accent": "#EC4899",
+      "emissive_intensity": 1.95
+    },
+    "white-gold": {
+      "primary": "#F8FAFC",
+      "secondary": "#C8A24A",
+      "accent": "#FEF08A",
+      "emissive_intensity": 1.65
+    },
+    "leaf": {
+      "primary": "#1F2D24",
+      "secondary": "#374151",
+      "accent": "#22C55E",
+      "emissive_intensity": 1.85
+    },
+    "crimson": {
+      "primary": "#111114",
+      "secondary": "#27272A",
+      "accent": "#EF4444",
+      "emissive_intensity": 2.2
+    },
+    "coral": {
+      "primary": "#1F2937",
+      "secondary": "#4B5563",
+      "accent": "#FB7185",
+      "emissive_intensity": 1.8
+    },
+    "violet": {
+      "primary": "#1E1B2E",
+      "secondary": "#312E81",
+      "accent": "#A855F7",
+      "emissive_intensity": 2.05
+    }
+  },
+  "skeletons": {
+    "skel-chassis-orb": {
+      "chassis_part": "chassis-orb",
+      "bones": [
+        "root",
+        "locomotion_base",
+        "chassis_core",
+        "head_turret",
+        "back_mount",
+        "trim_badge"
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.66,
+          0.0
+        ],
+        "back": [
+          0.0,
+          0.36,
+          -0.28
+        ],
+        "trim": [
+          0.0,
+          0.34,
+          0.29
+        ]
+      }
+    },
+    "skel-chassis-hex": {
+      "chassis_part": "chassis-hex",
+      "bones": [
+        "root",
+        "locomotion_base",
+        "chassis_core",
+        "head_turret",
+        "back_mount",
+        "trim_badge"
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.48,
+          0.0
+        ],
+        "back": [
+          0.0,
+          0.26,
+          -0.36
+        ],
+        "trim": [
+          0.0,
+          0.22,
+          0.4
+        ]
+      }
+    },
+    "skel-chassis-monolith": {
+      "chassis_part": "chassis-monolith",
+      "bones": [
+        "root",
+        "locomotion_base",
+        "chassis_core",
+        "head_turret",
+        "back_mount",
+        "trim_badge"
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.78,
+          0.0
+        ],
+        "back": [
+          0.0,
+          0.48,
+          -0.22
+        ],
+        "trim": [
+          0.0,
+          0.44,
+          0.24
+        ]
+      }
+    },
+    "skel-chassis-biped": {
+      "chassis_part": "chassis-biped",
+      "bones": [
+        "root",
+        "locomotion_base",
+        "chassis_core",
+        "head_turret",
+        "back_mount",
+        "trim_badge"
+      ],
+      "sockets": {
+        "locomotion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          0.0,
+          0.68,
+          0.02
+        ],
+        "back": [
+          0.0,
+          0.42,
+          -0.18
+        ],
+        "trim": [
+          0.0,
+          0.44,
+          0.19
+        ]
+      }
+    }
+  },
+  "roster_assemblies": [
+    {
+      "id": "opus-01",
+      "agent_id": "claude",
+      "display_name": "Opus-01",
+      "workforce": "builders",
+      "is_human": false,
+      "recipe": {
+        "chassis": "mech",
+        "head": "visor",
+        "locomotion": "stride",
+        "back": "tool-arm",
+        "palette": "gold"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-monolith",
+        "head": "head-visor",
+        "locomotion": "loco-biped",
+        "accessory": "acc-shield"
+      },
+      "assembled_triangles": 612,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "sonnet-unit",
+      "agent_id": "sonnet",
+      "display_name": "Sonnet-Unit",
+      "workforce": "builders",
+      "is_human": false,
+      "recipe": {
+        "chassis": "biped",
+        "head": "face-screen",
+        "locomotion": "stride",
+        "back": "thrusters",
+        "palette": "emerald"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-biped",
+        "head": "head-visor",
+        "locomotion": "loco-biped",
+        "accessory": "acc-wings"
+      },
+      "assembled_triangles": 572,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "gemini-scout",
+      "agent_id": "gemini",
+      "display_name": "Gemini-Scout",
+      "workforce": "builders",
+      "is_human": false,
+      "recipe": {
+        "chassis": "drone",
+        "head": "lens",
+        "locomotion": "hover",
+        "back": "thrusters",
+        "palette": "blue"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-orb",
+        "head": "head-lens",
+        "locomotion": "loco-hover",
+        "accessory": "acc-wings"
+      },
+      "assembled_triangles": 1056,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "jarvis-prime",
+      "agent_id": "jarvis-prime",
+      "display_name": "Jarvis Prime",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "android",
+        "head": "visor",
+        "locomotion": "hover",
+        "back": "thrusters",
+        "palette": "cyan"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-monolith",
+        "head": "head-visor",
+        "locomotion": "loco-hover",
+        "accessory": "acc-wings"
+      },
+      "assembled_triangles": 804,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "librarian-l5",
+      "agent_id": "librarian",
+      "display_name": "Librarian-L5",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "hover-sphere",
+        "head": "lens",
+        "locomotion": "hover",
+        "back": "antenna-mast",
+        "palette": "gold"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-orb",
+        "head": "head-lens",
+        "locomotion": "loco-hover",
+        "accessory": "acc-antenna"
+      },
+      "assembled_triangles": 1014,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "reel-scout",
+      "agent_id": "reel-scout",
+      "display_name": "Reel-Scout",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "drone",
+        "head": "lens",
+        "locomotion": "hover",
+        "back": "antenna-mast",
+        "palette": "coral"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-orb",
+        "head": "head-lens",
+        "locomotion": "loco-hover",
+        "accessory": "acc-antenna"
+      },
+      "assembled_triangles": 1014,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "studio-cam",
+      "agent_id": "studio-cam",
+      "display_name": "Studio-Cam",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "biped",
+        "head": "camera",
+        "locomotion": "stride",
+        "back": "tool-arm",
+        "palette": "magenta"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-biped",
+        "head": "head-lens",
+        "locomotion": "loco-biped",
+        "accessory": "acc-shield"
+      },
+      "assembled_triangles": 632,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "radar-owl",
+      "agent_id": "radar-owl",
+      "display_name": "Radar-Owl",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "biped",
+        "head": "dish",
+        "locomotion": "stride",
+        "back": "antenna-mast",
+        "palette": "teal"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-biped",
+        "head": "head-radar",
+        "locomotion": "loco-biped",
+        "accessory": "acc-antenna"
+      },
+      "assembled_triangles": 602,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "career-scout",
+      "agent_id": "career-scout",
+      "display_name": "Career-Scout",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "biped",
+        "head": "visor",
+        "locomotion": "stride",
+        "back": "satchel",
+        "palette": "amber"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-biped",
+        "head": "head-visor",
+        "locomotion": "loco-biped",
+        "accessory": "acc-camera"
+      },
+      "assembled_triangles": 556,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "founder-board",
+      "agent_id": "founder-board",
+      "display_name": "Founder Board",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "hover-sphere",
+        "head": "antenna-crown",
+        "locomotion": "hover",
+        "back": "antenna-mast",
+        "palette": "white-gold"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-orb",
+        "head": "head-crown",
+        "locomotion": "loco-hover",
+        "accessory": "acc-antenna"
+      },
+      "assembled_triangles": 1092,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "repo-gardener",
+      "agent_id": "repo-gardener",
+      "display_name": "Repo-Gardener",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "crawler",
+        "head": "antenna-crown",
+        "locomotion": "six-legs",
+        "back": "tool-arm",
+        "palette": "leaf"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-hex",
+        "head": "head-crown",
+        "locomotion": "loco-treads",
+        "accessory": "acc-shield"
+      },
+      "assembled_triangles": 838,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "sentinel",
+      "agent_id": "sentinel",
+      "display_name": "Sentinel",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "mech",
+        "head": "visor",
+        "locomotion": "wheels",
+        "back": "antenna-mast",
+        "palette": "crimson"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-monolith",
+        "head": "head-visor",
+        "locomotion": "loco-treads",
+        "accessory": "acc-antenna"
+      },
+      "assembled_triangles": 690,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    },
+    {
+      "id": "chrono",
+      "agent_id": "chrono",
+      "display_name": "Chrono",
+      "workforce": "operators",
+      "is_human": false,
+      "recipe": {
+        "chassis": "hover-sphere",
+        "head": "antenna-crown",
+        "locomotion": "hover",
+        "back": "thrusters",
+        "palette": "violet"
+      },
+      "resolved_parts": {
+        "chassis": "chassis-orb",
+        "head": "head-crown",
+        "locomotion": "loco-hover",
+        "accessory": "acc-wings"
+      },
+      "assembled_triangles": 1134,
+      "instanced_draw_calls_per_slot": 1,
+      "mobile_budget_ok": true
+    }
+  ]
+}
