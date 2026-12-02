@@ -1,0 +1,40 @@
+# UI Quality Gate (SDT-UI-006): design token contrast, anti-slop static scan, and Playwright axe-core WCAG 2.1 AA.
+name: ui-quality
+
+on:
+  pull_request:
+    paths:
+      - "apps/world/**"
+      - ".github/workflows/ui-quality.yml"
+  push:
+    branches: [main, "task/**", "lane/**"]
+    paths:
+      - "apps/world/**"
+      - ".github/workflows/ui-quality.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ui-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ui-quality:
+    name: UI quality gate (anti-slop + axe-core WCAG 2.1 AA)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install workspace dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Install Playwright Chromium
+        run: npx playwright install chromium --with-deps
+      - name: Typecheck, test, and build @sdt/world
+        run: npm run -w @sdt/world verify
+      - name: Run UI quality gate + negative-control self-test
+        run: node apps/world/scripts/ui-quality.mjs --self-test

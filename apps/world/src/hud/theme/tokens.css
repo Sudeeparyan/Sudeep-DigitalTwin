@@ -1,0 +1,85 @@
+/* Shared design tokens for Sudeep's Digital World (SDT-UI-006; apps/world/DESIGN.md).
+ * Palette: Deep Space Slate & Telemetry Cyan — every semantic foreground/background pair >= 4.5:1 WCAG 2.1 AA. */
+
+:root {
+  /* Deep Space Slate grounds & surfaces */
+  --sdt-bg-void: #0b1120;
+  --sdt-bg-canvas: #080d1a;
+  --sdt-surface: #111a2e;
+  --sdt-surface-elevated: #1e293b;
+  --sdt-surface-input: #0f172a;
+  --sdt-surface-overlay: rgba(11, 17, 32, 0.94);
+
+  /* Borders */
+  --sdt-border: #25304a;
+  --sdt-border-strong: #334155;
+
+  /* Text hierarchy */
+  --sdt-text-primary: #f8fafc;
+  --sdt-text-body: #e2e8f0;
+  --sdt-text-secondary: #cbd5e1;
+  --sdt-text-muted: #94a3b8;
+
+  /* Telemetry Cyan & Teal accents */
+  --sdt-accent-cyan: #67e8f9;
+  --sdt-accent-teal: #5eead4;
+  --sdt-accent-teal-strong: #0f766e;
+  --sdt-accent-teal-hover: #115e59;
+  --sdt-focus-ring: #5eead4;
+
+  /* Semantic status indicators */
+  --sdt-status-ok: #34d399;
+  --sdt-status-info: #60a5fa;
+  --sdt-status-warn: #fbbf24;
+  --sdt-status-danger: #f87171;
+
+  /* Typography */
+  --sdt-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sdt-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sdt-text-xs: 0.75rem;
+  --sdt-text-sm: 0.875rem;
+  --sdt-text-base: 1rem;
+  --sdt-text-lg: 1.125rem;
+  --sdt-text-xl: clamp(1.3rem, 2.5vw, 1.75rem);
+  --sdt-text-hero: clamp(1.75rem, 4vw, 2.6rem);
+
+  /* Spacing & touch targets */
+  --sdt-space-1: 4px;
+  --sdt-space-2: 8px;
+  --sdt-space-3: 12px;
+  --sdt-space-4: 16px;
+  --sdt-space-6: 24px;
+  --sdt-space-8: 32px;
+  --sdt-space-12: 48px;
+  --sdt-touch-min: 44px;
+  --sdt-touch-gap: 8px;
+
+  /* Radii */
+  --sdt-radius-sm: 10px;
+  --sdt-radius-md: 12px;
+  --sdt-radius-lg: 14px;
+  --sdt-radius-xl: 18px;
+  --sdt-radius-pill: 999px;
+
+  /* Motion */
+  --sdt-duration-fast: 120ms;
+  --sdt-duration-base: 150ms;
+  --sdt-easing-standard: ease;
+}
+
+.sdt-focus-ring:focus-visible {
+  outline: 2px solid var(--sdt-focus-ring);
+  outline-offset: 2px;
+}
+
+.sdt-touch-target {
+  min-width: var(--sdt-touch-min);
+  min-height: var(--sdt-touch-min);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sdt-duration-fast: 0ms;
+    --sdt-duration-base: 0ms;
+  }
+}
