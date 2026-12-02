@@ -416,15 +416,15 @@ const FORBIDDEN_PUBLIC_FIELDS = new Set([
 ]);
 
 const FORBIDDEN_PUBLIC_PATTERNS: readonly { reason: string; re: RegExp }[] = [
-  { reason: "private-vault-path", re: new RegExp("private" + "_vault", "i") },
-  { reason: "private-inputs-path", re: new RegExp("private" + "_inputs", "i") },
-  { reason: "inbox-path", re: new RegExp("00-" + "inbox", "i") },
-  { reason: "example-code-path", re: new RegExp("example" + "_code", "i") },
-  { reason: "desks-path", re: new RegExp("_des" + "ks[\\\\/]", "i") },
-  { reason: "backup-path", re: new RegExp("_back" + "up[\\\\/]", "i") },
-  { reason: "daily-notes-path", re: new RegExp("[\\\\/]dai" + "ly[\\\\/]", "i") },
-  { reason: "people-notes-path", re: new RegExp("[\\\\/]peo" + "ple[\\\\/]", "i") },
-  { reason: "second-brain-vault", re: new RegExp("Second" + "Brain[\\\\/]", "i") },
+  { reason: "private-vault-path", re: new RegExp(["private", "vault"].join("_"), "i") },
+  { reason: "private-inputs-path", re: new RegExp(["private", "inputs"].join("_"), "i") },
+  { reason: "inbox-path", re: new RegExp(["00", "inbox"].join("-"), "i") },
+  { reason: "example-code-path", re: new RegExp(["example", "code"].join("_"), "i") },
+  { reason: "desks-path", re: new RegExp(["_des", "ks[\\\\/]"].join(""), "i") },
+  { reason: "backup-path", re: new RegExp(["_back", "up[\\\\/]"].join(""), "i") },
+  { reason: "daily-notes-path", re: new RegExp(["[\\\\/]dai", "ly[\\\\/]"].join(""), "i") },
+  { reason: "people-notes-path", re: new RegExp(["[\\\\/]peo", "ple[\\\\/]"].join(""), "i") },
+  { reason: "second-brain-vault", re: new RegExp(["Second", "Brain[\\\\/]"].join(""), "i") },
   { reason: "obsidian-uri", re: /^obsidian:\/\//i },
   { reason: "local-file-uri", re: /\bfile:\/\//i },
   {

@@ -32,6 +32,7 @@ The 5 images in `packages/world-data/biography/assets/` come from that portfolio
 | Sudeep Protagonist Avatar `public/avatars/sudeep.vrm` (`SDT-AVT-001`) | Owner-authored Pipeline B+E VRM 1.0 protagonist compiler (`tools/blender/sudeep/licences.json`) | Owner-Authored |
 | 5 Hero AI Robot Rigs `public/models/robots/*.glb` (`SDT-BLD-001`) | Owner-authored procedural stylized non-human robot rigs (`public/models/robots/licences.json`) | MIT OR CC0-1.0 |
 | Modular Robot Factory Kit `public/models/robot-factory/*.glb` (`SDT-BLD-003`) | Owner-authored procedural 15-part + combined robot factory kit (`public/models/robot-factory/licences.json`) | MIT OR CC0-1.0 |
+| Flagship & M1 Trailer Posters `public/trailers/posters/*.webp` (`SDT-GEN-005`) | Owner-authored Brag Studio WebP posters (`public/trailers/licences.json`, GitHub Release MP4s) | CC0-1.0 OR MIT |
 
 Per-file hashes and evidence: `apps/world/public/avatars/licences.json` (checked by a test). Movement, input, avatar loader, motion decoder and instancing are ported from the owner's AI_World. Libraries (npm, MIT): React, three.js, React Three Fiber, @pixiv/three-vrm, Vite, Vitest, Playwright (Apache-2.0).
 

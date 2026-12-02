@@ -147,8 +147,8 @@
 }
 
 .mc-close {
-  min-width: 40px;
-  min-height: 40px;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0 10px;
   border-radius: 10px;
   border: 1px solid var(--mc-border);
@@ -229,7 +229,7 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 42px;
+  min-height: 44px;
   padding: 6px 10px;
   border-radius: 10px;
   border: 1px solid var(--mc-border);
@@ -333,7 +333,7 @@
 }
 
 .mc-btn {
-  min-height: 40px;
+  min-height: 44px;
   padding: 8px 14px;
   border-radius: 10px;
   border: 1px solid var(--mc-border);
@@ -369,8 +369,8 @@
 }
 
 .mc-chip {
-  min-height: 34px;
-  padding: 4px 10px;
+  min-height: 44px;
+  padding: 4px 12px;
   border-radius: 999px;
   border: 1px solid var(--mc-border);
   background: rgba(30, 41, 59, 0.65);
@@ -606,8 +606,8 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  min-height: 34px;
-  padding: 4px 9px;
+  min-height: 44px;
+  padding: 4px 10px;
   border-radius: 8px;
   border: 1px solid rgba(94, 234, 212, 0.48);
   background: rgba(15, 118, 110, 0.3);
@@ -783,7 +783,7 @@
   }
 
   .mc-tab {
-    min-height: 36px;
+    min-height: 44px;
   }
 
   .mc-body {
