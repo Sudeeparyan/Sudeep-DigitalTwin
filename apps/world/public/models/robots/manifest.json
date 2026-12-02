@@ -1,0 +1,354 @@
+{
+  "schema": "sdt.hero-robots-manifest/1",
+  "task": "SDT-BLD-001",
+  "generator": "apps/world/tools/blender/robots/build_robots.py",
+  "budgets": {
+    "max_materials_per_robot": 2,
+    "max_triangles_per_robot": 4000,
+    "max_folder_bytes": 2097152,
+    "target_draw_calls_per_robot": 1
+  },
+  "summary": {
+    "robot_count": 5,
+    "total_triangles": 4950,
+    "total_vertices": 9944,
+    "total_glb_bytes": 604400
+  },
+  "robots": [
+    {
+      "id": "jarvis-prime",
+      "agent_id": "jarvis-prime",
+      "display_name": "Jarvis Prime",
+      "file": "jarvis-prime.glb",
+      "path": "models/robots/jarvis-prime.glb",
+      "archetype": "Obsidian Titanium Orbital Steward",
+      "description": "Floating sleek orbital core with twin cyan halo rings, detached manipulators, and glowing cyan optic eye.",
+      "zone_station": "Command Nexus Center & Companion Orbit",
+      "locomotion": "hover",
+      "entity_class": "stylized-ai-robot",
+      "r15_robotic_only": true,
+      "triangles": 1434,
+      "vertices": 2920,
+      "materials": 1,
+      "draw_calls": 1,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "articulated_nodes": [
+        "body",
+        "head_visor",
+        "left_arm",
+        "right_arm",
+        "beacon",
+        "hover_ring"
+      ],
+      "joint_vertex_counts": {
+        "body": 828,
+        "head_visor": 628,
+        "left_arm": 108,
+        "right_arm": 108,
+        "beacon": 96,
+        "hover_ring": 1152
+      },
+      "animations": [
+        "idle",
+        "working",
+        "review",
+        "done",
+        "paused"
+      ],
+      "bounds": {
+        "min": [
+          -0.34,
+          0.12,
+          -0.3268
+        ],
+        "max": [
+          0.34,
+          1.88,
+          0.3268
+        ]
+      },
+      "proportions": {
+        "standing_height_m": 1.88,
+        "body_height_m": 1.76,
+        "width_m": 0.68,
+        "depth_m": 0.6537,
+        "hover_clearance_m": 0.12,
+        "body_hw_ratio": 2.5882
+      },
+      "bytes": 171964,
+      "sha256": "66fd294c8b7371b41e1074add019d5e347121c5ce38dd2377e27a466338ad697"
+    },
+    {
+      "id": "opus-01",
+      "agent_id": "claude",
+      "display_name": "Opus-01",
+      "file": "opus-01.glb",
+      "path": "models/robots/opus-01.glb",
+      "archetype": "Heavy Bipedal Architect Mech",
+      "description": "Broad armored charcoal chassis with grounded hydraulic legs, violet visor bar, and twin gold blueprint pylons.",
+      "zone_station": "Command Nexus Builder Deck & Construction Pads",
+      "locomotion": "stride",
+      "entity_class": "stylized-ai-robot",
+      "r15_robotic_only": true,
+      "triangles": 756,
+      "vertices": 1500,
+      "materials": 1,
+      "draw_calls": 1,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "articulated_nodes": [
+        "body",
+        "head_visor",
+        "left_arm",
+        "right_arm",
+        "beacon",
+        "hover_ring"
+      ],
+      "joint_vertex_counts": {
+        "body": 420,
+        "head_visor": 72,
+        "left_arm": 168,
+        "right_arm": 168,
+        "beacon": 192,
+        "hover_ring": 480
+      },
+      "animations": [
+        "idle",
+        "working",
+        "review",
+        "done",
+        "paused"
+      ],
+      "bounds": {
+        "min": [
+          -0.64,
+          0.0,
+          -0.444
+        ],
+        "max": [
+          0.64,
+          2.15,
+          0.444
+        ]
+      },
+      "proportions": {
+        "standing_height_m": 2.15,
+        "body_height_m": 2.15,
+        "width_m": 1.28,
+        "depth_m": 0.888,
+        "hover_clearance_m": 0.0,
+        "body_hw_ratio": 1.6797
+      },
+      "bytes": 94072,
+      "sha256": "7a17f4f75d7fd58d4a2afd8474c426aabf7e1d20d4ce58990889d78eb8ba5cdc"
+    },
+    {
+      "id": "gemini-scout",
+      "agent_id": "gemini",
+      "display_name": "Gemini-Scout",
+      "file": "gemini-scout.glb",
+      "path": "models/robots/gemini-scout.glb",
+      "archetype": "Tri-Wing Aerial Research Drone",
+      "description": "Pearlescent aerial research core with swept tri-wing blades, dual cobalt scanner lenses, and amber vector thruster.",
+      "zone_station": "Floating GitHub Archipelago & Research Desk",
+      "locomotion": "hover",
+      "entity_class": "stylized-ai-robot",
+      "r15_robotic_only": true,
+      "triangles": 938,
+      "vertices": 1840,
+      "materials": 1,
+      "draw_calls": 1,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "articulated_nodes": [
+        "body",
+        "head_visor",
+        "left_arm",
+        "right_arm",
+        "beacon",
+        "hover_ring"
+      ],
+      "joint_vertex_counts": {
+        "body": 768,
+        "head_visor": 264,
+        "left_arm": 72,
+        "right_arm": 72,
+        "beacon": 84,
+        "hover_ring": 580
+      },
+      "animations": [
+        "idle",
+        "working",
+        "review",
+        "done",
+        "paused"
+      ],
+      "bounds": {
+        "min": [
+          -0.4716,
+          0.95,
+          -0.312
+        ],
+        "max": [
+          0.4716,
+          1.93,
+          0.33
+        ]
+      },
+      "proportions": {
+        "standing_height_m": 1.93,
+        "body_height_m": 0.98,
+        "width_m": 0.9431,
+        "depth_m": 0.642,
+        "hover_clearance_m": 0.95,
+        "body_hw_ratio": 1.0391
+      },
+      "bytes": 112848,
+      "sha256": "bfef387405552fe9254d0d24ab03be5f3938ee64385d7e4d80fe4c859e577482"
+    },
+    {
+      "id": "sonnet-unit",
+      "agent_id": "sonnet",
+      "display_name": "Sonnet-Unit",
+      "file": "sonnet-unit.glb",
+      "path": "models/robots/sonnet-unit.glb",
+      "archetype": "Agile Wheeled-Legged Courier Bot",
+      "description": "Compact brushed-silver courier frame with kinetic drive wheels, emerald LED visor, and twin dispatch antennas.",
+      "zone_station": "Shrines, Portals & Vault Door Patrol",
+      "locomotion": "stride",
+      "entity_class": "stylized-ai-robot",
+      "r15_robotic_only": true,
+      "triangles": 1040,
+      "vertices": 2108,
+      "materials": 1,
+      "draw_calls": 1,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "articulated_nodes": [
+        "body",
+        "head_visor",
+        "left_arm",
+        "right_arm",
+        "beacon",
+        "hover_ring"
+      ],
+      "joint_vertex_counts": {
+        "body": 276,
+        "head_visor": 120,
+        "left_arm": 72,
+        "right_arm": 72,
+        "beacon": 400,
+        "hover_ring": 1168
+      },
+      "animations": [
+        "idle",
+        "working",
+        "review",
+        "done",
+        "paused"
+      ],
+      "bounds": {
+        "min": [
+          -0.31,
+          0.0,
+          -0.2059
+        ],
+        "max": [
+          0.31,
+          1.42,
+          0.1575
+        ]
+      },
+      "proportions": {
+        "standing_height_m": 1.42,
+        "body_height_m": 1.42,
+        "width_m": 0.62,
+        "depth_m": 0.3634,
+        "hover_clearance_m": 0.0,
+        "body_hw_ratio": 2.2903
+      },
+      "bytes": 127416,
+      "sha256": "d405328746be0db71fb83580d7e88c1837e4499ab06a621285b8c08c2b3b94cd"
+    },
+    {
+      "id": "librarian-l5",
+      "agent_id": "librarian",
+      "display_name": "Librarian-L5",
+      "file": "librarian-l5.glb",
+      "path": "models/robots/librarian-l5.glb",
+      "archetype": "Floating Archive Obelisk-Droid",
+      "description": "Burnished-brass floating obelisk monolith encircled by twin indigo holo-rings and orbiting gold scroll projectors.",
+      "zone_station": "Skill Forge, Knowledge Graph Chamber & Vault",
+      "locomotion": "hover",
+      "entity_class": "stylized-ai-robot",
+      "r15_robotic_only": true,
+      "triangles": 782,
+      "vertices": 1576,
+      "materials": 1,
+      "draw_calls": 1,
+      "watertight": true,
+      "atlas_resolution": [
+        128,
+        128
+      ],
+      "articulated_nodes": [
+        "body",
+        "head_visor",
+        "left_arm",
+        "right_arm",
+        "beacon",
+        "hover_ring"
+      ],
+      "joint_vertex_counts": {
+        "body": 88,
+        "head_visor": 280,
+        "left_arm": 60,
+        "right_arm": 60,
+        "beacon": 32,
+        "hover_ring": 1056
+      },
+      "animations": [
+        "idle",
+        "working",
+        "review",
+        "done",
+        "paused"
+      ],
+      "bounds": {
+        "min": [
+          -0.49,
+          0.68,
+          -0.49
+        ],
+        "max": [
+          0.49,
+          1.62,
+          0.49
+        ]
+      },
+      "proportions": {
+        "standing_height_m": 1.62,
+        "body_height_m": 0.94,
+        "width_m": 0.98,
+        "depth_m": 0.98,
+        "hover_clearance_m": 0.68,
+        "body_hw_ratio": 0.9592
+      },
+      "bytes": 98100,
+      "sha256": "b2dc660af62e8d656efe21fc25ef87435c729e9e2f9a85eabd7f77f8a90e8970"
+    }
+  ]
+}

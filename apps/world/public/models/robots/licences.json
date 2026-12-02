@@ -1,0 +1,57 @@
+[
+  {
+    "path": "models/robots/jarvis-prime.glb",
+    "title": "Jarvis Prime \u2014 Obsidian Titanium Orbital Steward",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robots/build_robots.py",
+    "licence_evidence": "Owner-authored procedural 3D stylized AI robot rig generated deterministically from apps/world/tools/blender/robots/build_robots.py (SDT-BLD-001); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 171964,
+    "sha256": "66fd294c8b7371b41e1074add019d5e347121c5ce38dd2377e27a466338ad697"
+  },
+  {
+    "path": "models/robots/opus-01.glb",
+    "title": "Opus-01 \u2014 Heavy Bipedal Architect Mech",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robots/build_robots.py",
+    "licence_evidence": "Owner-authored procedural 3D stylized AI robot rig generated deterministically from apps/world/tools/blender/robots/build_robots.py (SDT-BLD-001); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 94072,
+    "sha256": "7a17f4f75d7fd58d4a2afd8474c426aabf7e1d20d4ce58990889d78eb8ba5cdc"
+  },
+  {
+    "path": "models/robots/gemini-scout.glb",
+    "title": "Gemini-Scout \u2014 Tri-Wing Aerial Research Drone",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robots/build_robots.py",
+    "licence_evidence": "Owner-authored procedural 3D stylized AI robot rig generated deterministically from apps/world/tools/blender/robots/build_robots.py (SDT-BLD-001); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 112848,
+    "sha256": "bfef387405552fe9254d0d24ab03be5f3938ee64385d7e4d80fe4c859e577482"
+  },
+  {
+    "path": "models/robots/sonnet-unit.glb",
+    "title": "Sonnet-Unit \u2014 Agile Wheeled-Legged Courier Bot",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robots/build_robots.py",
+    "licence_evidence": "Owner-authored procedural 3D stylized AI robot rig generated deterministically from apps/world/tools/blender/robots/build_robots.py (SDT-BLD-001); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 127416,
+    "sha256": "d405328746be0db71fb83580d7e88c1837e4499ab06a621285b8c08c2b3b94cd"
+  },
+  {
+    "path": "models/robots/librarian-l5.glb",
+    "title": "Librarian-L5 \u2014 Floating Archive Obelisk-Droid",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robots/build_robots.py",
+    "licence_evidence": "Owner-authored procedural 3D stylized AI robot rig generated deterministically from apps/world/tools/blender/robots/build_robots.py (SDT-BLD-001); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 98100,
+    "sha256": "b2dc660af62e8d656efe21fc25ef87435c729e9e2f9a85eabd7f77f8a90e8970"
+  }
+]
