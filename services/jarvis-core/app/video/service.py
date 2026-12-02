@@ -17,6 +17,7 @@ from __future__ import annotations
 import contextlib
 import hashlib
 import importlib.util
+import ipaddress
 import json
 import re
 import shutil
@@ -98,11 +99,125 @@ def watch_note_model() -> type[Any]:
     return mod.WatchNote
 
 
+_URI_SCHEME_RE = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]{1,}:")
+_CGNAT_NET = ipaddress.ip_network("100.64.0.0/10")
+_BLOCKED_HOSTS = frozenset({
+    "localhost",
+    "localhost.localdomain",
+    "ip6-localhost",
+    "ip6-loopback",
+    "metadata",
+    "metadata.google.internal",
+    "metadata.goog",
+})
+_BLOCKED_HOST_SUFFIXES = (".localhost", ".local", ".internal", ".home.arpa")
+
+
+def _has_uri_scheme(source: str) -> bool:
+    return bool(_URI_SCHEME_RE.match((source or "").strip()))
+
+
+def _parse_ipv4_obfuscated(host: str) -> ipaddress.IPv4Address | None:
+    """Detect decimal/hex/octal/shorthand IPv4 literals used in SSRF bypasses."""
+    if not host:
+        return None
+    parts = host.split(".")
+    if len(parts) > 4:
+        return None
+    nums: list[int] = []
+    for part in parts:
+        if not part:
+            return None
+        try:
+            if part.startswith(("0x", "0X")):
+                val = int(part, 16)
+            elif part.startswith("0") and len(part) > 1 and all(c in "01234567" for c in part):
+                val = int(part, 8)
+            elif part.isdigit():
+                val = int(part, 10)
+            else:
+                return None
+        except ValueError:
+            return None
+        if val < 0:
+            return None
+        nums.append(val)
+    if len(nums) == 1:
+        ip_int = nums[0]
+    elif len(nums) == 2:
+        if nums[0] > 0xFF or nums[1] > 0xFFFFFF:
+            return None
+        ip_int = (nums[0] << 24) | nums[1]
+    elif len(nums) == 3:
+        if nums[0] > 0xFF or nums[1] > 0xFF or nums[2] > 0xFFFF:
+            return None
+        ip_int = (nums[0] << 24) | (nums[1] << 16) | nums[2]
+    else:
+        if any(n > 0xFF for n in nums):
+            return None
+        ip_int = (nums[0] << 24) | (nums[1] << 16) | (nums[2] << 8) | nums[3]
+    if 0 <= ip_int <= 0xFFFFFFFF:
+        return ipaddress.IPv4Address(ip_int)
+    return None
+
+
+def _parse_ip_literal(host: str) -> ipaddress.IPv4Address | ipaddress.IPv6Address | None:
+    clean = host.strip("[]").split("%", 1)[0]
+    try:
+        return ipaddress.ip_address(clean)
+    except ValueError:
+        return _parse_ipv4_obfuscated(clean)
+
+
+def _is_blocked_ip(addr: ipaddress.IPv4Address | ipaddress.IPv6Address) -> bool:
+    if isinstance(addr, ipaddress.IPv6Address) and addr.ipv4_mapped is not None:
+        if _is_blocked_ip(addr.ipv4_mapped):
+            return True
+    if (
+        addr.is_loopback
+        or addr.is_private
+        or addr.is_link_local
+        or addr.is_unspecified
+        or addr.is_multicast
+        or addr.is_reserved
+        or not addr.is_global
+    ):
+        return True
+    if isinstance(addr, ipaddress.IPv4Address) and addr in _CGNAT_NET:
+        return True
+    return False
+
+
+def validate_video_url(url: str) -> str:
+    """Validate an external video URL, rejecting non-http(s), embedded creds, and SSRF targets."""
+    cleaned = (url or "").strip()
+    if not cleaned or cleaned.startswith("-"):
+        raise ValueError(f"video URL must be a valid http(s) URL, got {url!r}")
+    if any(ord(ch) < 32 or ch.isspace() for ch in cleaned):
+        raise ValueError("video URL must not contain whitespace or control characters")
+    parsed = urlparse(cleaned)
+    scheme = (parsed.scheme or "").lower()
+    if scheme not in ("http", "https"):
+        raise ValueError(f"unsupported video URL scheme {scheme!r}; only http and https are allowed")
+    if parsed.username is not None or parsed.password is not None or "@" in (parsed.netloc or ""):
+        raise ValueError("video URL must not contain embedded credentials")
+    host = (parsed.hostname or "").strip().lower().rstrip(".")
+    if not host:
+        raise ValueError("video URL is missing a valid hostname")
+    if host in _BLOCKED_HOSTS or any(host.endswith(suf) for suf in _BLOCKED_HOST_SUFFIXES):
+        raise ValueError(f"video URL host {host!r} is blocked (SSRF protection)")
+    ip = _parse_ip_literal(host)
+    if ip is not None and _is_blocked_ip(ip):
+        raise ValueError(f"video URL IP {host!r} is private or non-global (SSRF protection)")
+    return cleaned
+
+
 def is_url(source: str) -> bool:
-    if not source or source.startswith("-"):
+    try:
+        validate_video_url(source)
+        return True
+    except ValueError:
         return False
-    parsed = urlparse(source.strip())
-    return parsed.scheme in ("http", "https") and bool(parsed.netloc)
 
 
 def youtube_id(source: str | None) -> str | None:
@@ -511,9 +626,7 @@ class VideoQueue:
         title: str = "",
         channel: str = "",
     ) -> QueueItem:
-        url = url.strip()
-        if not is_url(url):
-            raise ValueError(f"video_url capture requires a valid http(s) URL, got {url!r}")
+        url = validate_video_url(url)
         if depth not in ("skim", "watch", "deep"):
             raise ValueError(f"depth must be skim, watch, or deep; got {depth!r}")
         vid = video_id_for(url, {})
@@ -910,7 +1023,12 @@ class VideoMemoryService:
         if not caller.owner:
             raise PermissionError("video watch pipeline is owner-only (R25)")
 
-        source_is_url = is_url(source)
+        stripped_source = (source or "").strip()
+        if _has_uri_scheme(stripped_source):
+            source = validate_video_url(stripped_source)
+            source_is_url = True
+        else:
+            source_is_url = False
         chosen_depth: Depth = depth or ("skim" if source_is_url else "watch")
         if chosen_depth not in ("skim", "watch", "deep"):
             raise ValueError(f"depth must be skim, watch, or deep; got {chosen_depth!r}")
