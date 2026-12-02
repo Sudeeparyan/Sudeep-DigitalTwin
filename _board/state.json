@@ -159,82 +159,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-SIM-003",
-   "app": "SDT",
-   "title": "Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012)",
-   "brief": "docs/plans/briefs/SDT-SIM-003.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-SIM-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:3"
-   ],
-   "touches": [
-    "services/jarvis-core/app/simulation/council"
-   ],
-   "ms": "SDT-M2",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-AVT-001",
-   "app": "SDT",
-   "title": "Build the chosen likeness pipeline",
-   "brief": "docs/plans/briefs/SDT-AVT-001.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-IMG-001",
-    "SDT-WLD-001"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "apps/world/tools/blender/sudeep",
-    "apps/world/public/avatars/sudeep.vrm",
-    "apps/world/src/world/protagonist"
-   ],
-   "ms": "SDT-M3",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-BLD-001",
-   "app": "SDT",
-   "title": "5 robot rigs with state animations",
-   "brief": "docs/plans/briefs/SDT-BLD-001.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-IMG-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:4"
-   ],
-   "touches": [
-    "apps/world/tools/blender/robots",
-    "apps/world/public/avatars/robots"
-   ],
-   "ms": "SDT-M3",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-AVT-002",
    "app": "SDT",
    "title": "Robot crew runtime driven by board + OpenJarvis telemetry",
@@ -250,31 +174,6 @@
    ],
    "touches": [
     "apps/world/src/world/agents"
-   ],
-   "ms": "SDT-M3",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-BLD-003",
-   "app": "SDT",
-   "title": "Robot Factory parts kit (13 §3.2, ADR-013)",
-   "brief": "docs/plans/briefs/SDT-BLD-003.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-IMG-001"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:4"
-   ],
-   "touches": [
-    "apps/world/tools/blender/robot-factory",
-    "apps/world/public/models/robot-factory"
    ],
    "ms": "SDT-M3",
    "branch": null,
@@ -677,30 +576,6 @@
    ],
    "touches": [],
    "ms": "SDT-M5",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-JRV-004",
-   "app": "SDT",
-   "title": "24/7 Goal-GPS daemon",
-   "brief": "docs/plans/briefs/SDT-JRV-004.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-SIM-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "services/jarvis-core/app/daemon"
-   ],
-   "ms": "SDT-M6",
    "branch": null,
    "note": null,
    "claim": 0,
@@ -1130,6 +1005,46 @@
  ],
  "done": [
   {
+   "id": "SDT-AVT-001",
+   "app": "SDT",
+   "title": "Build the chosen likeness pipeline",
+   "by": "claude",
+   "finished": "2026-12-02 00:05",
+   "result": "merged: Merged task/SDT-AVT-001: Pipeline B+E sudeep.vrm (22 bones, 18 expressions, 2 mats, 627 KB) + protagonist runtime; 2 pytest + 3 Vitest PASS"
+  },
+  {
+   "id": "SDT-BLD-003",
+   "app": "SDT",
+   "title": "Robot Factory parts kit (13 §3.2, ADR-013)",
+   "by": "gemini",
+   "finished": "2026-12-02 00:05",
+   "result": "merged: Merged lane/gemini/SDT-BLD-003: 15-part + combined Robot Factory glb kit (1 shared PBR atlas, 481 KB); 3/3 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-BLD-001",
+   "app": "SDT",
+   "title": "5 robot rigs with state animations",
+   "by": "gemini",
+   "finished": "2026-12-02 00:05",
+   "result": "merged: Merged lane/gemini/SDT-BLD-001: 5 stylized non-human hero robot glb rigs (4950 tris, 604 KB, 1 mat each); 3/3 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-JRV-004",
+   "app": "SDT",
+   "title": "24/7 Goal-GPS daemon",
+   "by": "claude",
+   "finished": "2026-12-02 00:05",
+   "result": "merged: Merged task/SDT-JRV-004: 24/7 Goal-GPS daemon + 7-day simulated-clock drift test; 5/5 pytest, privacy-scan PASS"
+  },
+  {
+   "id": "SDT-SIM-003",
+   "app": "SDT",
+   "title": "Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012)",
+   "by": "claude",
+   "finished": "2026-12-02 00:05",
+   "result": "merged: Merged task/SDT-SIM-003: multi-tier Council mode, seeded runs, sdt.machine-events/1 exporter; 13/13 pytest, privacy-scan PASS"
+  },
+  {
    "id": "SDT-GEN-004",
    "app": "SDT",
    "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
@@ -1482,14 +1397,14 @@
    "app": "SDT",
    "title": "Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat)",
    "state": "open",
-   "done": 11
+   "done": 12
   },
   {
    "id": "SDT-M3",
    "app": "SDT",
    "title": "Sprint 3: Your photo-based avatar + 5 robot agents",
    "state": "open",
-   "done": 2
+   "done": 5
   },
   {
    "id": "SDT-M4",
@@ -1510,7 +1425,7 @@
    "app": "SDT",
    "title": "Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World",
    "state": "open",
-   "done": 1
+   "done": 2
   },
   {
    "id": "SDT-M7",
@@ -1539,5 +1454,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "018fd9c2bb1c592d44d778537488dd72f158cd9786c5aafd775ec45b9d5870b9"
+ "render_hash": "70c893e9deb9045018a21ba7d00949d200daf9c31bbf9d9d65090b7ffd740047"
 }
