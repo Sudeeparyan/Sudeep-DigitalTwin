@@ -1,0 +1,252 @@
+/* Mobile PUBG / Free-Fire touch controls overlay (SDT-MOB-001; docs/plans/03 §2).
+ * Palette: Deep Space Slate & Telemetry Cyan (WCAG 2.1 AA >= 4.5:1 on every label).
+ * Touch target floor: >= 48px on all mobile action controls (>= 56px primary Jump). */
+
+.mth-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 24;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  padding:
+    env(safe-area-inset-top, 0px)
+    env(safe-area-inset-right, 0px)
+    env(safe-area-inset-bottom, 0px)
+    env(safe-area-inset-left, 0px);
+}
+
+/* Floating left thumbstick visuals (non-interactive overlay driven by canvas pointer events) */
+.mth-stick-base {
+  position: fixed;
+  border-radius: 50%;
+  border: 2px solid rgba(94, 234, 212, 0.72);
+  background: rgba(11, 17, 32, 0.78);
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.9), 0 6px 20px rgba(8, 13, 26, 0.55);
+  pointer-events: none;
+}
+
+.mth-stick-base--locked {
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+  box-shadow: 0 0 0 2px rgba(103, 232, 249, 0.35), 0 6px 22px rgba(8, 13, 26, 0.65);
+}
+
+.mth-stick-knob {
+  position: fixed;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--sdt-accent-teal-strong, #0f766e);
+  border: 2px solid var(--sdt-accent-teal, #5eead4);
+  box-shadow: 0 4px 12px rgba(8, 13, 26, 0.6);
+  pointer-events: none;
+}
+
+.mth-stick-knob--locked {
+  background: #0e7490;
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+}
+
+/* Sprint-lock chevron indicator floating above the left thumbstick */
+.mth-sprint-chevron {
+  position: fixed;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--sdt-radius-pill, 999px);
+  background: rgba(17, 26, 46, 0.94);
+  border: 1px solid var(--sdt-border-strong, #334155);
+  color: var(--sdt-text-secondary, #cbd5e1);
+  font-family: var(--sdt-font-sans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: border-color var(--sdt-duration-fast, 120ms) ease, color var(--sdt-duration-fast, 120ms) ease;
+}
+
+.mth-sprint-chevron--active {
+  background: var(--sdt-accent-teal-strong, #0f766e);
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+  color: var(--sdt-text-primary, #f8fafc);
+  animation: mth-lock-pulse 1.4s ease-in-out infinite;
+}
+
+/* Auto-sprint latch cancel pill shown when left thumb is released while locked */
+.mth-sprint-lock-btn {
+  position: fixed;
+  left: max(16px, env(safe-area-inset-left, 16px));
+  bottom: calc(max(24px, env(safe-area-inset-bottom, 24px)) + 16px);
+  min-width: 124px;
+  min-height: 48px;
+  padding: 0 14px;
+  border-radius: var(--sdt-radius-pill, 999px);
+  border: 2px solid var(--sdt-accent-cyan, #67e8f9);
+  background: var(--sdt-accent-teal-strong, #0f766e);
+  color: var(--sdt-text-primary, #f8fafc);
+  font-family: var(--sdt-font-sans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: 0 6px 18px rgba(8, 13, 26, 0.55);
+}
+
+.mth-sprint-lock-btn:focus-visible {
+  outline: 2px solid var(--sdt-focus-ring, #5eead4);
+  outline-offset: 2px;
+}
+
+/* Ergonomic right-thumb action arc buttons (>= 48px floor, >= 56px primary Jump) */
+.mth-action-btn {
+  position: fixed;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--sdt-border-strong, #334155);
+  background: rgba(17, 26, 46, 0.92);
+  color: var(--sdt-text-primary, #f8fafc);
+  font-family: var(--sdt-font-sans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: 0 6px 16px rgba(8, 13, 26, 0.55);
+  transition:
+    transform var(--sdt-duration-fast, 120ms) ease,
+    background-color var(--sdt-duration-fast, 120ms) ease,
+    border-color var(--sdt-duration-fast, 120ms) ease;
+}
+
+.mth-action-btn--primary {
+  min-width: 56px;
+  min-height: 56px;
+  border-color: var(--sdt-accent-teal, #5eead4);
+  background: var(--sdt-surface, #111a2e);
+  font-size: 12px;
+}
+
+.mth-action-btn--active {
+  background: var(--sdt-accent-teal-strong, #0f766e);
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+  color: var(--sdt-text-primary, #f8fafc);
+}
+
+.mth-action-btn--pressed {
+  transform: scale(0.94);
+  background: var(--sdt-accent-teal-hover, #115e59);
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+}
+
+.mth-action-btn--context {
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+  box-shadow: 0 0 0 2px rgba(103, 232, 249, 0.3), 0 6px 18px rgba(8, 13, 26, 0.6);
+}
+
+.mth-action-btn:focus-visible {
+  outline: 2px solid var(--sdt-focus-ring, #5eead4);
+  outline-offset: 2px;
+}
+
+/* Subtle Gyroscope toggle pill positioned cleanly above the thumb arc */
+.mth-gyro-btn {
+  position: fixed;
+  min-width: 84px;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: var(--sdt-radius-pill, 999px);
+  border: 1px solid var(--sdt-border-strong, #334155);
+  background: rgba(17, 26, 46, 0.92);
+  color: var(--sdt-text-body, #e2e8f0);
+  font-family: var(--sdt-font-sans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: 0 4px 12px rgba(8, 13, 26, 0.45);
+  transition: background-color var(--sdt-duration-fast, 120ms) ease, border-color var(--sdt-duration-fast, 120ms) ease;
+}
+
+.mth-gyro-btn--on {
+  background: var(--sdt-accent-teal-strong, #0f766e);
+  border-color: var(--sdt-accent-cyan, #67e8f9);
+  color: var(--sdt-text-primary, #f8fafc);
+}
+
+.mth-gyro-btn:focus-visible {
+  outline: 2px solid var(--sdt-focus-ring, #5eead4);
+  outline-offset: 2px;
+}
+
+/* Decorative icons and labels inside controls (non-interactive) */
+.mth-glyph-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.mth-label-text {
+  line-height: 1.1;
+  pointer-events: none;
+}
+
+.mth-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sdt-text-muted, #94a3b8);
+  pointer-events: none;
+}
+
+.mth-status-dot--on {
+  background: var(--sdt-status-ok, #34d399);
+}
+
+@keyframes mth-lock-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(103, 232, 249, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(103, 232, 249, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mth-sprint-chevron--active {
+    animation: none;
+  }
+
+  .mth-sprint-chevron,
+  .mth-action-btn,
+  .mth-gyro-btn {
+    transition: none;
+  }
+
+  .mth-action-btn--pressed {
+    transform: none;
+  }
+}
