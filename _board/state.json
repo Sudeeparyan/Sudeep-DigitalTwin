@@ -181,78 +181,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-QA-004",
-   "app": "SDT",
-   "title": "Full regression",
-   "brief": "docs/plans/briefs/SDT-QA-004.md",
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-MOB-003"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:3"
-   ],
-   "touches": [
-    "apps/world/tests/e2e-world.spec.ts"
-   ],
-   "ms": "SDT-M7",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-GEN-002",
-   "app": "SDT",
-   "title": "YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing",
-   "brief": "docs/plans/briefs/SDT-GEN-002.md",
-   "for": "gemini",
-   "state": "todo",
-   "needs": [
-    "SDT-QA-004"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "docs/showcase"
-   ],
-   "ms": "SDT-M7",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-OPS-006",
-   "app": "SDT",
-   "title": "Production deploy after owner sign-off (Q9)",
-   "brief": "docs/plans/briefs/SDT-OPS-006.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-QA-004"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:2"
-   ],
-   "touches": [
-    ".github/workflows/deploy-prod.yml"
-   ],
-   "ms": "SDT-M7",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-OWN-004",
    "app": "SDT",
    "title": "Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8)",
@@ -275,6 +203,30 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-OPS-006",
+   "app": "SDT",
+   "title": "Production deploy after owner sign-off (Q9)",
+   "by": "claude",
+   "finished": "2026-12-02 21:26",
+   "result": "merged: Q9 manual production deploy workflow (APPROVE-PROD + environment:production) and root README verified"
+  },
+  {
+   "id": "SDT-GEN-002",
+   "app": "SDT",
+   "title": "YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing",
+   "by": "gemini",
+   "finished": "2026-12-02 21:26",
+   "result": "merged: YouTube launch script, 5 hooks, 3 Shorts storyboards, and Brag Studio shot-list.json verified (0 privacy findings)"
+  },
+  {
+   "id": "SDT-QA-004",
+   "app": "SDT",
+   "title": "Full regression",
+   "by": "sonnet",
+   "finished": "2026-12-02 21:26",
+   "result": "merged: Full E2E green across 3 viewports, 8 zones, 5 HUD drawers, Runner, 60/60 capture, /#portfolio, /#hub with 0 errors"
+  },
   {
    "id": "SDT-MOB-003",
    "app": "SDT",
@@ -796,28 +748,28 @@
    "id": "SDT-M1",
    "app": "SDT",
    "title": "Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D)",
-   "state": "open",
+   "state": "done",
    "done": 14
   },
   {
    "id": "SDT-M2",
    "app": "SDT",
    "title": "Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat)",
-   "state": "open",
+   "state": "done",
    "done": 12
   },
   {
    "id": "SDT-M3",
    "app": "SDT",
    "title": "Sprint 3: Your photo-based avatar + 5 robot agents",
-   "state": "open",
+   "state": "done",
    "done": 7
   },
   {
    "id": "SDT-M4",
    "app": "SDT",
    "title": "Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy",
-   "state": "open",
+   "state": "done",
    "done": 14
   },
   {
@@ -831,15 +783,15 @@
    "id": "SDT-M6",
    "app": "SDT",
    "title": "Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World",
-   "state": "open",
+   "state": "done",
    "done": 10
   },
   {
    "id": "SDT-M7",
    "app": "SDT",
    "title": "Sprint 7: iOS/Android app, full regression, launch",
-   "state": "open",
-   "done": 2
+   "state": "done",
+   "done": 5
   }
  ],
  "counters": {
@@ -861,5 +813,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "dd1ed12ae566f546d0f0bd6a12a79bb019a8cc3a382b864c23dd88bc4dd8cf67"
+ "render_hash": "67dc9d9ab13dd473642c501eb944ea94669fc9e52df74d5def16141d118997e9"
 }

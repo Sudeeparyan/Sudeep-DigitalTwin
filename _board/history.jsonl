@@ -438,3 +438,16 @@
 {"t": "2026-12-02 21:16", "who": "claude", "what": "review SDT-QA-002 merged", "result": "SDT-QA-002 merged"}
 {"t": "2026-12-02 21:16", "who": "claude", "what": "set SDT-MOB-003", "result": "SDT-MOB-003: state=review"}
 {"t": "2026-12-02 21:16", "who": "claude", "what": "review SDT-MOB-003 merged", "result": "SDT-MOB-003 merged"}
+{"t": "2026-12-02 21:26", "who": "claude", "what": "set SDT-QA-004", "result": "SDT-QA-004: state=review"}
+{"t": "2026-12-02 21:26", "who": "claude", "what": "review SDT-QA-004 merged", "result": "SDT-QA-004 merged"}
+{"t": "2026-12-02 21:26", "who": "claude", "what": "set SDT-GEN-002", "result": "SDT-GEN-002: state=review"}
+{"t": "2026-12-02 21:26", "who": "claude", "what": "review SDT-GEN-002 merged", "result": "SDT-GEN-002 merged"}
+{"t": "2026-12-02 21:26", "who": "claude", "what": "set SDT-OPS-006", "result": "SDT-OPS-006: state=review"}
+{"t": "2026-12-02 21:26", "who": "claude", "what": "review SDT-OPS-006 merged", "result": "SDT-OPS-006 merged"}
+{"t": "2026-12-02 21:27", "who": "board.py", "what": "refresh", "result": "refreshed"}
+{"t": "2026-12-02 21:27", "who": "claude", "what": "milestone SDT-M1", "result": "milestone SDT-M1: Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) (done)"}
+{"t": "2026-12-02 21:27", "who": "claude", "what": "milestone SDT-M2", "result": "milestone SDT-M2: Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) (done)"}
+{"t": "2026-12-02 21:27", "who": "claude", "what": "milestone SDT-M3", "result": "milestone SDT-M3: Sprint 3: Your photo-based avatar + 5 robot agents (done)"}
+{"t": "2026-12-02 21:27", "who": "claude", "what": "milestone SDT-M4", "result": "milestone SDT-M4: Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy (done)"}
+{"t": "2026-12-02 21:27", "who": "claude", "what": "milestone SDT-M6", "result": "milestone SDT-M6: Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World (done)"}
+{"t": "2026-12-02 21:27", "who": "claude", "what": "milestone SDT-M7", "result": "milestone SDT-M7: Sprint 7: iOS/Android app, full regression, launch (done)"}
