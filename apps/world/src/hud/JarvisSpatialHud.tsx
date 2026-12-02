@@ -130,9 +130,19 @@ export function JarvisSpatialHud({
     dispatch({ type: "SET_ACTIVE_ZONE", zone: activeZone });
   }, [activeZone]);
 
-  // Connect WebSocket client while drawer/embedded panel is open
+  // Connect WebSocket client while drawer/embedded panel is open when a live backend URL or client is configured.
+  // In static visitor deploys (Q8 Option A, no VITE_JARVIS_WS_URL), stay cleanly in local offline fallback with zero network errors.
+  const hasLiveBackend = Boolean(
+    providedClient ||
+      wsUrl ||
+      (typeof import.meta !== "undefined" && import.meta.env?.VITE_JARVIS_WS_URL),
+  );
   useEffect(() => {
     if (!isOpen) return;
+    if (!hasLiveBackend) {
+      dispatch({ type: "SET_CONNECTION_STATE", connectionState: "offline_fallback" });
+      return;
+    }
     client.connect(
       (frame) => dispatch({ type: "RECEIVE_WS_FRAME", frame }),
       (connectionState) => dispatch({ type: "SET_CONNECTION_STATE", connectionState }),
@@ -140,7 +150,7 @@ export function JarvisSpatialHud({
     return () => {
       client.disconnect();
     };
-  }, [client, isOpen]);
+  }, [client, isOpen, hasLiveBackend]);
 
   // 60 Hz viseme playback clock while timeline is active
   const lastFrameRef = useRef<number | null>(null);
