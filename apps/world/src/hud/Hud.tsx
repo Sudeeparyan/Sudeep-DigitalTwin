@@ -7,6 +7,7 @@ import { labelStore, type Label } from "../world/Probe";
 import { worldState } from "../world/worldState";
 import { MemoryCinemaPanel } from "./memory-cinema";
 import { TwinPanel } from "./twin";
+import { WorkforcePanel } from "./Workforce";
 
 function useStick() {
   const [stick, setStick] = useState(router.stick);
@@ -34,6 +35,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
   const [sprint, setSprint] = useState(input.touchSprint);
   const [twinOpen, setTwinOpen] = useState(false);
   const [cinemaOpen, setCinemaOpen] = useState(false);
+  const [workforceOpen, setWorkforceOpen] = useState(false);
   const touch = isTouch();
 
   useEffect(() => {
@@ -52,7 +54,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setCinemaOpen(false); setTwinOpen((v) => !v); }}
+          onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setTwinOpen((v) => !v); }}
           aria-expanded={twinOpen}
           aria-label="Open Jarvis Twin and Simulation panel"
         >
@@ -61,11 +63,20 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen((v) => !v); }}
+          onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setCinemaOpen((v) => !v); }}
           aria-expanded={cinemaOpen}
           aria-label="Open Learning Log and Memory Cinema"
         >
           Cinema
+        </button>
+        <button
+          type="button"
+          className="hud-look"
+          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen((v) => !v); }}
+          aria-expanded={workforceOpen}
+          aria-label="Open Agent Workforce and Approval Tray"
+        >
+          Workforce
         </button>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#portfolio`}>2D Portfolio</a>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
@@ -75,6 +86,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
       </div>
       <TwinPanel open={twinOpen} onOpenChange={setTwinOpen} variant="drawer" showLauncher={false} />
       <MemoryCinemaPanel open={cinemaOpen} onOpenChange={setCinemaOpen} variant="drawer" showLauncher={false} />
+      <WorkforcePanel open={workforceOpen} onOpenChange={setWorkforceOpen} variant="drawer" showLauncher={false} />
       <p className="hud-hint">
         {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
       </p>

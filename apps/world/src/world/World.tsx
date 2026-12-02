@@ -2,11 +2,18 @@ import { Canvas } from "@react-three/fiber";
 import { useEffect, useRef } from "react";
 import { installInput } from "../core/input";
 import type { WorldRepo } from "../domain/repos";
+import { HeroRobots } from "./agents";
 import { Nexus } from "./Nexus";
 import { Player } from "./Player";
 import { Probe } from "./Probe";
 import { RepoIslands } from "./RepoIslands";
 import { Sky } from "./Sky";
+import { RepoArchipelago } from "./zones/archipelago";
+import { ChronoMirrorChamber } from "./zones/chrono";
+import { FutureHorizon, SkillForge } from "./zones/forge";
+import { CommandNexus } from "./zones/nexus";
+import { CareerOdyssey } from "./zones/odyssey";
+import { AgentOffice } from "./zones/office";
 
 export function World({ repos, avatarUrl }: { repos: readonly WorldRepo[]; avatarUrl: string }) {
   const surface = useRef<HTMLDivElement>(null);
@@ -20,7 +27,15 @@ export function World({ repos, avatarUrl }: { repos: readonly WorldRepo[]; avata
       >
         <Sky />
         <Nexus />
+        <CommandNexus />
+        <HeroRobots visibilityMode="public" />
+        <CareerOdyssey />
         <RepoIslands repos={repos} />
+        <RepoArchipelago repos={repos} />
+        <SkillForge />
+        <FutureHorizon />
+        <ChronoMirrorChamber />
+        <AgentOffice visibilityMode="public" />
         <Player avatarUrl={avatarUrl} />
         <Probe repos={repos} />
       </Canvas>
