@@ -335,7 +335,7 @@ def parse_cli_list(text: str) -> tuple[int | None, list[str]]:
     """Names from `skills add <path> --list`: lines like '│    <name>' (descriptions are indented further)."""
     clean = re.sub(r"\x1b\[[0-9;?]*[A-Za-z]", "", text)
     found = re.search(r"Found (\d+) skills?", clean)
-    names = re.findall(r"^│ {4}([a-z0-9][a-z0-9._-]*)\s*$", clean, re.M)
+    names = re.findall(r"^[│|] {4}([a-z0-9][a-z0-9._-]*)\s*$", clean, re.M)
     return (int(found.group(1)) if found else None), sorted(set(names))
 
 
