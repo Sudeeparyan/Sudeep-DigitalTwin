@@ -390,3 +390,9 @@
 {"t": "2026-12-02 00:24", "who": "claude", "what": "review SDT-UI-006 merged", "result": "SDT-UI-006 merged"}
 {"t": "2026-12-02 00:24", "who": "claude", "what": "set SDT-UI-007", "result": "SDT-UI-007: state=review"}
 {"t": "2026-12-02 00:24", "who": "claude", "what": "review SDT-UI-007 merged", "result": "SDT-UI-007 merged"}
+{"t": "2026-12-02 00:38", "who": "claude", "what": "set SDT-AVT-002", "result": "SDT-AVT-002: state=review"}
+{"t": "2026-12-02 00:38", "who": "claude", "what": "review SDT-AVT-002 merged", "result": "SDT-AVT-002 merged"}
+{"t": "2026-12-02 00:38", "who": "claude", "what": "set SDT-AVT-003", "result": "SDT-AVT-003: state=review"}
+{"t": "2026-12-02 00:38", "who": "claude", "what": "review SDT-AVT-003 merged", "result": "SDT-AVT-003 merged"}
+{"t": "2026-12-02 00:38", "who": "claude", "what": "set SDT-JRV-007", "result": "SDT-JRV-007: state=review"}
+{"t": "2026-12-02 00:38", "who": "claude", "what": "review SDT-JRV-007 merged", "result": "SDT-JRV-007 merged"}
