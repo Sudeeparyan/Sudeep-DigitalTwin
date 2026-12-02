@@ -159,30 +159,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-QA-002",
-   "app": "SDT",
-   "title": "Multi-touch and swipe regression suite",
-   "brief": "docs/plans/briefs/SDT-QA-002.md",
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-MOB-002"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "apps/world/scripts/e2e-mobile.mjs"
-   ],
-   "ms": "SDT-M5",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-OWN-002",
    "app": "SDT",
    "title": "Real-phone playtest (mid-range Android + iPhone)",
@@ -198,31 +174,6 @@
    ],
    "touches": [],
    "ms": "SDT-M5",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-MOB-003",
-   "app": "SDT",
-   "title": "Capacitor 7 iOS/Android",
-   "brief": "docs/plans/briefs/SDT-MOB-003.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-MOB-002",
-    "SDT-PRV-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:4"
-   ],
-   "touches": [
-    "apps/mobile"
-   ],
-   "ms": "SDT-M7",
    "branch": null,
    "note": null,
    "claim": 0,
@@ -324,6 +275,22 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-MOB-003",
+   "app": "SDT",
+   "title": "Capacitor 7 iOS/Android",
+   "by": "claude",
+   "finished": "2026-12-02 21:16",
+   "result": "merged: Capacitor 7 shell, SW privacy tests, native bridge, Android CI YAML, and 390x844 WebView vault unlock/reseal E2E all green (6/6)"
+  },
+  {
+   "id": "SDT-QA-002",
+   "app": "SDT",
+   "title": "Multi-touch and swipe regression suite",
+   "by": "sonnet",
+   "finished": "2026-12-02 21:16",
+   "result": "merged: 42/42 mobile E2E assertions green on 390x844 and 844x390 (0 errors, <100 draw calls)"
+  },
   {
    "id": "SDT-QA-003",
    "app": "SDT",
@@ -858,7 +825,7 @@
    "app": "SDT",
    "title": "Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone",
    "state": "open",
-   "done": 4
+   "done": 5
   },
   {
    "id": "SDT-M6",
@@ -872,7 +839,7 @@
    "app": "SDT",
    "title": "Sprint 7: iOS/Android app, full regression, launch",
    "state": "open",
-   "done": 1
+   "done": 2
   }
  ],
  "counters": {
@@ -894,5 +861,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "9e54e6fc3d726529d9cdf7be63b8e987eda6f35d90cef411119521f4fba5effe"
+ "render_hash": "dd1ed12ae566f546d0f0bd6a12a79bb019a8cc3a382b864c23dd88bc4dd8cf67"
 }

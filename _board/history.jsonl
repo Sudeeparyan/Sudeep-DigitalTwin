@@ -434,3 +434,7 @@
 {"t": "2026-12-02 20:56", "who": "claude", "what": "review SDT-JRV-005 merged", "result": "SDT-JRV-005 merged"}
 {"t": "2026-12-02 20:56", "who": "claude", "what": "set SDT-QA-003", "result": "SDT-QA-003: state=review"}
 {"t": "2026-12-02 20:56", "who": "claude", "what": "review SDT-QA-003 merged", "result": "SDT-QA-003 merged"}
+{"t": "2026-12-02 21:16", "who": "claude", "what": "set SDT-QA-002", "result": "SDT-QA-002: state=review"}
+{"t": "2026-12-02 21:16", "who": "claude", "what": "review SDT-QA-002 merged", "result": "SDT-QA-002 merged"}
+{"t": "2026-12-02 21:16", "who": "claude", "what": "set SDT-MOB-003", "result": "SDT-MOB-003: state=review"}
+{"t": "2026-12-02 21:16", "who": "claude", "what": "review SDT-MOB-003 merged", "result": "SDT-MOB-003 merged"}
