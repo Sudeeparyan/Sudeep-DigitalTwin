@@ -1,0 +1,273 @@
+# Owner-gated Preview Deploy (SDT-OPS-005; ADR-003, Q8, Q9, AGENTS.md R16, R21, R26).
+# Triggered strictly via manual workflow_dispatch — NEVER auto-deploys on push or pull_request.
+name: deploy-preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_host:
+        description: "Static preview hosting target (ADR-003 / Q8)"
+        required: true
+        default: "github-pages"
+        type: choice
+        options:
+          - github-pages
+          - cloudflare-pages
+          - vercel
+      dry_run:
+        description: "Build, run all verification gates, and upload preview artifact without publishing externally"
+        required: true
+        default: true
+        type: boolean
+
+# Least-privilege default; deploy-preview elevates strictly to pages:write + id-token:write behind environment:preview.
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-preview-${{ inputs.target_host }}
+  cancel-in-progress: false
+
+jobs:
+  verify-and-build:
+    name: pre-deploy gates & static build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+
+      - uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Gate 1 — install dependencies & verify workspaces (tsc, vitest, vite build, codegen:check)
+        run: |
+          npm ci --no-audit --no-fund
+          npm run verify
+
+      - name: Gate 2 — privacy scan hard gate on apps/world/dist (AGENTS.md R16, R21)
+        run: npm run privacy:scan -- apps/world/dist
+
+      - name: Gate 3 — UI quality static gate (WCAG 2.1 AA contrast + anti-slop)
+        run: node apps/world/scripts/ui-quality.mjs --static-only
+
+      - name: Gate 4 — Agent Hub audit & catalog freshness (ADR-016, R26)
+        env:
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        run: |
+          uv run --quiet tools/agent-hub/hub.py audit
+          uv run --quiet tools/agent-hub/hub.py build --check
+
+      - name: Gate 5 — post-build smoke check (index.html, assets, zero env/vault/symlink artifacts)
+        shell: bash
+        run: |
+          set -euo pipefail
+          DIST="apps/world/dist"
+
+          if [[ ! -s "${DIST}/index.html" ]]; then
+            echo "::error::Post-build smoke check failed: ${DIST}/index.html is missing or empty."
+            exit 1
+          fi
+
+          if ! grep -q 'id="root"' "${DIST}/index.html"; then
+            echo "::error::Post-build smoke check failed: ${DIST}/index.html does not contain root mount."
+            exit 1
+          fi
+
+          JS_COUNT=$(find "${DIST}/assets" -type f -name '*.js' 2>/dev/null | wc -l)
+          if [[ "${JS_COUNT}" -lt 1 ]]; then
+            echo "::error::Post-build smoke check failed: no compiled JS bundle found under ${DIST}/assets."
+            exit 1
+          fi
+
+          # Fail if any symlink, .env file, key/cert file, vault shard, or private directory slipped into dist.
+          PV="private""_vault"
+          PI="private""_inputs"
+          EC="example""_code"
+          FORBIDDEN=$(find "${DIST}" \( \
+            -type l \
+            -o -iname '.env*' \
+            -o -iname '*.pem' \
+            -o -iname '*.key' \
+            -o -iname '*.p12' \
+            -o -iname '*.pfx' \
+            -o -iname '*.sdtvault' \
+            -o -iname '*.sdtshard' \
+            -o -iname 'keyring.json' \
+            -o -iname '*.sqlite' \
+            -o -iname '*.sqlite3' \
+            -o -iname "*${PV}*" \
+            -o -iname "*${PI}*" \
+            -o -iname "*${EC}*" \
+          \) -print)
+
+          if [[ -n "${FORBIDDEN}" ]]; then
+            echo "::error::Post-build smoke check failed: forbidden artifacts detected in ${DIST}:"
+            echo "${FORBIDDEN}"
+            exit 1
+          fi
+
+          FILE_COUNT=$(find "${DIST}" -type f | wc -l)
+          echo "Post-build smoke check PASS: ${DIST}/index.html present, ${JS_COUNT} JS bundle(s), ${FILE_COUNT} total file(s), 0 forbidden artifacts."
+
+      - name: Upload verified preview bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-dist-${{ github.run_id }}
+          path: apps/world/dist
+          retention-days: 7
+          if-no-files-found: error
+          include-hidden-files: true
+
+      - name: Record dry-run summary
+        if: ${{ inputs.dry_run }}
+        shell: bash
+        run: |
+          {
+            echo "## Preview Deploy Dry-Run Complete"
+            echo ""
+            echo "- **Target host:** \`${{ inputs.target_host }}\`"
+            echo "- **Dry run:** \`true\` (external hosting was NOT touched)"
+            echo "- **Commit:** \`${GITHUB_SHA}\`"
+            echo "- **Verified artifact:** \`preview-dist-${GITHUB_RUN_ID}\`"
+            echo "- **Gates passed:** \`npm run verify\`, \`privacy:scan\`, \`ui-quality --static-only\`, \`hub.py audit + build --check\`, post-build smoke check"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+  deploy-preview:
+    name: publish preview (${{ inputs.target_host }})
+    needs: verify-and-build
+    if: ${{ !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    # Owner approval gate (Q9): configure required reviewers on GitHub Environment "preview".
+    environment:
+      name: preview
+      url: ${{ steps.deploy_summary.outputs.preview_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Download verified preview bundle artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: preview-dist-${{ github.run_id }}
+          path: apps/world/dist
+
+      - name: Defense-in-depth re-verify privacy scan & index.html before external publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s apps/world/dist/index.html
+          node scripts/privacy-scan.mjs apps/world/dist
+
+      # --- Target 1: GitHub Pages (ADR-003 Option A default) ---
+      - name: Configure GitHub Pages
+        if: ${{ inputs.target_host == 'github-pages' }}
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        if: ${{ inputs.target_host == 'github-pages' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/world/dist
+
+      - name: Deploy to GitHub Pages
+        id: deploy_gh_pages
+        if: ${{ inputs.target_host == 'github-pages' }}
+        uses: actions/deploy-pages@v4
+
+      # --- Target 2: Cloudflare Pages ---
+      - name: Deploy preview to Cloudflare Pages
+        id: deploy_cf_pages
+        if: ${{ inputs.target_host == 'cloudflare-pages' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT || secrets.CLOUDFLARE_PAGES_PROJECT }}
+          WRANGLER_SEND_METRICS: "false"
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${CLOUDFLARE_API_TOKEN}" || -z "${CLOUDFLARE_ACCOUNT_ID}" || -z "${CLOUDFLARE_PAGES_PROJECT}" ]]; then
+            echo "::error::Missing Cloudflare Pages configuration in GitHub Environment 'preview' (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_PAGES_PROJECT). See docs/runbooks/deploy.md."
+            exit 1
+          fi
+          BRANCH_ALIAS="preview-${GITHUB_SHA::8}"
+          OUT=$(npx --yes wrangler@3.114.17 pages deploy apps/world/dist \
+            --project-name "${CLOUDFLARE_PAGES_PROJECT}" \
+            --branch "${BRANCH_ALIAS}" \
+            --commit-dirty=false 2>&1)
+          echo "${OUT}"
+          URL=$(printf '%s\n' "${OUT}" | grep -Eo 'https://[A-Za-z0-9._-]+\.pages\.dev' | tail -n 1 || true)
+          echo "preview_url=${URL}" >> "${GITHUB_OUTPUT}"
+
+      # --- Target 3: Vercel (Preview deployment only — never --prod) ---
+      - name: Deploy preview to Vercel
+        id: deploy_vercel
+        if: ${{ inputs.target_host == 'vercel' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TELEMETRY_DISABLED: "1"
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${VERCEL_TOKEN}" || -z "${VERCEL_ORG_ID}" || -z "${VERCEL_PROJECT_ID}" ]]; then
+            echo "::error::Missing Vercel configuration in GitHub Environment 'preview' (VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID). See docs/runbooks/deploy.md."
+            exit 1
+          fi
+          OUT=$(npx --yes vercel@41.4.0 deploy apps/world/dist --yes --token "${VERCEL_TOKEN}" 2>&1)
+          echo "${OUT}"
+          URL=$(printf '%s\n' "${OUT}" | grep -Eo 'https://[A-Za-z0-9._-]+\.vercel\.app' | tail -n 1 || true)
+          echo "preview_url=${URL}" >> "${GITHUB_OUTPUT}"
+
+      - name: Publish preview summary
+        id: deploy_summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${{ inputs.target_host }}" in
+            github-pages)
+              URL="${{ steps.deploy_gh_pages.outputs.page_url }}"
+              ;;
+            cloudflare-pages)
+              URL="${{ steps.deploy_cf_pages.outputs.preview_url }}"
+              ;;
+            vercel)
+              URL="${{ steps.deploy_vercel.outputs.preview_url }}"
+              ;;
+            *)
+              echo "::error::Unsupported target_host: ${{ inputs.target_host }}"
+              exit 1
+              ;;
+          esac
+          echo "preview_url=${URL}" >> "${GITHUB_OUTPUT}"
+          {
+            echo "## Preview Deployment Published"
+            echo ""
+            echo "- **Target host:** \`${{ inputs.target_host }}\`"
+            echo "- **Preview URL:** ${URL:-"(see host step logs)"}"
+            echo "- **Commit:** \`${GITHUB_SHA}\`"
+            echo "- **Owner gate:** GitHub Environment \`preview\` approved"
+            echo "- **Privacy scan:** PASS (pre-upload & pre-publish)"
+          } >> "${GITHUB_STEP_SUMMARY}"
