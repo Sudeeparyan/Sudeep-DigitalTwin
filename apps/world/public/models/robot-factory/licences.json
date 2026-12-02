@@ -1,0 +1,178 @@
+[
+  {
+    "path": "models/robot-factory/chassis-orb.glb",
+    "title": "Orbital Astrolabe & Dual-Gyro Drone Chassis",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 33360,
+    "sha256": "be4389bbb1cdb75ea9755c6615fa2a54b032fe0281e2ca96cf23bd7f6b0923c4"
+  },
+  {
+    "path": "models/robot-factory/chassis-hex.glb",
+    "title": "Hexagonal Armored Crawler Carapace Chassis",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 18220,
+    "sha256": "3266e6a45c97e1c4c9a201ce2bbfd62ddfd8cf0e35811f5ac01952041e40391a"
+  },
+  {
+    "path": "models/robot-factory/chassis-monolith.glb",
+    "title": "Heavy Chamfered Bastion & Titanium Mech Chassis",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 19992,
+    "sha256": "856950161fcf78aa6ff17db3ee8cd36e133555dffb6fcc3a7bbedb5de9517067"
+  },
+  {
+    "path": "models/robot-factory/chassis-biped.glb",
+    "title": "Agile Tapered Alloy Biped Chassis",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 16584,
+    "sha256": "db13d86bcee52f687ca0640ea3249e8de901cf1cab1bea8929831b63dcdafc3a"
+  },
+  {
+    "path": "models/robot-factory/head-visor.glb",
+    "title": "Angular Mechanical Scanner Visor Head",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 10568,
+    "sha256": "29355d9a939a49a77eae808c4c5fbdf7a3c59fe8119595ce9d0c058135c1ce62"
+  },
+  {
+    "path": "models/robot-factory/head-lens.glb",
+    "title": "Concentric Optical Aperture Lens Head",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 14416,
+    "sha256": "d88cc686d40448ac8b5dace807487e787cb9bafe0d2c92d398d99a6c3d36043c"
+  },
+  {
+    "path": "models/robot-factory/head-radar.glb",
+    "title": "Parabolic Radar Dish Turret Head",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 14804,
+    "sha256": "725e9deeaf483c5802d8351ed0657246fbb49fc6fcb2a6a0651416cf596a16ef"
+  },
+  {
+    "path": "models/robot-factory/head-crown.glb",
+    "title": "Geometric Sensor Antenna-Crown Head",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 20808,
+    "sha256": "f8415ed3031fb81f8ac488f8a63b8b2f1aaad23c033127d09bf69b9a72d514c7"
+  },
+  {
+    "path": "models/robot-factory/loco-hover.glb",
+    "title": "Magnetic Levitation Ion-Repulsor Base",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 28208,
+    "sha256": "1199abdb2f87ba3ff5badb923197396b9c666d51ca01da1ffb4130736e255fe8"
+  },
+  {
+    "path": "models/robot-factory/loco-treads.glb",
+    "title": "Armored Omni-Wheel & Crawler Tread Base",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 22432,
+    "sha256": "f12f911061930e1e10a2e2ded465a860965a589aea2eac8decdc47feb292c3c0"
+  },
+  {
+    "path": "models/robot-factory/loco-biped.glb",
+    "title": "Reverse-Joint Mechanical Biped Legs",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 15600,
+    "sha256": "fd653df44b49d217510293b2278d20cb4e097725d4ca4c8801086ed1a375c0c0"
+  },
+  {
+    "path": "models/robot-factory/acc-antenna.glb",
+    "title": "Segmented Dorsal Broadcast Antenna Mast",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 11384,
+    "sha256": "79c75a210307074644e43cfe37021a93333f32b967b2e36fe790a969d4bcb7b9"
+  },
+  {
+    "path": "models/robot-factory/acc-wings.glb",
+    "title": "Twin Swept Dorsal Repulsor Thruster Wings",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 13892,
+    "sha256": "07aa482a96b6fffe681270ea03a092e2f7ddc3dce80ef4271d2641989910f777"
+  },
+  {
+    "path": "models/robot-factory/acc-camera.glb",
+    "title": "Broadcast Cinema Camera Yoke & Courier Pack",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 13084,
+    "sha256": "4519c061da8db731e343acc7591a70e33a224dc18264e54e811e3198b985b78d"
+  },
+  {
+    "path": "models/robot-factory/acc-shield.glb",
+    "title": "Twin Bastion Blast-Shields & Manipulator Tool-Arm",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored procedural non-human robot factory part generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 13492,
+    "sha256": "4343dfcf0df17e7a80ff9c4ab24575563473f8dc7e0e15dff648de2c5ee40820"
+  },
+  {
+    "path": "models/robot-factory/robot-factory-kit.glb",
+    "title": "Combined Modular Robot Factory Kit (15 Sub-Meshes, 1 Shared PBR Atlas)",
+    "author": "G. Sudeep Aryan (Owner-authored)",
+    "licence": "MIT OR CC0-1.0",
+    "source_url": "apps/world/tools/blender/robot-factory/build_factory_kit.py",
+    "licence_evidence": "Owner-authored combined procedural non-human robot factory kit generated deterministically from apps/world/tools/blender/robot-factory/build_factory_kit.py (SDT-BLD-003); dual-licensed under MIT and CC0-1.0.",
+    "modifications": "None (generated directly from repository source).",
+    "bytes": 214512,
+    "sha256": "26597bea85fc0212aabefcd8712cd0627be781fef819d8baa09a218cfff77d8d"
+  }
+]
