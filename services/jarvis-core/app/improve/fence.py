@@ -633,8 +633,15 @@ class SafetyFence:
                             f"({self.owner_claude_reserve}) (R23)"
                         ),
                     )
+            str_values: list[str] = []
             if isinstance(value, str):
-                val_low = value.lower()
+                str_values.append(value)
+            elif isinstance(value, (list, tuple, set)):
+                for elem in value:
+                    if isinstance(elem, str):
+                        str_values.append(elem)
+            for s_val in str_values:
+                val_low = s_val.lower()
                 for blocked_tok in (_PRIV_VAULT_TOKEN, _PRIV_INPUTS_TOKEN):
                     if blocked_tok in val_low:
                         raise self._emit_violation(

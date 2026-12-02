@@ -593,14 +593,22 @@ class EvaluationGate:
             manifest_sha: str | None = None,
             details: dict[str, Any] | None = None,
         ) -> GateDecision:
+            safe_summary = (
+                "[redacted: hold-out leakage detected]" if leakage_detected else proposal.change_summary
+            )
+            safe_config: dict[str, Any] = (
+                {"redacted": True, "reason": "holdout_leakage_detected"}
+                if leakage_detected
+                else dict(proposal.payload)
+            )
             ver_rec = self.registry.record_candidate(
                 agent=agent,
                 kind=fence_decision.kind,
-                change_summary=proposal.change_summary,
+                change_summary=safe_summary,
                 approval=fence_decision.approval,
                 status="rejected",
                 target_paths=fence_decision.normalized_paths,
-                config=dict(proposal.payload),
+                config=safe_config,
                 eval_summary=eval_summary,
                 holdout_manifest_sha256=manifest_sha,
                 reason=reason,
