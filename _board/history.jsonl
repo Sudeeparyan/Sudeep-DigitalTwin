@@ -414,3 +414,13 @@
 {"t": "2026-12-02 08:24", "who": "claude", "what": "review SDT-JRV-012 merged", "result": "SDT-JRV-012 merged"}
 {"t": "2026-12-02 08:24", "who": "claude", "what": "set SDT-UI-005", "result": "SDT-UI-005: state=review"}
 {"t": "2026-12-02 08:24", "who": "claude", "what": "review SDT-UI-005 merged", "result": "SDT-UI-005 merged"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "set SDT-WLD-010", "result": "SDT-WLD-010: state=review"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "review SDT-WLD-010 merged", "result": "SDT-WLD-010 merged"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "set SDT-UI-003", "result": "SDT-UI-003: state=review"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "review SDT-UI-003 merged", "result": "SDT-UI-003 merged"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "set SDT-OPS-005", "result": "SDT-OPS-005: state=review"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "review SDT-OPS-005 merged", "result": "SDT-OPS-005 merged"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "set SDT-MOB-001", "result": "SDT-MOB-001: state=review"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "review SDT-MOB-001 merged", "result": "SDT-MOB-001 merged"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "set SDT-PRV-002", "result": "SDT-PRV-002: state=review"}
+{"t": "2026-12-02 08:43", "who": "claude", "what": "review SDT-PRV-002 merged", "result": "SDT-PRV-002 merged"}
