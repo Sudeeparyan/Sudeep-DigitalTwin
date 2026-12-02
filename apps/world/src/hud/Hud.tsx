@@ -59,84 +59,84 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
 
   return (
     <div className="hud">
-      <header className="hud-title">
-        <strong>Sudeep&rsquo;s Digital World</strong>
-        <span>Command Nexus · {repoCount} public repos in the sky</span>
-      </header>
-      <div className="hud-top-right">
-        <button
-          type="button"
-          className="hud-look"
-          onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setTwinOpen((v) => !v); }}
-          aria-expanded={twinOpen}
-          aria-label="Jarvis Twin — Open Jarvis Twin and Simulation panel"
-        >
-          Jarvis Twin
-        </button>
-        <button
-          type="button"
-          className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setMapOpen(false); setVoiceOpen((v) => !v); }}
-          aria-expanded={voiceOpen}
-          aria-label="Voice — Open Jarvis Spatial Voice HUD"
-        >
-          Voice
-        </button>
-        <button
-          type="button"
-          className="hud-look"
-          onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setCinemaOpen((v) => !v); }}
-          aria-expanded={cinemaOpen}
-          aria-label="Cinema — Open Learning Log and Memory Cinema"
-        >
-          Cinema
-        </button>
-        <button
-          type="button"
-          className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setWorkforceOpen((v) => !v); }}
-          aria-expanded={workforceOpen}
-          aria-label="Workforce — Open Agent Workforce and Approval Tray"
-        >
-          Workforce
-        </button>
-        <button
-          type="button"
-          className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setVoiceOpen(false); setMapOpen(false); setExplorerOpen((v) => !v); }}
-          aria-expanded={explorerOpen}
-          aria-label="Repos — Open Repository Explorer and Search"
-        >
-          Repos
-        </button>
-        <button
-          type="button"
-          className="hud-look"
-          onClick={() => {
-            if (runnerSnap.active) {
-              runnerStore.stop();
-            } else {
-              setTwinOpen(false);
-              setCinemaOpen(false);
-              setWorkforceOpen(false);
-              setExplorerOpen(false);
-              setVoiceOpen(false);
-              setMapOpen(false);
-              runnerStore.start();
-            }
-          }}
-          aria-pressed={runnerSnap.active}
-          aria-label="Runner — Toggle 3-Lane Spline Runner mode"
-        >
-          {runnerSnap.active ? "Exit Runner" : "Runner"}
-        </button>
-        <a className="hud-hub" href={`${import.meta.env.BASE_URL}#portfolio`}>2D Portfolio</a>
-        <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
-        <button type="button" className="hud-look" onClick={onToggleLook} aria-label={`Look ${look.toUpperCase()} — Switch placeholder avatar look`}>
-          Look {look.toUpperCase()}
-        </button>
-      </div>
-      <Minimap mapOpen={mapOpen} onOpenMap={() => setMapOpen(true)} />
+      {!runnerSnap.active && (
+        <>
+          <header className="hud-title">
+            <strong>Sudeep&rsquo;s Digital World</strong>
+            <span>Command Nexus · {repoCount} public repos in the sky</span>
+          </header>
+          <div className="hud-top-right">
+            <button
+              type="button"
+              className="hud-look"
+              onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setTwinOpen((v) => !v); }}
+              aria-expanded={twinOpen}
+              aria-label="Jarvis Twin — Open Jarvis Twin and Simulation panel"
+            >
+              Jarvis Twin
+            </button>
+            <button
+              type="button"
+              className="hud-look"
+              onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setMapOpen(false); setVoiceOpen((v) => !v); }}
+              aria-expanded={voiceOpen}
+              aria-label="Voice — Open Jarvis Spatial Voice HUD"
+            >
+              Voice
+            </button>
+            <button
+              type="button"
+              className="hud-look"
+              onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setCinemaOpen((v) => !v); }}
+              aria-expanded={cinemaOpen}
+              aria-label="Cinema — Open Learning Log and Memory Cinema"
+            >
+              Cinema
+            </button>
+            <button
+              type="button"
+              className="hud-look"
+              onClick={() => { setTwinOpen(false); setCinemaOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setWorkforceOpen((v) => !v); }}
+              aria-expanded={workforceOpen}
+              aria-label="Workforce — Open Agent Workforce and Approval Tray"
+            >
+              Workforce
+            </button>
+            <button
+              type="button"
+              className="hud-look"
+              onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setVoiceOpen(false); setMapOpen(false); setExplorerOpen((v) => !v); }}
+              aria-expanded={explorerOpen}
+              aria-label="Repos — Open Repository Explorer and Search"
+            >
+              Repos
+            </button>
+            <button
+              type="button"
+              className="hud-look"
+              onClick={() => {
+                setTwinOpen(false);
+                setCinemaOpen(false);
+                setWorkforceOpen(false);
+                setExplorerOpen(false);
+                setVoiceOpen(false);
+                setMapOpen(false);
+                runnerStore.start();
+              }}
+              aria-pressed={runnerSnap.active}
+              aria-label="Runner — Toggle 3-Lane Spline Runner mode"
+            >
+              Runner
+            </button>
+            <a className="hud-hub" href={`${import.meta.env.BASE_URL}#portfolio`}>2D Portfolio</a>
+            <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
+            <button type="button" className="hud-look" onClick={onToggleLook} aria-label={`Look ${look.toUpperCase()} — Switch placeholder avatar look`}>
+              Look {look.toUpperCase()}
+            </button>
+          </div>
+          <Minimap mapOpen={mapOpen} onOpenMap={() => setMapOpen(true)} />
+        </>
+      )}
       <WorldMapModal
         open={mapOpen}
         onOpenChange={setMapOpen}
@@ -165,10 +165,12 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
           setExplorerOpen(false);
         }}
       />
-      <p className="hud-hint">
-        {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
-      </p>
-      {touch && (
+      {!runnerSnap.active && (
+        <p className="hud-hint">
+          {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
+        </p>
+      )}
+      {!runnerSnap.active && touch && (
         <div className="hud-buttons">
           <button type="button" aria-pressed={sprint} className={sprint ? "on" : ""}
             onClick={() => { input.touchSprint = !sprint; setSprint(!sprint); }}>

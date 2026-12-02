@@ -5,7 +5,7 @@
 .runner-hud-root {
   position: fixed;
   inset: 0;
-  z-index: 28;
+  z-index: 50;
   pointer-events: none;
   user-select: none;
   -webkit-user-select: none;
