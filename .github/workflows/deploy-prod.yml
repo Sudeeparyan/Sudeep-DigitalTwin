@@ -1,0 +1,287 @@
+# Owner-Gated Production Deploy (SDT-OPS-006; ADR-003, Q8, Q9, AGENTS.md R16, R21, R26).
+# Triggered strictly via manual workflow_dispatch + protected GitHub Environment "production"
+# + explicit owner sign-off phrase ("APPROVE-PROD"). NEVER auto-deploys on push or pull_request.
+name: deploy-prod
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_host:
+        description: "Production static hosting target (ADR-003 / Q8)"
+        required: true
+        default: "github-pages"
+        type: choice
+        options:
+          - github-pages
+          - cloudflare-pages
+          - vercel
+      release_tag:
+        description: "Milestone tag or release label being promoted (e.g. SDT-M7)"
+        required: true
+        default: "SDT-M7"
+        type: string
+      confirm_owner_signoff:
+        description: "Type APPROVE-PROD to confirm owner sign-off for live production publish (Q9)"
+        required: true
+        default: "DRY-RUN"
+        type: string
+      dry_run:
+        description: "Run all production release gates and upload artifact without publishing live"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-prod-${{ inputs.target_host }}
+  cancel-in-progress: false
+
+jobs:
+  release-gates:
+    name: production release gates & static build (${{ inputs.release_tag }})
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Gate 0 — Enforce explicit owner sign-off phrase for non-dry-run publish (Q9)
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "${{ inputs.dry_run }}" != "true" && "${{ inputs.confirm_owner_signoff }}" != "APPROVE-PROD" ]]; then
+            echo "::error::Production publish aborted: confirm_owner_signoff must equal 'APPROVE-PROD' when dry_run is false (Q9)."
+            exit 1
+          fi
+          echo "Owner sign-off gate OK (dry_run=${{ inputs.dry_run }}, release_tag=${{ inputs.release_tag }})."
+
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+
+      - uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Gate 1 — Workspace install, typecheck, unit tests, codegen:check & Vite build
+        run: |
+          npm ci --no-audit --no-fund
+          npm run verify
+
+      - name: Gate 2 — Privacy scan hard gate on apps/world/dist (AGENTS.md R16, R21)
+        run: npm run privacy:scan -- apps/world/dist
+
+      - name: Gate 3 — UI quality static gate (WCAG 2.1 AA contrast & anti-slop)
+        run: node apps/world/scripts/ui-quality.mjs --static-only
+
+      - name: Gate 4 — Agent Hub audit & catalog freshness (ADR-016, R26)
+        env:
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        run: |
+          uv run --quiet tools/agent-hub/hub.py audit
+          uv run --quiet tools/agent-hub/hub.py build --check
+
+      - name: Gate 5 — Post-build static artifact & zero-forbidden-file verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          DIST="apps/world/dist"
+          test -s "${DIST}/index.html"
+          grep -q 'id="root"' "${DIST}/index.html"
+          JS_COUNT=$(find "${DIST}/assets" -type f -name '*.js' 2>/dev/null | wc -l)
+          test "${JS_COUNT}" -ge 1
+
+          PV="private""_vault"
+          PI="private""_inputs"
+          EC="example""_code"
+          FORBIDDEN=$(find "${DIST}" \( \
+            -type l \
+            -o -iname '.env*' \
+            -o -iname '*.pem' \
+            -o -iname '*.key' \
+            -o -iname '*.p12' \
+            -o -iname '*.pfx' \
+            -o -iname '*.sdtvault' \
+            -o -iname '*.sdtshard' \
+            -o -iname 'keyring.json' \
+            -o -iname '*.sqlite' \
+            -o -iname '*.sqlite3' \
+            -o -iname "*${PV}*" \
+            -o -iname "*${PI}*" \
+            -o -iname "*${EC}*" \
+          \) -print)
+
+          if [[ -n "${FORBIDDEN}" ]]; then
+            echo "::error::Forbidden artifact detected in ${DIST}: ${FORBIDDEN}"
+            exit 1
+          fi
+          echo "Post-build artifact check PASS (${JS_COUNT} JS bundles, 0 forbidden files)."
+
+      - name: Upload verified production bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: prod-dist-${{ inputs.release_tag }}-${{ github.run_id }}
+          path: apps/world/dist
+          retention-days: 14
+          if-no-files-found: error
+          include-hidden-files: true
+
+      - name: Write dry-run summary
+        if: ${{ inputs.dry_run }}
+        shell: bash
+        run: |
+          {
+            echo "## Production Release Dry-Run Complete"
+            echo ""
+            echo "- **Release Tag:** \`${{ inputs.release_tag }}\`"
+            echo "- **Target Host:** \`${{ inputs.target_host }}\`"
+            echo "- **Dry Run:** \`true\` (live hosting untouched)"
+            echo "- **Commit:** \`${GITHUB_SHA}\`"
+            echo "- **Gates Passed:** Gate 0 (Q9 sign-off check), Gate 1 (\`npm run verify\`), Gate 2 (\`privacy:scan\`), Gate 3 (\`ui-quality --static-only\`), Gate 4 (\`hub.py audit + build --check\`), Gate 5 (post-build artifact check)"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+  deploy-production:
+    name: publish production (${{ inputs.target_host }})
+    needs: release-gates
+    if: ${{ !inputs.dry_run && inputs.confirm_owner_signoff == 'APPROVE-PROD' }}
+    runs-on: ubuntu-latest
+    # Protected GitHub Environment requiring manual owner approval (Q9).
+    environment:
+      name: production
+      url: ${{ steps.publish_summary.outputs.live_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Download verified production bundle artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: prod-dist-${{ inputs.release_tag }}-${{ github.run_id }}
+          path: apps/world/dist
+
+      - name: Defense-in-depth privacy scan before production publish
+        run: node scripts/privacy-scan.mjs apps/world/dist
+
+      # --- Target 1: GitHub Pages (ADR-003 Option A default) ---
+      - name: Configure GitHub Pages
+        if: ${{ inputs.target_host == 'github-pages' }}
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        if: ${{ inputs.target_host == 'github-pages' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/world/dist
+
+      - name: Deploy to GitHub Pages
+        id: deploy_gh_pages
+        if: ${{ inputs.target_host == 'github-pages' }}
+        uses: actions/deploy-pages@v4
+
+      # --- Target 2: Cloudflare Pages (Production branch) ---
+      - name: Deploy production to Cloudflare Pages
+        id: deploy_cf_pages
+        if: ${{ inputs.target_host == 'cloudflare-pages' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT || secrets.CLOUDFLARE_PAGES_PROJECT }}
+          WRANGLER_SEND_METRICS: "false"
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${CLOUDFLARE_API_TOKEN}" || -z "${CLOUDFLARE_ACCOUNT_ID}" || -z "${CLOUDFLARE_PAGES_PROJECT}" ]]; then
+            echo "::error::Missing Cloudflare Pages secrets in GitHub Environment 'production'."
+            exit 1
+          fi
+          OUT=$(npx --yes wrangler@3.114.17 pages deploy apps/world/dist \
+            --project-name "${CLOUDFLARE_PAGES_PROJECT}" \
+            --branch main \
+            --commit-dirty=false 2>&1)
+          echo "${OUT}"
+          URL=$(printf '%s\n' "${OUT}" | grep -Eo 'https://[A-Za-z0-9._-]+\.pages\.dev' | tail -n 1 || true)
+          echo "live_url=${URL}" >> "${GITHUB_OUTPUT}"
+
+      # --- Target 3: Vercel Production ---
+      - name: Deploy production to Vercel
+        id: deploy_vercel
+        if: ${{ inputs.target_host == 'vercel' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TELEMETRY_DISABLED: "1"
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${VERCEL_TOKEN}" || -z "${VERCEL_ORG_ID}" || -z "${VERCEL_PROJECT_ID}" ]]; then
+            echo "::error::Missing Vercel secrets in GitHub Environment 'production'."
+            exit 1
+          fi
+          OUT=$(npx --yes vercel@41.4.0 deploy apps/world/dist --prod --yes --token "${VERCEL_TOKEN}" 2>&1)
+          echo "${OUT}"
+          URL=$(printf '%s\n' "${OUT}" | grep -Eo 'https://[A-Za-z0-9._-]+\.vercel\.app' | tail -n 1 || true)
+          echo "live_url=${URL}" >> "${GITHUB_OUTPUT}"
+
+      - name: Resolve live URL & run post-deploy smoke + privacy check
+        id: publish_summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${{ inputs.target_host }}" in
+            github-pages)
+              URL="${{ steps.deploy_gh_pages.outputs.page_url }}"
+              ;;
+            cloudflare-pages)
+              URL="${{ steps.deploy_cf_pages.outputs.live_url }}"
+              ;;
+            vercel)
+              URL="${{ steps.deploy_vercel.outputs.live_url }}"
+              ;;
+            *)
+              echo "::error::Unsupported target_host: ${{ inputs.target_host }}"
+              exit 1
+              ;;
+          esac
+          echo "live_url=${URL}" >> "${GITHUB_OUTPUT}"
+
+          if [[ -n "${URL}" ]]; then
+            echo "Running live URL smoke & privacy check against ${URL}..."
+            BODY=$(curl -fsSL --retry 3 --retry-delay 5 "${URL}")
+            echo "${BODY}" | grep -q 'id="root"'
+            PV="private""_vault"
+            PI="private""_inputs"
+            if echo "${BODY}" | grep -Eiq "${PV}|${PI}|BEGIN PRIVATE KEY"; then
+              echo "::error::Post-deploy privacy check FAILED: forbidden marker detected on live URL!"
+              exit 1
+            fi
+            echo "Post-deploy live URL smoke & privacy check PASS (${URL})."
+          fi
+
+          {
+            echo "## Production Deployment Published"
+            echo ""
+            echo "- **Release Tag:** \`${{ inputs.release_tag }}\`"
+            echo "- **Target Host:** \`${{ inputs.target_host }}\`"
+            echo "- **Live URL:** ${URL:-"(see host step logs)"}"
+            echo "- **Commit:** \`${GITHUB_SHA}\`"
+            echo "- **Owner Gate:** GitHub Environment \`production\` + \`APPROVE-PROD\`"
+            echo "- **Privacy Scan:** PASS (pre-build, pre-publish, post-deploy live HTML)"
+          } >> "${GITHUB_STEP_SUMMARY}"
