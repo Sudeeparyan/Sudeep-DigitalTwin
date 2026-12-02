@@ -6,6 +6,7 @@ import { JOYSTICK_RADIUS } from "../domain/controls";
 import { labelStore, type Label } from "../world/Probe";
 import { worldState } from "../world/worldState";
 import { MemoryCinemaPanel } from "./memory-cinema";
+import { RepoExplorerPanel } from "./RepoExplorer";
 import { TwinPanel } from "./twin";
 import { WorkforcePanel } from "./Workforce";
 
@@ -36,6 +37,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
   const [twinOpen, setTwinOpen] = useState(false);
   const [cinemaOpen, setCinemaOpen] = useState(false);
   const [workforceOpen, setWorkforceOpen] = useState(false);
+  const [explorerOpen, setExplorerOpen] = useState(false);
   const touch = isTouch();
 
   useEffect(() => {
@@ -54,7 +56,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setTwinOpen((v) => !v); }}
+          onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setTwinOpen((v) => !v); }}
           aria-expanded={twinOpen}
           aria-label="Open Jarvis Twin and Simulation panel"
         >
@@ -63,7 +65,7 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setCinemaOpen((v) => !v); }}
+          onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setCinemaOpen((v) => !v); }}
           aria-expanded={cinemaOpen}
           aria-label="Open Learning Log and Memory Cinema"
         >
@@ -72,11 +74,20 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen((v) => !v); }}
+          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setExplorerOpen(false); setWorkforceOpen((v) => !v); }}
           aria-expanded={workforceOpen}
           aria-label="Open Agent Workforce and Approval Tray"
         >
           Workforce
+        </button>
+        <button
+          type="button"
+          className="hud-look"
+          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen((v) => !v); }}
+          aria-expanded={explorerOpen}
+          aria-label="Repos — Open Repository Explorer and Search"
+        >
+          Repos
         </button>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#portfolio`}>2D Portfolio</a>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
@@ -87,6 +98,19 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
       <TwinPanel open={twinOpen} onOpenChange={setTwinOpen} variant="drawer" showLauncher={false} />
       <MemoryCinemaPanel open={cinemaOpen} onOpenChange={setCinemaOpen} variant="drawer" showLauncher={false} />
       <WorkforcePanel open={workforceOpen} onOpenChange={setWorkforceOpen} variant="drawer" showLauncher={false} />
+      <RepoExplorerPanel
+        open={explorerOpen}
+        onOpenChange={setExplorerOpen}
+        variant="drawer"
+        showLauncher={false}
+        onTeleportToRepo={(repo) => {
+          const target = repo.teleportTarget;
+          worldState.body.x = target.x;
+          worldState.body.z = target.z;
+          worldState.body.heading = target.heading;
+          setExplorerOpen(false);
+        }}
+      />
       <p className="hud-hint">
         {touch ? "Left thumb: move · right side: look" : "WASD move · drag to look · Shift sprint · Space jump · C walk"}
       </p>

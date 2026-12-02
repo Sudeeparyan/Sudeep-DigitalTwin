@@ -8,12 +8,14 @@ import { Player } from "./Player";
 import { Probe } from "./Probe";
 import { RepoIslands } from "./RepoIslands";
 import { Sky } from "./Sky";
+import { TrailerHoloScreens } from "./trailers";
 import { RepoArchipelago } from "./zones/archipelago";
 import { ChronoMirrorChamber } from "./zones/chrono";
 import { FutureHorizon, SkillForge } from "./zones/forge";
 import { CommandNexus } from "./zones/nexus";
 import { CareerOdyssey } from "./zones/odyssey";
 import { AgentOffice } from "./zones/office";
+import { PrivacyVaults } from "./zones/vault";
 
 export function World({ repos, avatarUrl }: { repos: readonly WorldRepo[]; avatarUrl: string }) {
   const surface = useRef<HTMLDivElement>(null);
@@ -32,9 +34,11 @@ export function World({ repos, avatarUrl }: { repos: readonly WorldRepo[]; avata
         <CareerOdyssey />
         <RepoIslands repos={repos} />
         <RepoArchipelago repos={repos} />
+        <TrailerHoloScreens repos={repos} />
         <SkillForge />
         <FutureHorizon />
         <ChronoMirrorChamber />
+        <PrivacyVaults />
         <AgentOffice visibilityMode="public" />
         <Player avatarUrl={avatarUrl} />
         <Probe repos={repos} />
