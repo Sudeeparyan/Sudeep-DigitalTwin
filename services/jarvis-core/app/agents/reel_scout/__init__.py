@@ -1,0 +1,58 @@
+"""Reel-Scout operator robot: Hook Library + 01:00 nightly skim job (SDT-JRV-012)."""
+from __future__ import annotations
+
+from .hooks import (
+    DEFAULT_PACING_BAND,
+    HOOK_LIBRARY_DB,
+    VALID_HOOK_PATTERNS,
+    HookEntry,
+    HookLibrary,
+    HookLibraryError,
+    HookLibraryOwnerOnlyError,
+    HookPatternType,
+    build_hook_entry_from_watch,
+    hook_pattern_model,
+    map_hook_pattern_label,
+)
+from .job import (
+    DEFAULT_CLOUD_USD_CAP,
+    DEFAULT_DAILY_TOKEN_CAP,
+    DEFAULT_DAILY_VIDEO_CAP,
+    DEFAULT_SCHEDULE_HOUR,
+    DEFAULT_SCHEDULE_MINUTE,
+    REEL_SCOUT_DB,
+    BlockedUrlError,
+    CaptionFixture,
+    CaptionProvider,
+    ReelScoutError,
+    ReelScoutJob,
+    ReelScoutRunResult,
+    SkimItemOutcome,
+)
+
+__all__ = [
+    "BlockedUrlError",
+    "CaptionFixture",
+    "CaptionProvider",
+    "DEFAULT_CLOUD_USD_CAP",
+    "DEFAULT_DAILY_TOKEN_CAP",
+    "DEFAULT_DAILY_VIDEO_CAP",
+    "DEFAULT_PACING_BAND",
+    "DEFAULT_SCHEDULE_HOUR",
+    "DEFAULT_SCHEDULE_MINUTE",
+    "HOOK_LIBRARY_DB",
+    "HookEntry",
+    "HookLibrary",
+    "HookLibraryError",
+    "HookLibraryOwnerOnlyError",
+    "HookPatternType",
+    "REEL_SCOUT_DB",
+    "ReelScoutError",
+    "ReelScoutJob",
+    "ReelScoutRunResult",
+    "SkimItemOutcome",
+    "VALID_HOOK_PATTERNS",
+    "build_hook_entry_from_watch",
+    "hook_pattern_model",
+    "map_hook_pattern_label",
+]
