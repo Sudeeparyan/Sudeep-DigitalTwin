@@ -1,0 +1,61 @@
+"""Jarvis push-to-talk voice WebSocket, 5-viseme lip-sync, and F-15 audio-description package (SDT-JRV-005)."""
+from __future__ import annotations
+
+from .routes import register, router
+from .visemes import (
+    ALL_VISEMES,
+    SILENCE_VISEME,
+    VRM_VISEMES,
+    VisemeFrame,
+    chunk_visemes,
+    clamp_weight,
+    sample_viseme_weights,
+    text_to_visemes,
+    weights_for_viseme,
+)
+from .voice import (
+    OWNER_CLONE_BADGE,
+    OWNER_CLONE_ENV_FLAG,
+    OWNER_SYNTHETIC_BADGE,
+    PUBLIC_MAX_AUDIO_BYTES,
+    PUBLIC_MAX_TEXT_CHARS,
+    PUBLIC_RATE_LIMIT_PER_MIN,
+    PUBLIC_SYNTHETIC_BADGE,
+    PUBLIC_SYNTHETIC_VOICE_ID,
+    RateLimitResult,
+    TokenBucketRateLimiter,
+    VoicePolicyDecision,
+    VoiceService,
+    describe_spatial_scene,
+    evaluate_voice_policy,
+    scrub_public_text,
+)
+
+__all__ = [
+    "ALL_VISEMES",
+    "OWNER_CLONE_BADGE",
+    "OWNER_CLONE_ENV_FLAG",
+    "OWNER_SYNTHETIC_BADGE",
+    "PUBLIC_MAX_AUDIO_BYTES",
+    "PUBLIC_MAX_TEXT_CHARS",
+    "PUBLIC_RATE_LIMIT_PER_MIN",
+    "PUBLIC_SYNTHETIC_BADGE",
+    "PUBLIC_SYNTHETIC_VOICE_ID",
+    "RateLimitResult",
+    "SILENCE_VISEME",
+    "TokenBucketRateLimiter",
+    "VRM_VISEMES",
+    "VisemeFrame",
+    "VoicePolicyDecision",
+    "VoiceService",
+    "chunk_visemes",
+    "clamp_weight",
+    "describe_spatial_scene",
+    "evaluate_voice_policy",
+    "register",
+    "router",
+    "sample_viseme_weights",
+    "scrub_public_text",
+    "text_to_visemes",
+    "weights_for_viseme",
+]
