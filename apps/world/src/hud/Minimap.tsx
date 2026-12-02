@@ -69,9 +69,9 @@ export function MinimapView({
   const playerPt = projectWorldToMap(playerPos, bounds, MINIMAP_VIEWPORT);
   const center = MINIMAP_VIEWPORT.width / 2;
 
-  // WCAG 2.5.3: aria-label includes the exact visible text (`{zoneName} World Map`).
+  // WCAG 2.5.3: aria-label includes the exact visible text (`{zoneName} World Map M`).
   const visibleZoneName = nearest.waypoint.name;
-  const ariaLabel = `${visibleZoneName} World Map — Facing ${cardinal}, press M or tap to open fast-travel map`;
+  const ariaLabel = `${visibleZoneName} World Map M — Facing ${cardinal}, press M or tap to open fast-travel map`;
 
   return (
     <div className={`wm-root wm-minimap-shell${className ? ` ${className}` : ""}`}>
@@ -108,17 +108,8 @@ export function MinimapView({
             <line x1={center} y1={8} x2={center} y2={112} stroke="#1e293b" strokeWidth={0.75} />
             <line x1={8} y1={center} x2={112} y2={center} stroke="#1e293b" strokeWidth={0.75} />
 
-            {/* North cardinal cue */}
-            <text
-              x={center}
-              y={11}
-              textAnchor="middle"
-              fill="#94a3b8"
-              fontSize={8}
-              fontWeight={700}
-            >
-              N
-            </text>
+            {/* North cardinal cue (geometric tick so decorative SVG adds no visible text node) */}
+            <polygon points={`${center},5 ${center - 3.2},11.5 ${center + 3.2},11.5`} fill="#94a3b8" />
 
             {/* All mounted 3D zone markers */}
             {waypoints.map((wp) => {
@@ -166,8 +157,10 @@ export function MinimapView({
           <span className="wm-minimap-zone" data-testid="minimap-zone-name">
             {visibleZoneName}
           </span>
+          {" "}
           <span className="wm-minimap-meta">
             <span>World Map</span>
+            {" "}
             <kbd className="wm-keycap" aria-hidden="true">
               M
             </kbd>

@@ -4,11 +4,16 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { input, queueJump, router, stickListeners } from "../core/input";
 import { JOYSTICK_RADIUS } from "../domain/controls";
 import { labelStore, type Label } from "../world/Probe";
+import { runnerStore } from "../world/runner";
 import { worldState } from "../world/worldState";
+import { JarvisSpatialHud } from "./JarvisSpatialHud";
 import { MemoryCinemaPanel } from "./memory-cinema";
+import { Minimap } from "./Minimap";
 import { RepoExplorerPanel } from "./RepoExplorer";
+import { RunnerHud } from "./RunnerHud";
 import { TwinPanel } from "./twin";
 import { WorkforcePanel } from "./Workforce";
+import { WorldMapModal } from "./WorldMapModal";
 
 function useStick() {
   const [stick, setStick] = useState(router.stick);
@@ -38,6 +43,12 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
   const [cinemaOpen, setCinemaOpen] = useState(false);
   const [workforceOpen, setWorkforceOpen] = useState(false);
   const [explorerOpen, setExplorerOpen] = useState(false);
+  const [voiceOpen, setVoiceOpen] = useState(false);
+  const [mapOpen, setMapOpen] = useState(false);
+  const runnerSnap = useSyncExternalStore(
+    (cb) => runnerStore.subscribe(cb),
+    () => runnerStore.getSnapshot(),
+  );
   const touch = isTouch();
 
   useEffect(() => {
@@ -56,45 +67,88 @@ export function Hud({ repoCount, look, onToggleLook }: { repoCount: number; look
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setTwinOpen((v) => !v); }}
+          onClick={() => { setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setTwinOpen((v) => !v); }}
           aria-expanded={twinOpen}
-          aria-label="Open Jarvis Twin and Simulation panel"
+          aria-label="Jarvis Twin — Open Jarvis Twin and Simulation panel"
         >
           Jarvis Twin
         </button>
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setCinemaOpen((v) => !v); }}
+          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setMapOpen(false); setVoiceOpen((v) => !v); }}
+          aria-expanded={voiceOpen}
+          aria-label="Voice — Open Jarvis Spatial Voice HUD"
+        >
+          Voice
+        </button>
+        <button
+          type="button"
+          className="hud-look"
+          onClick={() => { setTwinOpen(false); setWorkforceOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setCinemaOpen((v) => !v); }}
           aria-expanded={cinemaOpen}
-          aria-label="Open Learning Log and Memory Cinema"
+          aria-label="Cinema — Open Learning Log and Memory Cinema"
         >
           Cinema
         </button>
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setExplorerOpen(false); setWorkforceOpen((v) => !v); }}
+          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setExplorerOpen(false); setVoiceOpen(false); setMapOpen(false); setWorkforceOpen((v) => !v); }}
           aria-expanded={workforceOpen}
-          aria-label="Open Agent Workforce and Approval Tray"
+          aria-label="Workforce — Open Agent Workforce and Approval Tray"
         >
           Workforce
         </button>
         <button
           type="button"
           className="hud-look"
-          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setExplorerOpen((v) => !v); }}
+          onClick={() => { setTwinOpen(false); setCinemaOpen(false); setWorkforceOpen(false); setVoiceOpen(false); setMapOpen(false); setExplorerOpen((v) => !v); }}
           aria-expanded={explorerOpen}
           aria-label="Repos — Open Repository Explorer and Search"
         >
           Repos
         </button>
+        <button
+          type="button"
+          className="hud-look"
+          onClick={() => {
+            if (runnerSnap.active) {
+              runnerStore.stop();
+            } else {
+              setTwinOpen(false);
+              setCinemaOpen(false);
+              setWorkforceOpen(false);
+              setExplorerOpen(false);
+              setVoiceOpen(false);
+              setMapOpen(false);
+              runnerStore.start();
+            }
+          }}
+          aria-pressed={runnerSnap.active}
+          aria-label="Runner — Toggle 3-Lane Spline Runner mode"
+        >
+          {runnerSnap.active ? "Exit Runner" : "Runner"}
+        </button>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#portfolio`}>2D Portfolio</a>
         <a className="hud-hub" href={`${import.meta.env.BASE_URL}#hub`} target="_blank" rel="noreferrer">Agent Hub</a>
-        <button type="button" className="hud-look" onClick={onToggleLook} aria-label="Switch placeholder avatar look">
+        <button type="button" className="hud-look" onClick={onToggleLook} aria-label={`Look ${look.toUpperCase()} — Switch placeholder avatar look`}>
           Look {look.toUpperCase()}
         </button>
       </div>
+      <Minimap mapOpen={mapOpen} onOpenMap={() => setMapOpen(true)} />
+      <WorldMapModal
+        open={mapOpen}
+        onOpenChange={setMapOpen}
+        onTeleport={(wp) => {
+          worldState.body.x = wp.teleportPosition.x;
+          worldState.body.z = wp.teleportPosition.z;
+          worldState.body.heading = wp.teleportHeading;
+          setMapOpen(false);
+        }}
+      />
+      <RunnerHud />
+      <JarvisSpatialHud open={voiceOpen} onOpenChange={setVoiceOpen} variant="drawer" showLauncher={false} />
       <TwinPanel open={twinOpen} onOpenChange={setTwinOpen} variant="drawer" showLauncher={false} />
       <MemoryCinemaPanel open={cinemaOpen} onOpenChange={setCinemaOpen} variant="drawer" showLauncher={false} />
       <WorkforcePanel open={workforceOpen} onOpenChange={setWorkforceOpen} variant="drawer" showLauncher={false} />

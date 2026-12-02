@@ -17,11 +17,28 @@ body {
 .hud-title span { font-size: 12px; color: #94a3b8; }
 .hud-top-right {
   position: absolute; right: max(12px, env(safe-area-inset-right)); top: max(12px, env(safe-area-inset-top));
-  display: flex; flex-direction: column; gap: 8px; align-items: flex-end;
+  display: flex; flex-direction: row; flex-wrap: wrap; gap: 6px; justify-content: flex-end; align-items: center;
+  max-width: calc(100vw - 320px);
 }
 .hud-look, .hud-hub {
-  min-height: 44px; min-width: 72px; padding: 0 12px; border-radius: 12px; pointer-events: auto;
-  background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(94, 234, 212, 0.35); color: inherit; font-size: 14px;
+  min-height: 44px; min-width: 44px; padding: 0 12px; border-radius: 12px; pointer-events: auto;
+  background: rgba(15, 23, 42, 0.78); border: 1px solid rgba(94, 234, 212, 0.35); color: inherit; font-size: 13px;
+  white-space: nowrap; flex-shrink: 0;
+}
+@media (max-width: 720px) {
+  .hud-title { max-width: calc(100vw - 24px); }
+  .hud-top-right {
+    left: max(12px, env(safe-area-inset-left));
+    right: max(12px, env(safe-area-inset-right));
+    top: calc(max(12px, env(safe-area-inset-top)) + 54px);
+    max-width: none;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    pointer-events: auto;
+    scrollbar-width: none;
+  }
+  .hud-top-right::-webkit-scrollbar { display: none; }
 }
 .hud-hub { display: flex; align-items: center; justify-content: center; text-decoration: none; }
 .hud-hint {

@@ -61,8 +61,9 @@
 
 .wm-minimap-shell {
   position: fixed;
-  top: max(64px, calc(env(safe-area-inset-top) + 56px));
-  right: max(12px, env(safe-area-inset-right));
+  top: max(72px, calc(env(safe-area-inset-top) + 64px));
+  left: max(12px, env(safe-area-inset-left));
+  right: auto;
   z-index: 42;
   pointer-events: auto;
 }
@@ -591,6 +592,11 @@
  * -------------------------------------------------------------------------- */
 
 @media (max-width: 720px) {
+  .wm-minimap-shell {
+    top: max(122px, calc(env(safe-area-inset-top) + 114px));
+    left: max(12px, env(safe-area-inset-left));
+  }
+
   .wm-minimap-btn {
     width: 112px;
     padding: 6px;

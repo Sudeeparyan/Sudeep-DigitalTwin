@@ -7,6 +7,7 @@ import { Nexus } from "./Nexus";
 import { Player } from "./Player";
 import { Probe } from "./Probe";
 import { RepoIslands } from "./RepoIslands";
+import { SplineRunner } from "./runner";
 import { Sky } from "./Sky";
 import { TrailerHoloScreens } from "./trailers";
 import { RepoArchipelago } from "./zones/archipelago";
@@ -40,6 +41,7 @@ export function World({ repos, avatarUrl }: { repos: readonly WorldRepo[]; avata
         <ChronoMirrorChamber />
         <PrivacyVaults />
         <AgentOffice visibilityMode="public" />
+        <SplineRunner />
         <Player avatarUrl={avatarUrl} />
         <Probe repos={repos} />
       </Canvas>
