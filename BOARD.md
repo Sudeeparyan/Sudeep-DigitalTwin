@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-02 00:38 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-02 08:02 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -75,11 +75,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 |---|---|---|---|---|---|---|
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
-| [SDT-WLD-002](./docs/plans/briefs/SDT-WLD-002.md) | SDT | Command Nexus with live dashboards and robot desks | claude | todo | SDT-AVT-002, SDT-BLD-002 | — |
-| [SDT-WLD-003](./docs/plans/briefs/SDT-WLD-003.md) | SDT | School → Amrita → NCI → Industry/FDE districts | claude | todo | SDT-DATA-002, SDT-BLD-002 | — |
-| [SDT-WLD-004](./docs/plans/briefs/SDT-WLD-004.md) | SDT | All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro | claude | todo | SDT-REPO-001, SDT-REPO-002, SDT-WLD-008 | — |
-| [SDT-WLD-005](./docs/plans/briefs/SDT-WLD-005.md) | SDT | Skill Forge constellation + Future Horizon goals | claude | todo | SDT-DATA-002 | — |
-| [SDT-WLD-006](./docs/plans/briefs/SDT-WLD-006.md) | SDT | 3D Chrono-Mirror (public demo sandbox) | claude | todo | SDT-SIM-002, SDT-WLD-002 | — |
 | [SDT-UI-003](./docs/plans/briefs/SDT-UI-003.md) | SDT | Repo search, cluster filter, inspector | sonnet | todo | SDT-WLD-004 | — |
 | [SDT-WLD-007](./docs/plans/briefs/SDT-WLD-007.md) | SDT | Agent Office floor (F-05, F-32) | claude | todo | SDT-AVT-003, SDT-WLD-002 | — |
 | [SDT-OPS-005](./docs/plans/briefs/SDT-OPS-005.md) | SDT | Preview deploy per ADR-003 (Q8/Q9 gated) | claude | todo | SDT-WLD-002 | — |
@@ -110,7 +105,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M1 | SDT | Sprint 1: Walking skeleton + Knowledge Vault (capture anything, search it, see all repos in 3D) | 0 | 14 | open |
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 0 | 12 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 0 | 7 | open |
-| SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 9 | 5 | open |
+| SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 4 | 10 | open |
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 5 | 1 | open |
 | SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 6 | 4 | open |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 5 | 0 | open |
@@ -121,6 +116,11 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-WLD-006 | SDT | 3D Chrono-Mirror (public demo sandbox) | claude | 08:02 | merged: Chrono Mirror Chamber Z6 merged: 3-branch prisms & Pre-Mortem Shield, 4 draw calls, 7 Vitest PASS |
+| SDT-WLD-005 | SDT | Skill Forge constellation + Future Horizon goals | claude | 08:02 | merged: Skill Forge Z4 & Future Horizon Z5 merged: 6 monoliths, pure XP engine, 3 beacons, 8 Vitest PASS |
+| SDT-WLD-004 | SDT | All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro | claude | 08:02 | merged: Repo Archipelago & Lite Lab 3D diorama merged: 232 repos + 97 graphs validated, 7 Vitest PASS |
+| SDT-WLD-003 | SDT | School → Amrita → NCI → Industry/FDE districts | claude | 08:02 | merged: Career Odyssey Z2 skyway merged: 5 eras, 8 milestones from biography.json, 5 draw calls, 8 Vitest PASS |
+| SDT-WLD-002 | SDT | Command Nexus with live dashboards and robot desks | claude | 08:02 | merged: Command Nexus Z1 hub merged: KPI pillars, 6 zone portals, 5 draw calls, 9 Vitest PASS |
 | SDT-JRV-007 | SDT | Operator agents (F-50–F-53) | claude | 00:38 | merged: Merged task/SDT-JRV-007: 6 Operator Agents + Approval Tray + MCP allowlist + PII scrubber + NEVER_SENDS guard; 44/44 pytest, privacy-scan PASS |
 | SDT-AVT-003 | SDT | Robot Factory runtime | claude | 00:38 | merged: Merged task/SDT-AVT-003: Robot Factory runtime (13 roster + 6912 hash combos, 50+ robots <=15 draw calls); 5/5 Vitest, privacy-scan PASS |
 | SDT-AVT-002 | SDT | Robot crew runtime driven by board + OpenJarvis telemetry | claude | 00:38 | merged: Merged task/SDT-AVT-002: 5-Hero Robot Crew runtime (<=5 draw calls, fail-closed public telemetry); 5/5 Vitest, privacy-scan PASS |

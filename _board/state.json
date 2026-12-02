@@ -159,133 +159,6 @@
    "added": "2026-11-28 16:56"
   },
   {
-   "id": "SDT-WLD-002",
-   "app": "SDT",
-   "title": "Command Nexus with live dashboards and robot desks",
-   "brief": "docs/plans/briefs/SDT-WLD-002.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-AVT-002",
-    "SDT-BLD-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:4"
-   ],
-   "touches": [
-    "apps/world/src/world/zones/CommandNexus.tsx"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-WLD-003",
-   "app": "SDT",
-   "title": "School → Amrita → NCI → Industry/FDE districts",
-   "brief": "docs/plans/briefs/SDT-WLD-003.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-DATA-002",
-    "SDT-BLD-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "apps/world/src/world/zones/CareerOdyssey.tsx"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-WLD-004",
-   "app": "SDT",
-   "title": "All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro",
-   "brief": "docs/plans/briefs/SDT-WLD-004.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-REPO-001",
-    "SDT-REPO-002",
-    "SDT-WLD-008"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:5"
-   ],
-   "touches": [
-    "apps/world/src/world/zones/RepoArchipelago.tsx",
-    "apps/world/src/world/diorama"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-WLD-005",
-   "app": "SDT",
-   "title": "Skill Forge constellation + Future Horizon goals",
-   "brief": "docs/plans/briefs/SDT-WLD-005.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-DATA-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:4"
-   ],
-   "touches": [
-    "apps/world/src/world/zones/SkillForge.tsx",
-    "apps/world/src/world/zones/FutureHorizon.tsx"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
-   "id": "SDT-WLD-006",
-   "app": "SDT",
-   "title": "3D Chrono-Mirror (public demo sandbox)",
-   "brief": "docs/plans/briefs/SDT-WLD-006.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-SIM-002",
-    "SDT-WLD-002"
-   ],
-   "tags": [
-    "tier:high",
-    "pts:4"
-   ],
-   "touches": [
-    "apps/world/src/world/zones/ChronoMirrorChamber.tsx"
-   ],
-   "ms": "SDT-M4",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-UI-003",
    "app": "SDT",
    "title": "Repo search, cluster filter, inspector",
@@ -805,6 +678,46 @@
  ],
  "done": [
   {
+   "id": "SDT-WLD-006",
+   "app": "SDT",
+   "title": "3D Chrono-Mirror (public demo sandbox)",
+   "by": "claude",
+   "finished": "2026-12-02 08:02",
+   "result": "merged: Chrono Mirror Chamber Z6 merged: 3-branch prisms & Pre-Mortem Shield, 4 draw calls, 7 Vitest PASS"
+  },
+  {
+   "id": "SDT-WLD-005",
+   "app": "SDT",
+   "title": "Skill Forge constellation + Future Horizon goals",
+   "by": "claude",
+   "finished": "2026-12-02 08:02",
+   "result": "merged: Skill Forge Z4 & Future Horizon Z5 merged: 6 monoliths, pure XP engine, 3 beacons, 8 Vitest PASS"
+  },
+  {
+   "id": "SDT-WLD-004",
+   "app": "SDT",
+   "title": "All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro",
+   "by": "claude",
+   "finished": "2026-12-02 08:02",
+   "result": "merged: Repo Archipelago & Lite Lab 3D diorama merged: 232 repos + 97 graphs validated, 7 Vitest PASS"
+  },
+  {
+   "id": "SDT-WLD-003",
+   "app": "SDT",
+   "title": "School → Amrita → NCI → Industry/FDE districts",
+   "by": "claude",
+   "finished": "2026-12-02 08:02",
+   "result": "merged: Career Odyssey Z2 skyway merged: 5 eras, 8 milestones from biography.json, 5 draw calls, 8 Vitest PASS"
+  },
+  {
+   "id": "SDT-WLD-002",
+   "app": "SDT",
+   "title": "Command Nexus with live dashboards and robot desks",
+   "by": "claude",
+   "finished": "2026-12-02 08:02",
+   "result": "merged: Command Nexus Z1 hub merged: KPI pillars, 6 zone portals, 5 draw calls, 9 Vitest PASS"
+  },
+  {
    "id": "SDT-JRV-007",
    "app": "SDT",
    "title": "Operator agents (F-50–F-53)",
@@ -1275,7 +1188,7 @@
    "app": "SDT",
    "title": "Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy",
    "state": "open",
-   "done": 5
+   "done": 10
   },
   {
    "id": "SDT-M5",
@@ -1318,5 +1231,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "267df2622db7334c7bc3d29f4a710d0443141b169f4b79584a0bb1e11413f0ba"
+ "render_hash": "8b6657b4cf51f558f5db1e3c61be5a3699cfdf347e665e55a1ecc08035e9c7b9"
 }
