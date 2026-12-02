@@ -87,6 +87,7 @@ export interface TrailerEntry {
   readonly tagline: string;
   readonly poster: string;
   readonly videoUrl: string;
+  readonly approvalStatus: string;
   readonly durationS: number;
   readonly format: TrailerFormat;
   readonly posterWidth: number;
@@ -95,7 +96,6 @@ export interface TrailerEntry {
   readonly language: string | null;
   readonly group: string;
   readonly repoUrl: string | null;
-  readonly approvalStatus: string;
 }
 
 export interface TrailerManifestData {
@@ -143,6 +143,7 @@ export interface TrailerBillboard {
   readonly tagline: string;
   readonly poster: string;
   readonly videoUrl: string;
+  readonly approvalStatus: string;
   readonly durationS: number;
   readonly format: TrailerFormat;
   readonly language: string | null;
@@ -545,6 +546,7 @@ export function buildTrailerWorldModel(options?: {
       tagline: entry.tagline,
       poster: entry.poster,
       videoUrl: entry.videoUrl,
+      approvalStatus: entry.approvalStatus,
       durationS: entry.durationS,
       format: entry.format,
       language,

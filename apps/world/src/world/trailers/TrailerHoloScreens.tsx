@@ -596,13 +596,21 @@ export function TrailerHoloScreens({
         return;
       }
 
-      if (!next || !next.videoUrl || !policy.shouldPlay) {
+      // Enforce AGENTS.md R25: only stream release MP4 once owner approval_status === "approved".
+      // Pending releases render cleanly via the local WebP poster atlas with zero network errors.
+      const isPublishedVideo = Boolean(next && next.videoUrl && next.approvalStatus === "approved");
+      if (!isPublishedVideo || !policy.shouldPlay) {
         video.pause();
         videoMesh.visible = false;
-        playbackStateRef.current = policy.shouldPlay ? "idle" : "paused";
+        playbackStateRef.current = !isPublishedVideo
+          ? "posters-only"
+          : policy.shouldPlay
+            ? "idle"
+            : "paused";
         if (prev?.id !== next?.id) publishStore();
         return;
       }
+      if (!next) return;
 
       // Position the single shared VideoTexture overlay quad onto the active billboard.
       videoMesh.position.set(next.videoPosition.x, next.videoPosition.y, next.videoPosition.z);
