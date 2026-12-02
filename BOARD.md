@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-02 08:43 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-02 20:34 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -85,7 +85,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | [SDT-QA-004](./docs/plans/briefs/SDT-QA-004.md) | SDT | Full regression | sonnet | todo | SDT-MOB-003 | — |
 | [SDT-GEN-002](./docs/plans/briefs/SDT-GEN-002.md) | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
 | [SDT-OPS-006](./docs/plans/briefs/SDT-OPS-006.md) | SDT | Production deploy after owner sign-off (Q9) | claude | todo | SDT-QA-004 | — |
-| [SDT-QA-006](./docs/plans/briefs/SDT-QA-006.md) | SDT | Guardrail tests for the improvement loop | sonnet | todo | SDT-JRV-008 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
 
 ## 6. Goals and milestones
@@ -99,7 +98,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 0 | 14 | open |
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 4 | 2 | open |
 | SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 2 | 8 | open |
-| SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 5 | 0 | open |
+| SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 4 | 1 | open |
 
 (Claude keeps `_board\goals.md`.)
 
@@ -107,6 +106,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | 20:34 | merged: 175 red-team guardrail tests merged (+2 real fence/gate hardenings, 203/203 pytest PASS, 0 leaks) |
 | SDT-PRV-002 | SDT | Vault doors, hidden rooms, private simulation chamber, streamed only after unlock | claude | 08:43 | merged: Zone 6 Biometric Privacy Vaults merged and mounted: sealed visitor airlock, 14 Vitest PASS, 0 leaks |
 | SDT-MOB-001 | SDT | PUBG / Free Fire free-roam controls (03 §2) | claude | 08:43 | merged: PUBG/Free-Fire multi-touch mobile controls merged: 3-touch simultaneous input, sprint-lock, 21 Vitest PASS |
 | SDT-OPS-005 | SDT | Preview deploy per ADR-003 (Q8/Q9 gated) | claude | 08:43 | merged: Owner-gated preview deploy workflow & runbook merged: workflow_dispatch + canary abort verified |
@@ -144,15 +144,3 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-RES-009 | SDT | Self-improvement stack spike (13 §5) | gemini | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-RES-009-w2: Harness2 v1 eval & rollback design spec; 32/32 eval pytest, privacy-scan PASS |
 | SDT-SIM-002 | SDT | 3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008) | claude | 01 Dec 23:13 | merged: Merged task/SDT-SIM-002-w2: 5-mode 3-branch simulation engine + Brier calibration; 17/17 pytest, privacy-scan PASS |
 | SDT-OPS-007 | SDT | Always-on builder runner (13 §4.1) | claude | 01 Dec 23:13 | merged: Merged task/SDT-OPS-007-w2: workforce runner, leases, backoff, lessons; 15/15 pytest, privacy-scan PASS |
-| SDT-PRV-001 | SDT | WebAuthn passkeys + AES-256-GCM vault service | claude | 01 Dec 19:19 | merged: WebAuthn ES256 replay-protected + AES-256-GCM Privacy Vault; 16/16 pytest PASS |
-| SDT-JRV-011 | SDT | Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4) | claude | 01 Dec 19:19 | merged: Video Memory Service (captions-first, ffmpeg frames, 10/10 ?t= recall, R25 cloud gate); 12/12 pytest PASS |
-| SDT-JRV-006 | SDT | Converters | claude | 01 Dec 19:19 | merged: 10-format local converters + review tray + Wiki compiler; 10/10 pytest PASS |
-| SDT-JRV-003 | SDT | Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4) | claude | 01 Dec 19:19 | merged: Dual Persona Engine (twin + copilot, 20/20 distinction, 5.0/5.0 accuracy); 32/32 pytest PASS |
-| SDT-SIM-001 | SDT | Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo | claude | 01 Dec 19:19 | merged: Decision ledger SQLite + Pre-Mortem Mistake Shield (10/10 rank-1); 12/12 pytest PASS |
-| SDT-HUB-003 | SDT | Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7) | claude | 01 Dec 19:19 | merged: sonnet-worker & haiku-worker defs + Jarvis loadouts with R26/R22 guards; 32/32 pytest & hub audit PASS |
-| SDT-GEN-001 | SDT | Golden sets | gemini | 01 Dec 19:19 | merged: 5 golden eval sets (105 items, 84/21 holdout split, SHA-256 manifest) + runner; 32/32 pytest PASS |
-| SDT-OPS-004 | SDT | Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a) | claude | 01 Dec 19:19 | merged: AES-256-GCM backup/restore + R12a crypto-erase under scripts/vault-backup; 13/13 pytest PASS |
-| SDT-RES-008 | SDT | Voice and face spike (F-23–F-25) | gemini | 01 Dec 19:19 | merged: Measured GTX 1650 Whisper CUDA + Ollama 2459 MiB concurrent, 3.0us VRM visemes, Q14 boundaries |
-| SDT-REPO-001 | SDT | All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped) | gemini | 01 Dec 19:19 | merged: 232 public repos synced deterministically (97 orig, 135 forks, 14 anon peer moons); 9/9 tests & privacy-scan PASS |
-| SDT-QA-005 | SDT | Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re | sonnet | 01 Dec 19:19 | merged: 97 original repos audited across 702 commits & 37163 blobs; 0 secret values logged; privacy-scan PASS |
-| SDT-RES-003 | SDT | Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra | gemini | 01 Dec 09:11 | merged: Ollama qwen2.5:1.5b + nomic-embed-text verified live; Claude 2.1.332 live 429/rate_limit_event captured; agy/SDK absence documented; 37 pytest + privacy-scan pass |

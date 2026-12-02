@@ -405,30 +405,6 @@
    "added": "2026-11-28 16:57"
   },
   {
-   "id": "SDT-QA-006",
-   "app": "SDT",
-   "title": "Guardrail tests for the improvement loop",
-   "brief": "docs/plans/briefs/SDT-QA-006.md",
-   "for": "sonnet",
-   "state": "todo",
-   "needs": [
-    "SDT-JRV-008"
-   ],
-   "tags": [
-    "tier:mid",
-    "pts:2"
-   ],
-   "touches": [
-    "services/jarvis-core/tests/test_improve_guardrails.py"
-   ],
-   "ms": "SDT-M7",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-11-28 16:57"
-  },
-  {
    "id": "SDT-OWN-004",
    "app": "SDT",
    "title": "Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8)",
@@ -451,6 +427,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-QA-006",
+   "app": "SDT",
+   "title": "Guardrail tests for the improvement loop",
+   "by": "sonnet",
+   "finished": "2026-12-02 20:34",
+   "result": "merged: 175 red-team guardrail tests merged (+2 real fence/gate hardenings, 203/203 pytest PASS, 0 leaks)"
+  },
   {
    "id": "SDT-PRV-002",
    "app": "SDT",
@@ -746,102 +730,6 @@
    "by": "claude",
    "finished": "2026-12-01 23:13",
    "result": "merged: Merged task/SDT-OPS-007-w2: workforce runner, leases, backoff, lessons; 15/15 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-PRV-001",
-   "app": "SDT",
-   "title": "WebAuthn passkeys + AES-256-GCM vault service",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: WebAuthn ES256 replay-protected + AES-256-GCM Privacy Vault; 16/16 pytest PASS"
-  },
-  {
-   "id": "SDT-JRV-011",
-   "app": "SDT",
-   "title": "Video Memory service: watch pipeline, local-first transcription, vault notes, timestamped recall (14 §4)",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: Video Memory Service (captions-first, ffmpeg frames, 10/10 ?t= recall, R25 cloud gate); 12/12 pytest PASS"
-  },
-  {
-   "id": "SDT-JRV-006",
-   "app": "SDT",
-   "title": "Converters",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: 10-format local converters + review tray + Wiki compiler; 10/10 pytest PASS"
-  },
-  {
-   "id": "SDT-JRV-003",
-   "app": "SDT",
-   "title": "Dual persona (Twin + Co-Pilot) calibrated from owner samples (Q4)",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: Dual Persona Engine (twin + copilot, 20/20 distinction, 5.0/5.0 accuracy); 32/32 pytest PASS"
-  },
-  {
-   "id": "SDT-SIM-001",
-   "app": "SDT",
-   "title": "Decision & Mistake Ledger service + Pre-Mortem Mistake Shield (finds analogous past mistakes, enforces rule_fo",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: Decision ledger SQLite + Pre-Mortem Mistake Shield (10/10 rank-1); 12/12 pytest PASS"
-  },
-  {
-   "id": "SDT-HUB-003",
-   "app": "SDT",
-   "title": "Builder agent definitions + Jarvis loadout dispatch with skills use (15 §7)",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: sonnet-worker & haiku-worker defs + Jarvis loadouts with R26/R22 guards; 32/32 pytest & hub audit PASS"
-  },
-  {
-   "id": "SDT-GEN-001",
-   "app": "SDT",
-   "title": "Golden sets",
-   "by": "gemini",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: 5 golden eval sets (105 items, 84/21 holdout split, SHA-256 manifest) + runner; 32/32 pytest PASS"
-  },
-  {
-   "id": "SDT-OPS-004",
-   "app": "SDT",
-   "title": "Encrypted vault backups to an owner-chosen private remote, restore drill, crypto-erase procedure (R12a)",
-   "by": "claude",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: AES-256-GCM backup/restore + R12a crypto-erase under scripts/vault-backup; 13/13 pytest PASS"
-  },
-  {
-   "id": "SDT-RES-008",
-   "app": "SDT",
-   "title": "Voice and face spike (F-23–F-25)",
-   "by": "gemini",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: Measured GTX 1650 Whisper CUDA + Ollama 2459 MiB concurrent, 3.0us VRM visemes, Q14 boundaries"
-  },
-  {
-   "id": "SDT-REPO-001",
-   "app": "SDT",
-   "title": "All public repos (219 on 2026-11-28) + optional private shells via owner PAT in .env (never shipped)",
-   "by": "gemini",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: 232 public repos synced deterministically (97 orig, 135 forks, 14 anon peer moons); 9/9 tests & privacy-scan PASS"
-  },
-  {
-   "id": "SDT-QA-005",
-   "app": "SDT",
-   "title": "Read-only secret scan (gitleaks) of all 97 public original repos, cloned into a scratch folder outside this re",
-   "by": "sonnet",
-   "finished": "2026-12-01 19:19",
-   "result": "merged: 97 original repos audited across 702 commits & 37163 blobs; 0 secret values logged; privacy-scan PASS"
-  },
-  {
-   "id": "SDT-RES-003",
-   "app": "SDT",
-   "title": "Verify claude -p --output-format stream-json, agy -p --output-format stream-json --json-schema, google-antigra",
-   "by": "gemini",
-   "finished": "2026-12-01 09:11",
-   "result": "merged: Ollama qwen2.5:1.5b + nomic-embed-text verified live; Claude 2.1.332 live 429/rate_limit_event captured; agy/SDK absence documented; 37 pytest + privacy-scan pass"
   }
  ],
  "waiting": [
@@ -1055,7 +943,7 @@
    "app": "SDT",
    "title": "Sprint 7: iOS/Android app, full regression, launch",
    "state": "open",
-   "done": 0
+   "done": 1
   }
  ],
  "counters": {
@@ -1077,5 +965,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "1605222a8bc41e9f68543ebbb42f1b8b84132b4527c0c49e4d1e31ed9f8bc92b"
+ "render_hash": "e09761a72a80be850d9d8393043d22d4b8b04dd40cd6f12ef2dd2773532579b6"
 }
