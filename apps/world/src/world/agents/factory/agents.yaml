@@ -1,0 +1,134 @@
+# Robot Factory explicit roster recipes (SDT-AVT-003, ADR-013, AGENTS.md R15).
+# Validated at runtime against packages/world-data/schema/agent-recipe.schema.json (sdt.agent-recipe/1).
+# Every entity here is a stylized non-human robot; Sudeep is the sole human avatar in the world.
+schema: "sdt.agent-recipe/1"
+recipes:
+  - agent: "opus-01"
+    robot: "Opus-01"
+    source: "roster"
+    chassis: "mech"
+    head: "visor"
+    locomotion: "stride"
+    back: "tool-arm"
+    palette: "gold"
+    trim_level: 3
+
+  - agent: "sonnet-unit"
+    robot: "Sonnet-Unit"
+    source: "roster"
+    chassis: "biped"
+    head: "face-screen"
+    locomotion: "stride"
+    back: "thrusters"
+    palette: "emerald"
+    trim_level: 2
+
+  - agent: "gemini-scout"
+    robot: "Gemini-Scout"
+    source: "roster"
+    chassis: "drone"
+    head: "lens"
+    locomotion: "hover"
+    back: "thrusters"
+    palette: "blue"
+    trim_level: 2
+
+  - agent: "jarvis-prime"
+    robot: "Jarvis Prime"
+    source: "roster"
+    chassis: "android"
+    head: "visor"
+    locomotion: "hover"
+    back: "thrusters"
+    palette: "cyan"
+    trim_level: 4
+
+  - agent: "librarian-l5"
+    robot: "Librarian-L5"
+    source: "roster"
+    chassis: "hover-sphere"
+    head: "lens"
+    locomotion: "hover"
+    back: "antenna-mast"
+    palette: "gold"
+    trim_level: 5
+
+  - agent: "reel-scout"
+    robot: "Reel-Scout"
+    source: "roster"
+    chassis: "drone"
+    head: "lens"
+    locomotion: "hover"
+    back: "antenna-mast"
+    palette: "coral"
+    trim_level: 1
+
+  - agent: "studio-cam"
+    robot: "Studio-Cam"
+    source: "roster"
+    chassis: "biped"
+    head: "camera"
+    locomotion: "stride"
+    back: "tool-arm"
+    palette: "magenta"
+    trim_level: 1
+
+  - agent: "radar-owl"
+    robot: "Radar-Owl"
+    source: "roster"
+    chassis: "biped"
+    head: "dish"
+    locomotion: "stride"
+    back: "antenna-mast"
+    palette: "teal"
+    trim_level: 1
+
+  - agent: "career-scout"
+    robot: "Career-Scout"
+    source: "roster"
+    chassis: "biped"
+    head: "visor"
+    locomotion: "stride"
+    back: "satchel"
+    palette: "amber"
+    trim_level: 1
+
+  - agent: "founder-board"
+    robot: "Founder Board"
+    source: "roster"
+    chassis: "hover-sphere"
+    head: "antenna-crown"
+    locomotion: "hover"
+    back: "antenna-mast"
+    palette: "white-gold"
+    trim_level: 2
+
+  - agent: "repo-gardener"
+    robot: "Repo-Gardener"
+    source: "roster"
+    chassis: "crawler"
+    head: "antenna-crown"
+    locomotion: "six-legs"
+    back: "tool-arm"
+    palette: "leaf"
+    trim_level: 2
+
+  - agent: "sentinel"
+    robot: "Sentinel"
+    source: "roster"
+    chassis: "mech"
+    head: "visor"
+    locomotion: "wheels"
+    back: "antenna-mast"
+    palette: "crimson"
+    trim_level: 3
+
+  - agent: "chrono"
+    robot: "Chrono"
+    source: "roster"
+    chassis: "hover-sphere"
+    head: "antenna-crown"
+    locomotion: "hover"
+    back: "thrusters"
+    palette: "violet"
+    trim_level: 4
