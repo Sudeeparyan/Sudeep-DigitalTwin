@@ -1,0 +1,72 @@
+# Capacitor 7 Android Debug APK CI Workflow (SDT-MOB-003).
+# Runs on manual dispatch or pull requests touching mobile/world files.
+name: mobile-android
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "apps/mobile/**"
+      - "apps/world/src/**"
+      - ".github/workflows/mobile-android.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mobile-android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android-debug-apk:
+    name: Build Capacitor 7 Android Debug APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install workspace dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build static 3D world bundle
+        run: npm run -w @sdt/world build
+
+      - name: Privacy scan built bundle before Capacitor sync (AGENTS.md R16/R21)
+        run: npm run privacy:scan
+
+      - name: Run @sdt/mobile shell, manifest & Service Worker tests
+        run: npm run -w @sdt/mobile test
+
+      - name: Provision Capacitor 7 Android dependencies & sync bundle
+        working-directory: apps/mobile
+        run: |
+          npm run cap:install
+          npx cap sync android
+
+      - name: Assemble Android Debug APK
+        working-directory: apps/mobile/android
+        run: |
+          if [ -x ./gradlew ]; then
+            ./gradlew assembleDebug --no-daemon
+          else
+            gradle assembleDebug --no-daemon
+          fi
+
+      - name: Upload Android Debug APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sdt-world-android-debug-apk
+          path: apps/mobile/android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14

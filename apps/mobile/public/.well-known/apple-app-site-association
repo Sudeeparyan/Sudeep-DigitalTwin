@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TEAMID.dev.sudeeparyan.digitaltwin",
+        "paths": [
+          "/Sudeep-DigitalTwin/*",
+          "/"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "TEAMID.dev.sudeeparyan.digitaltwin"
+    ]
+  }
+}

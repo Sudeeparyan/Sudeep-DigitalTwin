@@ -1,0 +1,37 @@
+{
+  "name": "@sdt/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Capacitor 7 iOS/Android mobile wrapper for Sudeep's Digital World (SDT-MOB-003).",
+  "scripts": {
+    "verify": "node --test tests/mobile-shell.test.mjs",
+    "test": "node --test tests/mobile-shell.test.mjs",
+    "test:e2e": "node -e \"process.env.SDT_MOBILE_E2E='1'; import('node:child_process').then(m => m.execFileSync(process.execPath, ['--test', 'tests/mobile-shell.test.mjs'], { stdio: 'inherit' }))\"",
+    "cap:install": "npm install --no-save @capacitor/core@7.1.0 @capacitor/cli@7.1.0 @capacitor/android@7.1.0 @capacitor/ios@7.1.0 @capacitor/haptics@7.0.1 @capacitor/status-bar@7.0.1 @capacitor/splash-screen@7.0.1 @capacitor/local-notifications@7.0.1 @capacitor/keyboard@7.0.1",
+    "cap:sync": "npx cap sync android",
+    "android:apk": "cd android && ./gradlew assembleDebug"
+  },
+  "peerDependencies": {
+    "@capacitor/android": "^7.1.0",
+    "@capacitor/cli": "^7.1.0",
+    "@capacitor/core": "^7.1.0",
+    "@capacitor/haptics": "^7.0.1",
+    "@capacitor/ios": "^7.1.0",
+    "@capacitor/keyboard": "^7.0.1",
+    "@capacitor/local-notifications": "^7.0.1",
+    "@capacitor/splash-screen": "^7.0.1",
+    "@capacitor/status-bar": "^7.0.1"
+  },
+  "peerDependenciesMeta": {
+    "@capacitor/android": { "optional": true },
+    "@capacitor/cli": { "optional": true },
+    "@capacitor/core": { "optional": true },
+    "@capacitor/haptics": { "optional": true },
+    "@capacitor/ios": { "optional": true },
+    "@capacitor/keyboard": { "optional": true },
+    "@capacitor/local-notifications": { "optional": true },
+    "@capacitor/splash-screen": { "optional": true },
+    "@capacitor/status-bar": { "optional": true }
+  }
+}
