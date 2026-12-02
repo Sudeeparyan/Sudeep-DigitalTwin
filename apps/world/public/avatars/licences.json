@@ -28,5 +28,15 @@
     "licence_evidence": "LICENSE (CC0 1.0 Universal) and README in the source repository; quaternius.com lists the pack as CC0.",
     "modifications": "Clips resampled at 30 fps and retargeted (AI_World scripts/build-motion.mjs).",
     "sha256": "8055c927a702b616adbedadcb66f57146bb17b00c68b194ab27f82c0a14d8aff"
+  },
+  {
+    "path": "avatars/sudeep.vrm",
+    "title": "Sudeep Protagonist Avatar (VRM 1.0, stylized GTA-realism, Pipeline B+E)",
+    "author": "Sudeep (procedural VRM 1.0 compiler in Sudeep-DigitalTwin)",
+    "licence": "Owner-Authored",
+    "source_url": "apps/world/tools/blender/sudeep/build_sudeep_blender.py",
+    "licence_evidence": "100% owner-authored procedural geometry, baked textures, 22-bone VRM 1.0 humanoid rig, and 18 facial expression morph targets generated locally by build_sudeep_blender.py (AGENTS.md R15, R16, R19).",
+    "modifications": "Generated deterministically from art-bible.json defaults (and optional local photo fit); 2 PBR materials, 22 VRM humanoid bones, 18 preset expressions.",
+    "sha256": "b2ade866599300f520939dafc677a9a5fbdcd9d90c131ca6d317357b5a50f1a6"
   }
 ]

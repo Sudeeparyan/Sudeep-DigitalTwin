@@ -207,3 +207,11 @@ def get_calibration(
         return calibration_report_for_store(store, num_buckets=buckets)
     except CalibrationError as exc:
         raise HTTPException(422, detail=str(exc)) from None
+
+
+def register(app: Any) -> None:
+    """Register both simulation and council sub-routers on the FastAPI app."""
+    app.include_router(router)
+    from .council.routes import router as council_router
+
+    app.include_router(council_router)

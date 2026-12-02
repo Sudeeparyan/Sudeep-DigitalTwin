@@ -42,14 +42,19 @@ describe("repo fixture", () => {
 });
 
 describe("avatar assets", () => {
-  it("every shipped avatar file has a CC0 licence row with its hash (R15, R19)", () => {
+  it("every shipped avatar file has an approved licence row with its hash (R15, R19)", () => {
     const rows = JSON.parse(readFileSync(join(APP, "public/avatars/licences.json"), "utf8"));
-    expect(rows.map((r: { path: string }) => r.path).sort()).toEqual(["avatars/look-a.vrm", "avatars/look-b.vrm", "avatars/motion.json"]);
+    expect(rows.map((r: { path: string }) => r.path).sort()).toEqual([
+      "avatars/look-a.vrm",
+      "avatars/look-b.vrm",
+      "avatars/motion.json",
+      "avatars/sudeep.vrm",
+    ]);
     for (const row of rows) {
       const data = readFileSync(join(APP, "public", row.path));
       const bytes = row.path.endsWith(".json") ? Buffer.from(data.toString("utf8").replace(/\r\n/g, "\n")) : data;
       expect(createHash("sha256").update(bytes).digest("hex"), row.path).toBe(row.sha256);
-      expect(row.licence).toBe("CC0-1.0");
+      expect(["CC0-1.0", "Owner-Authored"]).toContain(row.licence);
     }
   });
 });
