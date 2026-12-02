@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-02 20:34 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-02 20:56 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -75,12 +75,8 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 |---|---|---|---|---|---|---|
 | SDT-OWN-001 | SDT | Context Batches 1–4 (07) | owner | ready | — | — |
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
-| [SDT-MOB-002](./docs/plans/briefs/SDT-MOB-002.md) | SDT | Temple Run pathway mode | claude | todo | SDT-MOB-001, SDT-WLD-003 | — |
-| [SDT-UI-004](./docs/plans/briefs/SDT-UI-004.md) | SDT | Minimap + fast-travel map | sonnet | todo | SDT-MOB-001 | — |
 | [SDT-QA-002](./docs/plans/briefs/SDT-QA-002.md) | SDT | Multi-touch and swipe regression suite | sonnet | todo | SDT-MOB-002 | — |
 | SDT-OWN-002 | SDT | Real-phone playtest (mid-range Android + iPhone) | owner | todo | SDT-QA-002 | — |
-| [SDT-JRV-005](./docs/plans/briefs/SDT-JRV-005.md) | SDT | Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15 | claude | todo | SDT-JRV-003, SDT-MOB-001, SDT-RES-008 | — |
-| [SDT-QA-003](./docs/plans/briefs/SDT-QA-003.md) | SDT | Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review | sonnet | todo | SDT-PRV-002 | — |
 | [SDT-MOB-003](./docs/plans/briefs/SDT-MOB-003.md) | SDT | Capacitor 7 iOS/Android | claude | todo | SDT-MOB-002, SDT-PRV-002 | — |
 | [SDT-QA-004](./docs/plans/briefs/SDT-QA-004.md) | SDT | Full regression | sonnet | todo | SDT-MOB-003 | — |
 | [SDT-GEN-002](./docs/plans/briefs/SDT-GEN-002.md) | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | todo | SDT-QA-004 | — |
@@ -96,8 +92,8 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M2 | SDT | Sprint 2: Self-Simulation MVP + Digital Twin (decision ledger, mistake shield, 3-branch simulation, Twin chat) | 0 | 12 | open |
 | SDT-M3 | SDT | Sprint 3: Your photo-based avatar + 5 robot agents | 0 | 7 | open |
 | SDT-M4 | SDT | Sprint 4: All world zones, every repo walkable, Chrono-Mirror chamber, preview deploy | 0 | 14 | open |
-| SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 4 | 2 | open |
-| SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 2 | 8 | open |
+| SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 2 | 4 | open |
+| SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 0 | 10 | open |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 4 | 1 | open |
 
 (Claude keeps `_board\goals.md`.)
@@ -106,6 +102,10 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-QA-003 | SDT | Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review | sonnet | 20:56 | merged: Full Privacy Boundary Penetration Suite (216 pytest PASS) and STRIDE/OWASP LLM threat model merged |
+| SDT-JRV-005 | SDT | Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15 | claude | 20:56 | merged: Spatial Voice HUD, /v1/jarvis/ws WebSocket and VRM 5-viseme lip-sync merged: 7 pytest + 7 Vitest PASS |
+| SDT-UI-004 | SDT | Minimap + fast-travel map | sonnet | 20:56 | merged: Live Radar Minimap and WorldMapModal merged and wired: M key + tap teleport, 9 Vitest PASS, 0 axe violations |
+| SDT-MOB-002 | SDT | Temple Run pathway mode | claude | 20:56 | merged: Temple Run 3-lane spline runner merged and mounted: <=4 draw calls active, 16 Vitest PASS |
 | SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | 20:34 | merged: 175 red-team guardrail tests merged (+2 real fence/gate hardenings, 203/203 pytest PASS, 0 leaks) |
 | SDT-PRV-002 | SDT | Vault doors, hidden rooms, private simulation chamber, streamed only after unlock | claude | 08:43 | merged: Zone 6 Biometric Privacy Vaults merged and mounted: sealed visitor airlock, 14 Vitest PASS, 0 leaks |
 | SDT-MOB-001 | SDT | PUBG / Free Fire free-roam controls (03 §2) | claude | 08:43 | merged: PUBG/Free-Fire multi-touch mobile controls merged: 3-touch simultaneous input, sprint-lock, 21 Vitest PASS |
