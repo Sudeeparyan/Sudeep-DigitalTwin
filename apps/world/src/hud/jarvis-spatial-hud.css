@@ -1,0 +1,495 @@
+/* Jarvis Spatial Voice HUD styles (SDT-JRV-005; apps/world/DESIGN.md).
+ * Deep Space Slate & Telemetry Cyan tokens from apps/world/src/hud/theme/tokens.css.
+ * Every interactive control >= 44px (>= 48px for PTT & launcher), WCAG 2.1 AA >= 4.5:1 contrast,
+ * and full @media (prefers-reduced-motion: reduce) fallback. */
+
+@keyframes jsh-drawer-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes jsh-ptt-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(94, 234, 212, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(94, 234, 212, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(94, 234, 212, 0);
+  }
+}
+
+.jsh-root {
+  --jsh-bg-void: var(--sdt-bg-void, #0b1120);
+  --jsh-bg-canvas: var(--sdt-bg-canvas, #080d1a);
+  --jsh-surface: var(--sdt-surface, #111a2e);
+  --jsh-surface-elevated: var(--sdt-surface-elevated, #1e293b);
+  --jsh-surface-input: var(--sdt-surface-input, #0f172a);
+  --jsh-surface-overlay: var(--sdt-surface-overlay, rgba(11, 17, 32, 0.94));
+  --jsh-border: var(--sdt-border, #25304a);
+  --jsh-border-strong: var(--sdt-border-strong, #334155);
+  --jsh-text-primary: var(--sdt-text-primary, #f8fafc);
+  --jsh-text-body: var(--sdt-text-body, #e2e8f0);
+  --jsh-text-secondary: var(--sdt-text-secondary, #cbd5e1);
+  --jsh-text-muted: var(--sdt-text-muted, #94a3b8);
+  --jsh-accent-cyan: var(--sdt-accent-cyan, #67e8f9);
+  --jsh-accent-teal: var(--sdt-accent-teal, #5eead4);
+  --jsh-accent-teal-strong: var(--sdt-accent-teal-strong, #0f766e);
+  --jsh-accent-teal-hover: var(--sdt-accent-teal-hover, #115e59);
+  --jsh-focus-ring: var(--sdt-focus-ring, #5eead4);
+  --jsh-status-ok: var(--sdt-status-ok, #34d399);
+  --jsh-status-warn: var(--sdt-status-warn, #fbbf24);
+  --jsh-status-danger: var(--sdt-status-danger, #f87171);
+
+  pointer-events: none;
+  color: var(--jsh-text-body);
+  font-family: var(--sdt-font-sans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+}
+
+.jsh-root *,
+.jsh-root *::before,
+.jsh-root *::after {
+  box-sizing: border-box;
+}
+
+.jsh-launcher {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 42;
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: var(--sdt-radius-pill, 999px);
+  border: 1px solid var(--jsh-border-strong);
+  background: rgba(11, 17, 32, 0.94);
+  color: var(--jsh-text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.55);
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.jsh-launcher:hover,
+.jsh-launcher:focus-visible {
+  border-color: var(--jsh-accent-teal);
+  background: var(--jsh-accent-teal-hover);
+  outline: 2px solid var(--jsh-focus-ring);
+  outline-offset: 2px;
+}
+
+.jsh-launcher-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--jsh-accent-cyan);
+  flex-shrink: 0;
+}
+
+.jsh-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 49;
+  pointer-events: auto;
+  background: rgba(8, 13, 26, 0.84);
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right))
+    max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+}
+
+.jsh-panel {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 440px;
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: var(--sdt-radius-lg, 14px);
+  border: 1px solid var(--jsh-border-strong);
+  background: var(--jsh-bg-void);
+  color: var(--jsh-text-body);
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.65);
+  animation: jsh-drawer-enter 160ms ease both;
+}
+
+.jsh-panel-embedded {
+  max-width: 100%;
+  box-shadow: none;
+  animation: none;
+}
+
+.jsh-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--jsh-border);
+}
+
+.jsh-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.jsh-title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--jsh-text-primary);
+  line-height: 1.25;
+}
+
+.jsh-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jsh-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--sdt-radius-pill, 999px);
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--jsh-border-strong);
+  background: var(--jsh-surface);
+  color: var(--jsh-text-primary);
+}
+
+.jsh-badge-locked {
+  border-color: var(--jsh-status-warn);
+  background: var(--jsh-surface);
+  color: var(--jsh-status-warn);
+}
+
+.jsh-badge-owner {
+  border-color: var(--jsh-status-ok);
+  background: var(--jsh-surface);
+  color: var(--jsh-status-ok);
+}
+
+.jsh-badge-conn {
+  color: var(--jsh-accent-cyan);
+}
+
+.jsh-close {
+  flex-shrink: 0;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--sdt-radius-sm, 10px);
+  border: 1px solid var(--jsh-border-strong);
+  background: var(--jsh-surface-elevated);
+  color: var(--jsh-text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jsh-close:hover,
+.jsh-close:focus-visible {
+  border-color: var(--jsh-accent-teal);
+  background: var(--jsh-accent-teal-hover);
+  outline: 2px solid var(--jsh-focus-ring);
+  outline-offset: 2px;
+}
+
+.jsh-alert {
+  padding: 10px 12px;
+  border-radius: var(--sdt-radius-sm, 10px);
+  border: 1px solid var(--jsh-status-danger);
+  background: var(--jsh-surface);
+  color: var(--jsh-status-danger);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.jsh-captions-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  border-radius: var(--sdt-radius-md, 12px);
+  border: 1px solid var(--jsh-border);
+  background: var(--jsh-surface);
+}
+
+.jsh-section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--jsh-accent-cyan);
+}
+
+.jsh-live-text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--jsh-text-primary);
+}
+
+.jsh-viseme-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border-radius: var(--sdt-radius-md, 12px);
+  border: 1px solid var(--jsh-border);
+  background: var(--jsh-surface);
+}
+
+.jsh-viseme-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.jsh-quota-label {
+  font-size: 0.75rem;
+  color: var(--jsh-text-secondary);
+}
+
+.jsh-viseme-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.jsh-viseme-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.jsh-viseme-svg {
+  display: block;
+}
+
+.jsh-viseme-track {
+  fill: var(--jsh-surface-input);
+  stroke: var(--jsh-border-strong);
+  stroke-width: 1;
+}
+
+.jsh-viseme-fill {
+  fill: var(--jsh-accent-teal);
+}
+
+.jsh-viseme-name {
+  font-family: var(--sdt-font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--jsh-text-primary);
+}
+
+.jsh-viseme-val {
+  font-family: var(--sdt-font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 0.75rem;
+  color: var(--jsh-text-secondary);
+}
+
+.jsh-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jsh-ptt-btn {
+  width: 100%;
+  min-width: 48px;
+  min-height: 52px;
+  padding: 0 18px;
+  border-radius: var(--sdt-radius-md, 12px);
+  border: 2px solid var(--jsh-accent-teal);
+  background: var(--jsh-accent-teal-strong);
+  color: var(--jsh-text-primary);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.jsh-ptt-btn:hover:not(:disabled),
+.jsh-ptt-btn:focus-visible {
+  background: var(--jsh-accent-teal-hover);
+  outline: 2px solid var(--jsh-focus-ring);
+  outline-offset: 2px;
+}
+
+.jsh-ptt-listening {
+  border-color: var(--jsh-accent-cyan);
+  background: var(--jsh-accent-teal-hover);
+  animation: jsh-ptt-pulse 1.2s ease infinite;
+}
+
+.jsh-ptt-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.jsh-ad-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.jsh-toggle,
+.jsh-btn,
+.jsh-send-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--sdt-radius-sm, 10px);
+  border: 1px solid var(--jsh-border-strong);
+  background: var(--jsh-surface-elevated);
+  color: var(--jsh-text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.jsh-toggle-on,
+.jsh-send-btn {
+  border-color: var(--jsh-accent-teal);
+  background: var(--jsh-accent-teal-strong);
+  color: var(--jsh-text-primary);
+}
+
+.jsh-toggle:hover:not(:disabled),
+.jsh-btn:hover:not(:disabled),
+.jsh-send-btn:hover:not(:disabled),
+.jsh-toggle:focus-visible,
+.jsh-btn:focus-visible,
+.jsh-send-btn:focus-visible {
+  border-color: var(--jsh-accent-cyan);
+  background: var(--jsh-accent-teal-hover);
+  outline: 2px solid var(--jsh-focus-ring);
+  outline-offset: 2px;
+}
+
+.jsh-btn:disabled,
+.jsh-send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.jsh-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jsh-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.jsh-input {
+  flex: 1 1 auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: var(--sdt-radius-sm, 10px);
+  border: 1px solid var(--jsh-border-strong);
+  background: var(--jsh-surface-input);
+  color: var(--jsh-text-primary);
+  font: inherit;
+  font-size: 0.9375rem;
+}
+
+.jsh-input::placeholder {
+  color: var(--jsh-text-muted);
+}
+
+.jsh-input:focus-visible {
+  border-color: var(--jsh-accent-cyan);
+  outline: 2px solid var(--jsh-focus-ring);
+  outline-offset: 2px;
+}
+
+.jsh-log-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--jsh-border);
+}
+
+.jsh-log {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jsh-log-item {
+  padding: 8px 10px;
+  border-radius: var(--sdt-radius-sm, 10px);
+  border: 1px solid var(--jsh-border);
+  background: var(--jsh-surface);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--jsh-text-body);
+}
+
+.jsh-log-speaker {
+  color: var(--jsh-accent-cyan);
+}
+
+@media (max-width: 480px) {
+  .jsh-ad-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jsh-panel,
+  .jsh-ptt-listening {
+    animation: none;
+  }
+
+  .jsh-launcher,
+  .jsh-ptt-btn,
+  .jsh-toggle,
+  .jsh-btn,
+  .jsh-send-btn {
+    transition: none;
+  }
+}
