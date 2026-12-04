@@ -11,7 +11,8 @@ const CACHE_NAME = "sdt-world-public-v1";
 const PRECACHE_PUBLIC_ASSETS = [
   "./",
   "./index.html",
-  "./models/sudeep.vrm",
+  "./favicon.svg",
+  "./avatars/sudeep.vrm",
   "./trailers/trailers.json",
   "./audio/manifest.json",
 ];

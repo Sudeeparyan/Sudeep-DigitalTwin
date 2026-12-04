@@ -181,8 +181,20 @@ test("Service Worker precaches public shell and strictly refuses to cache privac
   assert.equal(authResponded, false);
 
   // Public asset SHOULD be cached; Cache-Control: no-store MUST NOT be cached
-  const publicUrl = "https://sudeeparyan.github.io/models/sudeep.vrm";
+  const publicUrl = "https://sudeeparyan.github.io/avatars/sudeep.vrm";
   const noStoreUrl = "https://sudeeparyan.github.io/public-no-store.json";
+
+  // Verify every static asset path listed in PRECACHE_PUBLIC_ASSETS exists in apps/world/public
+  const precacheMatch = swSource.match(/PRECACHE_PUBLIC_ASSETS\s*=\s*\[([\s\S]*?)\]/);
+  assert.ok(precacheMatch, "PRECACHE_PUBLIC_ASSETS array must be defined");
+  for (const m of precacheMatch[1].matchAll(/"\.\/([^"]+)"/g)) {
+    const rel = m[1];
+    if (rel === "index.html") continue;
+    assert.ok(
+      existsSync(join(REPO_ROOT, "apps", "world", "public", rel)),
+      `SW precache asset ./${rel} must exist in apps/world/public/`,
+    );
+  }
   for (const url of [publicUrl, noStoreUrl]) {
     let p;
     fetchHandler({

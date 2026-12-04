@@ -40,7 +40,11 @@ ${log}`); }
 }
 
 export async function launchBrowser() {
-  const args = ["--use-angle=d3d11", "--ignore-gpu-blocklist", "--enable-gpu"];
+  const args = [
+    ...(process.platform === "win32" ? ["--use-angle=d3d11"] : []),
+    "--ignore-gpu-blocklist",
+    "--enable-gpu",
+  ];
   try {
     return await chromium.launch({ args });
   } catch (error) {
