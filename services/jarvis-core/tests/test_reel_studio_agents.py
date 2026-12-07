@@ -803,3 +803,32 @@ def test_http_routes_owner_auth_and_end_to_end_reel_scout_to_studio_publish(sett
     r_aud = owner_client.get("/v1/jarvis/studio/audits", headers=auth)
     assert r_aud.status_code == 200
     assert r_aud.json()["count"] == 1
+
+
+def test_build_app_auto_mounts_reel_scout_and_studio_routes(settings) -> None:
+    """Regression test: build_app() auto-discovers app.agents.studio.routes without manual registration."""
+    def tiers(_s, _ledger):
+        return [
+            Tier(LOCAL, FakeEngine(LOCAL), lambda p: f"local-{p}"),
+            Tier(CLAUDE, FakeEngine(CLAUDE), lambda p: f"claude-{p}"),
+            Tier(AGY, FakeEngine(AGY), lambda p: f"agy-{p}"),
+            Tier(CLOUD, FakeEngine(CLOUD), lambda p: f"cloud-{p}"),
+        ]
+
+    app = build_app(settings, tiers=tiers, memory=False)
+    openapi_paths = app.openapi()["paths"]
+    assert "/v1/jarvis/reel-scout/hooks/stats" in openapi_paths
+    assert "/v1/jarvis/studio/status" in openapi_paths
+
+    token = app.state.jarvis_owner_token
+    auth = {"Authorization": f"Bearer {token}"}
+    owner_client = TestClient(app, client=LOOPBACK)
+
+    r_stats = owner_client.get("/v1/jarvis/reel-scout/hooks/stats", headers=auth)
+    assert r_stats.status_code == 200, r_stats.text
+    assert "total_patterns" in r_stats.json()
+
+    r_status = owner_client.get("/v1/jarvis/studio/status", headers=auth)
+    assert r_status.status_code == 200, r_status.text
+    assert r_status.json()["agent_id"] == "studio_cam"
+

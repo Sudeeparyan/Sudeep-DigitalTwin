@@ -108,7 +108,7 @@ def build_app(settings: Settings | None = None, *, tiers: TierFactory | None = N
     import importlib
     import importlib.util
 
-    for pkg in ("ledger", "persona", "simulation", "video", "privacy", "daemon", "ws", "agents", "improve"):
+    for pkg in ("ledger", "persona", "simulation", "video", "privacy", "daemon", "ws", "agents", "agents.studio", "improve"):
         pkg_name = f"app.{pkg}"
         mod_name = f"{pkg_name}.routes"
         if importlib.util.find_spec(pkg_name) is not None and importlib.util.find_spec(mod_name) is not None:
