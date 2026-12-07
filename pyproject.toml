@@ -7,5 +7,17 @@ members = ["services/*"]
 dev = ["pytest>=8"]
 
 [tool.pytest.ini_options]
-# Only our services' tests: never vendor/OpenJarvis/tests or the git-ignored reference clones.
-testpaths = ["services"]
+# All project pytest suites: never vendor/OpenJarvis/tests or the git-ignored reference clones.
+pythonpath = ["."]
+testpaths = [
+  "services",
+  "scripts/vault-backup/tests",
+  "_board/runner/tests",
+  "tools/brag-studio/tests",
+]
+# Silence only the vendored OpenJarvis @app.on_event("shutdown") deprecation noise
+# (and FastAPI's internal forwarding call) without masking any warnings in services/.
+filterwarnings = [
+  "ignore:(?s).*on_event is deprecated.*:DeprecationWarning:openjarvis\\.server\\.app",
+  "ignore:(?s).*on_event is deprecated.*:DeprecationWarning:fastapi\\.applications",
+]

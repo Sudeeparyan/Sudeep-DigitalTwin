@@ -46,14 +46,18 @@ jobs:
       contents: read
     steps:
       - name: Gate 0 — Enforce explicit owner sign-off phrase for non-dry-run publish (Q9)
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          CONFIRM_SIGNOFF: ${{ inputs.confirm_owner_signoff }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "${{ inputs.dry_run }}" != "true" && "${{ inputs.confirm_owner_signoff }}" != "APPROVE-PROD" ]]; then
+          if [[ "${DRY_RUN}" != "true" && "${CONFIRM_SIGNOFF}" != "APPROVE-PROD" ]]; then
             echo "::error::Production publish aborted: confirm_owner_signoff must equal 'APPROVE-PROD' when dry_run is false (Q9)."
             exit 1
           fi
-          echo "Owner sign-off gate OK (dry_run=${{ inputs.dry_run }}, release_tag=${{ inputs.release_tag }})."
+          echo "Owner sign-off gate OK (dry_run=${DRY_RUN}, release_tag=${RELEASE_TAG})."
 
       - uses: actions/checkout@v7
 
@@ -134,13 +138,16 @@ jobs:
 
       - name: Write dry-run summary
         if: ${{ inputs.dry_run }}
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          TARGET_HOST: ${{ inputs.target_host }}
         shell: bash
         run: |
           {
             echo "## Production Release Dry-Run Complete"
             echo ""
-            echo "- **Release Tag:** \`${{ inputs.release_tag }}\`"
-            echo "- **Target Host:** \`${{ inputs.target_host }}\`"
+            echo "- **Release Tag:** \`${RELEASE_TAG}\`"
+            echo "- **Target Host:** \`${TARGET_HOST}\`"
             echo "- **Dry Run:** \`true\` (live hosting untouched)"
             echo "- **Commit:** \`${GITHUB_SHA}\`"
             echo "- **Gates Passed:** Gate 0 (Q9 sign-off check), Gate 1 (\`npm run verify\`), Gate 2 (\`privacy:scan\`), Gate 3 (\`ui-quality --static-only\`), Gate 4 (\`hub.py audit + build --check\`), Gate 5 (post-build artifact check)"
@@ -242,10 +249,13 @@ jobs:
 
       - name: Resolve live URL & run post-deploy smoke + privacy check
         id: publish_summary
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          TARGET_HOST: ${{ inputs.target_host }}
         shell: bash
         run: |
           set -euo pipefail
-          case "${{ inputs.target_host }}" in
+          case "${TARGET_HOST}" in
             github-pages)
               URL="${{ steps.deploy_gh_pages.outputs.page_url }}"
               ;;
@@ -256,7 +266,7 @@ jobs:
               URL="${{ steps.deploy_vercel.outputs.live_url }}"
               ;;
             *)
-              echo "::error::Unsupported target_host: ${{ inputs.target_host }}"
+              echo "::error::Unsupported target_host: ${TARGET_HOST}"
               exit 1
               ;;
           esac
@@ -278,8 +288,8 @@ jobs:
           {
             echo "## Production Deployment Published"
             echo ""
-            echo "- **Release Tag:** \`${{ inputs.release_tag }}\`"
-            echo "- **Target Host:** \`${{ inputs.target_host }}\`"
+            echo "- **Release Tag:** \`${RELEASE_TAG}\`"
+            echo "- **Target Host:** \`${TARGET_HOST}\`"
             echo "- **Live URL:** ${URL:-"(see host step logs)"}"
             echo "- **Commit:** \`${GITHUB_SHA}\`"
             echo "- **Owner Gate:** GitHub Environment \`production\` + \`APPROVE-PROD\`"

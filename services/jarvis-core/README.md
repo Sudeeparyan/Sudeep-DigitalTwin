@@ -2,7 +2,7 @@
 
 Jarvis, the brain behind Sudeep's Digital World. It is built on the vendored [OpenJarvis](../../vendor/OpenJarvis)
 (registered engines plus OpenJarvis's own API server), never a fork of it. Design: [plan 04](../../docs/plans/04-OPENJARVIS-MEMORY-AND-CLI-ROUTER.md),
-[ADR-006](../../docs/plans/10-ARCHITECTURE-DECISIONS.md), tasks `SDT-JRV-001` (router) and `SDT-JRV-002` (memory).
+[ADR-006](../../docs/plans/10-ARCHITECTURE-DECISIONS.md).
 
 ## Run it
 
@@ -27,6 +27,16 @@ The API needs `Authorization: Bearer <owner token>` on every `/v1` route:
 | `POST /v1/jarvis/memory/voice` | owner | the recording as the body (`audio/webm`, `ogg`, `mp3`, `m4a`, `wav`, `flac`; up to 25 MB) |
 | `GET /v1/jarvis/memory/search?q=` | everyone | the owner searches every note; anyone else only public notes |
 | `POST /v1/jarvis/memory/sync` | owner | re-scan the vault now |
+| `POST /v1/jarvis/persona/ask`, `GET /v1/jarvis/persona/profile` | everyone / owner | Digital Twin persona Q&A and profile (`SDT-JRV-003`) |
+| `/v1/jarvis/ledger/*` | owner | Decision Ledger entries, import, and pre-mortem reports (`SDT-SIM-001`) |
+| `/v1/jarvis/simulation/*` | owner | Self-simulation runs, receipts, calibration, and Agent Council (`SDT-SIM-002`, `SDT-SIM-003`) |
+| `/v1/jarvis/video/*` | owner | Video memory capture, queue, watch notes, takeout import, and timestamped recall (`SDT-JRV-011`) |
+| `/v1/jarvis/privacy/*` | public `/doors` / owner | WebAuthn ES256 passkeys, AES-256-GCM vault rooms, lock, and crypto-erase (`SDT-PRV-001`) |
+| `/v1/jarvis/daemon/*` | owner | 24/7 Goal GPS daemon status, goals, check-ins, tick, briefings, and drift (`SDT-JRV-004`) |
+| `GET /v1/jarvis/ws/health`, `WS /v1/jarvis/ws` | everyone / owner | Live voice WebSocket bridge (`SDT-JRV-005`) |
+| `/v1/jarvis/agents/*` | public `/telemetry` / owner | Operator robot roster, runs, budgets, and shared Approval Tray (`SDT-JRV-009`) |
+| `/v1/jarvis/reel-scout/*`, `/v1/jarvis/studio/*` | public `/hooks/stats` / owner | Reel-Scout nightly skim & HookLibrary; Studio-Cam trailer pipeline & gated publish (`SDT-JRV-012`) |
+| `/v1/jarvis/improve/*` | public `/public-summary` / owner | Bounded self-improvement proposals, eval gate, canary, rollback, and Friday report (`SDT-JRV-010`) |
 
 ## Memory (the Knowledge Vault)
 
@@ -76,9 +86,8 @@ three times rests a minute, doubling up to 16. Jobs that run on their own leave 
 
 ## Not yet
 
-Persona (`SDT-JRV-003`), passkeys for your phone (`SDT-PRV-001`; until then only this machine counts as you, so capture
-works from this PC only), encrypted vault backups (`SDT-OPS-004`), converters for PDFs and other files (`SDT-JRV-006`),
-the librarian that files the inbox, the 24/7 daemon (`SDT-JRV-004`), the chat panel in the world (`SDT-UI-001`).
+- Recording a live Antigravity CLI stream fixture for `test_agy_cli.py` once `agy` is installed on this PC (`SDT-RES-003`).
+- Optional cloud Whisper opt-in and live external publishing backends beyond dry-run manifests (require explicit owner flags).
 
 ## Tests
 

@@ -9,6 +9,7 @@ from this machine (loopback). The token is also OpenJarvis's API key, so every `
 from __future__ import annotations
 
 import ipaddress
+import os
 import secrets
 from dataclasses import dataclass
 from pathlib import Path
@@ -35,6 +36,8 @@ def load_or_create_token(home: Path) -> str:
     token = secrets.token_urlsafe(32)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(token + "\n", encoding="utf-8")
+    if os.name != "nt":
+        os.chmod(tmp, 0o600)
     tmp.replace(path)
     return token
 
