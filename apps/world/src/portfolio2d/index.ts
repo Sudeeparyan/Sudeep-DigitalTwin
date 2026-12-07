@@ -1,5 +1,10 @@
 // Barrel export for the 2D /portfolio parity route module (SDT-UI-002).
-export { default as PortfolioPage, type PortfolioPageProps } from "./PortfolioPage";
+export {
+  default as PortfolioPage,
+  handlePortfolioAnchorClick,
+  PORTFOLIO_IN_PAGE_ANCHORS,
+  type PortfolioPageProps,
+} from "./PortfolioPage";
 export {
   buildPortfolioModel,
   defaultBiography,
