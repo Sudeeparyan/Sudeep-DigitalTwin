@@ -145,8 +145,8 @@
 }
 
 .twin-close {
-  min-width: 40px;
-  min-height: 40px;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0 10px;
   border-radius: 10px;
   border: 1px solid var(--twin-border);
@@ -223,7 +223,7 @@
 }
 
 .twin-tab {
-  min-height: 40px;
+  min-height: 44px;
   padding: 6px 10px;
   border-radius: 10px;
   border: 1px solid var(--twin-border);
@@ -320,8 +320,8 @@
 }
 
 .twin-chip {
-  min-height: 36px;
-  padding: 6px 10px;
+  min-height: 44px;
+  padding: 8px 12px;
   border-radius: 999px;
   border: 1px solid var(--twin-border);
   background: rgba(30, 41, 59, 0.65);
@@ -497,7 +497,7 @@
 }
 
 .twin-btn {
-  min-height: 42px;
+  min-height: 44px;
   padding: 8px 14px;
   border-radius: 10px;
   border: 1px solid var(--twin-border);
@@ -792,7 +792,8 @@
   }
 
   .twin-tab {
-    min-height: 36px;
+    min-height: 44px;
+    padding: 4px 8px;
   }
 
   .twin-body {

@@ -5,7 +5,7 @@ body:has(.hubpage) { overflow: auto; }
 .hubpage header p { margin: 0; color: #94a3b8; }
 .hubpage .back, .hubpage a { color: #67e8f9; }
 .hubpage h2 { font-size: 1.05rem; margin: 24px 0 10px; }
-.hubpage button { font: inherit; color: inherit; cursor: pointer; min-height: 40px; border-radius: 10px;
+.hubpage button { font: inherit; color: inherit; cursor: pointer; min-height: 44px; border-radius: 10px;
   background: #1e293b; border: 1px solid #334155; padding: 6px 10px; }
 .hubpage button[aria-pressed="true"] { background: #0f766e; border-color: #5eead4; }
 

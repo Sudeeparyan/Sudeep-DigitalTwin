@@ -396,7 +396,7 @@ export function TwinPanel({
               {activeThread.length === 0 ? (
                 <p className="twin-empty">
                   Ask {modeBadge.label} about Sudeep&rsquo;s engineering background, RAG/MCP architecture, or
-                  trade-offs. Works live with local Jarvis or seamlessly in offline demo mode.
+                  trade-offs. Connects to local Jarvis when running, or falls back to offline demo responses.
                 </p>
               ) : (
                 activeThread.map((msg) => (
