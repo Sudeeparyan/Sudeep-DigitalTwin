@@ -86,6 +86,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.0  # no floating v10 tag exists; pin the release
+      - name: ffmpeg (required by tools/brag-studio/tests)
+        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg)
       - name: lockfile is up to date
         run: uv lock --check
       - name: tests (once services/* exist)
