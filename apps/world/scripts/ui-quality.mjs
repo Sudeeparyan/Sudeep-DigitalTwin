@@ -36,53 +36,10 @@ const SCAN_DIRS = [
 const SCAN_EXTS = new Set([".ts", ".tsx", ".js", ".jsx", ".css", ".html"]);
 
 /**
- * Strictly scoped baseline waivers for pre-existing code outside SDT-UI-006 touches.
- * Every waiver matches an exact repo-relative file + ruleId + snippet token; any new finding fails immediately.
+ * Static anti-slop baseline waivers (all 9 pre-existing items cleared).
+ * Any new finding fails immediately.
  */
-const BASELINE_STATIC_WAIVERS = [
-  {
-    file: "apps/world/src/hud/twin/TwinPanel.tsx",
-    ruleId: "slop-buzzword",
-    match: "seamlessly",
-    reason: "Pre-existing empty-state copy from SDT-UI-001 (outside SDT-UI-006 touches); tracked for copy follow-up.",
-  },
-  {
-    file: "apps/world/src/hud/twin/twin.css",
-    ruleId: "slop-small-touch-target",
-    match: ".twin-close",
-    reason: "Pre-existing 40px drawer close button from SDT-UI-001 (outside SDT-UI-006 touches); bump to 44px on next HUD pass.",
-  },
-  {
-    file: "apps/world/src/hud/twin/twin.css",
-    ruleId: "slop-small-touch-target",
-    match: ".twin-tab",
-    reason: "Pre-existing 40px/36px tab controls from SDT-UI-001 (outside SDT-UI-006 touches); bump to 44px on next HUD pass.",
-  },
-  {
-    file: "apps/world/src/hud/twin/twin.css",
-    ruleId: "slop-small-touch-target",
-    match: ".twin-chip",
-    reason: "Pre-existing 36px prompt starter chip from SDT-UI-001 (outside SDT-UI-006 touches); bump to 44px on next HUD pass.",
-  },
-  {
-    file: "apps/world/src/hud/twin/twin.css",
-    ruleId: "slop-small-touch-target",
-    match: ".twin-btn",
-    reason: "Pre-existing 42px secondary button from SDT-UI-001 (outside SDT-UI-006 touches); bump to 44px on next HUD pass.",
-  },
-  {
-    file: "apps/world/src/hub/hub.css",
-    ruleId: "slop-small-touch-target",
-    match: ".hubpage button",
-    reason: "Pre-existing 40px button from SDT-HUB-004 (outside SDT-UI-006 touches); bump to 44px on next Hub pass.",
-  },
-  {
-    file: "apps/world/src/portfolio2d/portfolio2d.css",
-    ruleId: "slop-small-touch-target",
-    match: ".p2d-nav-anchors a",
-    reason: "Pre-existing 40px nav anchor from SDT-UI-002 (outside SDT-UI-006 touches); bump to 44px on next Portfolio pass.",
-  },
-];
+const BASELINE_STATIC_WAIVERS = [];
 
 /**
  * Strictly scoped baseline axe-core waivers for pre-existing WCAG 2.5.3 aria-label mismatches
