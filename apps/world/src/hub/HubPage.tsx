@@ -15,7 +15,25 @@ export default function HubPage() {
   return (
     <main className="hubpage">
       <header>
-        <a className="back" href={import.meta.env.BASE_URL}>← Back to the world</a>
+        <nav
+          aria-label="Hub navigation"
+          style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center" }}
+        >
+          <a
+            className="back"
+            href={import.meta.env.BASE_URL}
+            style={{ display: "inline-flex", alignItems: "center", minHeight: "44px" }}
+          >
+            ← Back to the world
+          </a>
+          <a
+            className="back"
+            href={`${import.meta.env.BASE_URL}#portfolio`}
+            style={{ display: "inline-flex", alignItems: "center", minHeight: "44px" }}
+          >
+            2D Portfolio
+          </a>
+        </nav>
         <h1>Agent Hub</h1>
         <p>{catalog.skills.length} skills · {catalog.agents.length} robots, all stored in this project and checked on every change.</p>
       </header>

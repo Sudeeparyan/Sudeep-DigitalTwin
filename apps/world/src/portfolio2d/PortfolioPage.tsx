@@ -14,6 +14,32 @@ export interface PortfolioPageProps {
   readonly model?: PortfolioModel;
 }
 
+export const PORTFOLIO_IN_PAGE_ANCHORS: ReadonlySet<string> = new Set([
+  "portfolio-main",
+  "odyssey",
+  "flagships",
+  "catalog",
+  "skills",
+  "links",
+]);
+
+export function handlePortfolioAnchorClick(
+  event: { preventDefault(): void },
+  targetId: string,
+  doc: Pick<Document, "getElementById"> | undefined = typeof document !== "undefined" ? document : undefined,
+): boolean {
+  if (!PORTFOLIO_IN_PAGE_ANCHORS.has(targetId)) return false;
+  event.preventDefault();
+  const target = doc?.getElementById(targetId);
+  if (target) {
+    target.scrollIntoView?.({ behavior: "smooth" });
+    if (targetId === "portfolio-main") {
+      target.focus?.();
+    }
+  }
+  return true;
+}
+
 const SECTION_LINKS = [
   { id: "odyssey", label: "Odyssey" },
   { id: "flagships", label: "Flagships" },
@@ -55,7 +81,11 @@ export default function PortfolioPage({ model = defaultPortfolioModel }: Portfol
 
   return (
     <div className="p2d-shell">
-      <a className="p2d-skip" href="#portfolio-main">
+      <a
+        className="p2d-skip"
+        href="#portfolio-main"
+        onClick={(e) => handlePortfolioAnchorClick(e, "portfolio-main")}
+      >
         Skip to main content
       </a>
 
@@ -78,7 +108,12 @@ export default function PortfolioPage({ model = defaultPortfolioModel }: Portfol
             <ul className="p2d-nav-anchors">
               {SECTION_LINKS.map((item) => (
                 <li key={item.id}>
-                  <a href={`#${item.id}`}>{item.label}</a>
+                  <a
+                    href={`#${item.id}`}
+                    onClick={(e) => handlePortfolioAnchorClick(e, item.id)}
+                  >
+                    {item.label}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -86,7 +121,7 @@ export default function PortfolioPage({ model = defaultPortfolioModel }: Portfol
         </div>
       </header>
 
-      <main id="portfolio-main" className="p2d-main">
+      <main id="portfolio-main" tabIndex={-1} className="p2d-main">
         {/* Hero & Roles */}
         <section className="p2d-hero" aria-labelledby="hero-heading">
           <div className="p2d-hero-eyebrow">
@@ -133,10 +168,18 @@ export default function PortfolioPage({ model = defaultPortfolioModel }: Portfol
             <a className="p2d-btn p2d-btn-primary" href={worldHref}>
               Enter 3D World
             </a>
-            <a className="p2d-btn p2d-btn-secondary" href="#flagships">
+            <a
+              className="p2d-btn p2d-btn-secondary"
+              href="#flagships"
+              onClick={(e) => handlePortfolioAnchorClick(e, "flagships")}
+            >
               Explore {model.flagships.length} Flagships
             </a>
-            <a className="p2d-btn p2d-btn-secondary" href="#catalog">
+            <a
+              className="p2d-btn p2d-btn-secondary"
+              href="#catalog"
+              onClick={(e) => handlePortfolioAnchorClick(e, "catalog")}
+            >
               Search {model.catalog.total} Repos
             </a>
           </div>

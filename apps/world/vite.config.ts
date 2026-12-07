@@ -10,5 +10,12 @@ export default defineConfig({
     chunkSizeWarningLimit: 1300,
   },
   server: { fs: { allow: ["../.."] } }, // the generated contracts live in packages/world-data
-  test: { environment: "node", include: ["tests/**/*.test.ts", "tests/**/*.spec.ts"] },
+  test: {
+    environment: "node",
+    include: ["tests/**/*.test.ts", "tests/**/*.spec.ts"],
+    alias: {
+      "@react-three/fiber": "@react-three/fiber/dist/react-three-fiber.esm.js",
+    },
+    server: { deps: { inline: ["@react-three/fiber"] } },
+  },
 });

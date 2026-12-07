@@ -3,7 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { biographySchema } from "../../../packages/world-data/generated/ts/biography";
 import { repoListSchema } from "../../../packages/world-data/generated/ts/repo-list";
 import {
@@ -12,6 +12,8 @@ import {
   defaultPortfolioModel,
   defaultRepoList,
   filterPortfolioRepos,
+  handlePortfolioAnchorClick,
+  PORTFOLIO_IN_PAGE_ANCHORS,
   PortfolioPage,
   verifyPublicOnlyModel,
 } from "../src/portfolio2d";
@@ -267,5 +269,39 @@ describe("2D /portfolio parity model (SDT-UI-002)", () => {
     for (const flagship of defaultPortfolioModel.flagships) {
       expect(html).toContain(flagship.name);
     }
+  });
+
+  it("intercepts in-page section and skip-link anchors without mutating location.hash", () => {
+    const expectedIds = ["portfolio-main", "odyssey", "flagships", "catalog", "skills", "links"];
+    expect([...PORTFOLIO_IN_PAGE_ANCHORS]).toEqual(expectedIds);
+
+    for (const id of expectedIds) {
+      const preventDefault = vi.fn();
+      const scrollIntoView = vi.fn();
+      const focus = vi.fn();
+      const mockDoc = {
+        getElementById: vi.fn((lookupId: string) =>
+          lookupId === id ? ({ scrollIntoView, focus } as unknown as HTMLElement) : null,
+        ),
+      };
+
+      const handled = handlePortfolioAnchorClick({ preventDefault }, id, mockDoc);
+      expect(handled).toBe(true);
+      expect(preventDefault).toHaveBeenCalledTimes(1);
+      expect(mockDoc.getElementById).toHaveBeenCalledWith(id);
+      expect(scrollIntoView).toHaveBeenCalledWith({ behavior: "smooth" });
+      if (id === "portfolio-main") {
+        expect(focus).toHaveBeenCalledTimes(1);
+      } else {
+        expect(focus).not.toHaveBeenCalled();
+      }
+    }
+
+    // Route hashes like #hub must NOT be intercepted
+    const preventHub = vi.fn();
+    const mockDocHub = { getElementById: vi.fn(() => null) };
+    expect(handlePortfolioAnchorClick({ preventDefault: preventHub }, "hub", mockDocHub)).toBe(false);
+    expect(preventHub).not.toHaveBeenCalled();
+    expect(mockDocHub.getElementById).not.toHaveBeenCalled();
   });
 });
