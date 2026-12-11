@@ -35,6 +35,8 @@ Paths are relative to `.agents/skills/`.
 | | `agent-hub/find-skills/SKILL.md` | Looking for a skill: stored first, online only if the owner asks, never install |
 | | `engineering-core/tdd/SKILL.md` | Writing the audit and intake checks test-first |
 | | `engineering-core/writing-for-agents/SKILL.md` | Catalog text, loadouts and agent definitions |
+| | `agent-hub/repo-radar/SKILL.md` | The owner starred a repo, asks to harvest stars, or wants a project to get hub skills ([16](../docs/plans/16-REPO-RADAR.md)) |
+| | `harness/team-orchestration/SKILL.md` | Splitting a big goal into gated stories for several agents |
 | **WLD** (3D zones, engine, < 100 draw calls) | `gamedev-threejs/threejs-scene-setup/SKILL.md` | Building or changing a scene, renderer, loop, or resize handling |
 | | `gamedev-threejs/performance-optimization/SKILL.md` | Any draw-call, instancing, merge, atlas, or frame-time work (R14) |
 | | `gamedev-threejs/threejs-materials-lighting/SKILL.md` | Materials, baked light, shadows, or HDRI choices in a zone |
@@ -70,6 +72,7 @@ Paths are relative to `.agents/skills/`.
 | | `ui-quality/taste-skill/SKILL.md` | Art direction for holo-cards and any card-like visual surface |
 | **GEN** (golden datasets, audio, launch media) | `youtube-showcase/yt-script/SKILL.md` | Hook-scored scripts for devlog and launch videos (`SDT-GEN-002`) |
 | | `youtube-showcase/yt-package/SKILL.md` | Title and thumbnail pairing for a video |
+| | `video-studio/video-studio/SKILL.md` | Making any video or image to post: brief, engine choice, storyboard, draft, self-review, package |
 | | `engineering-core/tdd/SKILL.md` | Building eval and golden datasets as executable checks |
 | **QA** (Playwright, Vitest, draw-call and privacy checks) | `security-and-qa/sdt-qa/SKILL.md` | Exploratory pass and report at the three required viewports |
 | | `engineering-core/tdd/SKILL.md` | Writing the Vitest / Playwright tests and keeping them meaningful |

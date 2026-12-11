@@ -71,3 +71,16 @@ Added by `SDT-RES-004`. Read-only clones from the git-ignored `example_code/` ([
 |---|---|---|---|---|
 | `/watch` (`.claude/skills/watch/`) | [taoufik123-collab/claude-watch](https://github.com/taoufik123-collab/claude-watch) | `7711231e4c47` | MIT, © 2026 Bradley Bonanno | **Authors:** Taoufik ([taoufik123-collab](https://github.com/taoufik123-collab)) for this distribution (scene-change frames, 0-10 s hook microscope, structured `report.md`, optional Obsidian save); Bradley Bonanno ([bradautomates/claude-video](https://github.com/bradautomates/claude-video), MIT) for the original `/watch` skill (yt-dlp download, ffmpeg frame pipeline, Whisper backends, install flow). Per its `AUTHORS.md`. |
 | `/brag-slim` (`.claude/skills/brag-slim/`) | [latent-spaces/brag](https://github.com/latent-spaces/brag) | `06379432a924` | MIT, © 2026 Shunit Haviv Hakimi | **Author:** the `latent-spaces` project (`brag`). **Music:** the bundled tracks are by Sascha Ende, [ende.app](https://ende.app/en) "Happy Beats / Business Moves", **CC BY 4.0**: any video or share copy that uses one carries the line "Music: Sascha Ende, ende.app (CC BY 4.0)". `brag-slim` itself composes its own music and bundles no audio. Sound effects in the full `brag` skill are credited upstream to Kenney ([kenney.nl](https://kenney.nl/)); confirm that licence before any bundled effect is used. Full video generation uses Hyperframes (HeyGen, Apache-2.0) through `npx`; nothing from it is copied. |
+
+## Repo Radar: ideas adapted into our own skills (`SDT-HUB-007`, docs/plans/16)
+
+No text or code was copied from these repos; the skills below were written for this repo from the ideas named. Skills adopted through the intake gate get their own rows here when the owner approves the batch.
+
+| Our skill | Idea | Source | Licence of the source |
+|---|---|---|---|
+| `video-studio` | production stages from brief to review, one crew per stage | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | AGPL-3.0 (ideas only) |
+| `video-studio` | Shorts tracks, a beats file as the spine, phone-scale QA, an SFX pass | [hassancs91/claude-faceless-shorts-creator](https://github.com/hassancs91/claude-faceless-shorts-creator) | MIT |
+| `video-studio` | a named look kept as a reusable style file | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | not recognised (ideas only) |
+| `video-studio` | choose a provider per job, local first, paid last | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Apache-2.0 |
+| `team-orchestration` | team skills with PASS / CONCERNS / FAIL phase gates, story readiness and story done | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | MIT |
+| `team-orchestration` | a strong advisor plans and checks, cheap workers run in parallel | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Apache-2.0 |

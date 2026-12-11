@@ -15,6 +15,9 @@
     {"prefix": ".agents/skills/secondbrain/", "id": "secondbrain", "origin": "owner", "upstream": "Sudeeparyan/SecondBrain", "commit": "378fe7987887", "licence": null},
     {"prefix": ".claude/skills/watch/", "id": "video", "origin": "adapted", "upstream": "taoufik123-collab/claude-watch", "commit": "7711231e4c47", "licence": "MIT", "licence_file": ".claude/skills/watch/LICENSE"},
     {"prefix": ".claude/skills/brag-slim/", "id": "video", "origin": "adapted", "upstream": "latent-spaces/brag", "commit": "06379432a924", "licence": "MIT", "licence_file": ".claude/skills/brag-slim/LICENSE"},
-    {"prefix": ".agents/skills/agent-hub/find-skills/", "id": "agent-hub", "origin": "adapted", "upstream": "vercel-labs/skills", "commit": "e7fd0e9e52f0", "licence": "MIT", "licence_file": ".agents/skills/agent-hub/LICENSES/vercel-labs-skills.LICENSE"}
+    {"prefix": ".agents/skills/agent-hub/find-skills/", "id": "agent-hub", "origin": "adapted", "upstream": "vercel-labs/skills", "commit": "e7fd0e9e52f0", "licence": "MIT", "licence_file": ".agents/skills/agent-hub/LICENSES/vercel-labs-skills.LICENSE"},
+    {"prefix": ".agents/skills/video-studio/", "id": "video-studio", "origin": "sdt", "upstream": null, "commit": null, "licence": null},
+    {"prefix": ".agents/skills/harness/", "id": "harness", "origin": "sdt", "upstream": null, "commit": null, "licence": null},
+    {"prefix": ".agents/skills/agent-hub/repo-radar/", "id": "agent-hub", "origin": "sdt", "upstream": null, "commit": null, "licence": null}
   ]
 }

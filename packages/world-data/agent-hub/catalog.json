@@ -1095,6 +1095,26 @@
       ]
     },
     {
+      "name": "repo-radar",
+      "description": "The owner's stars and repos as the input of the Agent Hub - find what other people's repos offer that the hub lacks, choose the best, send it through the intake gate for one owner code, and hand it to the owner's projects. Use when the owner says they starred or liked a repo, asks to harvest their stars, asks what is new or best in their GitHub, asks to add a repo's skills or process, or asks to give a project (such as AI_Video_Generator) the skills it needs.",
+      "path": ".agents/skills/agent-hub/repo-radar/SKILL.md",
+      "pack": "agent-hub",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": true,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "HUB"
+      ],
+      "robots": [
+        "repo-gardener"
+      ]
+    },
+    {
       "name": "research",
       "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
       "path": ".agents/skills/engineering-core/research/SKILL.md",
@@ -1353,6 +1373,26 @@
       ]
     },
     {
+      "name": "team-orchestration",
+      "description": "Run a goal that is too big for one pass as a small team of agents - a lead that plans, briefs, gates and merges, specialists that each own one story with disjoint files, and an independent critic. Covers splitting work into ready stories, choosing a model tier per story, one-page briefs, parallel runs, PASS / CONCERNS / FAIL gates with evidence, story-done checks and escalation. Use when a task needs several specialists, parallel workers, subagents, or a multi-step build that must not lose quality between handoffs.",
+      "path": ".agents/skills/harness/team-orchestration/SKILL.md",
+      "pack": "harness",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "HUB"
+      ],
+      "robots": [
+        "claude"
+      ]
+    },
+    {
       "name": "texture-workflow",
       "description": "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP.",
       "path": ".agents/skills/blender-3d/texture-workflow/SKILL.md",
@@ -1482,6 +1522,26 @@
       "flags": [],
       "areas": [],
       "robots": []
+    },
+    {
+      "name": "video-studio",
+      "description": "Director for making a video or image to post (Short, Reel, explainer, launch film, edit of your own footage, thumbnail, poster). Asks the few questions that change the result, picks the best installed engine for each job (HyperFrames, video-use, Manim, animate-video, papercraft, video-editing-skill), shows a storyboard before rendering, renders a cheap draft first, watches its own output, and hands over a package for the owner to approve. Use when asked to make, edit, remake or package a video, a clip, a Short, a Reel, a trailer, a thumbnail or a poster.",
+      "path": ".agents/skills/video-studio/video-studio/SKILL.md",
+      "pack": "video-studio",
+      "origin": "sdt",
+      "upstream": null,
+      "commit": null,
+      "licence": null,
+      "internal": false,
+      "portable": true,
+      "scripts": 0,
+      "flags": [],
+      "areas": [
+        "GEN"
+      ],
+      "robots": [
+        "studio-cam"
+      ]
     },
     {
       "name": "watch",
@@ -1727,10 +1787,12 @@
         "sdt-review",
         "sdt-security-audit",
         "sdt-ship",
-        "retro"
+        "retro",
+        "team-orchestration"
       ],
       "built_by": [
-        "SDT-OPS-007"
+        "SDT-OPS-007",
+        "SDT-HUB-007"
       ],
       "definition": null
     },
@@ -1834,11 +1896,13 @@
         "yt-plan",
         "yt-script",
         "yt-shorts",
-        "yt-seo"
+        "yt-seo",
+        "video-studio"
       ],
       "built_by": [
         "SDT-OPS-008",
-        "SDT-JRV-012"
+        "SDT-JRV-012",
+        "SDT-HUB-007"
       ],
       "definition": null
     },
@@ -1904,11 +1968,13 @@
         "knowledge-graph",
         "domain-modeling",
         "codebase-design",
-        "find-skills"
+        "find-skills",
+        "repo-radar"
       ],
       "built_by": [
         "SDT-REPO-002",
-        "SDT-HUB-002"
+        "SDT-HUB-002",
+        "SDT-HUB-007"
       ],
       "definition": null
     },

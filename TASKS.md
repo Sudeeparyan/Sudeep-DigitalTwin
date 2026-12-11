@@ -58,6 +58,7 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 | `SDT-M5` | 5 | PUBG/Free Fire + Temple Run controls, passed on a real phone |
 | `SDT-M6` | 6 | 24/7 Goal-GPS daemon, voice, Privacy World |
 | `SDT-M7` | 7 | iOS/Android app, full regression, launch |
+| `SDT-M8` | 8 | **Repo Radar:** your stars and repos feed the best skills and processes into the hub and into every project ([16](docs/plans/16-REPO-RADAR.md)) |
 
 ---
 
@@ -188,6 +189,14 @@ Read [AGENTS.md](AGENTS.md) and [VISION.md](VISION.md) first. Designs live in `d
 | **`SDT-GEN-002`** | `gemini` | `SDT-QA-004` | 2 | `docs/showcase/` | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (`claude-code-video-toolkit`, `video-editing-skill`, `youtube-agent-skill`). **Done when:** package delivered. |
 | **`SDT-OPS-006`** | `claude` | `SDT-QA-004` | 2 | `.github/workflows/deploy-prod.yml` | Production deploy after owner sign-off (Q9). **Done when:** live URL passes privacy scan and smoke test. |
 | 🆕 **`SDT-QA-006`** | `sonnet` | `SDT-JRV-008` | 2 | `services/jarvis-core/tests/test_improve_guardrails.py` | Guardrail tests for the improvement loop: proposals touching privacy, budgets, rules or publishing are refused; hold-out leakage is detected. **Done when:** all guardrail cases are green. |
+
+### Sprint 8 — `SDT-M8`: Repo Radar (owner request 2026-12-11: "take the best of the repos I star into mine, for my projects")
+
+| ID | Agent | Depends | Pts | Disjoint `touches` | Description & "Done when" |
+|---|---|---|---:|---|---|
+| 🆕 **`SDT-HUB-005`** | `claude` | `SDT-HUB-002` | 4 | `tools/agent-hub/radar.py`, `tools/agent-hub/needs.json`, `tools/agent-hub/radar/`, `tools/agent-hub/tests/test_radar.py`, `.github/workflows/hub-updates.yml`, `docs/radar/` | **Repo Radar** ([16](docs/plans/16-REPO-RADAR.md) §2-4): stars + public repos + fork upstreams through `gh` (private repos dropped before anything is written), tree scan for skills / agents / commands / hooks / MCP cached by commit, gap against the hub catalog, score against `needs.json`, `docs/radar/HARVEST.md`, weekly new-star check. **Done when:** offline tests prove private repos never leave the fetch and the gap and score rules; a live run reads every star and fork upstream with 0 errors. |
+| 🆕 **`SDT-HUB-006`** | `claude` (high: supply chain) | `SDT-HUB-005` | 4 | `tools/agent-hub/intake.py`, `tools/agent-hub/install.py`, `tools/agent-hub/hub.py`, `tools/agent-hub/tests/test_intake.py`, `tools/agent-hub/tests/test_install.py`, `tools/agent-hub/tests/test_hub.py` | **Intake batches + project installs** ([16](docs/plans/16-REPO-RADAR.md) §5-6): `adopt-batch` with one owner code (all or nothing), per-skill reports, mirrored-skill paths, nested skills kept apart, NOTICE carried, rename, `exclude`, line-exact `accept` shown to the owner, media allowed only when bytes match the name; `hub.py install --into <project>` with `hub-inputs.json`, `hub-lock.json`, `HUB_INPUTS.md`, `--check`, `--update`. **Done when:** tests prove a wrong code or an agent adopts nothing, one changed item blocks a batch, a disguised executable is refused, installs never overwrite a project's own or hand-edited skill, and targets outside a git project are refused. |
+| 🆕 **`SDT-HUB-007`** | `claude` | `SDT-HUB-005`, `SDT-HUB-006` | 3 | `docs/plans/16-REPO-RADAR.md`, `tools/agent-hub/radar/picks.json`, `.agents/skills/video-studio/`, `.agents/skills/harness/`, `.agents/skills/agent-hub/repo-radar/`, `.agents/SKILL_ROUTER.md`, `tools/agent-hub/packs.json`, `tools/agent-hub/agents.json`, `CREDITS.md` | **First star harvest:** picks (adopt / adapt / tool / watch) from reading the candidates, a quarantined batch for the owner, own skills `video-studio`, `team-orchestration`, `repo-radar`. **Done when:** every adopt pick reaches "needs owner approval" with each accepted line read; audit and `build --check` green. Then (owner): approve the batch; install the video kit into `AI_Video_Generator` once that app is restarted. |
 
 ### Later (not scheduled; promote by owner decision)
 
