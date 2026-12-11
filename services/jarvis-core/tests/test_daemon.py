@@ -485,7 +485,13 @@ def test_scheduler_continuous_loop_clean_shutdown_and_once_cli(tmp_path: Path, m
 # ---------------------------------------------------------------------------
 
 
-def test_daemon_http_routes_owner_only_and_end_to_end(settings) -> None:
+def test_daemon_http_routes_owner_only_and_end_to_end(settings, monkeypatch) -> None:
+    # The routes build their scheduler lazily on the real clock. Pin "now" to the day this test describes
+    # (its drift query uses as_of=2026-12-07T10:00Z); unpinned, the 2026-12-07 check-in looked stale from
+    # 2026-12-11 on and the test failed by calendar date alone (SDT-JRV-004-FIX1).
+    from app.daemon import scheduler as daemon_scheduler
+
+    monkeypatch.setattr(daemon_scheduler, "_utc_now", lambda: datetime(2026, 12, 7, 10, 0, tzinfo=ZoneInfo("UTC")))
     app = build_app(settings, tiers=_build_test_tiers(), memory=True, watch=False)
     token = app.state.jarvis_owner_token
     auth_headers = {"Authorization": f"Bearer {token}"}
