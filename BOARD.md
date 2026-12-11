@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-11 09:19 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-11 17:35 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -24,6 +24,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 ## 2. Notices
 
+- 17:35: claude finished SDT-HUB-008: it waits for Claude's review
 - 09:19: claude finished SDT-JRV-004-FIX1: it waits for Claude's review
 - 09:06: claude finished SDT-HUB-006: it waits for Claude's review
 - 09:06: claude finished SDT-HUB-005: it waits for Claude's review
@@ -35,7 +36,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 09:19 | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 17:35 | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | off | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | 29 Nov 01:48 | — |
@@ -95,7 +96,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 1 | 5 | open |
 | SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 0 | 11 | done |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 0 | 5 | done |
-| SDT-M8 | SDT | Repo Radar: your stars and repos feed the best skills into every project | 1 | 3 | open |
+| SDT-M8 | SDT | Repo Radar: your stars and repos feed the best skills into every project | 1 | 4 | open |
 
 (Claude keeps `_board\goals.md`.)
 
@@ -103,6 +104,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-HUB-008 | SDT | Lead checks new stars at every session start (closes the star-to-skill loop) | claude | 17:35 | merged: 40f4ea9: lead cycle step 1 runs radar.py new; 0 new stars today |
 | SDT-JRV-004-FIX1 | SDT | Daemon HTTP e2e test failed by calendar date (real clock vs fixed 2026-12-07 check-in): pin the test clock | claude | 09:19 | merged: test clock pinned to 2026-12-07T10:00Z; 925 pytest PASS locally |
 | SDT-HUB-007 | SDT | First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video | claude | 09:07 | merged: 1de2624: lead part done - 20 skills at needs-owner-approval, own skills video-studio/team-orchestration/repo-radar; adoption and AI_Video_Generator install wait for the owner (SDT-OWN-005, Q24) |
 | SDT-HUB-006 | SDT | Intake batches (one owner code per batch) + hub install into other projects (project scope, lock file) | claude | 09:06 | merged: 1de2624: adopt-batch one owner code + hub.py install; real scratch install 6/6 in step |

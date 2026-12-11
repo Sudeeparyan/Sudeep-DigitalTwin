@@ -16,7 +16,7 @@
    "state": "idle",
    "task": null,
    "since": null,
-   "seen": "2026-12-11 09:19",
+   "seen": "2026-12-11 17:35",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
@@ -220,6 +220,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-HUB-008",
+   "app": "SDT",
+   "title": "Lead checks new stars at every session start (closes the star-to-skill loop)",
+   "by": "claude",
+   "finished": "2026-12-11 17:35",
+   "result": "merged: 40f4ea9: lead cycle step 1 runs radar.py new; 0 new stars today"
+  },
   {
    "id": "SDT-JRV-004-FIX1",
    "app": "SDT",
@@ -478,13 +486,17 @@
    "app": "SDT",
    "title": "Repo Radar: your stars and repos feed the best skills into every project",
    "state": "open",
-   "done": 3
+   "done": 4
   }
  ],
  "counters": {
   "SDT-OPS": 10
  },
  "notices": [
+  {
+   "t": "2026-12-11 17:35",
+   "text": "claude finished SDT-HUB-008: it waits for Claude's review"
+  },
   {
    "t": "2026-12-11 09:19",
    "text": "claude finished SDT-JRV-004-FIX1: it waits for Claude's review"
@@ -512,5 +524,5 @@
  ],
  "holds": {},
  "next_q": 25,
- "render_hash": "a6588f73f4440decb5af00d18d633935a007d4b146d129cd3ced8806d04e4094"
+ "render_hash": "c2bab37bf28cd2c0403764af35832243b5f7f44ae28a01bbaa4521055b053210"
 }
