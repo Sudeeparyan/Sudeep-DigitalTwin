@@ -469,3 +469,8 @@
 {"t": "2026-12-11 09:07", "who": "claude", "what": "review SDT-HUB-007 merged", "result": "SDT-HUB-007 merged"}
 {"t": "2026-12-11 09:07", "who": "claude", "what": "add SDT-OWN-005", "result": "added SDT-OWN-005 (ready, for owner)"}
 {"t": "2026-12-11 09:07", "who": "claude", "what": "ask", "result": "added Q24"}
+{"t": "2026-12-11 09:19", "who": "claude", "what": "add SDT-JRV-004-FIX1", "result": "added SDT-JRV-004-FIX1 (ready, for claude)"}
+{"t": "2026-12-11 09:19", "who": "claude", "what": "claim", "id": "SDT-JRV-004-FIX1", "claim": 1, "how": "claimed"}
+{"t": "2026-12-11 09:19", "who": "claude", "what": "next", "result": "Your task:"}
+{"t": "2026-12-11 09:19", "who": "claude", "what": "done SDT-JRV-004-FIX1", "result": "SDT-JRV-004-FIX1 waits for Claude's review. Now run: board.py next --as claude"}
+{"t": "2026-12-11 09:19", "who": "claude", "what": "review SDT-JRV-004-FIX1 merged", "result": "SDT-JRV-004-FIX1 merged"}

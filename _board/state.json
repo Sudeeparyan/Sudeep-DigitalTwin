@@ -16,11 +16,11 @@
    "state": "idle",
    "task": null,
    "since": null,
-   "seen": "2026-12-11 09:07",
+   "seen": "2026-12-11 09:19",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
-   "idle_asks": 1,
+   "idle_asks": 0,
    "lost": []
   },
   "gemini": {
@@ -220,6 +220,14 @@
   }
  ],
  "done": [
+  {
+   "id": "SDT-JRV-004-FIX1",
+   "app": "SDT",
+   "title": "Daemon HTTP e2e test failed by calendar date (real clock vs fixed 2026-12-07 check-in): pin the test clock",
+   "by": "claude",
+   "finished": "2026-12-11 09:19",
+   "result": "merged: test clock pinned to 2026-12-07T10:00Z; 925 pytest PASS locally"
+  },
   {
    "id": "SDT-HUB-007",
    "app": "SDT",
@@ -456,7 +464,7 @@
    "app": "SDT",
    "title": "Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World",
    "state": "done",
-   "done": 10
+   "done": 11
   },
   {
    "id": "SDT-M7",
@@ -477,6 +485,10 @@
   "SDT-OPS": 10
  },
  "notices": [
+  {
+   "t": "2026-12-11 09:19",
+   "text": "claude finished SDT-JRV-004-FIX1: it waits for Claude's review"
+  },
   {
    "t": "2026-12-11 09:06",
    "text": "claude finished SDT-HUB-006: it waits for Claude's review"
@@ -500,5 +512,5 @@
  ],
  "holds": {},
  "next_q": 25,
- "render_hash": "d7805be4785f23a005f02daffe16765dbccd6ac30fb43732b96419a848b34cb5"
+ "render_hash": "a6588f73f4440decb5af00d18d633935a007d4b146d129cd3ced8806d04e4094"
 }
