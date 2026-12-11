@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-02 21:27 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-11 08:23 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -77,6 +77,9 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | SDT-OWN-002 | SDT | Real-phone playtest (mid-range Android + iPhone) | owner | todo | SDT-QA-002 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
+| [SDT-HUB-005](./docs/plans/briefs/SDT-HUB-005.md) | SDT | Repo Radar: stars + repos -> capability scan -> gap vs hub -> ranked harvest; weekly new-star check | claude | ready | — | — |
+| [SDT-HUB-006](./docs/plans/briefs/SDT-HUB-006.md) | SDT | Intake batches (one owner code per batch) + hub install into other projects (project scope, lock file) | claude | ready | SDT-HUB-005 | — |
+| [SDT-HUB-007](./docs/plans/briefs/SDT-HUB-007.md) | SDT | First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video | claude | todo | SDT-HUB-005, SDT-HUB-006 | — |
 
 ## 6. Goals and milestones
 
@@ -90,6 +93,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 1 | 5 | open |
 | SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 0 | 10 | done |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 0 | 5 | done |
+| SDT-M8 | SDT | Repo Radar: your stars and repos feed the best skills into every project | 3 | 0 | open |
 
 (Claude keeps `_board\goals.md`.)
 
@@ -97,50 +101,3 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
-| SDT-OPS-006 | SDT | Production deploy after owner sign-off (Q9) | claude | 21:26 | merged: Q9 manual production deploy workflow (APPROVE-PROD + environment:production) and root README verified |
-| SDT-GEN-002 | SDT | YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing | gemini | 21:26 | merged: YouTube launch script, 5 hooks, 3 Shorts storyboards, and Brag Studio shot-list.json verified (0 privacy findings) |
-| SDT-QA-004 | SDT | Full regression | sonnet | 21:26 | merged: Full E2E green across 3 viewports, 8 zones, 5 HUD drawers, Runner, 60/60 capture, /#portfolio, /#hub with 0 errors |
-| SDT-MOB-003 | SDT | Capacitor 7 iOS/Android | claude | 21:16 | merged: Capacitor 7 shell, SW privacy tests, native bridge, Android CI YAML, and 390x844 WebView vault unlock/reseal E2E all green (6/6) |
-| SDT-QA-002 | SDT | Multi-touch and swipe regression suite | sonnet | 21:16 | merged: 42/42 mobile E2E assertions green on 390x844 and 844x390 (0 errors, <100 draw calls) |
-| SDT-QA-003 | SDT | Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review | sonnet | 20:56 | merged: Full Privacy Boundary Penetration Suite (216 pytest PASS) and STRIDE/OWASP LLM threat model merged |
-| SDT-JRV-005 | SDT | Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15 | claude | 20:56 | merged: Spatial Voice HUD, /v1/jarvis/ws WebSocket and VRM 5-viseme lip-sync merged: 7 pytest + 7 Vitest PASS |
-| SDT-UI-004 | SDT | Minimap + fast-travel map | sonnet | 20:56 | merged: Live Radar Minimap and WorldMapModal merged and wired: M key + tap teleport, 9 Vitest PASS, 0 axe violations |
-| SDT-MOB-002 | SDT | Temple Run pathway mode | claude | 20:56 | merged: Temple Run 3-lane spline runner merged and mounted: <=4 draw calls active, 16 Vitest PASS |
-| SDT-QA-006 | SDT | Guardrail tests for the improvement loop | sonnet | 20:34 | merged: 175 red-team guardrail tests merged (+2 real fence/gate hardenings, 203/203 pytest PASS, 0 leaks) |
-| SDT-PRV-002 | SDT | Vault doors, hidden rooms, private simulation chamber, streamed only after unlock | claude | 08:43 | merged: Zone 6 Biometric Privacy Vaults merged and mounted: sealed visitor airlock, 14 Vitest PASS, 0 leaks |
-| SDT-MOB-001 | SDT | PUBG / Free Fire free-roam controls (03 §2) | claude | 08:43 | merged: PUBG/Free-Fire multi-touch mobile controls merged: 3-touch simultaneous input, sprint-lock, 21 Vitest PASS |
-| SDT-OPS-005 | SDT | Preview deploy per ADR-003 (Q8/Q9 gated) | claude | 08:43 | merged: Owner-gated preview deploy workflow & runbook merged: workflow_dispatch + canary abort verified |
-| SDT-UI-003 | SDT | Repo search, cluster filter, inspector | sonnet | 08:43 | merged: Repo Explorer HUD merged and wired: 1.4ms search across 262 repos, 8 Vitest PASS, 0 axe violations |
-| SDT-WLD-010 | SDT | Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6) | claude | 08:43 | merged: Island Trailer Holo-Screens merged and mounted: 13 posters + 1 shared VideoTexture, +1 draw call, 8 Vitest PASS |
-| SDT-UI-005 | SDT | Workforce HUD (F-16, F-80) | sonnet | 08:24 | merged: Workforce & Approval Tray HUD merged and wired: 10 Vitest PASS, 0 axe violations |
-| SDT-JRV-012 | SDT | Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7) | claude | 08:24 | merged: Reel-Scout & Studio-Cam agents merged: Hook Library, self-watch loop, hard publish gate, 12 pytest PASS |
-| SDT-JRV-008 | SDT | Improvement loop v1 (13 §5, ADR-011) | claude | 08:24 | merged: Safe Self-Improvement Loop v1 merged: immutable fence, 80/20 gate, 24h canary rollback, 28 pytest PASS |
-| SDT-WLD-007 | SDT | Agent Office floor (F-05, F-32) | claude | 08:24 | merged: Agent Office Z7 merged: Builder/Operator decks, Skill Wall, 6 draw calls, 8 Vitest PASS |
-| SDT-WLD-006 | SDT | 3D Chrono-Mirror (public demo sandbox) | claude | 08:02 | merged: Chrono Mirror Chamber Z6 merged: 3-branch prisms & Pre-Mortem Shield, 4 draw calls, 7 Vitest PASS |
-| SDT-WLD-005 | SDT | Skill Forge constellation + Future Horizon goals | claude | 08:02 | merged: Skill Forge Z4 & Future Horizon Z5 merged: 6 monoliths, pure XP engine, 3 beacons, 8 Vitest PASS |
-| SDT-WLD-004 | SDT | All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro | claude | 08:02 | merged: Repo Archipelago & Lite Lab 3D diorama merged: 232 repos + 97 graphs validated, 7 Vitest PASS |
-| SDT-WLD-003 | SDT | School → Amrita → NCI → Industry/FDE districts | claude | 08:02 | merged: Career Odyssey Z2 skyway merged: 5 eras, 8 milestones from biography.json, 5 draw calls, 8 Vitest PASS |
-| SDT-WLD-002 | SDT | Command Nexus with live dashboards and robot desks | claude | 08:02 | merged: Command Nexus Z1 hub merged: KPI pillars, 6 zone portals, 5 draw calls, 9 Vitest PASS |
-| SDT-JRV-007 | SDT | Operator agents (F-50–F-53) | claude | 00:38 | merged: Merged task/SDT-JRV-007: 6 Operator Agents + Approval Tray + MCP allowlist + PII scrubber + NEVER_SENDS guard; 44/44 pytest, privacy-scan PASS |
-| SDT-AVT-003 | SDT | Robot Factory runtime | claude | 00:38 | merged: Merged task/SDT-AVT-003: Robot Factory runtime (13 roster + 6912 hash combos, 50+ robots <=15 draw calls); 5/5 Vitest, privacy-scan PASS |
-| SDT-AVT-002 | SDT | Robot crew runtime driven by board + OpenJarvis telemetry | claude | 00:38 | merged: Merged task/SDT-AVT-002: 5-Hero Robot Crew runtime (<=5 draw calls, fail-closed public telemetry); 5/5 Vitest, privacy-scan PASS |
-| SDT-UI-007 | SDT | Memory Cinema (owner) + Learning Log (public) panels (14 §4.5) | sonnet | 00:24 | merged: Merged lane/sonnet/SDT-UI-007: Owner Memory Cinema + Public Learning Log wired in Hud.tsx; 10 Vitest + UI quality + privacy-scan PASS |
-| SDT-UI-006 | SDT | UI quality gate (F-13, F-34, F-35, F-38) | sonnet | 00:24 | merged: Merged lane/sonnet/SDT-UI-006: DESIGN.md, theme tokens, anti-slop + axe-core UI quality gate (--self-test PASS) + CI workflow; 17 Vitest PASS |
-| SDT-GEN-005 | SDT | First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3) | sonnet | 00:24 | merged: Merged lane/gemini/SDT-GEN-005: 13 Brag Studio WebP trailer posters (14-21 KB <= 120 KB) + trailers.json; 8/8 pytest PASS |
-| SDT-QA-007 | SDT | Video privacy guard tests (R25) | sonnet | 00:24 | merged: Merged lane/sonnet/SDT-QA-007: Video Memory & Brag Studio 122-test privacy/safety matrix + SSRF URL hardening; 122/122 pytest PASS |
-| SDT-WLD-008 | SDT | Generic machine room that replays machine.events.json (ADR-012) + Code Realm portal from your DSA repo (F-08, | claude | 00:24 | merged: Merged task/SDT-WLD-008: Generic 3D Machine Room (DSW-Local-RAG 8 combos, 12 flagships, DSA Code Realm, 6 draw calls); 8 Vitest PASS |
-| SDT-AVT-001 | SDT | Build the chosen likeness pipeline | claude | 00:05 | merged: Merged task/SDT-AVT-001: Pipeline B+E sudeep.vrm (22 bones, 18 expressions, 2 mats, 627 KB) + protagonist runtime; 2 pytest + 3 Vitest PASS |
-| SDT-BLD-003 | SDT | Robot Factory parts kit (13 §3.2, ADR-013) | gemini | 00:05 | merged: Merged lane/gemini/SDT-BLD-003: 15-part + combined Robot Factory glb kit (1 shared PBR atlas, 481 KB); 3/3 pytest, privacy-scan PASS |
-| SDT-BLD-001 | SDT | 5 robot rigs with state animations | gemini | 00:05 | merged: Merged lane/gemini/SDT-BLD-001: 5 stylized non-human hero robot glb rigs (4950 tris, 604 KB, 1 mat each); 3/3 pytest, privacy-scan PASS |
-| SDT-JRV-004 | SDT | 24/7 Goal-GPS daemon | claude | 00:05 | merged: Merged task/SDT-JRV-004: 24/7 Goal-GPS daemon + 7-day simulated-clock drift test; 5/5 pytest, privacy-scan PASS |
-| SDT-SIM-003 | SDT | Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012) | claude | 00:05 | merged: Merged task/SDT-SIM-003: multi-tier Council mode, seeded runs, sdt.machine-events/1 exporter; 13/13 pytest, privacy-scan PASS |
-| SDT-GEN-004 | SDT | Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5) | sonnet | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-GEN-004: Brag Studio 4-gate pipeline + real ffmpeg 20s MP4/WebP; 12/12 pytest, privacy-scan PASS |
-| SDT-UI-002 | SDT | 2D /portfolio route from the same bundles | sonnet | 01 Dec 23:13 | merged: Merged lane/sonnet/SDT-UI-002: 2D /portfolio parity route wired in App.tsx; 9 Vitest + 0 WCAG AA issues |
-| SDT-UI-001 | SDT | Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D) | sonnet | 01 Dec 23:13 | merged: Merged lane/sonnet/SDT-UI-001: Twin Chat, 3-branch Sim & Quick-Capture HUD wired in Hud.tsx; 13 Vitest PASS |
-| SDT-REPO-002 | SDT | Code graph + How this repo works wall map for every public original (F-14, F-42) | gemini | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-REPO-002: 97 sdt.repo-graph/1 JSON graphs + determinism; 7/7 node tests, privacy-scan PASS |
-| SDT-GEN-003 | SDT | Sound pack made with earshot (F-33) | gemini | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-GEN-003: 11 procedural Ogg audio tracks (283 KB <= 1.5 MB); 6/6 pytest, privacy-scan PASS |
-| SDT-BLD-002 | SDT | Modular zone kits with baked atlases | gemini | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-BLD-002-w2: 6 modular glb zone kits (4284 tris, 322 KB); 11/11 pytest, privacy-scan PASS |
-| SDT-IMG-001 | SDT | Avatar turnaround + concept boards for the 12-robot roster (13 §3.1) | gemini | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-IMG-001-w2: Q1 protagonist art bible + 13-robot SVG sheets; 7/7 pytest, privacy-scan PASS |
-| SDT-RES-009 | SDT | Self-improvement stack spike (13 §5) | gemini | 01 Dec 23:13 | merged: Merged lane/gemini/SDT-RES-009-w2: Harness2 v1 eval & rollback design spec; 32/32 eval pytest, privacy-scan PASS |
-| SDT-SIM-002 | SDT | 3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008) | claude | 01 Dec 23:13 | merged: Merged task/SDT-SIM-002-w2: 5-mode 3-branch simulation engine + Brier calibration; 17/17 pytest, privacy-scan PASS |
-| SDT-OPS-007 | SDT | Always-on builder runner (13 §4.1) | claude | 01 Dec 23:13 | merged: Merged task/SDT-OPS-007-w2: workforce runner, leases, backoff, lessons; 15/15 pytest, privacy-scan PASS |

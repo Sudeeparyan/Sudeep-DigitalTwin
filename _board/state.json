@@ -200,386 +200,85 @@
    "claim": 0,
    "holder": null,
    "added": "2026-11-28 17:47"
+  },
+  {
+   "id": "SDT-HUB-005",
+   "app": "SDT",
+   "title": "Repo Radar: stars + repos -> capability scan -> gap vs hub -> ranked harvest; weekly new-star check",
+   "brief": "docs/plans/briefs/SDT-HUB-005.md",
+   "for": "claude",
+   "state": "ready",
+   "needs": [],
+   "tags": [],
+   "touches": [
+    "tools/agent-hub/radar.py",
+    "tools/agent-hub/needs.json",
+    "tools/agent-hub/radar",
+    "tools/agent-hub/tests/test_radar.py",
+    ".github/workflows/hub-updates.yml"
+   ],
+   "ms": "SDT-M8",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-12-11 08:23"
+  },
+  {
+   "id": "SDT-HUB-006",
+   "app": "SDT",
+   "title": "Intake batches (one owner code per batch) + hub install into other projects (project scope, lock file)",
+   "brief": "docs/plans/briefs/SDT-HUB-006.md",
+   "for": "claude",
+   "state": "ready",
+   "needs": [
+    "SDT-HUB-005"
+   ],
+   "tags": [],
+   "touches": [
+    "tools/agent-hub/intake.py",
+    "tools/agent-hub/hub.py",
+    "tools/agent-hub/tests/test_intake.py",
+    "tools/agent-hub/tests/test_hub.py"
+   ],
+   "ms": "SDT-M8",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-12-11 08:23"
+  },
+  {
+   "id": "SDT-HUB-007",
+   "app": "SDT",
+   "title": "First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video",
+   "brief": "docs/plans/briefs/SDT-HUB-007.md",
+   "for": "claude",
+   "state": "todo",
+   "needs": [
+    "SDT-HUB-005",
+    "SDT-HUB-006"
+   ],
+   "tags": [],
+   "touches": [
+    "docs/radar",
+    "docs/plans/16-REPO-RADAR.md",
+    "tools/agent-hub/radar/picks.json",
+    ".agents/skills/video-studio",
+    ".agents/skills/agent-hub/repo-radar",
+    ".agents/SKILL_ROUTER.md",
+    "tools/agent-hub/packs.json",
+    "tools/agent-hub/agents.json"
+   ],
+   "ms": "SDT-M8",
+   "branch": null,
+   "note": null,
+   "claim": 0,
+   "holder": null,
+   "added": "2026-12-11 08:23"
   }
  ],
- "done": [
-  {
-   "id": "SDT-OPS-006",
-   "app": "SDT",
-   "title": "Production deploy after owner sign-off (Q9)",
-   "by": "claude",
-   "finished": "2026-12-02 21:26",
-   "result": "merged: Q9 manual production deploy workflow (APPROVE-PROD + environment:production) and root README verified"
-  },
-  {
-   "id": "SDT-GEN-002",
-   "app": "SDT",
-   "title": "YouTube launch script, hooks, Shorts storyboard, made with F-90–F-92 (claude-code-video-toolkit, video-editing",
-   "by": "gemini",
-   "finished": "2026-12-02 21:26",
-   "result": "merged: YouTube launch script, 5 hooks, 3 Shorts storyboards, and Brag Studio shot-list.json verified (0 privacy findings)"
-  },
-  {
-   "id": "SDT-QA-004",
-   "app": "SDT",
-   "title": "Full regression",
-   "by": "sonnet",
-   "finished": "2026-12-02 21:26",
-   "result": "merged: Full E2E green across 3 viewports, 8 zones, 5 HUD drawers, Runner, 60/60 capture, /#portfolio, /#hub with 0 errors"
-  },
-  {
-   "id": "SDT-MOB-003",
-   "app": "SDT",
-   "title": "Capacitor 7 iOS/Android",
-   "by": "claude",
-   "finished": "2026-12-02 21:16",
-   "result": "merged: Capacitor 7 shell, SW privacy tests, native bridge, Android CI YAML, and 390x844 WebView vault unlock/reseal E2E all green (6/6)"
-  },
-  {
-   "id": "SDT-QA-002",
-   "app": "SDT",
-   "title": "Multi-touch and swipe regression suite",
-   "by": "sonnet",
-   "finished": "2026-12-02 21:16",
-   "result": "merged: 42/42 mobile E2E assertions green on 390x844 and 844x390 (0 errors, <100 draw calls)"
-  },
-  {
-   "id": "SDT-QA-003",
-   "app": "SDT",
-   "title": "Full privacy boundary tests + STRIDE / OWASP LLM Top 10 review",
-   "by": "sonnet",
-   "finished": "2026-12-02 20:56",
-   "result": "merged: Full Privacy Boundary Penetration Suite (216 pytest PASS) and STRIDE/OWASP LLM threat model merged"
-  },
-  {
-   "id": "SDT-JRV-005",
-   "app": "SDT",
-   "title": "Push-to-talk voice (engine from SDT-RES-008), streaming replies, avatar lip-sync, audio-description mode (F-15",
-   "by": "claude",
-   "finished": "2026-12-02 20:56",
-   "result": "merged: Spatial Voice HUD, /v1/jarvis/ws WebSocket and VRM 5-viseme lip-sync merged: 7 pytest + 7 Vitest PASS"
-  },
-  {
-   "id": "SDT-UI-004",
-   "app": "SDT",
-   "title": "Minimap + fast-travel map",
-   "by": "sonnet",
-   "finished": "2026-12-02 20:56",
-   "result": "merged: Live Radar Minimap and WorldMapModal merged and wired: M key + tap teleport, 9 Vitest PASS, 0 axe violations"
-  },
-  {
-   "id": "SDT-MOB-002",
-   "app": "SDT",
-   "title": "Temple Run pathway mode",
-   "by": "claude",
-   "finished": "2026-12-02 20:56",
-   "result": "merged: Temple Run 3-lane spline runner merged and mounted: <=4 draw calls active, 16 Vitest PASS"
-  },
-  {
-   "id": "SDT-QA-006",
-   "app": "SDT",
-   "title": "Guardrail tests for the improvement loop",
-   "by": "sonnet",
-   "finished": "2026-12-02 20:34",
-   "result": "merged: 175 red-team guardrail tests merged (+2 real fence/gate hardenings, 203/203 pytest PASS, 0 leaks)"
-  },
-  {
-   "id": "SDT-PRV-002",
-   "app": "SDT",
-   "title": "Vault doors, hidden rooms, private simulation chamber, streamed only after unlock",
-   "by": "claude",
-   "finished": "2026-12-02 08:43",
-   "result": "merged: Zone 6 Biometric Privacy Vaults merged and mounted: sealed visitor airlock, 14 Vitest PASS, 0 leaks"
-  },
-  {
-   "id": "SDT-MOB-001",
-   "app": "SDT",
-   "title": "PUBG / Free Fire free-roam controls (03 §2)",
-   "by": "claude",
-   "finished": "2026-12-02 08:43",
-   "result": "merged: PUBG/Free-Fire multi-touch mobile controls merged: 3-touch simultaneous input, sprint-lock, 21 Vitest PASS"
-  },
-  {
-   "id": "SDT-OPS-005",
-   "app": "SDT",
-   "title": "Preview deploy per ADR-003 (Q8/Q9 gated)",
-   "by": "claude",
-   "finished": "2026-12-02 08:43",
-   "result": "merged: Owner-gated preview deploy workflow & runbook merged: workflow_dispatch + canary abort verified"
-  },
-  {
-   "id": "SDT-UI-003",
-   "app": "SDT",
-   "title": "Repo search, cluster filter, inspector",
-   "by": "sonnet",
-   "finished": "2026-12-02 08:43",
-   "result": "merged: Repo Explorer HUD merged and wired: 1.4ms search across 262 repos, 8 Vitest PASS, 0 axe violations"
-  },
-  {
-   "id": "SDT-WLD-010",
-   "app": "SDT",
-   "title": "Island trailer holo-screens: poster atlas + one shared VideoTexture (14 §5.6)",
-   "by": "claude",
-   "finished": "2026-12-02 08:43",
-   "result": "merged: Island Trailer Holo-Screens merged and mounted: 13 posters + 1 shared VideoTexture, +1 draw call, 8 Vitest PASS"
-  },
-  {
-   "id": "SDT-UI-005",
-   "app": "SDT",
-   "title": "Workforce HUD (F-16, F-80)",
-   "by": "sonnet",
-   "finished": "2026-12-02 08:24",
-   "result": "merged: Workforce & Approval Tray HUD merged and wired: 10 Vitest PASS, 0 axe violations"
-  },
-  {
-   "id": "SDT-JRV-012",
-   "app": "SDT",
-   "title": "Reel-Scout + Studio-Cam video jobs, Hook Library, self-watch loop (14 §6-7)",
-   "by": "claude",
-   "finished": "2026-12-02 08:24",
-   "result": "merged: Reel-Scout & Studio-Cam agents merged: Hook Library, self-watch loop, hard publish gate, 12 pytest PASS"
-  },
-  {
-   "id": "SDT-JRV-008",
-   "app": "SDT",
-   "title": "Improvement loop v1 (13 §5, ADR-011)",
-   "by": "claude",
-   "finished": "2026-12-02 08:24",
-   "result": "merged: Safe Self-Improvement Loop v1 merged: immutable fence, 80/20 gate, 24h canary rollback, 28 pytest PASS"
-  },
-  {
-   "id": "SDT-WLD-007",
-   "app": "SDT",
-   "title": "Agent Office floor (F-05, F-32)",
-   "by": "claude",
-   "finished": "2026-12-02 08:24",
-   "result": "merged: Agent Office Z7 merged: Builder/Operator decks, Skill Wall, 6 draw calls, 8 Vitest PASS"
-  },
-  {
-   "id": "SDT-WLD-006",
-   "app": "SDT",
-   "title": "3D Chrono-Mirror (public demo sandbox)",
-   "by": "claude",
-   "finished": "2026-12-02 08:02",
-   "result": "merged: Chrono Mirror Chamber Z6 merged: 3-branch prisms & Pre-Mortem Shield, 4 draw calls, 7 Vitest PASS"
-  },
-  {
-   "id": "SDT-WLD-005",
-   "app": "SDT",
-   "title": "Skill Forge constellation + Future Horizon goals",
-   "by": "claude",
-   "finished": "2026-12-02 08:02",
-   "result": "merged: Skill Forge Z4 & Future Horizon Z5 merged: 6 monoliths, pure XP engine, 3 beacons, 8 Vitest PASS"
-  },
-  {
-   "id": "SDT-WLD-004",
-   "app": "SDT",
-   "title": "All repos floating by group (11 §7) + Lite Lab for every repo from its code graph + the 12 flagship machine ro",
-   "by": "claude",
-   "finished": "2026-12-02 08:02",
-   "result": "merged: Repo Archipelago & Lite Lab 3D diorama merged: 232 repos + 97 graphs validated, 7 Vitest PASS"
-  },
-  {
-   "id": "SDT-WLD-003",
-   "app": "SDT",
-   "title": "School → Amrita → NCI → Industry/FDE districts",
-   "by": "claude",
-   "finished": "2026-12-02 08:02",
-   "result": "merged: Career Odyssey Z2 skyway merged: 5 eras, 8 milestones from biography.json, 5 draw calls, 8 Vitest PASS"
-  },
-  {
-   "id": "SDT-WLD-002",
-   "app": "SDT",
-   "title": "Command Nexus with live dashboards and robot desks",
-   "by": "claude",
-   "finished": "2026-12-02 08:02",
-   "result": "merged: Command Nexus Z1 hub merged: KPI pillars, 6 zone portals, 5 draw calls, 9 Vitest PASS"
-  },
-  {
-   "id": "SDT-JRV-007",
-   "app": "SDT",
-   "title": "Operator agents (F-50–F-53)",
-   "by": "claude",
-   "finished": "2026-12-02 00:38",
-   "result": "merged: Merged task/SDT-JRV-007: 6 Operator Agents + Approval Tray + MCP allowlist + PII scrubber + NEVER_SENDS guard; 44/44 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-AVT-003",
-   "app": "SDT",
-   "title": "Robot Factory runtime",
-   "by": "claude",
-   "finished": "2026-12-02 00:38",
-   "result": "merged: Merged task/SDT-AVT-003: Robot Factory runtime (13 roster + 6912 hash combos, 50+ robots <=15 draw calls); 5/5 Vitest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-AVT-002",
-   "app": "SDT",
-   "title": "Robot crew runtime driven by board + OpenJarvis telemetry",
-   "by": "claude",
-   "finished": "2026-12-02 00:38",
-   "result": "merged: Merged task/SDT-AVT-002: 5-Hero Robot Crew runtime (<=5 draw calls, fail-closed public telemetry); 5/5 Vitest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-UI-007",
-   "app": "SDT",
-   "title": "Memory Cinema (owner) + Learning Log (public) panels (14 §4.5)",
-   "by": "sonnet",
-   "finished": "2026-12-02 00:24",
-   "result": "merged: Merged lane/sonnet/SDT-UI-007: Owner Memory Cinema + Public Learning Log wired in Hud.tsx; 10 Vitest + UI quality + privacy-scan PASS"
-  },
-  {
-   "id": "SDT-UI-006",
-   "app": "SDT",
-   "title": "UI quality gate (F-13, F-34, F-35, F-38)",
-   "by": "sonnet",
-   "finished": "2026-12-02 00:24",
-   "result": "merged: Merged lane/sonnet/SDT-UI-006: DESIGN.md, theme tokens, anti-slop + axe-core UI quality gate (--self-test PASS) + CI workflow; 17 Vitest PASS"
-  },
-  {
-   "id": "SDT-GEN-005",
-   "app": "SDT",
-   "title": "First 13 trailers: 12 flagship labs + SDT-M1 world brag (after Q3)",
-   "by": "sonnet",
-   "finished": "2026-12-02 00:24",
-   "result": "merged: Merged lane/gemini/SDT-GEN-005: 13 Brag Studio WebP trailer posters (14-21 KB <= 120 KB) + trailers.json; 8/8 pytest PASS"
-  },
-  {
-   "id": "SDT-QA-007",
-   "app": "SDT",
-   "title": "Video privacy guard tests (R25)",
-   "by": "sonnet",
-   "finished": "2026-12-02 00:24",
-   "result": "merged: Merged lane/sonnet/SDT-QA-007: Video Memory & Brag Studio 122-test privacy/safety matrix + SSRF URL hardening; 122/122 pytest PASS"
-  },
-  {
-   "id": "SDT-WLD-008",
-   "app": "SDT",
-   "title": "Generic machine room that replays machine.events.json (ADR-012) + Code Realm portal from your DSA repo (F-08,",
-   "by": "claude",
-   "finished": "2026-12-02 00:24",
-   "result": "merged: Merged task/SDT-WLD-008: Generic 3D Machine Room (DSW-Local-RAG 8 combos, 12 flagships, DSA Code Realm, 6 draw calls); 8 Vitest PASS"
-  },
-  {
-   "id": "SDT-AVT-001",
-   "app": "SDT",
-   "title": "Build the chosen likeness pipeline",
-   "by": "claude",
-   "finished": "2026-12-02 00:05",
-   "result": "merged: Merged task/SDT-AVT-001: Pipeline B+E sudeep.vrm (22 bones, 18 expressions, 2 mats, 627 KB) + protagonist runtime; 2 pytest + 3 Vitest PASS"
-  },
-  {
-   "id": "SDT-BLD-003",
-   "app": "SDT",
-   "title": "Robot Factory parts kit (13 §3.2, ADR-013)",
-   "by": "gemini",
-   "finished": "2026-12-02 00:05",
-   "result": "merged: Merged lane/gemini/SDT-BLD-003: 15-part + combined Robot Factory glb kit (1 shared PBR atlas, 481 KB); 3/3 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-BLD-001",
-   "app": "SDT",
-   "title": "5 robot rigs with state animations",
-   "by": "gemini",
-   "finished": "2026-12-02 00:05",
-   "result": "merged: Merged lane/gemini/SDT-BLD-001: 5 stylized non-human hero robot glb rigs (4950 tris, 604 KB, 1 mat each); 3/3 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-JRV-004",
-   "app": "SDT",
-   "title": "24/7 Goal-GPS daemon",
-   "by": "claude",
-   "finished": "2026-12-02 00:05",
-   "result": "merged: Merged task/SDT-JRV-004: 24/7 Goal-GPS daemon + 7-day simulated-clock drift test; 5/5 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-SIM-003",
-   "app": "SDT",
-   "title": "Council mode across router tiers (F-60) + seeded runs (F-61) + machine.events.json export (F-62, ADR-012)",
-   "by": "claude",
-   "finished": "2026-12-02 00:05",
-   "result": "merged: Merged task/SDT-SIM-003: multi-tier Council mode, seeded runs, sdt.machine-events/1 exporter; 13/13 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-GEN-004",
-   "app": "SDT",
-   "title": "Brag Studio runner: public non-fork repos, headless brag-slim, gates 1-4 (14 §5)",
-   "by": "sonnet",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/gemini/SDT-GEN-004: Brag Studio 4-gate pipeline + real ffmpeg 20s MP4/WebP; 12/12 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-UI-002",
-   "app": "SDT",
-   "title": "2D /portfolio route from the same bundles",
-   "by": "sonnet",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/sonnet/SDT-UI-002: 2D /portfolio parity route wired in App.tsx; 9 Vitest + 0 WCAG AA issues"
-  },
-  {
-   "id": "SDT-UI-001",
-   "app": "SDT",
-   "title": "Twin chat + Simulation panel + one-tap Capture (3D HUD and 2D)",
-   "by": "sonnet",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/sonnet/SDT-UI-001: Twin Chat, 3-branch Sim & Quick-Capture HUD wired in Hud.tsx; 13 Vitest PASS"
-  },
-  {
-   "id": "SDT-REPO-002",
-   "app": "SDT",
-   "title": "Code graph + How this repo works wall map for every public original (F-14, F-42)",
-   "by": "gemini",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/gemini/SDT-REPO-002: 97 sdt.repo-graph/1 JSON graphs + determinism; 7/7 node tests, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-GEN-003",
-   "app": "SDT",
-   "title": "Sound pack made with earshot (F-33)",
-   "by": "gemini",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/gemini/SDT-GEN-003: 11 procedural Ogg audio tracks (283 KB <= 1.5 MB); 6/6 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-BLD-002",
-   "app": "SDT",
-   "title": "Modular zone kits with baked atlases",
-   "by": "gemini",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/gemini/SDT-BLD-002-w2: 6 modular glb zone kits (4284 tris, 322 KB); 11/11 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-IMG-001",
-   "app": "SDT",
-   "title": "Avatar turnaround + concept boards for the 12-robot roster (13 §3.1)",
-   "by": "gemini",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/gemini/SDT-IMG-001-w2: Q1 protagonist art bible + 13-robot SVG sheets; 7/7 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-RES-009",
-   "app": "SDT",
-   "title": "Self-improvement stack spike (13 §5)",
-   "by": "gemini",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged lane/gemini/SDT-RES-009-w2: Harness2 v1 eval & rollback design spec; 32/32 eval pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-SIM-002",
-   "app": "SDT",
-   "title": "3-agent scenario simulator, 5 modes, prediction receipts, weekly Brier calibration (ADR-008)",
-   "by": "claude",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged task/SDT-SIM-002-w2: 5-mode 3-branch simulation engine + Brier calibration; 17/17 pytest, privacy-scan PASS"
-  },
-  {
-   "id": "SDT-OPS-007",
-   "app": "SDT",
-   "title": "Always-on builder runner (13 §4.1)",
-   "by": "claude",
-   "finished": "2026-12-01 23:13",
-   "result": "merged: Merged task/SDT-OPS-007-w2: workforce runner, leases, backoff, lessons; 15/15 pytest, privacy-scan PASS"
-  }
- ],
+ "done": [],
  "waiting": [
   {
    "id": "Q1",
@@ -792,6 +491,13 @@
    "title": "Sprint 7: iOS/Android app, full regression, launch",
    "state": "done",
    "done": 5
+  },
+  {
+   "id": "SDT-M8",
+   "app": "SDT",
+   "title": "Repo Radar: your stars and repos feed the best skills into every project",
+   "state": "open",
+   "done": 0
   }
  ],
  "counters": {
@@ -813,5 +519,5 @@
  ],
  "holds": {},
  "next_q": 24,
- "render_hash": "67dc9d9ab13dd473642c501eb944ea94669fc9e52df74d5def16141d118997e9"
+ "render_hash": "5afe2c7c95c4ce5260a1c3e858958cd8ab7809cfe2af16d792b3d40e9b272a79"
 }
