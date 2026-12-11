@@ -1,6 +1,6 @@
 # BOARD: who is doing what in Sudeep's Digital World (SDT)
 
-Updated 2026-12-11 08:23 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
+Updated 2026-12-11 09:07 UTC by `_board\board.py`. **Only the Inbox keeps your edits**; everything else is rewritten from `_board\state.json` (a hand edit there is undone, with a copy in `_board\rejected\`).
 AIs: never pick work by reading this file. Run `board.py next --as <you>` (see `AGENTS.md`).
 
 ## 1. Inbox (owner: write here at any time)
@@ -24,6 +24,8 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 ## 2. Notices
 
+- 09:06: claude finished SDT-HUB-006: it waits for Claude's review
+- 09:06: claude finished SDT-HUB-005: it waits for Claude's review
 - 01 Dec 08:59: Owner authorized full-board execution (A1-A4): Q1-Q23 defaults active, SDT-QA-005 approved, SDT-OWN-001..004 kept for owner sign-off
 - 28 Nov 17:14: Research merged: RES-001 OpenJarvis map, RES-002 billion-context, RES-005 avatar (recommend pipeline B), RES-006 machines (AI_Academy too thin; VisionIreland_DUB14 suggested for Q3)
 - 28 Nov 16:57: Q7 answered: Standalone board in this repo (lead, 2026-11-28): the ai_world board resolves app desks under its own root, so a project outside it would need board.py changes on a live shared board. Can move later.
@@ -32,7 +34,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 
 | AI | Runs in | State | Task | Since | Last sign of life | Next |
 |---|---|---|---|---|---|---|
-| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 29 Nov 09:58 | — |
+| **claude** | Claude Code (Opus 5.5): lead, high tier | idle | — | — | 09:07 | — |
 | **gemini** | Antigravity (Gemini): Blender MCP, images, research | off | — | — | — | — |
 | **sonnet** | Claude Code subagent: Sonnet 5.5 (mid tier) or Haiku 5.5 (low tier) | off | — | — | — | — |
 | **sonnet2** | Claude Code subagent (Sonnet 5.5, mid tier) | off | — | — | 29 Nov 01:48 | — |
@@ -66,6 +68,7 @@ Free lines are for Claude, who turns each into tasks and ticks it. Four commands
 | Q21 | SDT | Agent Hub: may agents run npx skills find (sends search words to skills.sh)? Default: only when you ask; generic words only, telemetry off (docs/plans/15 §9). | — |
 | Q22 | SDT | Privacy (R16): the removed old-portfolio snapshot is still in this public repo's git history (and on the merged task/* branches). May claude rewrite history and force-push to purge it, and delete those merged branches? Default: no, nothing is rewritten without you. Also fix it at the source: your public sudeeparyan.github.io repo still publishes the same files. | — |
 | Q23 | SDT | Biography (SDT-DATA-002): confirm you authored the 4 AI Academy family screenshots (co-founded product); release the 3 held-back company projects? Default: keep them held back; images stay until you say otherwise. | — |
+| Q24 | SDT | AI_Video_Generator is marked PAUSED in its AGENTS.md (since 2026-11-22). Does your 2026-12-11 message restart it, so claude may add hub-inputs.json, install the video kit (video-studio + the adopted video skills) and make the first video there? Default: no; it stays paused and nothing is written into that repo. | SDT-OWN-005 |
 
 ## 5. Tasks (the most urgent first)
 
@@ -77,9 +80,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-OWN-003 | SDT | Repo hygiene (11 §5) | owner | ready | — | — |
 | SDT-OWN-002 | SDT | Real-phone playtest (mid-range Android + iPhone) | owner | todo | SDT-QA-002 | — |
 | SDT-OWN-004 | SDT | Answer video questions Q16-Q19; optional Takeout watch-history.json (14 §8) | owner | todo | — | — |
-| [SDT-HUB-005](./docs/plans/briefs/SDT-HUB-005.md) | SDT | Repo Radar: stars + repos -> capability scan -> gap vs hub -> ranked harvest; weekly new-star check | claude | ready | — | — |
-| [SDT-HUB-006](./docs/plans/briefs/SDT-HUB-006.md) | SDT | Intake batches (one owner code per batch) + hub install into other projects (project scope, lock file) | claude | ready | SDT-HUB-005 | — |
-| [SDT-HUB-007](./docs/plans/briefs/SDT-HUB-007.md) | SDT | First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video | claude | todo | SDT-HUB-005, SDT-HUB-006 | — |
+| SDT-OWN-005 | SDT | Approve the first Repo Radar batch: in your own terminal run intake.py adopt-batch _desks\hub-quarantine\batch-2026-12-11.json, read the 20 reports, type the one code (docs/plans/16 §8) | owner | ready | — | — |
 
 ## 6. Goals and milestones
 
@@ -93,7 +94,7 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 | SDT-M5 | SDT | Sprint 5: PUBG/Free Fire + Temple Run controls, passed on a real phone | 1 | 5 | open |
 | SDT-M6 | SDT | Sprint 6: 24/7 Goal-GPS daemon, voice, Privacy World | 0 | 10 | done |
 | SDT-M7 | SDT | Sprint 7: iOS/Android app, full regression, launch | 0 | 5 | done |
-| SDT-M8 | SDT | Repo Radar: your stars and repos feed the best skills into every project | 3 | 0 | open |
+| SDT-M8 | SDT | Repo Radar: your stars and repos feed the best skills into every project | 1 | 3 | open |
 
 (Claude keeps `_board\goals.md`.)
 
@@ -101,3 +102,6 @@ For: an AI, `any-gemini`, `any-worker`, `claude` or `owner`. States: todo (not r
 
 | ID | App | Task | By | Finished | Result |
 |---|---|---|---|---|---|
+| SDT-HUB-007 | SDT | First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video | claude | 09:07 | merged: 1de2624: lead part done - 20 skills at needs-owner-approval, own skills video-studio/team-orchestration/repo-radar; adoption and AI_Video_Generator install wait for the owner (SDT-OWN-005, Q24) |
+| SDT-HUB-006 | SDT | Intake batches (one owner code per batch) + hub install into other projects (project scope, lock file) | claude | 09:06 | merged: 1de2624: adopt-batch one owner code + hub.py install; real scratch install 6/6 in step |
+| SDT-HUB-005 | SDT | Repo Radar: stars + repos -> capability scan -> gap vs hub -> ranked harvest; weekly new-star check | claude | 09:06 | merged: 1de2624: Repo Radar; 84 hub tests, audit, build --check, cli-check PASS |

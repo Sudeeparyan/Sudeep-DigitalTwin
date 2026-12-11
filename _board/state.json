@@ -16,11 +16,11 @@
    "state": "idle",
    "task": null,
    "since": null,
-   "seen": "2026-11-29 09:58",
+   "seen": "2026-12-11 09:07",
    "seen_how": null,
    "stop_at": null,
    "pause_until": null,
-   "idle_asks": 0,
+   "idle_asks": 1,
    "lost": []
   },
   "gemini": {
@@ -202,83 +202,49 @@
    "added": "2026-11-28 17:47"
   },
   {
-   "id": "SDT-HUB-005",
+   "id": "SDT-OWN-005",
    "app": "SDT",
-   "title": "Repo Radar: stars + repos -> capability scan -> gap vs hub -> ranked harvest; weekly new-star check",
-   "brief": "docs/plans/briefs/SDT-HUB-005.md",
-   "for": "claude",
+   "title": "Approve the first Repo Radar batch: in your own terminal run intake.py adopt-batch _desks\\hub-quarantine\\batch-2026-12-11.json, read the 20 reports, type the one code (docs/plans/16 §8)",
+   "brief": null,
+   "for": "owner",
    "state": "ready",
    "needs": [],
    "tags": [],
-   "touches": [
-    "tools/agent-hub/radar.py",
-    "tools/agent-hub/needs.json",
-    "tools/agent-hub/radar",
-    "tools/agent-hub/tests/test_radar.py",
-    ".github/workflows/hub-updates.yml"
-   ],
+   "touches": [],
    "ms": "SDT-M8",
    "branch": null,
    "note": null,
    "claim": 0,
    "holder": null,
-   "added": "2026-12-11 08:23"
+   "added": "2026-12-11 09:07"
+  }
+ ],
+ "done": [
+  {
+   "id": "SDT-HUB-007",
+   "app": "SDT",
+   "title": "First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video",
+   "by": "claude",
+   "finished": "2026-12-11 09:07",
+   "result": "merged: 1de2624: lead part done - 20 skills at needs-owner-approval, own skills video-studio/team-orchestration/repo-radar; adoption and AI_Video_Generator install wait for the owner (SDT-OWN-005, Q24)"
   },
   {
    "id": "SDT-HUB-006",
    "app": "SDT",
    "title": "Intake batches (one owner code per batch) + hub install into other projects (project scope, lock file)",
-   "brief": "docs/plans/briefs/SDT-HUB-006.md",
-   "for": "claude",
-   "state": "ready",
-   "needs": [
-    "SDT-HUB-005"
-   ],
-   "tags": [],
-   "touches": [
-    "tools/agent-hub/intake.py",
-    "tools/agent-hub/hub.py",
-    "tools/agent-hub/tests/test_intake.py",
-    "tools/agent-hub/tests/test_hub.py"
-   ],
-   "ms": "SDT-M8",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-12-11 08:23"
+   "by": "claude",
+   "finished": "2026-12-11 09:06",
+   "result": "merged: 1de2624: adopt-batch one owner code + hub.py install; real scratch install 6/6 in step"
   },
   {
-   "id": "SDT-HUB-007",
+   "id": "SDT-HUB-005",
    "app": "SDT",
-   "title": "First star harvest: picks, quarantine batch, own repo-radar + video-studio skills, video kit into AI_Video_Generator, one real video",
-   "brief": "docs/plans/briefs/SDT-HUB-007.md",
-   "for": "claude",
-   "state": "todo",
-   "needs": [
-    "SDT-HUB-005",
-    "SDT-HUB-006"
-   ],
-   "tags": [],
-   "touches": [
-    "docs/radar",
-    "docs/plans/16-REPO-RADAR.md",
-    "tools/agent-hub/radar/picks.json",
-    ".agents/skills/video-studio",
-    ".agents/skills/agent-hub/repo-radar",
-    ".agents/SKILL_ROUTER.md",
-    "tools/agent-hub/packs.json",
-    "tools/agent-hub/agents.json"
-   ],
-   "ms": "SDT-M8",
-   "branch": null,
-   "note": null,
-   "claim": 0,
-   "holder": null,
-   "added": "2026-12-11 08:23"
+   "title": "Repo Radar: stars + repos -> capability scan -> gap vs hub -> ranked harvest; weekly new-star check",
+   "by": "claude",
+   "finished": "2026-12-11 09:06",
+   "result": "merged: 1de2624: Repo Radar; 84 hub tests, audit, build --check, cli-check PASS"
   }
  ],
- "done": [],
  "waiting": [
   {
    "id": "Q1",
@@ -433,6 +399,13 @@
    "text": "Biography (SDT-DATA-002): confirm you authored the 4 AI Academy family screenshots (co-founded product); release the 3 held-back company projects? Default: keep them held back; images stay until you say otherwise.",
    "unblocks": "—",
    "asked": "2026-11-29 01:59"
+  },
+  {
+   "id": "Q24",
+   "app": "SDT",
+   "text": "AI_Video_Generator is marked PAUSED in its AGENTS.md (since 2026-11-22). Does your 2026-12-11 message restart it, so claude may add hub-inputs.json, install the video kit (video-studio + the adopted video skills) and make the first video there? Default: no; it stays paused and nothing is written into that repo.",
+   "unblocks": "SDT-OWN-005",
+   "asked": "2026-12-11 09:07"
   }
  ],
  "milestones": [
@@ -497,13 +470,21 @@
    "app": "SDT",
    "title": "Repo Radar: your stars and repos feed the best skills into every project",
    "state": "open",
-   "done": 0
+   "done": 3
   }
  ],
  "counters": {
   "SDT-OPS": 10
  },
  "notices": [
+  {
+   "t": "2026-12-11 09:06",
+   "text": "claude finished SDT-HUB-006: it waits for Claude's review"
+  },
+  {
+   "t": "2026-12-11 09:06",
+   "text": "claude finished SDT-HUB-005: it waits for Claude's review"
+  },
   {
    "t": "2026-12-01 08:59",
    "text": "Owner authorized full-board execution (A1-A4): Q1-Q23 defaults active, SDT-QA-005 approved, SDT-OWN-001..004 kept for owner sign-off"
@@ -518,6 +499,6 @@
   }
  ],
  "holds": {},
- "next_q": 24,
- "render_hash": "5afe2c7c95c4ce5260a1c3e858958cd8ab7809cfe2af16d792b3d40e9b272a79"
+ "next_q": 25,
+ "render_hash": "d7805be4785f23a005f02daffe16765dbccd6ac30fb43732b96419a848b34cb5"
 }
