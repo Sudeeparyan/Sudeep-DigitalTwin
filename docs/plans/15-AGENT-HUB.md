@@ -95,6 +95,8 @@ Skills are instructions that an agent will follow, sometimes with scripts. Insta
 
 **As built (`SDT-HUB-002`, `tools/agent-hub/intake.py`):** `fetch` / `scan` / `adopt` / `updates`. Step 5 is enforced by requiring a **real console** (the Windows console API, not just `isatty`, which also says yes to the null device) and the owner typing the report's 8-character code; the code changes if any file changes after review. This stops background and scripted agents; it cannot stop someone who controls your own terminal. The weekly check also runs as `.github/workflows/hub-updates.yml`.
 
+**Extended by [16 §5](16-REPO-RADAR.md) (`SDT-HUB-006`, 2026-12-11):** batches adopted with one owner code, per-skill reports, mirrored-skill paths, nested skills kept apart, NOTICE carried, rename, exclude, line-exact accepted hits shown to the owner, and media files allowed only when their bytes match their extension (the audit's binary rule follows the same check).
+
 **Updates:** Repo-Gardener runs the update check weekly. An upstream change is treated as a new intake (new content from outside), never auto-adopted; the improvement loop's automatic path (R23) covers only skill text this project authored.
 
 ---

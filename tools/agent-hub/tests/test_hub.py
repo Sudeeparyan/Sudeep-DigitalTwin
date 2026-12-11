@@ -116,6 +116,14 @@ class TestAudit(Fixture):
         self.files[".agents/skills/own/beta/tool.bin"] = b"\x7fELF\0\0"
         self.assert_error("binary file")
 
+    def test_media_must_match_its_name(self):  # docs/plans/16 §5
+        self.files[".agents/skills/own/beta/look.png"] = b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR"
+        self.files[".agents/skills/own/beta/beep.mp3"] = b"ID3\x04\0\0\0\0\0\0"
+        errors, _, _ = self.run_audit()
+        self.assertEqual(errors, [])
+        self.files[".agents/skills/own/beta/fake.png"] = b"MZ\x90\0\x03\0"  # an executable named like a picture
+        self.assert_error("fake.png: binary file")
+
     def test_router_to_missing_skill(self):
         self.files[".agents/SKILL_ROUTER.md"] += "| | `own/gamma/SKILL.md` | when |\n"
         self.assert_error("routes to a missing skill")
@@ -193,7 +201,8 @@ class TestRealRepo(unittest.TestCase):
         self.assertGreaterEqual(len(skills), 93)
         self.assertEqual(len(robots), 13)
         self.assertEqual(sorted(s["name"] for s in skills if s["internal"]),
-                         ["brag-slim", "find-skills", "sdt-qa", "sdt-review", "sdt-security-audit", "sdt-ship", "watch"])
+                         ["brag-slim", "find-skills", "repo-radar", "sdt-qa", "sdt-review", "sdt-security-audit", "sdt-ship",
+                          "watch"])
 
 
 if __name__ == "__main__":

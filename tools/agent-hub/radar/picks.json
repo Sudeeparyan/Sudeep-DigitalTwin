@@ -1,0 +1,347 @@
+{
+ "schema": "sdt.radar-picks/1",
+ "as_of": "2026-12-11",
+ "about": "The lead's picks from the Repo Radar harvest (docs/plans/16). adopt = copy skills through the intake gate (the owner types one code per batch); adapt = write our own skill from the idea (copyleft, tied to its own project, or a process rather than a skill); tool = call the program from a skill, never copied; watch = useful, not now. `radar.py queue` fetches every adopt pick at the harvested commit.",
+ "picks": [
+  {
+   "repo": "heygen-com/hyperframes",
+   "need": "video",
+   "route": "adopt",
+   "pack": "video-studio",
+   "skills": [
+    {
+     "name": "hyperframes",
+     "path": "skills/hyperframes",
+     "accept": [
+      {
+       "file": "references/film.md",
+       "line": 40,
+       "rule": "global-install",
+       "why": "says a map script loads puppeteer only from the person's own install; nothing is installed by the agent"
+      },
+      {
+       "file": "references/skill-lifecycle.md",
+       "line": 42,
+       "rule": "auto-yes-install",
+       "why": "tells the person how they could install skills themselves; never run by the agent (R26 forbids it here)"
+      },
+      {
+       "file": "scripts/bake-basemap.mjs",
+       "line": 33,
+       "rule": "global-install",
+       "why": "an error message telling the person where to install puppeteer-core; the script installs nothing"
+      },
+      {
+       "file": "scripts/bake-basemap.test.mjs",
+       "line": 84,
+       "rule": "global-install",
+       "why": "a test asserting that error message"
+      },
+      {
+       "file": "scripts/lib/trusted-package.mjs",
+       "line": 3,
+       "rule": "global-install",
+       "why": "comment: packages are loaded only from folders the person installed into, never from the project"
+      },
+      {
+       "file": "scripts/lib/trusted-package.mjs",
+       "line": 36,
+       "rule": "global-install",
+       "why": "comment naming npm's global folder, which the code only reads"
+      },
+      {
+       "file": "scripts/lib/trusted-package.mjs",
+       "line": 46,
+       "rule": "global-install",
+       "why": "comment naming Volta's folder, which the code only reads"
+      }
+     ]
+    },
+    {
+     "name": "hyperframes-cli",
+     "path": "skills/hyperframes-cli",
+     "accept": [
+      {
+       "file": "references/unattended.md",
+       "line": 16,
+       "rule": "global-install",
+       "why": "describes the person's own setup and says it is 'not a route for an agent'"
+      }
+     ]
+    },
+    {
+     "name": "hyperframes-registry",
+     "path": "skills/hyperframes-registry"
+    },
+    {
+     "name": "media-use",
+     "path": "skills/media-use"
+    },
+    {
+     "name": "motion-doctrine",
+     "path": ".agents/skills/motion-doctrine"
+    },
+    {
+     "name": "captions-overlay",
+     "path": ".agents/skills/captions-overlay"
+    },
+    {
+     "name": "style-sampling",
+     "path": "skills/style-sampling"
+    },
+    {
+     "name": "reverse-any-video",
+     "path": "skills/reverse-any-video"
+    }
+   ],
+   "why": "Best all-round agent video engine you starred: HTML/CSS/GSAP rendered to MP4, ~450 ready blocks, captions, styles, remakes of a reference video. Apache-2.0. Covers explainers, launch films and vertical clips."
+  },
+  {
+   "repo": "browser-use/video-use",
+   "need": "video",
+   "route": "adopt",
+   "pack": "video-studio",
+   "skills": [
+    {
+     "name": "video-use",
+     "path": ".",
+     "exclude": [
+      "static",
+      "tests",
+      "poster.html"
+     ],
+     "accept": [
+      {
+       "file": "install.md",
+       "line": 61,
+       "rule": "global-install",
+       "why": "a commented-out Linux install hint in the human install guide"
+      }
+     ]
+    },
+    {
+     "name": "manim-video",
+     "path": "skills/manim-video"
+    }
+   ],
+   "why": "Edits your own footage by conversation (transcribe, cut, grade, subtitles) and makes 3Blue1Brown-style Manim explainers. Nothing in the hub edits real footage today. MIT."
+  },
+  {
+   "repo": "cth9191/animate",
+   "need": "video",
+   "route": "adopt",
+   "pack": "video-studio",
+   "skills": [
+    {
+     "name": "animate",
+     "path": "plugins/animate/skills/animate",
+     "rename": "animate-video",
+     "accept": [
+      {
+       "file": "SKILL.md",
+       "line": 11,
+       "rule": "global-install",
+       "why": "requirements line: the skill tells the person the command and stops; it never installs"
+      }
+     ]
+    }
+   ],
+   "why": "Procedural single-file canvas videos with a synthesized score, rendered locally with a headless browser and ffmpeg: no paid API, many styles. MIT. Renamed: the hub already has emilkowalski's UI `animate`."
+  },
+  {
+   "repo": "xikhar/papercraft",
+   "need": "image",
+   "route": "adopt",
+   "pack": "video-studio",
+   "skills": [
+    {
+     "name": "papercraft",
+     "path": "skills/papercraft"
+    }
+   ],
+   "why": "One distinctive house style (pop-up papercraft) for scenes, Reels and posters in any format. MIT."
+  },
+  {
+   "repo": "social-media-skills/video-editing-skill",
+   "need": "video",
+   "route": "adopt",
+   "pack": "video-studio",
+   "skills": [
+    {
+     "name": "video-editing-skill",
+     "path": "skills/video-editing-skill",
+     "exclude": [
+      "examples",
+      "evals"
+     ],
+     "accept": [
+      {
+       "file": "scripts/check_setup.py",
+       "line": 13,
+       "rule": "global-install",
+       "why": "advice printed for the person; the skill never runs it (how to install ffmpeg per OS)"
+      },
+      {
+       "file": "scripts/edit_video.py",
+       "line": 75,
+       "rule": "global-install",
+       "why": "advice printed for the person; the skill never runs it (ffmpeg missing message)"
+      },
+      {
+       "file": "scripts/transcribe.py",
+       "line": 39,
+       "rule": "global-install",
+       "why": "advice printed for the person; the skill never runs it (ffmpeg missing message)"
+      }
+     ]
+    }
+   ],
+   "why": "First-pass talking-head edit: word-timestamp cuts, filler removal, -14 LUFS audio, SRT and chapters, local faster-whisper. Your fork; planned as F-91 but never stored. MIT."
+  },
+  {
+   "repo": "NVIDIA/SkillSpector",
+   "need": "security",
+   "route": "adopt",
+   "pack": "harness",
+   "skills": [
+    {
+     "name": "skill-inspector",
+     "path": "skills/skill-inspector",
+     "accept": [
+      {
+       "file": "SKILL.md",
+       "line": 133,
+       "rule": "prompt-injection",
+       "why": "a security reviewer's list of reasons to REJECT a skill ('unknown exfiltration'); it does not steer the agent"
+      }
+     ]
+    }
+   ],
+   "why": "A second, semantic review of outside skills before adoption: strengthens this very pipeline's intake gate. Apache-2.0."
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "need": "harness",
+   "route": "adopt",
+   "pack": "harness",
+   "skills": [
+    {
+     "name": "ponytail",
+     "path": "skills/ponytail"
+    },
+    {
+     "name": "ponytail-review",
+     "path": "skills/ponytail-review"
+    },
+    {
+     "name": "ponytail-audit",
+     "path": "skills/ponytail-audit"
+    }
+   ],
+   "why": "Smallest-change discipline plus a review and a whole-repo audit that read connected code, not only the diff. MIT."
+  },
+  {
+   "repo": "Shubhamsaboo/awesome-llm-apps",
+   "need": "multi-agent",
+   "route": "adopt",
+   "pack": "harness",
+   "skills": [
+    {
+     "name": "advisor-orchestrator-worker",
+     "path": "agent_skills/advisor-orchestrator-worker"
+    }
+   ],
+   "why": "A strong model plans and checks, cheap workers run in parallel: the same shape as your model tiers, as a reusable skill. Apache-2.0."
+  },
+  {
+   "repo": "garrytan/gstack",
+   "need": "harness",
+   "route": "adopt",
+   "pack": "harness",
+   "skills": [
+    {
+     "name": "eval-plan",
+     "path": "eval-plan"
+    },
+    {
+     "name": "digital-twin",
+     "path": "digital-twin",
+     "accept": [
+      {
+       "file": "references/tool-recipes.md",
+       "line": 12,
+       "rule": "prompt-injection",
+       "why": "explains that a URL check 'blocks credential exfiltration'; protective text"
+      }
+     ]
+    }
+   ],
+   "why": "eval-plan preregisters an eval and dry-runs it at zero cost before any paid run; digital-twin tests APIs, webhooks and OAuth without live keys. MIT."
+  },
+  {
+   "repo": "OpenMontageInc/OpenMontage",
+   "need": "video",
+   "route": "adapt",
+   "takes": "12 production pipelines and the crew handoff (research, script, assets, edit, review) as the stages of video-studio",
+   "why": "AGPL-3.0: ideas only, never copied."
+  },
+  {
+   "repo": "hassancs91/claude-faceless-shorts-creator",
+   "need": "video",
+   "route": "adapt",
+   "takes": "three Shorts tracks (synthetic, collage, generative), beats.json, phone-scale QA, the SFX pass",
+   "why": "MIT, but its skills drive its own Remotion project and paid voice/video APIs; the process is what transfers."
+  },
+  {
+   "repo": "lemomo-ai/lemo-opuscar",
+   "need": "video",
+   "route": "adapt",
+   "takes": "a style library: a named look is a reusable style prompt",
+   "why": "No licence the gate recognises: ideas only."
+  },
+  {
+   "repo": "Donchitos/Claude-Code-Game-Studios",
+   "need": "multi-agent",
+   "route": "adapt",
+   "takes": "team orchestration with phase gates (PASS / CONCERNS / FAIL), story readiness and story done checks, into team-orchestration",
+   "why": "MIT, but its team skills need its 49 game-studio agents; the coordination system is what transfers."
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "need": "video",
+   "route": "adapt",
+   "takes": "capability matrix: pick a provider per job (local first, paid last) inside video-studio",
+   "why": "Its matrix skills point at CLI-Anything harnesses we do not install."
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "need": "research",
+   "route": "watch",
+   "why": "Read-only reading of X, Reddit, YouTube and more for Radar-Owl; needs its own pip tool and accounts. Revisit when Radar-Owl is built."
+  },
+  {
+   "repo": "ayghri/i-have-adhd",
+   "need": "harness",
+   "route": "watch",
+   "why": "Output style (next action first, numbered steps). Adopt if you want that reply style everywhere."
+  },
+  {
+   "repo": "amosblomqvist/learnharness",
+   "need": "harness",
+   "route": "watch",
+   "why": "AGPL-3.0: ideas only. A learner model for teaching sessions; fits AI_KnowledgeBuilder more than this hub."
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "need": "gamedev-3d",
+   "route": "tool",
+   "why": "GPL-3.0 headless 3D modelling CLI and MCP server: may be run as an external tool, never copied."
+  },
+  {
+   "repo": "nexu-io/openmotion",
+   "need": "video",
+   "route": "watch",
+   "why": "Reference video to motion graphics, overlaps HyperFrames' reverse-any-video; 432 skills to review first."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "sdt.radar-needs/1",
+  "owner": "Sudeeparyan",
+  "hub_repo": "Sudeeparyan/Sudeep-DigitalTwin",
+  "about": "What the owner wants from other people's repos (owner request 2026-12-11). Repo Radar scores every skill, agent and command it finds against these needs; edit the keywords or weights to steer the harvest. Keywords match at the start of a word, case ignored.",
+  "needs": [
+    {
+      "id": "video",
+      "label": "Make videos to post (shorts, explainers, launch videos, edits)",
+      "weight": 3,
+      "keywords": ["video", "motion", "animat", "remotion", "ffmpeg", "short", "reel", "youtube", "tiktok", "caption", "subtitle", "storyboard", "footage", "render", "mp4", "trailer", "montage", "voiceover", "narrat", "b-roll", "timeline", "scene", "cinematic", "film", "gsap", "hyperframes"]
+    },
+    {
+      "id": "image",
+      "label": "Make images, thumbnails, posters and visual styles",
+      "weight": 2,
+      "keywords": ["image", "thumbnail", "poster", "illustrat", "svg", "canvas", "papercraft", "style", "visual", "graphic", "brand", "palette", "icon", "art direction", "comfyui"]
+    },
+    {
+      "id": "multi-agent",
+      "label": "Coordinate many agents (orchestration, teams, handoffs)",
+      "weight": 3,
+      "keywords": ["orchestrat", "multi-agent", "swarm", "subagent", "sub-agent", "coordinat", "handoff", "crew", "team", "parallel", "dispatch", "delegat", "worktree", "studio", "agency", "director", "producer", "workflow", "pipeline"]
+    },
+    {
+      "id": "harness",
+      "label": "Agent harness: verification, evals, review, self-improvement",
+      "weight": 3,
+      "keywords": ["harness", "eval", "benchmark", "self-improv", "verif", "review", "qa", "test", "guard", "checklist", "critic", "judge", "regression", "evidence", "loop", "retro", "lesson"]
+    },
+    {
+      "id": "security",
+      "label": "Skill and code security, privacy",
+      "weight": 2,
+      "keywords": ["secur", "inject", "secret", "vulnerab", "malicious", "audit", "privacy", "sandbox", "permission", "threat", "leak"]
+    },
+    {
+      "id": "research",
+      "label": "Research and reading the web",
+      "weight": 2,
+      "keywords": ["research", "search", "web", "scrap", "crawl", "twitter", "reddit", "paper", "arxiv", "digest", "summar", "news", "read"]
+    },
+    {
+      "id": "gamedev-3d",
+      "label": "3D world and game development",
+      "weight": 2,
+      "keywords": ["three.js", "threejs", "r3f", "blender", "godot", "unity", "unreal", "game", "3d", "mesh", "shader", "rig", "glb", "vrm", "level"]
+    },
+    {
+      "id": "engineering",
+      "label": "Everyday engineering (specs, TDD, debugging, refactoring, shipping)",
+      "weight": 2,
+      "keywords": ["spec", "tdd", "refactor", "debug", "plan", "architect", "commit", "pull request", "ship", "deploy", "design doc", "api", "typescript", "python"]
+    },
+    {
+      "id": "career",
+      "label": "Career, job search and personal brand",
+      "weight": 1,
+      "keywords": ["resume", "cv", "job", "career", "interview", "linkedin", "cover letter", "portfolio", "recruit"]
+    }
+  ]
+}

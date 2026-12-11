@@ -63,6 +63,14 @@ DISABLE_TELEMETRY=1 DO_NOT_TRACK=1 uv run python tools/agent-hub/hub.py build --
 DISABLE_TELEMETRY=1 DO_NOT_TRACK=1 uv run python tools/agent-hub/hub.py cli-check
 ```
 
+### 5. Feed your stars into the hub and your projects (Repo Radar, [plan 16](docs/plans/16-REPO-RADAR.md))
+```bash
+uv run tools/agent-hub/radar.py new                       # stars not harvested yet
+uv run tools/agent-hub/radar.py scan && uv run tools/agent-hub/radar.py harvest   # -> docs/radar/HARVEST.md
+uv run tools/agent-hub/intake.py adopt-batch <batch.json>  # owner only, in your own terminal: one code per batch
+uv run tools/agent-hub/hub.py install --into <project>     # skills + hub-lock.json + HUB_INPUTS.md in that project
+```
+
 ### 4. Owner-Gated Preview & Production Deploys (`Q9`)
 Neither preview nor production ever auto-deploys on push. Trigger manually via GitHub Actions `workflow_dispatch`:
 - **Preview:** [`.github/workflows/deploy-preview.yml`](.github/workflows/deploy-preview.yml) (runbook: [docs/runbooks/deploy.md](docs/runbooks/deploy.md))
@@ -91,6 +99,7 @@ These 4 tasks require Sudeep directly and are intentionally kept open on [BOARD.
 | **[BOARD.md](BOARD.md)** & **[TASKS.md](TASKS.md)** | Live Agile board, owner questions (`Q1`–`Q23`), milestones (`SDT-M0`–`SDT-M7`), and complete task audit trail |
 | **[docs/plans/00..15-*.md](docs/plans/00-MASTER-ARCHITECTURE.md)** | Complete architecture blueprints, 230-repo inventory, feature harvest (`F-01`–`F-92`), and ADRs (`ADR-001`–`ADR-016`) |
 | **[docs/security/threat-model.md](docs/security/threat-model.md)** | STRIDE + OWASP LLM01–LLM10 threat model & privacy boundary verification |
-| **[docs/AGENT_HUB.md](docs/AGENT_HUB.md)** | Audited catalog of 94 skills and 13 robotic agents |
+| **[docs/AGENT_HUB.md](docs/AGENT_HUB.md)** | Audited catalog of every stored skill and the 13 robotic agents |
+| **[docs/plans/16-REPO-RADAR.md](docs/plans/16-REPO-RADAR.md)** & **[docs/radar/HARVEST.md](docs/radar/HARVEST.md)** | Repo Radar: your GitHub stars and repos → best skills not yet in the hub → one-code owner approval → `hub.py install --into <project>` for any project |
 | **[docs/showcase/youtube-launch-script.md](docs/showcase/youtube-launch-script.md)** | YouTube launch script, hooks, Shorts storyboards, and Brag Studio shot list |
 | **[docs/runbooks/deploy.md](docs/runbooks/deploy.md)** | Owner-gated deployment & rollback runbook |

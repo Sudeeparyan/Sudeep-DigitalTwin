@@ -1,4 +1,5 @@
-# Weekly Agent Hub update check (SDT-HUB-002, docs/plans/15 §5). Read-only: it lists upstream skill repos
+# Weekly Agent Hub update check (SDT-HUB-002, docs/plans/15 §5) and Repo Radar new-star check (SDT-HUB-005,
+# docs/plans/16). Read-only: it lists upstream skill repos
 # that moved past their pinned commit in the run summary. It changes nothing; a move is a new intake that
 # the owner reviews (AGENTS.md R26). Disable under the repository's Actions tab if unwanted.
 name: hub-updates
@@ -25,4 +26,16 @@ jobs:
             echo '```'
             uv run --quiet tools/agent-hub/intake.py updates
             echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: stars not harvested yet (Repo Radar)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }} # public data only: the owner's public stars and repos
+        run: |
+          {
+            echo "## Repo Radar: new stars"
+            echo '```'
+            uv run --quiet tools/agent-hub/radar.py new
+            echo '```'
+            echo "To harvest: ask Claude to run the repo-radar skill (docs/plans/16)."
           } | tee -a "$GITHUB_STEP_SUMMARY"
