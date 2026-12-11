@@ -10,6 +10,8 @@
   uv run tools/agent-hub/hub.py show <skill>          one skill: origin, licence, areas, robots, how to use it
   uv run tools/agent-hub/hub.py robot [<id>]          a robot's loadout (no id: list robots)
   uv run tools/agent-hub/hub.py cli-check             the pinned skills CLI lists exactly the catalog's skills
+  uv run tools/agent-hub/hub.py install --into <project> [--pack P] [--skill S] [--check] [--update]
+        hand skills to another project at project scope, with a lock file and HUB_INPUTS.md (install.py)
 
 Only git-tracked files are read, so untracked or private files can never enter the catalog. Nothing is installed:
 `show` and `robot` print `skills use` commands, which hand a skill to an agent without installing it.
@@ -43,6 +45,33 @@ FORBIDDEN_DIRS = {"hooks", ".claude-plugin", ".codex-plugin"}
 FORBIDDEN_FILES = {"plugin.json", "marketplace.json"}
 HOOK_EVENTS = re.compile(r'"(PreToolUse|PostToolUse|PostToolUseFailure|SessionStart|SessionEnd|Stop|SubagentStop|UserPromptSubmit|PreCompact|Notification)"\s*:')
 GLOBAL_INSTALL = re.compile(r"(npm (install|i) (-g|--global)\b|skills add [^\n]*(\s-g\b|--global)|brew install\b|winget install\b|pip install --user\b)")
+
+
+# Media a skill may carry as data (fonts, images, sounds, short clips): allowed only when the bytes match the name,
+# so an executable cannot pass as a picture. Anything else binary is refused (docs/plans/16 §5, owner-reviewed).
+MEDIA_SIGNATURES = {
+    ".png": ("image", lambda d: d.startswith(b"\x89PNG\r\n\x1a\n")),
+    ".jpg": ("image", lambda d: d.startswith(b"\xff\xd8\xff")),
+    ".jpeg": ("image", lambda d: d.startswith(b"\xff\xd8\xff")),
+    ".gif": ("image", lambda d: d[:6] in (b"GIF87a", b"GIF89a")),
+    ".webp": ("image", lambda d: d[:4] == b"RIFF" and d[8:12] == b"WEBP"),
+    ".woff": ("font", lambda d: d[:4] == b"wOFF"),
+    ".woff2": ("font", lambda d: d[:4] == b"wOF2"),
+    ".ttf": ("font", lambda d: d[:4] in (b"\x00\x01\x00\x00", b"true")),
+    ".otf": ("font", lambda d: d[:4] == b"OTTO"),
+    ".mp3": ("audio", lambda d: d[:3] == b"ID3" or (len(d) > 1 and d[0] == 0xFF and d[1] & 0xE0 == 0xE0)),
+    ".wav": ("audio", lambda d: d[:4] == b"RIFF" and d[8:12] == b"WAVE"),
+    ".ogg": ("audio", lambda d: d[:4] == b"OggS"),
+    ".m4a": ("audio", lambda d: d[4:8] == b"ftyp"),
+    ".mp4": ("video", lambda d: d[4:8] == b"ftyp"),
+    ".webm": ("video", lambda d: d[:4] == b"\x1a\x45\xdf\xa3"),
+}
+
+
+def media_kind(filename: str, data: bytes) -> str | None:
+    """'image' / 'font' / 'audio' / 'video' when the file's bytes match its extension, else None."""
+    sig = MEDIA_SIGNATURES.get(Path(filename).suffix.lower())
+    return sig[0] if sig and sig[1](data) else None
 
 
 class _UniqueKeys(yaml.SafeLoader):
@@ -147,8 +176,8 @@ def analyse(root: Path, files: list[str] | None = None) -> tuple[list[str], list
         if parts[-1] in FORBIDDEN_FILES:
             errors.append(f"{f}: plugin manifest (R26)")
         data = (root / f).read_bytes()
-        if b"\0" in data:
-            errors.append(f"{f}: binary file in a skill folder (R26)")
+        if b"\0" in data and not media_kind(parts[-1], data):
+            errors.append(f"{f}: binary file in a skill folder (R26; only fonts, images and sounds whose bytes match)")
         elif parts[-1].endswith(".json") and HOOK_EVENTS.search(data.decode("utf-8", "replace")):
             errors.append(f"{f}: declares agent hook events (R26)")
 
@@ -399,13 +428,20 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("show").add_argument("skill")
     sub.add_parser("robot").add_argument("id", nargs="?")
     sub.add_parser("cli-check")
+    ins = sub.add_parser("install")
+    ins.add_argument("--into", required=True, help="the project folder (a git repo)")
+    ins.add_argument("--pack", action="append", default=[])
+    ins.add_argument("--skill", action="append", default=[])
+    ins.add_argument("--dest", action="append", help="skill folder inside the project (default .claude/skills)")
+    ins.add_argument("--check", action="store_true", help="only report what is out of step; exit 1 if anything is")
+    ins.add_argument("--update", action="store_true", help="take newer hub versions of installed skills")
     args = ap.parse_args(argv)
 
     errors, skills, robots = analyse(ROOT)
     if args.cmd in ("audit", "build") and (new := untracked_skill_files(ROOT)):
         print(f"warning: {len(new)} untracked file(s) in skill folders are not checked or counted yet; "
               f"`git add` them, then re-run: {', '.join(new[:5])}", file=sys.stderr)
-    if args.cmd in ("audit", "build", "cli-check") and errors:
+    if args.cmd in ("audit", "build", "cli-check", "install") and errors:
         for e in errors:
             print(f"FAIL {e}")
         print(f"agent hub: {len(errors)} problem(s)")
@@ -428,6 +464,13 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         print(("up to date" if args.check else f"wrote {len(stale)} file(s)") + f": {len(skills)} skills, {len(robots)} robots")
         return 0
+    if args.cmd == "install":
+        import install  # noqa: PLC0415 - sibling module
+
+        code, text = install.run(ROOT, skills, tracked_files(ROOT), Path(args.into), args.pack, args.skill,
+                                 args.dest, args.check, args.update)
+        print(text)
+        return code
     if args.cmd == "cli-check":
         problems = cli_check(ROOT, skills)
         for p in problems:

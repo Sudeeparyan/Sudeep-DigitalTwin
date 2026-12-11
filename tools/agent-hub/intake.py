@@ -101,15 +101,37 @@ def licence_for(folder: Path, source: Path) -> Path | None:
     return None
 
 
-def scan(source: Path, name: str, symlinks: set[str] | None = None) -> dict:
-    """Return the report: {skill, folder, licence, files, rejects:[...], flags:[...], verdict, code}."""
+def nested_skill_dirs(folder: Path) -> set[Path]:
+    """Folders below a skill that hold their own SKILL.md: separate skills, never copied along (one licence each)."""
+    return {md.parent for md in folder.rglob("SKILL.md") if md.parent != folder and ".git" not in md.parts}
+
+
+ACCEPTABLE_RULES = {"global-install", "auto-yes-install", "prompt-injection"}  # never: secrets, hidden text, pipe-to-shell
+MAX_MEDIA_BYTES = 2_000_000       # one font, image or sound
+MAX_MEDIA_TOTAL = 12_000_000      # all media in one skill
+
+
+def scan(source: Path, name: str, symlinks: set[str] | None = None, path: str | None = None,
+         exclude: list[str] | None = None, accept: list[dict] | None = None) -> dict:
+    """Return the report: {skill, folder, licence, files, rejects:[...], flags:[...], verdict, code}.
+    `path` (relative to the repo) picks one folder when a repo mirrors a skill in several folders.
+    `exclude` leaves sub-folders or files of the skill out (examples, showcases); they are neither scanned nor copied.
+    `accept` lists exact hits the lead read and judged harmless ({file, line, rule, why}); each is shown to the owner
+    with its full line, only rules in ACCEPTABLE_RULES qualify, and an acceptance that matches nothing rejects."""
     rejects: list[str] = []
     flags: list[str] = []
+    exclude = sorted({e.strip("/") for e in (exclude or []) if e.strip("/")})
+    accept = accept or []
     found = find_skill(source, name)
+    if path is not None:
+        found = [f for f in found if f.relative_to(source).as_posix() == path.strip("/")]
     if len(found) != 1:
-        reason = "no skill with that name (or its frontmatter does not load)" if not found else f"{len(found)} folders declare it"
+        reason = ("no skill with that name (or its frontmatter does not load)" if not found else
+                  f"{len(found)} folders declare it: " + ", ".join(f.relative_to(source).as_posix() or "." for f in found)
+                  + " (pick one with a path)")
         return _report(name, None, None, [], [f"skill: {reason}"], [])
     folder = found[0]
+    nested = nested_skill_dirs(folder)
     meta = hub.frontmatter((folder / "SKILL.md").read_text(encoding="utf-8"))
     if "hooks" in meta:
         rejects.append("SKILL.md: frontmatter declares hooks")
@@ -117,6 +139,8 @@ def scan(source: Path, name: str, symlinks: set[str] | None = None) -> dict:
         rejects.append("SKILL.md: missing description")
     if not hub.NAME_RE.match(name):
         rejects.append(f"name: {name!r} is not lower-case words joined by hyphens")
+    if "SKILL.md" in exclude:
+        rejects.append("exclude: SKILL.md cannot be left out")
     existing = {s["name"] for s in json.loads((ROOT / hub.CATALOG).read_text(encoding="utf-8"))["skills"]} if (ROOT / hub.CATALOG).is_file() else set()
     if name in existing:
         flags.append(f"name: a stored skill is already called {name!r} (an update, or pick another name)")
@@ -128,11 +152,22 @@ def scan(source: Path, name: str, symlinks: set[str] | None = None) -> dict:
     elif licence not in ALLOWED_LICENCES:
         rejects.append("licence: restricted licence, may not be copied (ADR-014)")
 
-    files = []
+    wanted = {(a["file"], int(a["line"]), a["rule"]): a for a in accept}
+    for (f, line, rule), a in wanted.items():
+        if rule not in ACCEPTABLE_RULES:
+            rejects.append(f"accept: rule {rule!r} at {f}:{line} can never be accepted")
+        if not str(a.get("why", "")).strip():
+            rejects.append(f"accept: {f}:{line} has no reason")
+    used: set[tuple] = set()
+    files, media, left_out = [], [], []
     for p in sorted(folder.rglob("*")):
         rel = p.relative_to(folder).as_posix()
         parts = set(rel.split("/"))
-        if ".git" in parts:
+        if ".git" in parts or any(p == d or d in p.parents for d in nested):
+            continue
+        if any(rel == e or rel.startswith(e + "/") for e in exclude):
+            if p.is_file():
+                left_out.append(rel)
             continue
         if p.is_symlink() or (symlinks and p.relative_to(source).as_posix() in symlinks):
             rejects.append(f"{rel}: symlink")
@@ -145,33 +180,66 @@ def scan(source: Path, name: str, symlinks: set[str] | None = None) -> dict:
         data = p.read_bytes()
         if p.name in hub.FORBIDDEN_FILES:
             rejects.append(f"{rel}: plugin manifest")
+        if b"\0" in data:
+            kind = hub.media_kind(p.name, data)
+            if not kind:
+                rejects.append(f"{rel}: binary file (not a font, image or sound whose bytes match its name)")
+            elif len(data) > MAX_MEDIA_BYTES:
+                rejects.append(f"{rel}: media larger than {MAX_MEDIA_BYTES // 1_000_000} MB (exclude it?)")
+            else:
+                media.append((rel, kind, len(data)))
+            continue
         if len(data) > MAX_FILE_BYTES:
             rejects.append(f"{rel}: larger than {MAX_FILE_BYTES // 1000} KB")
             continue
-        if b"\0" in data:
-            rejects.append(f"{rel}: binary file")
-            continue
         text = data.decode("utf-8", errors="replace")
+        lines = text.split("\n")
         if rel.endswith(".json") and hub.HOOK_EVENTS.search(text):
             rejects.append(f"{rel}: declares agent hook events")
         for rule, regex, why in REJECT_PATTERNS:
-            for m in regex.finditer(text):
+            for m in list(regex.finditer(text))[:50]:
                 line = text.count("\n", 0, m.start()) + 1
-                rejects.append(f"{rel}:{line}: {rule} ({why})")
-                break
+                key = (rel, line, rule)
+                if key in wanted and rule in ACCEPTABLE_RULES and str(wanted[key].get("why", "")).strip():
+                    used.add(key)
+                    flags.append(f"ACCEPTED {rel}:{line}: {rule} — lead: {wanted[key]['why']} — the line: "
+                                 f"«{lines[line - 1].strip()[:400]}»")
+                else:
+                    rejects.append(f"{rel}:{line}: {rule} ({why})")
         hidden = HIDDEN_CHARS.search(text)
         if hidden:
             rejects.append(f"{rel}:{text.count(chr(10), 0, hidden.start()) + 1}: hidden-unicode U+{ord(hidden.group()[-1]):04X}")
         if p.suffix.lower() in SCRIPT_EXT:
             flags.append(f"{rel}: script")
+        if rel.endswith(".md") and "../" in text:
+            flags.append(f"{rel}: refers to files outside the skill folder (may not work once copied)")
+        if rel.endswith(".md"):
+            for e in exclude:
+                if e in text:
+                    flags.append(f"{rel}: mentions {e}, which is left out")
         for flag, regex in REVIEW_PATTERNS:
             m = regex.search(text)
             if m:
                 flags.append(f"{rel}:{text.count(chr(10), 0, m.start()) + 1}: {flag}")
-    return _report(name, folder, (licence_file, licence), files, rejects, flags)
+    for key in sorted(set(wanted) - used):
+        if key[2] in ACCEPTABLE_RULES:
+            rejects.append(f"accept: nothing to accept at {key[0]}:{key[1]} for {key[2]} (stale acceptance)")
+    total = sum(size for _r, _k, size in media)
+    if total > MAX_MEDIA_TOTAL:
+        rejects.append(f"media: {total // 1_000_000} MB in total, more than {MAX_MEDIA_TOTAL // 1_000_000} MB (exclude some)")
+    if media:
+        kinds: dict[str, int] = {}
+        for _r, k, _s in media:
+            kinds[k] = kinds.get(k, 0) + 1
+        flags.append(f"media: {len(media)} file(s), {total // 1000} KB ({', '.join(f'{n} {k}' for k, n in sorted(kinds.items()))}); "
+                     "data, not code: check their own licences")
+    if left_out:
+        flags.append(f"left out ({len(left_out)} file(s)): {', '.join(exclude)}")
+    return _report(name, folder, (licence_file, licence), files, rejects, flags,
+                   {"exclude": exclude, "accept": sorted(accept, key=lambda a: (a["file"], int(a["line"]), a["rule"]))})
 
 
-def _report(name, folder, lic, files, rejects, flags) -> dict:
+def _report(name, folder, lic, files, rejects, flags, options=None) -> dict:
     licence_file, licence = lic if lic else (None, None)
     body = {
         "skill": name,
@@ -182,21 +250,25 @@ def _report(name, folder, lic, files, rejects, flags) -> dict:
         "rejects": rejects,
         "flags": flags,
     }
+    if options and (options.get("exclude") or options.get("accept")):
+        body.update(options)
     digest = hashlib.sha256(json.dumps(body, sort_keys=True).encode())
     if folder:
-        digest.update(skill_hash(folder).encode())
+        digest.update(skill_hash(folder, body.get("exclude")).encode())
     body["verdict"] = "REJECTED" if rejects else "needs owner approval"
     body["code"] = digest.hexdigest()[:8]
     return body
 
 
-def skill_hash(folder: Path) -> str:
-    """The skills CLI's lock-file content hash (its README, "Lock File Content Hash")."""
+def skill_hash(folder: Path, exclude: list[str] | None = None) -> str:
+    """The skills CLI's lock-file content hash (its README, "Lock File Content Hash"); `exclude` = paths left out."""
     entries = []
     for p in folder.rglob("*"):
         rel = p.relative_to(folder).as_posix()
         parts = rel.split("/")
         if p.is_dir() or parts[-1] == "metadata.json" or {".git", "__pycache__", "__pypackages__"} & set(parts[:-1]):
+            continue
+        if any(rel == e or rel.startswith(e + "/") for e in exclude or []):
             continue
         data = p.read_bytes()
         if b"\0" not in data:
@@ -212,15 +284,19 @@ def render(report: dict) -> str:
     lines = [f"# Intake: {report['skill']} — {report['verdict']} (code {report['code']})", "",
              f"- folder: {report['folder']}", f"- licence: {report['licence']} ({report['licence_file']})",
              f"- files ({len(report['files'])}): {', '.join(report['files'][:30])}", ""]
+    accepted = [f for f in report["flags"] if f.startswith("ACCEPTED ")]
     if report["rejects"]:
         lines += ["## Rejected because", *[f"- {r}" for r in report["rejects"]], ""]
-    if report["flags"]:
-        lines += ["## Look at these before approving", *[f"- {f}" for f in report["flags"]], ""]
+    if accepted:
+        lines += ["## Hits the lead read and accepted: read each line yourself", *[f"- {f}" for f in accepted], ""]
+    rest = [f for f in report["flags"] if not f.startswith("ACCEPTED ")]
+    if rest:
+        lines += ["## Look at these before approving", *[f"- {f}" for f in rest], ""]
     return "\n".join(lines)
 
 
 def git(*args: str, cwd: Path | None = None) -> str:
-    cmd = ["git", "-c", "core.hooksPath=/dev/null", "-c", "core.symlinks=false", *args]
+    cmd = ["git", "-c", "core.hooksPath=/dev/null", "-c", "core.symlinks=false", "-c", "core.longpaths=true", *args]
     r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
     if r.returncode != 0:
         raise SystemExit(f"git {' '.join(args)} failed: {r.stderr.strip()[:300]}")
@@ -243,10 +319,25 @@ def fetch(repo: str, ref: str) -> tuple[Path, str, set[str]]:
     dest = QUARANTINE / f"{repo.replace('/', '__')}@{sha[:12]}"
     if dest.exists():
         shutil.rmtree(dest, onerror=_rm_readonly)
-    tmp.rename(dest)
+    _move(tmp, dest)
     (dest.parent / f"{dest.name}.source.json").write_text(
         json.dumps({"repo": repo, "commit": sha, "symlinks": sorted(symlinks)}, indent=2), encoding="utf-8")
     return dest, sha, symlinks
+
+
+def _move(src: Path, dest: Path, tries: int = 5) -> None:
+    """Rename a fresh checkout into place. On Windows a scanner or indexer can hold a handle on a just-written
+    folder for a moment (seen live: WinError 5), so retry, then fall back to copy + delete."""
+    import time
+
+    for attempt in range(tries):
+        try:
+            src.rename(dest)
+            return
+        except PermissionError:
+            time.sleep(0.5 * (attempt + 1))
+    shutil.copytree(src, dest)
+    shutil.rmtree(src, onerror=_rm_readonly)
 
 
 def _rm_readonly(func, path, _exc):
@@ -271,57 +362,162 @@ def is_real_console() -> bool:
     return sys.stdin.isatty()
 
 
-def adopt(folder: Path, pack: str, root: Path = ROOT, ask=input, interactive: bool | None = None) -> Path:
-    """Copy an approved skill into .agents/skills/<pack>/<name>/ with its licence and provenance."""
+NEXT_STEPS = ("Now: git add .agents tools/agent-hub && uv run tools/agent-hub/hub.py build && git add -u && "
+              "uv run tools/agent-hub/hub.py audit; add a CREDITS.md line.")
+
+
+def _reviewed(folder: Path, skill: str | None) -> tuple[dict, dict]:
+    """(source info, fresh report) for a quarantined skill; refuses anything rejected or changed since review."""
     source_info = folder.parent / f"{folder.name}.source.json"
     if not source_info.is_file():
         raise SystemExit(f"{folder} was not fetched by this gate (no {source_info.name})")
     info = json.loads(source_info.read_text(encoding="utf-8"))
-    report_file = folder.parent / f"{folder.name}.report.json"
+    report_file = report_path(folder, skill) if skill else folder.parent / f"{folder.name}.report.json"
     if not report_file.is_file():
-        raise SystemExit("no scan report for this folder; run fetch or scan first")
+        raise SystemExit(f"no scan report for {skill or folder.name}; run fetch or scan first")
     old = json.loads(report_file.read_text(encoding="utf-8"))
-    report = scan(folder, old["skill"], set(info.get("symlinks", [])))  # rescan: nothing may have changed
+    rel = Path(old["folder"]).relative_to(folder).as_posix() if old.get("folder") else None
+    report = scan(folder, old["skill"], set(info.get("symlinks", [])), rel,  # rescan: nothing may have changed
+                  old.get("exclude"), old.get("accept"))
     if report["rejects"]:
-        raise SystemExit("rejected skills cannot be adopted:\n" + "\n".join(report["rejects"]))
+        raise SystemExit(f"{old['skill']}: rejected skills cannot be adopted:\n" + "\n".join(report["rejects"]))
     if report["code"] != old["code"]:
-        raise SystemExit("the folder changed since it was reviewed; scan again")
-    if not hub.NAME_RE.match(pack):
-        raise SystemExit("pack id must be lower-case words joined by hyphens")
+        raise SystemExit(f"{old['skill']}: the folder changed since it was reviewed; scan again")
+    return info, report
+
+
+def _require_console(interactive: bool | None) -> None:
     interactive = is_real_console() if interactive is None else interactive
     if not interactive:
         raise SystemExit("owner approval needs an interactive terminal (PowerShell, cmd or Windows Terminal; "
                          "an agent cannot approve its own intake, R26)")
-    print(render(report))
+
+
+def _ask_code(ask, code: str, what: str) -> None:
     try:
-        typed = ask(f"Owner: type the code {report['code']} to adopt this skill (anything else cancels): ").strip()
+        typed = ask(f"Owner: type the code {code} to adopt {what} (anything else cancels): ").strip()
     except (EOFError, KeyboardInterrupt):
         typed = ""
-    if typed != report["code"]:
+    if typed != code:
         raise SystemExit("not adopted")
 
-    name = report["skill"]
+
+def notice_for(folder: Path, source: Path) -> Path | None:
+    """Apache-2.0 §4(d): a NOTICE file travels with every copy."""
+    for base in (folder, source):
+        for cand in sorted(base.glob("NOTICE*")):
+            if cand.is_file():
+                return cand
+    return None
+
+
+def _install(report: dict, info: dict, pack: str, root: Path, source_root: Path,
+             rename: str | None = None) -> Path:
+    """Copy one reviewed skill into .agents/skills/<pack>/<name>/ with its licence, NOTICE and provenance."""
+    name = rename or report["skill"]
     skill_src = Path(report["folder"])
     dest = root / ".agents" / "skills" / pack / name
     if dest.exists():
         raise SystemExit(f"{dest} already exists; remove it in a reviewed commit first")
-    shutil.copytree(skill_src, dest, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+    nested = nested_skill_dirs(skill_src)
+    plain = shutil.ignore_patterns(".git", "__pycache__")
+    left_out = {skill_src / e for e in report.get("exclude", [])}
+
+    def ignore(dirpath, names):
+        skip = set(plain(dirpath, names))
+        return skip | {n for n in names if Path(dirpath, n) in nested or Path(dirpath, n) in left_out}
+
+    shutil.copytree(skill_src, dest, ignore=ignore)
+    if rename:  # only the frontmatter name changes; packs.json keeps the upstream name
+        md = dest / "SKILL.md"
+        text = md.read_text(encoding="utf-8")
+        new_text = re.sub(r"(?m)^name:[^\r\n]*$", f"name: {rename}", text, count=1)
+        md.write_text(new_text, encoding="utf-8", newline="")
     repo_slug = info["repo"].split("/")[-1]
     licence_rel = f".agents/skills/{pack}/LICENSES/{repo_slug}.LICENSE"
     (root / licence_rel).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(report["licence_file"], root / licence_rel)
     shutil.copyfile(report["licence_file"], dest / "LICENSE")
-
+    entry = {"prefix": f".agents/skills/{pack}/{name}/", "id": pack, "origin": "upstream", "upstream": info["repo"],
+             "commit": info["commit"][:12], "licence": report["licence"], "licence_file": licence_rel}
+    notice = notice_for(skill_src, source_root)
+    if notice:
+        notice_rel = f".agents/skills/{pack}/LICENSES/{repo_slug}.NOTICE"
+        shutil.copyfile(notice, root / notice_rel)
+        shutil.copyfile(notice, dest / "NOTICE")
+        entry["notice_file"] = notice_rel
+    if rename:
+        entry["renamed_from"] = report["skill"]
+    if report.get("exclude"):
+        entry["left_out"] = report["exclude"]
+    entry["computed_hash"] = skill_hash(dest)
     packs_path = root / hub.PACKS
     packs = json.loads(packs_path.read_text(encoding="utf-8"))
-    prefix = f".agents/skills/{pack}/{name}/"
-    packs["packs"].append({"prefix": prefix, "id": pack, "origin": "upstream", "upstream": info["repo"],
-                           "commit": info["commit"][:12], "licence": report["licence"], "licence_file": licence_rel,
-                           "computed_hash": skill_hash(dest)})
+    packs["packs"].append(entry)
     packs_path.write_text(json.dumps(packs, indent=2) + "\n", encoding="utf-8", newline="\n")
-    print(f"adopted into {dest.relative_to(root).as_posix()}. Now: git add .agents tools/agent-hub && "
-          "uv run tools/agent-hub/hub.py build && git add -u && uv run tools/agent-hub/hub.py audit; add a CREDITS.md line.")
     return dest
+
+
+def adopt(folder: Path, pack: str, root: Path = ROOT, ask=input, interactive: bool | None = None,
+          skill: str | None = None, rename: str | None = None) -> Path:
+    """Copy one approved skill into .agents/skills/<pack>/<name>/ with its licence and provenance."""
+    info, report = _reviewed(folder, skill)
+    if not hub.NAME_RE.match(pack) or (rename and not hub.NAME_RE.match(rename)):
+        raise SystemExit("pack id and new name must be lower-case words joined by hyphens")
+    _require_console(interactive)
+    print(render(report))
+    _ask_code(ask, report["code"], "this skill")
+    dest = _install(report, info, pack, root, folder, rename)
+    print(f"adopted into {dest.relative_to(root).as_posix()}. {NEXT_STEPS}")
+    return dest
+
+
+def batch_code(rows: list[dict]) -> str:
+    """One code for a whole batch: it covers every item's review code, pack and new name, so any change changes it."""
+    lines = sorted(f"{r['skill']}|{r['pack']}|{r.get('rename') or ''}|{r['code']}" for r in rows)
+    return hashlib.sha256("\n".join(lines).encode()).hexdigest()[:8]
+
+
+def adopt_batch(batch_file: Path, root: Path = ROOT, ask=input, interactive: bool | None = None,
+                skip: tuple[str, ...] = ()) -> list[Path]:
+    """Adopt every item of a radar batch after ONE owner code. Nothing is copied unless every item passes."""
+    batch = json.loads(Path(batch_file).read_text(encoding="utf-8"))
+    rows = [r for r in batch.get("items", []) if r["skill"] not in set(skip)]
+    if not rows:
+        raise SystemExit("the batch has no items left")
+    stored = set()
+    if (root / hub.CATALOG).is_file():
+        stored = {s["name"] for s in json.loads((root / hub.CATALOG).read_text(encoding="utf-8"))["skills"]}
+    names, checked = set(), []
+    for r in rows:
+        info, report = _reviewed(Path(r["folder"]), r["skill"])
+        if report["code"] != r["code"]:
+            raise SystemExit(f"{r['skill']}: the batch was written for another review; queue it again")
+        name = r.get("rename") or r["skill"]
+        if not hub.NAME_RE.match(r["pack"]) or not hub.NAME_RE.match(name):
+            raise SystemExit(f"{r['skill']}: pack id and name must be lower-case words joined by hyphens")
+        if name in stored or name in names:
+            raise SystemExit(f"{r['skill']}: a skill called {name!r} is already stored or twice in the batch; "
+                             "give it a rename in the batch")
+        if (root / ".agents" / "skills" / r["pack"] / name).exists():
+            raise SystemExit(f"{r['skill']}: .agents/skills/{r['pack']}/{name} already exists")
+        names.add(name)
+        checked.append((r, info, report))
+    _require_console(interactive)
+    for _r, _info, report in checked:
+        print(render(report))
+    print("\n# Batch\n")
+    for r, info, report in checked:
+        flags = len(report["flags"])
+        print(f"- {r.get('rename') or r['skill']:28} <- {info['repo']}@{info['commit'][:12]}  pack {r['pack']}  "
+              f"{report['licence']}  {flags} flag(s) to look at")
+    code = batch_code([{**r, "code": rep["code"]} for r, _i, rep in checked])
+    _ask_code(ask, code, f"these {len(checked)} skills")
+    done = [_install(report, info, r["pack"], root, Path(r["folder"]), r.get("rename")) for r, info, report in checked]
+    for d in done:
+        print(f"adopted into {d.relative_to(root).as_posix()}")
+    print(NEXT_STEPS)
+    return done
 
 
 def upstreams(root: Path = ROOT) -> list[tuple[str, str]]:
@@ -341,9 +537,18 @@ def updates(root: Path = ROOT, head=None) -> list[dict]:
     return out
 
 
+def report_path(folder: Path, skill: str) -> Path:
+    return folder.parent / f"{folder.name}.{skill}.report.json"
+
+
 def _save(folder: Path, report: dict) -> None:
-    (folder.parent / f"{folder.name}.report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-    (folder.parent / f"{folder.name}.report.md").write_text(render(report), encoding="utf-8")
+    """One report per skill (a repo can hold many), plus the folder-level copy `adopt` without --skill reads."""
+    for path in (report_path(folder, report["skill"]), folder.parent / f"{folder.name}.report.json"):
+        path.write_text(json.dumps(report, indent=2), encoding="utf-8")
+        path.with_suffix(".md").write_text(render(report), encoding="utf-8")
+
+
+save_report = _save
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -364,6 +569,11 @@ def main(argv: list[str] | None = None) -> int:
     a = sub.add_parser("adopt")
     a.add_argument("folder")
     a.add_argument("--pack", required=True)
+    a.add_argument("--skill", help="which reviewed skill of a quarantined repo (default: the last one scanned)")
+    a.add_argument("--rename", help="store it under another name (when the name is already taken)")
+    b = sub.add_parser("adopt-batch")
+    b.add_argument("batch")
+    b.add_argument("--skip", default="", help="comma-separated skills to leave out")
     sub.add_parser("updates")
     args = ap.parse_args(argv)
 
@@ -380,7 +590,10 @@ def main(argv: list[str] | None = None) -> int:
         print(render(report))
         return 1 if report["rejects"] else 0
     if args.cmd == "adopt":
-        adopt(Path(args.folder).resolve(), args.pack)
+        adopt(Path(args.folder).resolve(), args.pack, skill=args.skill, rename=args.rename)
+        return 0
+    if args.cmd == "adopt-batch":
+        adopt_batch(Path(args.batch).resolve(), skip=tuple(s.strip() for s in args.skip.split(",") if s.strip()))
         return 0
     rows = updates()
     for r in rows:
