@@ -18,7 +18,7 @@ Read [README.md](README.md), [VISION.md](VISION.md), [BOARD.md](BOARD.md), and [
 
 ## 2. Lead Orchestration Cycle (When `IMPLEMENTATION: ON`)
 
-1. **Inspect Board:** Run `python _board\board.py check` and `python _board\board.py show`. Convert new Owner Inbox lines in [BOARD.md](BOARD.md) into atomic `SDT-<AREA>-<NNN>` tasks with non-overlapping `touches`.
+1. **Inspect Board:** Run `python _board\board.py check` and `python _board\board.py show`. Convert new Owner Inbox lines in [BOARD.md](BOARD.md) into atomic `SDT-<AREA>-<NNN>` tasks with non-overlapping `touches`. Then run `uv run tools/agent-hub/radar.py new`: any star not harvested yet becomes a `repo-radar` harvest task ([docs/plans/16](docs/plans/16-REPO-RADAR.md)), so a repo the owner stars reaches the hub without being asked twice.
 2. **Review Completed Worker Branches First:**
    - Read `RESULT.md`, run `apps/world` `npm run verify`, `npm run shots` (`1440×900`, `390×844`, `844×390`), `npm run privacy:scan`, and `services/jarvis-core` `pytest`.
    - Visually inspect every 3D render and mobile HUD screenshot.
