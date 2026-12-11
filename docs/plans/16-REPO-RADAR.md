@@ -10,7 +10,7 @@
 ```mermaid
 flowchart LR
     S["You star or fork a repo<br/>(73 stars, 236 public repos)"] --> R["radar.py<br/>sources → scan → harvest"]
-    W["Weekly check<br/>hub-updates.yml: new stars"] -.-> R
+    W["Weekly check (hub-updates.yml)<br/>+ every lead session: radar.py new"] -.-> R
     R --> H["docs/radar/HARVEST.md<br/>gap vs hub, scored by needs.json"]
     H --> P{"Lead reads the candidates<br/>picks.json: adopt / adapt / tool / watch"}
     P -->|adopt| Q["radar.py queue<br/>quarantine at a pinned commit,<br/>intake scan, accept / exclude"]
@@ -129,7 +129,7 @@ Safety: the target must be a git project (never the hub, the home folder or `~/.
    ```
 
 2. **AI_Video_Generator** is marked paused (its `AGENTS.md`, since 2026-11-22). Say whether it restarts; then the lead adds its `hub-inputs.json`, installs the video kit, and makes the first video with `video-studio`.
-3. Keep starring. The weekly check lists new stars in the Actions summary; ask Claude to "run repo-radar" to harvest them.
+3. Keep starring. The lead runs `radar.py new` at the start of every session (CLAUDE.md §2.1) and the weekly check lists new stars in the Actions summary; a new star becomes a harvest task without you asking.
 
 ---
 
@@ -140,3 +140,4 @@ Safety: the target must be a git project (never the hub, the home folder or `~/.
 | **`SDT-HUB-005`** | `claude` | Repo Radar (§2-4), weekly new-star step. Done when offline tests prove private repos and peer projects never appear in any output and the gap and score rules hold; a live run reads every star and fork upstream. **Done 2026-12-11.** |
 | **`SDT-HUB-006`** | `claude` (high) | Intake batches and exceptions (§5), `hub.py install` (§6). Done when tests prove the all-or-nothing batch, the refusals and the install safety rules, and a real install into a scratch project writes the lock and `HUB_INPUTS.md`. **Done 2026-12-11.** |
 | **`SDT-HUB-007`** | `claude` | First harvest (§7): picks, batch at "needs owner approval", own skills, audit green. **Lead part done 2026-12-11**; adoption waits for your code; the AI_Video_Generator install waits for your restart decision. |
+| **`SDT-HUB-008`** | `claude` | The lead checks new stars at the start of every session (CLAUDE.md §2.1), not only the weekly Actions summary. **Done 2026-12-11.** |
